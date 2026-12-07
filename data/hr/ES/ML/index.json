@@ -73,19 +73,19 @@
       "id": 203754,
       "name": "Melilla",
       "name_default": "Melilla",
-      "native": null,
-      "type": null,
-      "level": null,
+      "native": "Melilla",
+      "type": "municipality",
+      "level": "3",
       "parent_id": null,
-      "population": null,
+      "population": 86780,
       "latitude": "35.28250000",
       "longitude": "-2.94750000",
       "timezone": "Africa/Ceuta",
-      "wikiDataId": null,
+      "wikiDataId": "Q5831",
       "country_code": "ES",
       "state_code": "ML",
-      "state_id": null,
-      "country_id": null
+      "state_id": 5224,
+      "country_id": 207
     }
   ]
 }
