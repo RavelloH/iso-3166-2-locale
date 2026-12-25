@@ -398,6 +398,24 @@
       "country_id": 75
     },
     {
+      "id": 204034,
+      "name": "Montréal",
+      "name_default": "Montréal",
+      "native": "Montréal",
+      "type": "municipality",
+      "level": "4",
+      "parent_id": null,
+      "population": 1171,
+      "latitude": "43.94999060",
+      "longitude": "0.20064043",
+      "timezone": "Europe/Paris",
+      "wikiDataId": "Q275905",
+      "country_code": "FR",
+      "state_code": "32",
+      "state_id": 5000,
+      "country_id": 75
+    },
+    {
       "id": 44609,
       "name": "Ногаро",
       "name_default": "Nogaro",

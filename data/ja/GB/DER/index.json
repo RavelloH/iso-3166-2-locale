@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 215413,
+      "name": "Chaddesden",
+      "name_default": "Chaddesden",
+      "native": "Chaddesden",
+      "type": "section",
+      "level": "4",
+      "parent_id": "49269",
+      "population": null,
+      "latitude": "52.92681998",
+      "longitude": "-1.44548124",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q5066424",
+      "country_code": "GB",
+      "state_code": "DER",
+      "state_id": 2485,
+      "country_id": 232
+    },
+    {
       "id": 49269,
       "name": "ダービー",
       "name_default": "Derby",
@@ -74,6 +92,24 @@
       "country_id": 232
     },
     {
+      "id": 215424,
+      "name": "Oakwood",
+      "name_default": "Oakwood",
+      "native": "Oakwood",
+      "type": "section",
+      "level": "4",
+      "parent_id": "49269",
+      "population": null,
+      "latitude": "52.94342234",
+      "longitude": "-1.43193559",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q7074270",
+      "country_code": "GB",
+      "state_code": "DER",
+      "state_id": 2485,
+      "country_id": 232
+    },
+    {
       "id": 51313,
       "name": "シンフィン",
       "name_default": "Sinfin",
@@ -85,7 +121,7 @@
       "latitude": "52.88157000",
       "longitude": "-1.48681000",
       "timezone": "Europe/London",
-      "wikiDataId": null,
+      "wikiDataId": "Q7522524",
       "country_code": "GB",
       "state_code": "DER",
       "state_id": 2485,

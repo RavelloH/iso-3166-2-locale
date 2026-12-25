@@ -74,6 +74,24 @@
       "country_id": 232
     },
     {
+      "id": 223148,
+      "name": "Garswood",
+      "name_default": "Garswood",
+      "native": "Garswood",
+      "type": "village",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "53.48878000",
+      "longitude": "-2.67224000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q5524315",
+      "country_code": "GB",
+      "state_code": "SHN",
+      "state_id": 2290,
+      "country_id": 232
+    },
+    {
       "id": 49859,
       "name": "هايدوك",
       "name_default": "Haydock",
@@ -128,6 +146,24 @@
       "country_id": 232
     },
     {
+      "id": 223042,
+      "name": "Rainhill",
+      "name_default": "Rainhill",
+      "native": "Rainhill",
+      "type": "section",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "53.41567000",
+      "longitude": "-2.76607000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q2429969",
+      "country_code": "GB",
+      "state_code": "SHN",
+      "state_id": 2290,
+      "country_id": 232
+    },
+    {
       "id": 51397,
       "name": "سانت هلنز",
       "name_default": "St Helens",
@@ -135,7 +171,7 @@
       "type": "town",
       "level": "3",
       "parent_id": null,
-      "population": 183248,
+      "population": 107680,
       "latitude": "53.45000000",
       "longitude": "-2.73333000",
       "timezone": "Europe/London",

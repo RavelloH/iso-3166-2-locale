@@ -368,7 +368,7 @@
     },
     {
       "id": 168818,
-      "name": "Municipio de Colima",
+      "name": "Colima",
       "name_default": "Colima",
       "native": "Colima",
       "type": "municipality",
@@ -386,7 +386,7 @@
     },
     {
       "id": 168819,
-      "name": "Municipio de Comala",
+      "name": "Comala",
       "name_default": "Comala",
       "native": "Comala",
       "type": "municipality",
@@ -440,7 +440,7 @@
     },
     {
       "id": 168820,
-      "name": "Municipio de Coquimatlán",
+      "name": "Coquimatlán",
       "name_default": "Coquimatlán",
       "native": "Coquimatlán",
       "type": "municipality",
@@ -584,7 +584,7 @@
     },
     {
       "id": 168822,
-      "name": "Municipio de Ixtlahuacán",
+      "name": "Ixtlahuacán",
       "name_default": "Ixtlahuacán",
       "native": "Ixtlahuacán",
       "type": "municipality",
@@ -699,8 +699,8 @@
       "level": "3",
       "parent_id": "168823",
       "population": 6075,
-      "latitude": "19.36667000",
-      "longitude": "-104.06667000",
+      "latitude": "19.38611000",
+      "longitude": "-104.04963700",
       "timezone": "America/Mexico_City",
       "wikiDataId": "Q3254670",
       "country_code": "MX",
@@ -835,6 +835,24 @@
       "country_id": 142
     },
     {
+      "id": 205352,
+      "name": "Tecomán",
+      "name_default": "Tecomán",
+      "native": "Tecomán",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "75285",
+      "population": 88337,
+      "latitude": "18.91060400",
+      "longitude": "-103.87378800",
+      "timezone": "America/Mexico_City",
+      "wikiDataId": "Q1619095",
+      "country_code": "MX",
+      "state_code": "COL",
+      "state_id": 3472,
+      "country_id": 142
+    },
+    {
       "id": 75959,
       "name": "Venustiano Carranza",
       "name_default": "Venustiano Carranza",
@@ -854,7 +872,7 @@
     },
     {
       "id": 168824,
-      "name": "Municipio de Villa de Álvarez",
+      "name": "Villa de Álvarez",
       "name_default": "Villa de Álvarez",
       "native": "Villa de Álvarez",
       "type": "municipality",

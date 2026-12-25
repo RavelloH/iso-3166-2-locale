@@ -4176,6 +4176,24 @@
       "country_id": 233
     },
     {
+      "id": 204272,
+      "name": "Glasgow Village",
+      "name_default": "Glasgow Village",
+      "native": "Glasgow Village",
+      "type": "locality",
+      "level": "3",
+      "parent_id": null,
+      "population": 4584,
+      "latitude": "38.75787800",
+      "longitude": "-90.19843700",
+      "timezone": "America/Chicago",
+      "wikiDataId": "Q966684",
+      "country_code": "US",
+      "state_code": "MO",
+      "state_id": 1451,
+      "country_id": 233
+    },
+    {
       "id": 117280,
       "name": "Глендейл",
       "name_default": "Glendale",
@@ -4237,7 +4255,7 @@
       "type": "city",
       "level": "3",
       "parent_id": null,
-      "population": 1258,
+      "population": 1202,
       "latitude": "36.74174000",
       "longitude": "-94.39911000",
       "timezone": "America/Chicago",

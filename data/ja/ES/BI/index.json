@@ -376,6 +376,24 @@
       "country_id": 207
     },
     {
+      "id": 204157,
+      "name": "Axpe-San Bartolome-Abiña",
+      "name_default": "Axpe-San Bartolome-Abiña",
+      "native": "Axpe-San Bartolome-Abiña",
+      "type": "locality",
+      "level": "4",
+      "parent_id": "151269",
+      "population": 831,
+      "latitude": "43.38229808",
+      "longitude": "-2.70061291",
+      "timezone": "Europe/Madrid",
+      "wikiDataId": null,
+      "country_code": "ES",
+      "state_code": "BI",
+      "state_id": 5094,
+      "country_id": 207
+    },
+    {
       "id": 32618,
       "name": "バキオ",
       "name_default": "Bakio",
@@ -905,7 +923,7 @@
       "type": "municipality",
       "level": "3",
       "parent_id": null,
-      "population": 0,
+      "population": null,
       "latitude": "43.19342820",
       "longitude": "-2.61038700",
       "timezone": "Europe/Madrid",

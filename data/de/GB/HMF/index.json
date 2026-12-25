@@ -54,5 +54,42 @@
     "wikiDataId": "Q40478",
     "country_code": "GB"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 223149,
+      "name": "Fulham",
+      "name_default": "Fulham",
+      "native": "Fulham",
+      "type": "town",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "51.48026000",
+      "longitude": "-0.19930000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q3367868",
+      "country_code": "GB",
+      "state_code": "HMF",
+      "state_id": 2448,
+      "country_id": 232
+    },
+    {
+      "id": 223132,
+      "name": "Shepherd's Bush",
+      "name_default": "Shepherd's Bush",
+      "native": "Shepherd's Bush",
+      "type": "section",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "51.50500000",
+      "longitude": "-0.22110000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q1026182",
+      "country_code": "GB",
+      "state_code": "HMF",
+      "state_id": 2448,
+      "country_id": 232
+    }
+  ]
 }

@@ -75,7 +75,7 @@
     },
     {
       "id": 172849,
-      "name": "Ґміна Барґлув-Косьцельни",
+      "name": "Барґлув-Косьцельни",
       "name_default": "Bargłów Kościelny",
       "native": "Bargłów Kościelny",
       "type": "municipality",
@@ -93,7 +93,7 @@
     },
     {
       "id": 202590,
-      "name": "Bargłów Kościelny",
+      "name": "Барґлув-Косьцельни",
       "name_default": "Bargłów Kościelny",
       "native": "Bargłów Kościelny",
       "type": "village",
@@ -116,12 +116,30 @@
       "native": "Białowieża",
       "type": "village",
       "level": "4",
-      "parent_id": null,
+      "parent_id": "206266",
       "population": 1620,
       "latitude": "52.70000000",
       "longitude": "23.86667000",
       "timezone": "Europe/Warsaw",
       "wikiDataId": "Q2334100",
+      "country_code": "PL",
+      "state_code": "20",
+      "state_id": 1632,
+      "country_id": 176
+    },
+    {
+      "id": 206266,
+      "name": "Біловежа",
+      "name_default": "Białowieża",
+      "native": "Białowieża",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": 1911,
+      "latitude": "52.70111111",
+      "longitude": "23.86944444",
+      "timezone": "Europe/Warsaw",
+      "wikiDataId": "Q2293678",
       "country_code": "PL",
       "state_code": "20",
       "state_id": 1632,
@@ -165,7 +183,7 @@
     },
     {
       "id": 85933,
-      "name": "Ґміна Боцькі",
+      "name": "Боцькі",
       "name_default": "Boćki",
       "native": "Boćki",
       "type": "city",
@@ -206,7 +224,7 @@
       "native": "Choroszcz",
       "type": "city",
       "level": "4",
-      "parent_id": null,
+      "parent_id": "206263",
       "population": 6308,
       "latitude": "53.14332000",
       "longitude": "22.98889000",
@@ -218,8 +236,26 @@
       "country_id": 176
     },
     {
+      "id": 206263,
+      "name": "Хорощ",
+      "name_default": "Choroszcz",
+      "native": "Choroszcz",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": 19384,
+      "latitude": "53.13333333",
+      "longitude": "22.98333333",
+      "timezone": "Europe/Warsaw",
+      "wikiDataId": "Q1827092",
+      "country_code": "PL",
+      "state_code": "20",
+      "state_id": 1632,
+      "country_id": 176
+    },
+    {
       "id": 86076,
-      "name": "Ґміна Цехановець",
+      "name": "Цехановець",
       "name_default": "Ciechanowiec",
       "native": "Ciechanowiec",
       "type": "city",
@@ -255,7 +291,7 @@
     },
     {
       "id": 172854,
-      "name": "Ґміна Чарна-Білостоцька",
+      "name": "Чарна-Білостоцька",
       "name_default": "Czarna Białostocka",
       "native": "Czarna Białostocka",
       "type": "municipality",
@@ -278,7 +314,7 @@
       "native": "Czeremcha",
       "type": "locality",
       "level": "4",
-      "parent_id": null,
+      "parent_id": "206267",
       "population": 2020,
       "latitude": "52.51667000",
       "longitude": "23.35000000",
@@ -290,8 +326,26 @@
       "country_id": 176
     },
     {
+      "id": 206267,
+      "name": "Черемха",
+      "name_default": "Czeremcha",
+      "native": "Czeremcha",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": 2542,
+      "latitude": "52.51861111",
+      "longitude": "23.34805556",
+      "timezone": "Europe/Warsaw",
+      "wikiDataId": "Q2293662",
+      "country_code": "PL",
+      "state_code": "20",
+      "state_id": 1632,
+      "country_id": 176
+    },
+    {
       "id": 86148,
-      "name": "Ґміна Чижев",
+      "name": "Чижев",
       "name_default": "Czyżew",
       "native": "Czyżew",
       "type": "adm3",
@@ -314,12 +368,48 @@
       "native": "Dąbrowa Białostocka",
       "type": "city",
       "level": "4",
-      "parent_id": null,
+      "parent_id": "206268",
       "population": 4851,
       "latitude": "53.65364000",
       "longitude": "23.34792000",
       "timezone": "Europe/Warsaw",
       "wikiDataId": "Q986406",
+      "country_code": "PL",
+      "state_code": "20",
+      "state_id": 1632,
+      "country_id": 176
+    },
+    {
+      "id": 206268,
+      "name": "Домброва-Білостоцька",
+      "name_default": "Dąbrowa Białostocka",
+      "native": "Dąbrowa Białostocka",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": 9756,
+      "latitude": "53.65000000",
+      "longitude": "23.35000000",
+      "timezone": "Europe/Warsaw",
+      "wikiDataId": "Q967439",
+      "country_code": "PL",
+      "state_code": "20",
+      "state_id": 1632,
+      "country_id": 176
+    },
+    {
+      "id": 206264,
+      "name": "Добжинево-Дуже",
+      "name_default": "Dobrzyniewo Duże",
+      "native": "Dobrzyniewo Duże",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": 10881,
+      "latitude": "53.20000000",
+      "longitude": "23.01666667",
+      "timezone": "Europe/Warsaw",
+      "wikiDataId": "Q613745",
       "country_code": "PL",
       "state_code": "20",
       "state_id": 1632,
@@ -332,7 +422,7 @@
       "native": "Dobrzyniewo Duże",
       "type": "village",
       "level": "4",
-      "parent_id": null,
+      "parent_id": "206264",
       "population": 1816,
       "latitude": "53.20022000",
       "longitude": "23.01129000",
@@ -363,7 +453,7 @@
     },
     {
       "id": 86270,
-      "name": "Ґміна Філіпув",
+      "name": "Філіпув",
       "name_default": "Filipów",
       "native": "Filipów",
       "type": "municipality",
@@ -381,7 +471,7 @@
     },
     {
       "id": 202591,
-      "name": "Filipów",
+      "name": "Філіпув",
       "name_default": "Filipów",
       "native": "Filipów",
       "type": "village",
@@ -435,7 +525,7 @@
     },
     {
       "id": 172883,
-      "name": "Гоньондз (гміна)",
+      "name": "Гоньондз",
       "name_default": "Goniądz",
       "native": "Goniądz",
       "type": "municipality",
@@ -453,7 +543,7 @@
     },
     {
       "id": 172872,
-      "name": "Гміна Грабово",
+      "name": "Грабово",
       "name_default": "Grabowo",
       "native": "Grabowo",
       "type": "municipality",
@@ -471,7 +561,7 @@
     },
     {
       "id": 202579,
-      "name": "Grabowo",
+      "name": "Ґрабово",
       "name_default": "Grabowo",
       "native": "Grabowo",
       "type": "village",
@@ -507,7 +597,7 @@
     },
     {
       "id": 172865,
-      "name": "Ґміна Ґраєво",
+      "name": "Ґраєво",
       "name_default": "Grajewo",
       "native": "Grajewo",
       "type": "municipality",
@@ -579,7 +669,7 @@
     },
     {
       "id": 202562,
-      "name": "Grodzisk",
+      "name": "Городиськ",
       "name_default": "Grodzisk",
       "native": "Grodzisk",
       "type": "locality",
@@ -614,8 +704,26 @@
       "country_id": 176
     },
     {
+      "id": 206026,
+      "name": "Яблонь-Домброва",
+      "name_default": "Jabłoń-Dąbrowa",
+      "native": "Jabłoń-Dąbrowa",
+      "type": "village",
+      "level": "4",
+      "parent_id": "172915",
+      "population": 140,
+      "latitude": "52.91080879",
+      "longitude": "22.69682569",
+      "timezone": "Europe/Warsaw",
+      "wikiDataId": "Q5746969",
+      "country_code": "PL",
+      "state_code": "20",
+      "state_id": 1632,
+      "country_id": 176
+    },
+    {
       "id": 172897,
-      "name": "Ґміна Янув",
+      "name": "Янув",
       "name_default": "Janów",
       "native": "Janów",
       "type": "municipality",
@@ -633,7 +741,7 @@
     },
     {
       "id": 202563,
-      "name": "Janów",
+      "name": "Янув",
       "name_default": "Janów",
       "native": "Janów",
       "type": "locality",
@@ -651,7 +759,7 @@
     },
     {
       "id": 172884,
-      "name": "Ґміна Ясьонувка",
+      "name": "Ясьонувка",
       "name_default": "Jasionówka",
       "native": "Jasionówka",
       "type": "municipality",
@@ -669,7 +777,7 @@
     },
     {
       "id": 202564,
-      "name": "Jasionówka",
+      "name": "Ясьонувка",
       "name_default": "Jasionówka",
       "native": "Jasionówka",
       "type": "village",
@@ -687,7 +795,7 @@
     },
     {
       "id": 172885,
-      "name": "Ґміна Ясвіли",
+      "name": "Ясвіли",
       "name_default": "Jaświły",
       "native": "Jaświły",
       "type": "municipality",
@@ -705,7 +813,7 @@
     },
     {
       "id": 202565,
-      "name": "Jaświły",
+      "name": "Ясьвіли",
       "name_default": "Jaświły",
       "native": "Jaświły",
       "type": "village",
@@ -741,7 +849,7 @@
     },
     {
       "id": 172876,
-      "name": "Ґміна Єдвабне",
+      "name": "Єдвабне",
       "name_default": "Jedwabne",
       "native": "Jedwabne",
       "type": "municipality",
@@ -759,7 +867,7 @@
     },
     {
       "id": 172905,
-      "name": "Ґміна Єленево",
+      "name": "Єленево",
       "name_default": "Jeleniewo",
       "native": "Jeleniewo",
       "type": "municipality",
@@ -777,7 +885,7 @@
     },
     {
       "id": 202592,
-      "name": "Jeleniewo",
+      "name": "Єленево",
       "name_default": "Jeleniewo",
       "native": "Jeleniewo",
       "type": "village",
@@ -795,7 +903,7 @@
     },
     {
       "id": 172856,
-      "name": "Ґміна Юхновець-Косьцельни",
+      "name": "Юхновець-Косьцельни",
       "name_default": "Juchnowiec Kościelny",
       "native": "Juchnowiec Kościelny",
       "type": "municipality",
@@ -813,7 +921,7 @@
     },
     {
       "id": 202566,
-      "name": "Juchnowiec Kościelny",
+      "name": "Юхновець-Косьцельни",
       "name_default": "Juchnowiec Kościelny",
       "native": "Juchnowiec Kościelny",
       "type": "village",
@@ -849,7 +957,7 @@
     },
     {
       "id": 172870,
-      "name": "Ґміна Кліщелі",
+      "name": "Кліщелі",
       "name_default": "Kleszczele",
       "native": "Kleszczele",
       "type": "municipality",
@@ -867,7 +975,7 @@
     },
     {
       "id": 172912,
-      "name": "Ґміна Клюково",
+      "name": "Клюково",
       "name_default": "Klukowo",
       "native": "Klukowo",
       "type": "municipality",
@@ -885,7 +993,7 @@
     },
     {
       "id": 202580,
-      "name": "Klukowo",
+      "name": "Клюково",
       "name_default": "Klukowo",
       "native": "Klukowo",
       "type": "village",
@@ -921,7 +1029,7 @@
     },
     {
       "id": 172886,
-      "name": "Ґміна Книшин",
+      "name": "Книшин",
       "name_default": "Knyszyn",
       "native": "Knyszyn",
       "type": "municipality",
@@ -939,7 +1047,7 @@
     },
     {
       "id": 172913,
-      "name": "Ґміна Кобилін-Божими",
+      "name": "Кобилін-Божими",
       "name_default": "Kobylin-Borzymy",
       "native": "Kobylin-Borzymy",
       "type": "municipality",
@@ -957,7 +1065,7 @@
     },
     {
       "id": 202581,
-      "name": "Kobylin-Borzymy",
+      "name": "Кобилін-Божими",
       "name_default": "Kobylin-Borzymy",
       "native": "Kobylin-Borzymy",
       "type": "village",
@@ -993,7 +1101,7 @@
     },
     {
       "id": 172918,
-      "name": "Ґміна Колакі-Косьцельне",
+      "name": "Колакі-Косьцельне",
       "name_default": "Kołaki Kościelne",
       "native": "Kołaki Kościelne",
       "type": "municipality",
@@ -1011,7 +1119,7 @@
     },
     {
       "id": 202582,
-      "name": "Kołaki Kościelne",
+      "name": "Колакі-Косьцельне",
       "name_default": "Kołaki Kościelne",
       "native": "Kołaki Kościelne",
       "type": "village",
@@ -1047,7 +1155,7 @@
     },
     {
       "id": 172891,
-      "name": "Ґміна Краснополь",
+      "name": "Краснополь",
       "name_default": "Krasnopol",
       "native": "Krasnopol",
       "type": "municipality",
@@ -1083,7 +1191,7 @@
     },
     {
       "id": 172898,
-      "name": "Ґміна Кринкі",
+      "name": "Кринкі",
       "name_default": "Krynki",
       "native": "Krynki",
       "type": "municipality",
@@ -1101,7 +1209,7 @@
     },
     {
       "id": 172887,
-      "name": "Ґміна Крипно",
+      "name": "Крипно",
       "name_default": "Krypno",
       "native": "Krypno",
       "type": "municipality",
@@ -1119,7 +1227,7 @@
     },
     {
       "id": 202567,
-      "name": "Krypno Kościelne",
+      "name": "Крипно-Косьцельне",
       "name_default": "Krypno Kościelne",
       "native": "Krypno Kościelne",
       "type": "village",
@@ -1137,7 +1245,7 @@
     },
     {
       "id": 172914,
-      "name": "Ґміна Кулеше-Косьцельне",
+      "name": "Кулеше-Косьцельне",
       "name_default": "Kulesze Kościelne",
       "native": "Kulesze Kościelne",
       "type": "municipality",
@@ -1155,7 +1263,7 @@
     },
     {
       "id": 202583,
-      "name": "Kulesze Kościelne",
+      "name": "Кулеше-Косьцельне",
       "name_default": "Kulesze Kościelne",
       "native": "Kulesze Kościelne",
       "type": "village",
@@ -1191,7 +1299,7 @@
     },
     {
       "id": 172899,
-      "name": "Ґміна Кузьниця",
+      "name": "Кузьниця",
       "name_default": "Kuźnica",
       "native": "Kuźnica",
       "type": "municipality",
@@ -1227,7 +1335,7 @@
     },
     {
       "id": 172850,
-      "name": "Ґміна Ліпськ",
+      "name": "Ліпськ",
       "name_default": "Lipsk",
       "native": "Lipsk",
       "type": "municipality",
@@ -1263,7 +1371,7 @@
     },
     {
       "id": 172857,
-      "name": "Ґміна Лапи",
+      "name": "Лапи",
       "name_default": "Łapy",
       "native": "Łapy",
       "type": "municipality",
@@ -1317,7 +1425,7 @@
     },
     {
       "id": 172873,
-      "name": "Гміна Малий Плоцьк",
+      "name": "Малий Плоцьк",
       "name_default": "Mały Płock",
       "native": "Mały Płock",
       "type": "municipality",
@@ -1335,7 +1443,7 @@
     },
     {
       "id": 172877,
-      "name": "Ґміна Мястково",
+      "name": "Мястково",
       "name_default": "Miastkowo",
       "native": "Miastkowo",
       "type": "municipality",
@@ -1353,7 +1461,7 @@
     },
     {
       "id": 202584,
-      "name": "Miastkowo",
+      "name": "Мястково",
       "name_default": "Miastkowo",
       "native": "Miastkowo",
       "type": "village",
@@ -1376,7 +1484,7 @@
       "native": "Michałowo",
       "type": "city",
       "level": "4",
-      "parent_id": null,
+      "parent_id": "206265",
       "population": 2683,
       "latitude": "53.03492000",
       "longitude": "23.60996000",
@@ -1388,8 +1496,26 @@
       "country_id": 176
     },
     {
+      "id": 206265,
+      "name": "Міхалово",
+      "name_default": "Michałowo",
+      "native": "Michałowo",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": 5675,
+      "latitude": "53.03666667",
+      "longitude": "23.60361111",
+      "timezone": "Europe/Warsaw",
+      "wikiDataId": "Q615338",
+      "country_code": "PL",
+      "state_code": "20",
+      "state_id": 1632,
+      "country_id": 176
+    },
+    {
       "id": 172894,
-      "name": "Ґміна Мельник",
+      "name": "Мельник",
       "name_default": "Mielnik",
       "native": "Mielnik",
       "type": "municipality",
@@ -1407,7 +1533,7 @@
     },
     {
       "id": 202568,
-      "name": "Mielnik",
+      "name": "Мельник",
       "name_default": "Mielnik",
       "native": "Mielnik",
       "type": "village",
@@ -1443,7 +1569,7 @@
     },
     {
       "id": 172895,
-      "name": "Гміна Милейчиці",
+      "name": "Милейчиці",
       "name_default": "Milejczyce",
       "native": "Milejczyce",
       "type": "municipality",
@@ -1479,7 +1605,7 @@
     },
     {
       "id": 172888,
-      "name": "Ґміна Монькі",
+      "name": "Монькі",
       "name_default": "Mońki",
       "native": "Mońki",
       "type": "municipality",
@@ -1515,7 +1641,7 @@
     },
     {
       "id": 202569,
-      "name": "Narew",
+      "name": "Нарва",
       "name_default": "Narew",
       "native": "Narew",
       "type": "village",
@@ -1533,7 +1659,7 @@
     },
     {
       "id": 172871,
-      "name": "Ґміна Наревка",
+      "name": "Наревка",
       "name_default": "Narewka",
       "native": "Narewka",
       "type": "municipality",
@@ -1551,7 +1677,7 @@
     },
     {
       "id": 202570,
-      "name": "Narewka",
+      "name": "Наревка",
       "name_default": "Narewka",
       "native": "Narewka",
       "type": "village",
@@ -1569,7 +1695,7 @@
     },
     {
       "id": 172915,
-      "name": "Ґміна Нові Пекути",
+      "name": "Нові Пекути",
       "name_default": "Nowe Piekuty",
       "native": "Nowe Piekuty",
       "type": "municipality",
@@ -1587,7 +1713,7 @@
     },
     {
       "id": 202585,
-      "name": "Nowe Piekuty",
+      "name": "Нове Пекути",
       "name_default": "Nowe Piekuty",
       "native": "Nowe Piekuty",
       "type": "village",
@@ -1605,7 +1731,7 @@
     },
     {
       "id": 172851,
-      "name": "Ґміна Новінка",
+      "name": "Новінка",
       "name_default": "Nowinka",
       "native": "Nowinka",
       "type": "municipality",
@@ -1623,7 +1749,7 @@
     },
     {
       "id": 202772,
-      "name": "Nowinka",
+      "name": "Новінка",
       "name_default": "Nowinka",
       "native": "Nowinka",
       "type": "village",
@@ -1659,7 +1785,7 @@
     },
     {
       "id": 202601,
-      "name": "Nowogród",
+      "name": "Новогруд",
       "name_default": "Nowogród",
       "native": "Nowogród",
       "type": "city",
@@ -1677,7 +1803,7 @@
     },
     {
       "id": 172900,
-      "name": "Ґміна Новий Двур",
+      "name": "Новий Двур",
       "name_default": "Nowy Dwór",
       "native": "Nowy Dwór",
       "type": "municipality",
@@ -1695,7 +1821,7 @@
     },
     {
       "id": 202571,
-      "name": "Nowy Dwór",
+      "name": "Новий Двур",
       "name_default": "Nowy Dwór",
       "native": "Nowy Dwór",
       "type": "village",
@@ -1767,7 +1893,7 @@
     },
     {
       "id": 202573,
-      "name": "Orla",
+      "name": "Орля",
       "name_default": "Orla",
       "native": "Orla",
       "type": "village",
@@ -1785,7 +1911,7 @@
     },
     {
       "id": 172896,
-      "name": "Ґміна Перлеєво",
+      "name": "Перлеєво",
       "name_default": "Perlejewo",
       "native": "Perlejewo",
       "type": "municipality",
@@ -1803,7 +1929,7 @@
     },
     {
       "id": 202586,
-      "name": "Perlejewo",
+      "name": "Перлеєво",
       "name_default": "Perlejewo",
       "native": "Perlejewo",
       "type": "village",
@@ -1824,10 +1950,10 @@
       "name": "П'ятниця",
       "name_default": "Piątnica",
       "native": "Piątnica",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 1800,
+      "type": "village",
+      "level": "4",
+      "parent_id": "172878",
+      "population": 1743,
       "latitude": "53.19657000",
       "longitude": "22.09591000",
       "timezone": "Europe/Warsaw",
@@ -1839,7 +1965,7 @@
     },
     {
       "id": 172878,
-      "name": "Ґміна Пйонтниця",
+      "name": "Пйонтниця",
       "name_default": "Piątnica",
       "native": "Piątnica",
       "type": "municipality",
@@ -1857,7 +1983,7 @@
     },
     {
       "id": 172852,
-      "name": "Ґміна Пласька",
+      "name": "Пласька",
       "name_default": "Płaska",
       "native": "Płaska",
       "type": "municipality",
@@ -1875,7 +2001,7 @@
     },
     {
       "id": 202593,
-      "name": "Płaska",
+      "name": "Пласька",
       "name_default": "Płaska",
       "native": "Płaska",
       "type": "village",
@@ -1893,7 +2019,7 @@
     },
     {
       "id": 172858,
-      "name": "ґміна Посвентне",
+      "name": "Посвентне",
       "name_default": "Poświętne",
       "native": "Poświętne",
       "type": "municipality",
@@ -1911,7 +2037,7 @@
     },
     {
       "id": 202574,
-      "name": "Poświętne",
+      "name": "Посьвентне",
       "name_default": "Poświętne",
       "native": "Poświętne",
       "type": "village",
@@ -1929,7 +2055,7 @@
     },
     {
       "id": 172906,
-      "name": "Ґміна Пшерошль",
+      "name": "Пшерошль",
       "name_default": "Przerośl",
       "native": "Przerośl",
       "type": "municipality",
@@ -1947,7 +2073,7 @@
     },
     {
       "id": 202594,
-      "name": "Przerośl",
+      "name": "Пшеросль",
       "name_default": "Przerośl",
       "native": "Przerośl",
       "type": "village",
@@ -1965,7 +2091,7 @@
     },
     {
       "id": 172879,
-      "name": "Ґміна Пшитули",
+      "name": "Пшитули",
       "name_default": "Przytuły",
       "native": "Przytuły",
       "type": "municipality",
@@ -1983,7 +2109,7 @@
     },
     {
       "id": 202587,
-      "name": "Przytuły",
+      "name": "Пшитули",
       "name_default": "Przytuły",
       "native": "Przytuły",
       "type": "village",
@@ -2019,7 +2145,7 @@
     },
     {
       "id": 202595,
-      "name": "Puńsk",
+      "name": "Пунськ",
       "name_default": "Puńsk",
       "native": "Puńsk",
       "type": "village",
@@ -2055,7 +2181,7 @@
     },
     {
       "id": 172907,
-      "name": "Ґміна Рачкі",
+      "name": "Рачкі",
       "name_default": "Raczki",
       "native": "Raczki",
       "type": "municipality",
@@ -2091,7 +2217,7 @@
     },
     {
       "id": 172866,
-      "name": "Ґміна Радзілув",
+      "name": "Радзілув",
       "name_default": "Radziłów",
       "native": "Radziłów",
       "type": "municipality",
@@ -2127,7 +2253,7 @@
     },
     {
       "id": 172867,
-      "name": "Райгруд (гміна)",
+      "name": "Райгруд",
       "name_default": "Rajgród",
       "native": "Rajgród",
       "type": "municipality",
@@ -2163,7 +2289,7 @@
     },
     {
       "id": 202575,
-      "name": "Rudka",
+      "name": "Рудка",
       "name_default": "Rudka",
       "native": "Rudka",
       "type": "village",
@@ -2181,7 +2307,7 @@
     },
     {
       "id": 172908,
-      "name": "Ґміна Рутка-Тартак",
+      "name": "Рутка-Тартак",
       "name_default": "Rutka-Tartak",
       "native": "Rutka-Tartak",
       "type": "municipality",
@@ -2199,7 +2325,7 @@
     },
     {
       "id": 202596,
-      "name": "Rutka-Tartak",
+      "name": "Рутка-Тартак",
       "name_default": "Rutka-Tartak",
       "native": "Rutka-Tartak",
       "type": "village",
@@ -2217,7 +2343,7 @@
     },
     {
       "id": 172919,
-      "name": "Ґміна Руткі",
+      "name": "Руткі",
       "name_default": "Rutki",
       "native": "Rutki",
       "type": "municipality",
@@ -2271,7 +2397,7 @@
     },
     {
       "id": 172892,
-      "name": "Ґміна Сейни",
+      "name": "Сейни",
       "name_default": "Sejny",
       "native": "Sejny",
       "type": "municipality",
@@ -2289,7 +2415,7 @@
     },
     {
       "id": 172901,
-      "name": "Ґміна Сідра",
+      "name": "Сідра",
       "name_default": "Sidra",
       "native": "Sidra",
       "type": "municipality",
@@ -2307,7 +2433,7 @@
     },
     {
       "id": 202576,
-      "name": "Sidra",
+      "name": "Сідра",
       "name_default": "Sidra",
       "native": "Sidra",
       "type": "village",
@@ -2361,7 +2487,7 @@
     },
     {
       "id": 172880,
-      "name": "Ґміна Снядово",
+      "name": "Снядово",
       "name_default": "Śniadowo",
       "native": "Śniadowo",
       "type": "municipality",
@@ -2397,7 +2523,7 @@
     },
     {
       "id": 172902,
-      "name": "Ґміна Сокулка",
+      "name": "Сокулка",
       "name_default": "Sokółka",
       "native": "Sokółka",
       "type": "municipality",
@@ -2433,7 +2559,7 @@
     },
     {
       "id": 172916,
-      "name": "Ґміна Соколи",
+      "name": "Соколи",
       "name_default": "Sokoły",
       "native": "Sokoły",
       "type": "municipality",
@@ -2469,7 +2595,7 @@
     },
     {
       "id": 172874,
-      "name": "Гміна Ставіські",
+      "name": "Ставіські",
       "name_default": "Stawiski",
       "native": "Stawiski",
       "type": "municipality",
@@ -2505,7 +2631,7 @@
     },
     {
       "id": 172903,
-      "name": "Ґміна Суховоля",
+      "name": "Суховоля",
       "name_default": "Suchowola",
       "native": "Suchowola",
       "type": "municipality",
@@ -2523,7 +2649,7 @@
     },
     {
       "id": 88264,
-      "name": "Ґміна Супрасль",
+      "name": "Супрасль",
       "name_default": "Supraśl",
       "native": "Supraśl",
       "type": "municipality",
@@ -2541,7 +2667,7 @@
     },
     {
       "id": 202600,
-      "name": "Supraśl",
+      "name": "Супрасль",
       "name_default": "Supraśl",
       "native": "Supraśl",
       "type": "city",
@@ -2577,7 +2703,7 @@
     },
     {
       "id": 172859,
-      "name": "Ґміна Сураж",
+      "name": "Сураж",
       "name_default": "Suraż",
       "native": "Suraż",
       "type": "municipality",
@@ -2613,7 +2739,7 @@
     },
     {
       "id": 172909,
-      "name": "Ґміна Сувалки",
+      "name": "Сувалки",
       "name_default": "Suwałki",
       "native": "Suwałki",
       "type": "municipality",
@@ -2649,7 +2775,7 @@
     },
     {
       "id": 172868,
-      "name": "Ґміна Щучин",
+      "name": "Щучин",
       "name_default": "Szczuczyn",
       "native": "Szczuczyn",
       "type": "municipality",
@@ -2685,7 +2811,7 @@
     },
     {
       "id": 172917,
-      "name": "Ґміна Шепетово",
+      "name": "Шепетово",
       "name_default": "Szepietowo",
       "native": "Szepietowo",
       "type": "municipality",
@@ -2703,7 +2829,7 @@
     },
     {
       "id": 172853,
-      "name": "Ґміна Штабін",
+      "name": "Штабін",
       "name_default": "Sztabin",
       "native": "Sztabin",
       "type": "municipality",
@@ -2721,7 +2847,7 @@
     },
     {
       "id": 202597,
-      "name": "Sztabin",
+      "name": "Штабін",
       "name_default": "Sztabin",
       "native": "Sztabin",
       "type": "village",
@@ -2739,7 +2865,7 @@
     },
     {
       "id": 172904,
-      "name": "Ґміна Шудзялово",
+      "name": "Шудзялово",
       "name_default": "Szudziałowo",
       "native": "Szudziałowo",
       "type": "municipality",
@@ -2757,7 +2883,7 @@
     },
     {
       "id": 202577,
-      "name": "Szudziałowo",
+      "name": "Шудзялово",
       "name_default": "Szudziałowo",
       "native": "Szudziałowo",
       "type": "village",
@@ -2793,7 +2919,7 @@
     },
     {
       "id": 172920,
-      "name": "Ґміна Шумово",
+      "name": "Шумово",
       "name_default": "Szumowo",
       "native": "Szumowo",
       "type": "municipality",
@@ -2811,7 +2937,7 @@
     },
     {
       "id": 172910,
-      "name": "Ґміна Шиплішкі",
+      "name": "Шиплішкі",
       "name_default": "Szypliszki",
       "native": "Szypliszki",
       "type": "municipality",
@@ -2829,7 +2955,7 @@
     },
     {
       "id": 202598,
-      "name": "Szypliszki",
+      "name": "Шиплішкі",
       "name_default": "Szypliszki",
       "native": "Szypliszki",
       "type": "village",
@@ -2847,7 +2973,7 @@
     },
     {
       "id": 172889,
-      "name": "Ґміна Тшцянне",
+      "name": "Тшцянне",
       "name_default": "Trzcianne",
       "native": "Trzcianne",
       "type": "municipality",
@@ -2865,7 +2991,7 @@
     },
     {
       "id": 202588,
-      "name": "Trzcianne",
+      "name": "Тшцянне",
       "name_default": "Trzcianne",
       "native": "Trzcianne",
       "type": "village",
@@ -2883,7 +3009,7 @@
     },
     {
       "id": 172875,
-      "name": "Гміна Турошль",
+      "name": "Турошль",
       "name_default": "Turośl",
       "native": "Turośl",
       "type": "municipality",
@@ -2901,7 +3027,7 @@
     },
     {
       "id": 202771,
-      "name": "Turośl",
+      "name": "Туросль",
       "name_default": "Turośl",
       "native": "Turośl",
       "type": "village",
@@ -2937,7 +3063,7 @@
     },
     {
       "id": 172860,
-      "name": "Ґміна Туроснь-Косьцельна",
+      "name": "Туроснь-Косьцельна",
       "name_default": "Turośń Kościelna",
       "native": "Turośń Kościelna",
       "type": "municipality",
@@ -2973,7 +3099,7 @@
     },
     {
       "id": 172861,
-      "name": "Ґміна Тикоцин",
+      "name": "Тикоцин",
       "name_default": "Tykocin",
       "native": "Tykocin",
       "type": "municipality",
@@ -3009,7 +3135,7 @@
     },
     {
       "id": 172862,
-      "name": "Ґміна Васильків",
+      "name": "Васильків",
       "name_default": "Wasilków",
       "native": "Wasilków",
       "type": "municipality",
@@ -3045,7 +3171,7 @@
     },
     {
       "id": 172869,
-      "name": "Ґміна Вонсош",
+      "name": "Вонсош",
       "name_default": "Wąsosz",
       "native": "Wąsosz",
       "type": "municipality",
@@ -3063,7 +3189,7 @@
     },
     {
       "id": 172911,
-      "name": "Ґміна Віжайни",
+      "name": "Віжайни",
       "name_default": "Wiżajny",
       "native": "Wiżajny",
       "type": "municipality",
@@ -3081,7 +3207,7 @@
     },
     {
       "id": 202599,
-      "name": "Wiżajny",
+      "name": "Віжайни",
       "name_default": "Wiżajny",
       "native": "Wiżajny",
       "type": "village",
@@ -3117,7 +3243,7 @@
     },
     {
       "id": 172881,
-      "name": "Ґміна Візна",
+      "name": "Візна",
       "name_default": "Wizna",
       "native": "Wizna",
       "type": "municipality",
@@ -3171,7 +3297,7 @@
     },
     {
       "id": 202578,
-      "name": "Wyszki",
+      "name": "Вишки",
       "name_default": "Wyszki",
       "native": "Wyszki",
       "type": "village",
@@ -3207,7 +3333,7 @@
     },
     {
       "id": 172863,
-      "name": "Ґміна Заблудів",
+      "name": "Заблудів",
       "name_default": "Zabłudów",
       "native": "Zabłudów",
       "type": "municipality",
@@ -3243,7 +3369,7 @@
     },
     {
       "id": 172864,
-      "name": "Ґміна Завади",
+      "name": "Завади",
       "name_default": "Zawady",
       "native": "Zawady",
       "type": "municipality",
@@ -3261,7 +3387,7 @@
     },
     {
       "id": 202589,
-      "name": "Zawady",
+      "name": "Завади",
       "name_default": "Zawady",
       "native": "Zawady",
       "type": "village",
@@ -3297,7 +3423,7 @@
     },
     {
       "id": 172882,
-      "name": "Ґміна Збуйна",
+      "name": "Збуйна",
       "name_default": "Zbójna",
       "native": "Zbójna",
       "type": "municipality",

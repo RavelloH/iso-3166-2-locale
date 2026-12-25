@@ -718,6 +718,24 @@
       "country_id": 207
     },
     {
+      "id": 204166,
+      "name": "San Enrique",
+      "name_default": "San Enrique",
+      "native": "San Enrique",
+      "type": "locality",
+      "level": "4",
+      "parent_id": "36919",
+      "population": 1257,
+      "latitude": "36.30539249",
+      "longitude": "-5.29186221",
+      "timezone": "Europe/Madrid",
+      "wikiDataId": null,
+      "country_code": "ES",
+      "state_code": "CA",
+      "state_id": 5096,
+      "country_id": 207
+    },
+    {
       "id": 36835,
       "name": "San Fernando",
       "name_default": "San Fernando",

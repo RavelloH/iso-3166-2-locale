@@ -74,6 +74,24 @@
       "country_id": 232
     },
     {
+      "id": 48357,
+      "name": "巴利纳欣奇",
+      "name_default": "Ballynahinch",
+      "native": "Ballynahinch",
+      "type": "town",
+      "level": "3",
+      "parent_id": null,
+      "population": 6335,
+      "latitude": "54.40230000",
+      "longitude": "-5.89717000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q58125",
+      "country_code": "GB",
+      "state_code": "NMD",
+      "state_id": 2534,
+      "country_id": 232
+    },
+    {
       "id": 48887,
       "name": "卡斯尔韦伦",
       "name_default": "Castlewellan",
@@ -218,6 +236,24 @@
       "country_id": 232
     },
     {
+      "id": 209038,
+      "name": "Newtownhamilton",
+      "name_default": "Newtownhamilton",
+      "native": "Newtownhamilton",
+      "type": "village",
+      "level": "3",
+      "parent_id": null,
+      "population": 845,
+      "latitude": "54.19060000",
+      "longitude": "-6.57644000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q1249316",
+      "country_code": "GB",
+      "state_code": "NMD",
+      "state_id": 2534,
+      "country_id": 232
+    },
+    {
       "id": 51113,
       "name": "罗斯特雷弗",
       "name_default": "Rostrevor",
@@ -258,7 +294,7 @@
       "name": "沃伦波因特",
       "name_default": "Warrenpoint",
       "native": "Warrenpoint",
-      "type": "city",
+      "type": "town",
       "level": null,
       "parent_id": null,
       "population": 6441,

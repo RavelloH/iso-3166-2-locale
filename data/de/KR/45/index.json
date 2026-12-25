@@ -111,7 +111,7 @@
     },
     {
       "id": 65340,
-      "name": "Gochang-Pistole",
+      "name": "Gochang-gun",
       "name_default": "Gochang-gun",
       "native": "고창군",
       "type": "municipality",
@@ -219,7 +219,7 @@
     },
     {
       "id": 65399,
-      "name": "Imsil-Pistole",
+      "name": "Imsil-gun",
       "name_default": "Imsil-gun",
       "native": "임실군",
       "type": "municipality",
@@ -405,7 +405,7 @@
       "type": "city",
       "level": "2",
       "parent_id": null,
-      "population": 0,
+      "population": null,
       "latitude": "35.44821000",
       "longitude": "127.38007000",
       "timezone": "Asia/Seoul",
@@ -453,7 +453,7 @@
     },
     {
       "id": 65508,
-      "name": "Sunchang-Waffe",
+      "name": "Sunchang",
       "name_default": "Sunchang-gun",
       "native": "순창군",
       "type": "county",

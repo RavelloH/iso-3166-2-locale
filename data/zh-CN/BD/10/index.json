@@ -72,6 +72,42 @@
       "state_code": "10",
       "state_id": 5482,
       "country_id": 19
+    },
+    {
+      "id": 218703,
+      "name": "Dohazari",
+      "name_default": "Dohazari",
+      "native": "দোহাজারী",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "22.16385000",
+      "longitude": "92.07333000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q5288548",
+      "country_code": "BD",
+      "state_code": "10",
+      "state_id": 5482,
+      "country_id": 19
+    },
+    {
+      "id": 218702,
+      "name": "Fatikchhari",
+      "name_default": "Fatikchhari",
+      "native": "ফটিকছড়ি",
+      "type": "municipality",
+      "level": "4",
+      "parent_id": null,
+      "population": null,
+      "latitude": "22.68347000",
+      "longitude": "91.79058000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q4481450",
+      "country_code": "BD",
+      "state_code": "10",
+      "state_id": 5482,
+      "country_id": 19
     }
   ]
 }

@@ -93,7 +93,7 @@
     },
     {
       "id": 65269,
-      "name": "Canon de Bonghwa",
+      "name": "district de Bonghwa",
       "name_default": "Bonghwa-gun",
       "native": "봉화군",
       "type": "county",
@@ -129,7 +129,7 @@
     },
     {
       "id": 65290,
-      "name": "Pistolet Cheongsong",
+      "name": "Cheongsong gun",
       "name_default": "Cheongsong gun",
       "native": "청송군",
       "type": "municipality",
@@ -525,7 +525,7 @@
     },
     {
       "id": 65544,
-      "name": "Canon de Yecheon",
+      "name": "district de Yecheon",
       "name_default": "Yecheon-gun",
       "native": "예천군",
       "type": "county",
@@ -621,7 +621,7 @@
       "type": "adm2",
       "level": null,
       "parent_id": null,
-      "population": 0,
+      "population": null,
       "latitude": "35.99526000",
       "longitude": "129.35162000",
       "timezone": "Asia/Seoul",

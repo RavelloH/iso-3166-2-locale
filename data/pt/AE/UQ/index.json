@@ -12,7 +12,7 @@
     "phonecode": "971",
     "currency": "AED",
     "currency_name": "United Arab Emirates dirham",
-    "currency_symbol": "إ.د",
+    "currency_symbol": "د.إ",
     "tld": ".ae",
     "population": 10678556,
     "gdp": 548598,
@@ -43,7 +43,7 @@
     "fips_code": "07",
     "name": "Umm Al Quwain",
     "name_default": "Umm Al Quwain",
-    "native": "أم القوي",
+    "native": "أم القيوين",
     "type": "emirate",
     "level": "1",
     "parent_id": null,
@@ -57,8 +57,8 @@
   "cities": [
     {
       "id": 47,
-      "name": "Umm AL Quwain",
-      "name_default": "Umm AL Quwain",
+      "name": "Umm Al Quwain",
+      "name_default": "Umm Al Quwain",
       "native": "أم القيوين",
       "type": "city",
       "level": null,

@@ -54,24 +54,5 @@
     "wikiDataId": "Q211934",
     "country_code": "GR"
   },
-  "cities": [
-    {
-      "id": 154255,
-      "name": "레스보스",
-      "name_default": "Lesbos",
-      "native": "Λέσβος",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": null,
-      "latitude": "39.17107260",
-      "longitude": "25.04098590",
-      "timezone": "Europe/Athens",
-      "wikiDataId": "Q11723838",
-      "country_code": "GR",
-      "state_code": "A2",
-      "state_id": 2120,
-      "country_id": 85
-    }
-  ]
+  "cities": []
 }

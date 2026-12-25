@@ -93,7 +93,7 @@
     },
     {
       "id": 65269,
-      "name": "Bonghwa-Pistole",
+      "name": "Bonghwa",
       "name_default": "Bonghwa-gun",
       "native": "봉화군",
       "type": "county",
@@ -129,7 +129,7 @@
     },
     {
       "id": 65290,
-      "name": "Cheongsong-Pistole",
+      "name": "Cheongsong gun",
       "name_default": "Cheongsong gun",
       "native": "청송군",
       "type": "municipality",
@@ -147,7 +147,7 @@
     },
     {
       "id": 65294,
-      "name": "Chilgok-Pistole",
+      "name": "Chilgok",
       "name_default": "Chilgok-gun",
       "native": "칠곡군",
       "type": "adm3",
@@ -621,7 +621,7 @@
       "type": "adm2",
       "level": null,
       "parent_id": null,
-      "population": 0,
+      "population": null,
       "latitude": "35.99526000",
       "longitude": "129.35162000",
       "timezone": "Asia/Seoul",

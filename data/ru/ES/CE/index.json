@@ -68,5 +68,42 @@
     "wikiDataId": "Q5823",
     "country_code": "ES"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 204132,
+      "name": "Benzú",
+      "name_default": "Benzú",
+      "native": "Benzú",
+      "type": "locality",
+      "level": "4",
+      "parent_id": null,
+      "population": 1233,
+      "latitude": "35.91597025",
+      "longitude": "-5.37333263",
+      "timezone": "Africa/Ceuta",
+      "wikiDataId": "Q2896823",
+      "country_code": "ES",
+      "state_code": "CE",
+      "state_id": 5223,
+      "country_id": 207
+    },
+    {
+      "id": 204159,
+      "name": "Ceuta",
+      "name_default": "Ceuta",
+      "native": "Ceuta",
+      "type": "locality",
+      "level": "4",
+      "parent_id": null,
+      "population": 71142,
+      "latitude": "35.88810209",
+      "longitude": "-5.30675127",
+      "timezone": "Africa/Ceuta",
+      "wikiDataId": null,
+      "country_code": "ES",
+      "state_code": "CE",
+      "state_id": 5223,
+      "country_id": 207
+    }
+  ]
 }

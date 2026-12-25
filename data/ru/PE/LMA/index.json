@@ -99,7 +99,7 @@
       "type": "adm3",
       "level": null,
       "parent_id": null,
-      "population": 0,
+      "population": null,
       "latitude": "-12.08070000",
       "longitude": "-76.93510000",
       "timezone": "America/Lima",
@@ -129,7 +129,7 @@
     },
     {
       "id": 160108,
-      "name": "Рысь (значения)",
+      "name": "Рысь",
       "name_default": "Lince",
       "native": "Lince",
       "type": "capital",

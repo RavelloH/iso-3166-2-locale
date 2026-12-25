@@ -410,6 +410,24 @@
       "country_id": 14
     },
     {
+      "id": 204242,
+      "name": "Burnie",
+      "name_default": "Burnie",
+      "native": "Burnie",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "4484",
+      "population": null,
+      "latitude": "-41.05584000",
+      "longitude": "145.90375000",
+      "timezone": "Australia/Hobart",
+      "wikiDataId": "Q175262",
+      "country_code": "AU",
+      "state_code": "TAS",
+      "state_id": 3908,
+      "country_id": 14
+    },
+    {
       "id": 4540,
       "name": "Cambridge",
       "name_default": "Cambridge",
@@ -878,8 +896,26 @@
       "country_id": 14
     },
     {
+      "id": 204231,
+      "name": "George Town",
+      "name_default": "George Town",
+      "native": "George Town",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "5324",
+      "population": 4536,
+      "latitude": "-41.10559000",
+      "longitude": "146.82606000",
+      "timezone": "Australia/Hobart",
+      "wikiDataId": "Q382100",
+      "country_code": "AU",
+      "state_code": "TAS",
+      "state_id": 3908,
+      "country_id": 14
+    },
+    {
       "id": 5350,
-      "name": "Gmina Glamorgan Spring Bay",
+      "name": "Glamorgan Spring Bay",
       "name_default": "Glamorgan/Spring Bay",
       "native": "Glamorgan/Spring Bay",
       "type": "municipality",
@@ -1149,7 +1185,7 @@
     },
     {
       "id": 5867,
-      "name": "Gmina Kingborough",
+      "name": "Kingborough",
       "name_default": "Kingborough",
       "native": "Kingborough",
       "type": "municipality",

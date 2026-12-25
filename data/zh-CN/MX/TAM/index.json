@@ -2419,6 +2419,24 @@
       "country_id": 142
     },
     {
+      "id": 205060,
+      "name": "Tampico",
+      "name_default": "Tampico",
+      "native": "Tampico",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "75191",
+      "population": 297373,
+      "latitude": "22.21606000",
+      "longitude": "-97.85838700",
+      "timezone": "America/Monterrey",
+      "wikiDataId": "Q273014",
+      "country_code": "MX",
+      "state_code": "TAM",
+      "state_id": 3463,
+      "country_id": 142
+    },
+    {
       "id": 75193,
       "name": "坦皮基托",
       "name_default": "Tampiquito",

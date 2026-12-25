@@ -74,24 +74,6 @@
       "country_id": 232
     },
     {
-      "id": 48462,
-      "name": "بلزبانک",
-      "name_default": "Bellsbank",
-      "native": "Bellsbank",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 1270,
-      "latitude": "55.31310000",
-      "longitude": "-4.39869000",
-      "timezone": "Europe/London",
-      "wikiDataId": null,
-      "country_code": "GB",
-      "state_code": "SAY",
-      "state_id": 2377,
-      "country_id": 232
-    },
-    {
       "id": 49137,
       "name": "کویلتون",
       "name_default": "Coylton",
@@ -164,6 +146,24 @@
       "country_id": 232
     },
     {
+      "id": 50634,
+      "name": "ماسبلوون",
+      "name_default": "Mossblown",
+      "native": "Mossblown",
+      "type": "city",
+      "level": "3",
+      "parent_id": null,
+      "population": 2119,
+      "latitude": "55.48941000",
+      "longitude": "-4.52787000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "SAY",
+      "state_id": 2377,
+      "country_id": 232
+    },
+    {
       "id": 50990,
       "name": "پرستویک",
       "name_default": "Prestwick",
@@ -189,7 +189,7 @@
       "type": "village",
       "level": "3",
       "parent_id": null,
-      "population": 1050,
+      "population": 1619,
       "latitude": "55.55176000",
       "longitude": "-4.55835000",
       "timezone": "Europe/London",

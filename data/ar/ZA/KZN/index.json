@@ -621,7 +621,7 @@
       "type": "adm3",
       "level": null,
       "parent_id": null,
-      "population": 0,
+      "population": null,
       "latitude": "-29.51686000",
       "longitude": "30.92687000",
       "timezone": "Africa/Johannesburg",
@@ -939,7 +939,7 @@
     },
     {
       "id": 131327,
-      "name": "بلدية منطقة ثوكيلا",
+      "name": "منطقة ثوكيلا",
       "name_default": "uThukela",
       "native": "uThukela",
       "type": "municipality",

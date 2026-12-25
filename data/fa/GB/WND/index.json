@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 223104,
+      "name": "Clapham Junction",
+      "name_default": "Clapham Junction",
+      "native": "Clapham Junction",
+      "type": "section",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "51.46358000",
+      "longitude": "-0.16840000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q55950735",
+      "country_code": "GB",
+      "state_code": "WND",
+      "state_id": 2434,
+      "country_id": 232
+    },
+    {
       "id": 49380,
       "name": "ارلزفیلد",
       "name_default": "Earlsfield",
@@ -67,7 +85,7 @@
       "latitude": "51.44390000",
       "longitude": "-0.18540000",
       "timezone": "Europe/London",
-      "wikiDataId": null,
+      "wikiDataId": "Q3046435",
       "country_code": "GB",
       "state_code": "WND",
       "state_id": 2434,

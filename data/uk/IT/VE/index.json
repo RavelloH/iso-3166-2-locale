@@ -326,6 +326,24 @@
       "country_id": 107
     },
     {
+      "id": 203885,
+      "name": "Caselle",
+      "name_default": "Caselle",
+      "native": "Caselle",
+      "type": "locality",
+      "level": "4",
+      "parent_id": "60478",
+      "population": 3028,
+      "latitude": "45.48210493",
+      "longitude": "12.00375980",
+      "timezone": "Europe/Rome",
+      "wikiDataId": "Q2497499",
+      "country_code": "IT",
+      "state_code": "VE",
+      "state_id": 5638,
+      "country_id": 107
+    },
+    {
       "id": 137419,
       "name": "Кавалліно",
       "name_default": "Cavallino",
@@ -962,7 +980,7 @@
       "native": "Mestre",
       "type": "locality",
       "level": "4",
-      "parent_id": null,
+      "parent_id": "61822",
       "population": 147662,
       "latitude": "45.49167000",
       "longitude": "12.24538000",

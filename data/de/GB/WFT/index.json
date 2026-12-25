@@ -54,5 +54,60 @@
     "wikiDataId": "Q40608",
     "country_code": "GB"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 223157,
+      "name": "Chingford",
+      "name_default": "Chingford",
+      "native": "Chingford",
+      "type": "town",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "51.63033000",
+      "longitude": "0.00051000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q3778007",
+      "country_code": "GB",
+      "state_code": "WFT",
+      "state_id": 2326,
+      "country_id": 232
+    },
+    {
+      "id": 223143,
+      "name": "Leyton",
+      "name_default": "Leyton",
+      "native": "Leyton",
+      "type": "section",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "51.55956000",
+      "longitude": "-0.00777000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q2750829",
+      "country_code": "GB",
+      "state_code": "WFT",
+      "state_id": 2326,
+      "country_id": 232
+    },
+    {
+      "id": 223125,
+      "name": "Walthamstow",
+      "name_default": "Walthamstow",
+      "native": "Walthamstow",
+      "type": "section",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "51.59067000",
+      "longitude": "-0.02077000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q2321784",
+      "country_code": "GB",
+      "state_code": "WFT",
+      "state_id": 2326,
+      "country_id": 232
+    }
+  ]
 }

@@ -1026,6 +1026,24 @@
       "country_id": 233
     },
     {
+      "id": 204313,
+      "name": "Chuckey",
+      "name_default": "Chuckey",
+      "native": "Chuckey",
+      "type": "locality",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "36.21593710",
+      "longitude": "-82.68820680",
+      "timezone": "America/New_York",
+      "wikiDataId": "Q5115869",
+      "country_code": "US",
+      "state_code": "TN",
+      "state_id": 1454,
+      "country_id": 233
+    },
+    {
       "id": 114007,
       "name": "Черч-Гілл",
       "name_default": "Church Hill",
@@ -4824,6 +4842,24 @@
       "country_id": 233
     },
     {
+      "id": 204314,
+      "name": "Speedwell",
+      "name_default": "Speedwell",
+      "native": "Speedwell",
+      "type": "locality",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "36.45869020",
+      "longitude": "-83.87186240",
+      "timezone": "America/New_York",
+      "wikiDataId": "Q7575699",
+      "country_code": "US",
+      "state_code": "TN",
+      "state_id": 1454,
+      "country_id": 233
+    },
+    {
       "id": 126823,
       "name": "Спенсер",
       "name_default": "Spencer",
@@ -5245,7 +5281,7 @@
       "type": "locality",
       "level": "3",
       "parent_id": null,
-      "population": 0,
+      "population": null,
       "latitude": "35.80835596",
       "longitude": "-85.59817379",
       "timezone": "America/Chicago",

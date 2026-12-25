@@ -1208,6 +1208,24 @@
       "country_id": 107
     },
     {
+      "id": 203897,
+      "name": "Moiano",
+      "name_default": "Moiano",
+      "native": "Moiano",
+      "type": "locality",
+      "level": "4",
+      "parent_id": "61917",
+      "population": 2666,
+      "latitude": "40.65126108",
+      "longitude": "14.46613292",
+      "timezone": "Europe/Rome",
+      "wikiDataId": "Q18436984",
+      "country_code": "IT",
+      "state_code": "NA",
+      "state_id": 5634,
+      "country_id": 107
+    },
+    {
       "id": 140385,
       "name": "مونتي دي بروسيدا",
       "name_default": "Monte di Procida",
@@ -1250,7 +1268,7 @@
       "native": "Monterusciello",
       "type": "locality",
       "level": "4",
-      "parent_id": null,
+      "parent_id": "58989",
       "population": 29125,
       "latitude": "40.86874000",
       "longitude": "14.08276000",

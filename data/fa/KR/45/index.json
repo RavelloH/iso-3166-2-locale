@@ -111,7 +111,7 @@
     },
     {
       "id": 65340,
-      "name": "گوچانگ تفنگ",
+      "name": "Gochang-gun",
       "name_default": "Gochang-gun",
       "native": "고창군",
       "type": "municipality",
@@ -237,7 +237,7 @@
     },
     {
       "id": 65404,
-      "name": "جانگسو تفنگ",
+      "name": "شهرستان جانگسو",
       "name_default": "Jangsu-gun",
       "native": "장수군",
       "type": "county",
@@ -405,7 +405,7 @@
       "type": "city",
       "level": "2",
       "parent_id": null,
-      "population": 0,
+      "population": null,
       "latitude": "35.44821000",
       "longitude": "127.38007000",
       "timezone": "Asia/Seoul",
@@ -453,7 +453,7 @@
     },
     {
       "id": 65508,
-      "name": "تفنگ سانچانگ",
+      "name": "سانچانگ",
       "name_default": "Sunchang-gun",
       "native": "순창군",
       "type": "county",

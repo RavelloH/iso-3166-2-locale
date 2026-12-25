@@ -170,7 +170,7 @@
     },
     {
       "id": 168784,
-      "name": "Acuña (belediye)",
+      "name": "Acuña",
       "name_default": "Acuña",
       "native": "Acuña",
       "type": "municipality",
@@ -350,7 +350,7 @@
     },
     {
       "id": 168787,
-      "name": "Candela (belediye)",
+      "name": "Candela",
       "name_default": "Candela",
       "native": "Candela",
       "type": "municipality",
@@ -386,7 +386,7 @@
     },
     {
       "id": 168788,
-      "name": "Castaños (belediye)",
+      "name": "Castaños",
       "name_default": "Castaños",
       "native": "Castaños",
       "type": "municipality",
@@ -548,7 +548,7 @@
     },
     {
       "id": 168789,
-      "name": "Cuatrociénegas (belediye)",
+      "name": "Cuatrociénegas",
       "name_default": "Cuatro Ciénegas",
       "native": "Cuatro Ciénegas",
       "type": "municipality",
@@ -764,7 +764,7 @@
     },
     {
       "id": 168790,
-      "name": "Escobedo (belediye)",
+      "name": "Escobedo",
       "name_default": "Escobedo",
       "native": "Escobedo",
       "type": "municipality",
@@ -835,6 +835,24 @@
       "country_id": 142
     },
     {
+      "id": 211107,
+      "name": "Francisco I. Madero",
+      "name_default": "Francisco I. Madero",
+      "native": "Francisco I. Madero",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "168791",
+      "population": 32704,
+      "latitude": "25.77499900",
+      "longitude": "-103.27305500",
+      "timezone": "America/Monterrey",
+      "wikiDataId": null,
+      "country_code": "MX",
+      "state_code": "COA",
+      "state_id": 3471,
+      "country_id": 142
+    },
+    {
       "id": 70491,
       "name": "Ciudad Frontera",
       "name_default": "Frontera",
@@ -854,7 +872,7 @@
     },
     {
       "id": 168792,
-      "name": "Frontera (belediye)",
+      "name": "Frontera",
       "name_default": "Frontera",
       "native": "Frontera",
       "type": "municipality",
@@ -890,7 +908,7 @@
     },
     {
       "id": 168793,
-      "name": "General Cepeda (belediye)",
+      "name": "General Cepeda",
       "name_default": "General Cepeda",
       "native": "General Cepeda",
       "type": "municipality",
@@ -1007,7 +1025,7 @@
       "population": 1674,
       "latitude": "27.78994000",
       "longitude": "-99.87699000",
-      "timezone": "America/Monterrey",
+      "timezone": "America/Matamoros",
       "wikiDataId": "Q1658395",
       "country_code": "MX",
       "state_code": "COA",
@@ -1027,6 +1045,24 @@
       "longitude": "-100.06666667",
       "timezone": "America/Matamoros",
       "wikiDataId": "Q3850517",
+      "country_code": "MX",
+      "state_code": "COA",
+      "state_id": 3471,
+      "country_id": 142
+    },
+    {
+      "id": 205414,
+      "name": "Hidalgo",
+      "name_default": "Hidalgo",
+      "native": "Hidalgo",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "168791",
+      "population": 2779,
+      "latitude": "25.81667300",
+      "longitude": "-103.28385700",
+      "timezone": "America/Monterrey",
+      "wikiDataId": "Q49969454",
       "country_code": "MX",
       "state_code": "COA",
       "state_id": 3471,
@@ -1394,7 +1430,7 @@
     },
     {
       "id": 168798,
-      "name": "Lamadrid (belediye)",
+      "name": "Lamadrid",
       "name_default": "Lamadrid",
       "native": "Lamadrid",
       "type": "municipality",
@@ -1574,7 +1610,7 @@
     },
     {
       "id": 168800,
-      "name": "Monclova (belediye)",
+      "name": "Monclova",
       "name_default": "Monclova",
       "native": "Monclova",
       "type": "municipality",
@@ -1628,7 +1664,7 @@
     },
     {
       "id": 168802,
-      "name": "Múzquiz (belediye)",
+      "name": "Múzquiz",
       "name_default": "Múzquiz",
       "native": "Múzquiz",
       "type": "municipality",
@@ -1664,7 +1700,7 @@
     },
     {
       "id": 168803,
-      "name": "Nadadores (belediye)",
+      "name": "Nadadores",
       "name_default": "Nadadores",
       "native": "Nadadores",
       "type": "municipality",
@@ -1700,7 +1736,7 @@
     },
     {
       "id": 168804,
-      "name": "Nava (belediye)",
+      "name": "Nava",
       "name_default": "Nava",
       "native": "Nava",
       "type": "municipality",
@@ -1898,7 +1934,7 @@
     },
     {
       "id": 168807,
-      "name": "Piedras Negras (belediye)",
+      "name": "Piedras Negras",
       "name_default": "Piedras Negras",
       "native": "Piedras Negras",
       "type": "municipality",
@@ -1988,7 +2024,7 @@
     },
     {
       "id": 168808,
-      "name": "Ramos Arizpe (belediye)",
+      "name": "Ramos Arizpe",
       "name_default": "Ramos Arizpe",
       "native": "Ramos Arizpe",
       "type": "municipality",
@@ -2078,7 +2114,7 @@
     },
     {
       "id": 168809,
-      "name": "Sacramento (belediye)",
+      "name": "Sacramento",
       "name_default": "Sacramento",
       "native": "Sacramento",
       "type": "municipality",
@@ -2114,7 +2150,7 @@
     },
     {
       "id": 168810,
-      "name": "Saltillo (belediye)",
+      "name": "Saltillo",
       "name_default": "Saltillo",
       "native": "Saltillo",
       "type": "municipality",
@@ -2329,6 +2365,24 @@
       "country_id": 142
     },
     {
+      "id": 205371,
+      "name": "San Juan de Sabinas",
+      "name_default": "San Juan de Sabinas",
+      "native": "San Juan de Sabinas",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "73963",
+      "population": 1257,
+      "latitude": "27.92939000",
+      "longitude": "-101.30329300",
+      "timezone": "America/Monterrey",
+      "wikiDataId": "Q49973234",
+      "country_code": "MX",
+      "state_code": "COA",
+      "state_id": 3471,
+      "country_id": 142
+    },
+    {
       "id": 73989,
       "name": "San Lorenzo",
       "name_default": "San Lorenzo",
@@ -2395,6 +2449,24 @@
       "longitude": "-102.58333333",
       "timezone": "America/Monterrey",
       "wikiDataId": "Q3849657",
+      "country_code": "MX",
+      "state_code": "COA",
+      "state_id": 3471,
+      "country_id": 142
+    },
+    {
+      "id": 211103,
+      "name": "San Pedro",
+      "name_default": "San Pedro",
+      "native": "San Pedro",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "168812",
+      "population": 49490,
+      "latitude": "25.75777800",
+      "longitude": "-102.98315600",
+      "timezone": "America/Monterrey",
+      "wikiDataId": null,
       "country_code": "MX",
       "state_code": "COA",
       "state_id": 3471,
@@ -2492,7 +2564,7 @@
     },
     {
       "id": 168813,
-      "name": "Sierra Mojada (belediye)",
+      "name": "Sierra Mojada",
       "name_default": "Sierra Mojada",
       "native": "Sierra Mojada",
       "type": "municipality",
@@ -2564,7 +2636,7 @@
     },
     {
       "id": 168814,
-      "name": "Torreón (belediye)",
+      "name": "Torreón",
       "name_default": "Torreón",
       "native": "Torreón",
       "type": "municipality",
@@ -2654,7 +2726,7 @@
     },
     {
       "id": 168815,
-      "name": "Viesca (belediye)",
+      "name": "Viesca",
       "name_default": "Viesca",
       "native": "Viesca",
       "type": "municipality",
@@ -2708,7 +2780,7 @@
     },
     {
       "id": 168816,
-      "name": "Villa Unión (belediye)",
+      "name": "Villa Unión",
       "name_default": "Villa Unión",
       "native": "Villa Unión",
       "type": "municipality",
