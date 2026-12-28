@@ -54,5 +54,24 @@
     "wikiDataId": "Q674664",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9239,
+      "name": "سولينزو",
+      "name_default": "Solenzo",
+      "native": "Solenzo",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "12.17423000",
+      "longitude": "-4.08477000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q2102129",
+      "country_code": "BF",
+      "state_code": "BAN",
+      "state_id": 3120,
+      "country_id": 35
+    }
+  ]
 }

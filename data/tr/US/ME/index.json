@@ -5,7 +5,7 @@
     "code": "US",
     "iso3": "USA",
     "numeric_code": "840",
-    "name": "Amerika",
+    "name": "Amerika Birleşik Devletleri",
     "name_default": "United States",
     "native": "United States",
     "capital": "Washington",
@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -3158,8 +3158,8 @@
       "level": "3",
       "parent_id": null,
       "population": 1058,
-      "latitude": "43.70840500",
-      "longitude": "-69.75789900",
+      "latitude": "43.81055556",
+      "longitude": "-69.74333333",
       "timezone": "America/New_York",
       "wikiDataId": "Q3448154",
       "country_code": "US",
@@ -3554,8 +3554,8 @@
       "level": "3",
       "parent_id": null,
       "population": 962,
-      "latitude": "44.52815600",
-      "longitude": "-67.79992200",
+      "latitude": "44.61916667",
+      "longitude": "-67.81027778",
       "timezone": "America/New_York",
       "wikiDataId": "Q3450768",
       "country_code": "US",
@@ -4475,7 +4475,7 @@
       "latitude": "46.05037200",
       "longitude": "-67.97219600",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q595859",
       "country_code": "US",
       "state_code": "ME",
       "state_id": 1453,
@@ -5623,7 +5623,7 @@
       "type": "section",
       "level": "4",
       "parent_id": "111897",
-      "population": 9363,
+      "population": null,
       "latitude": "43.93480000",
       "longitude": "-69.81588000",
       "timezone": "America/New_York",
@@ -7229,7 +7229,7 @@
       "latitude": "43.63897000",
       "longitude": "-70.31533000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q1000166",
+      "wikiDataId": "Q33491564",
       "country_code": "US",
       "state_code": "ME",
       "state_id": 1453,

@@ -51,13 +51,6 @@
         "tzName": "Australian Central Standard Time"
       },
       {
-        "zoneName": "Australia/Currie",
-        "gmtOffset": 36000,
-        "gmtOffsetName": "UTC+10:00",
-        "abbreviation": "AEST",
-        "tzName": "Australian Eastern Standard Time"
-      },
-      {
         "zoneName": "Australia/Darwin",
         "gmtOffset": 34200,
         "gmtOffsetName": "UTC+09:30",
@@ -213,7 +206,7 @@
     },
     {
       "id": 4098,
-      "name": "बैंकों",
+      "name": "Banks",
       "name_default": "Banks",
       "native": "Banks",
       "type": "locality",
@@ -231,7 +224,7 @@
     },
     {
       "id": 4129,
-      "name": "रियासत",
+      "name": "Barton",
       "name_default": "Barton",
       "native": "Barton",
       "type": "locality",
@@ -411,7 +404,7 @@
     },
     {
       "id": 4662,
-      "name": "फेरीवाला",
+      "name": "Chapman",
       "name_default": "Chapman",
       "native": "Chapman",
       "type": "locality",
@@ -501,7 +494,7 @@
     },
     {
       "id": 4799,
-      "name": "पकाना",
+      "name": "Cook",
       "name_default": "Cook",
       "native": "Cook",
       "type": "locality",
@@ -717,7 +710,7 @@
     },
     {
       "id": 5239,
-      "name": "मछुआ",
+      "name": "Fisher",
       "name_default": "Fisher",
       "native": "Fisher",
       "type": "locality",
@@ -1059,7 +1052,7 @@
     },
     {
       "id": 5629,
-      "name": "धारक",
+      "name": "Holder",
       "name_default": "Holder",
       "native": "Holder",
       "type": "locality",
@@ -1077,7 +1070,7 @@
     },
     {
       "id": 5639,
-      "name": "उपवन",
+      "name": "Holt",
       "name_default": "Holt",
       "native": "Holt",
       "type": "locality",
@@ -1185,7 +1178,7 @@
     },
     {
       "id": 5886,
-      "name": "किन्टाल",
+      "name": "Kingston",
       "name_default": "Kingston",
       "native": "Kingston",
       "type": "locality",
@@ -1473,7 +1466,7 @@
     },
     {
       "id": 6761,
-      "name": "पृष्ठ",
+      "name": "Page",
       "name_default": "Page",
       "native": "Page",
       "type": "locality",

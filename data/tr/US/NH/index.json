@@ -5,7 +5,7 @@
     "code": "US",
     "iso3": "USA",
     "numeric_code": "840",
-    "name": "Amerika",
+    "name": "Amerika Birleşik Devletleri",
     "name_default": "United States",
     "native": "United States",
     "capital": "Washington",
@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1682,8 +1682,8 @@
       "level": "3",
       "parent_id": null,
       "population": 1083,
-      "latitude": "44.17704500",
-      "longitude": "-71.61873300",
+      "latitude": "44.22722222",
+      "longitude": "-71.74833333",
       "timezone": "America/New_York",
       "wikiDataId": "Q2323254",
       "country_code": "US",
@@ -3590,8 +3590,8 @@
       "level": "3",
       "parent_id": null,
       "population": 800,
-      "latitude": "45.14532600",
-      "longitude": "-71.25487700",
+      "latitude": "45.05111111",
+      "longitude": "-71.39138889",
       "timezone": "America/New_York",
       "wikiDataId": "Q2323309",
       "country_code": "US",
@@ -4187,7 +4187,7 @@
       "latitude": "43.01499300",
       "longitude": "-70.90260200",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q2417239",
       "country_code": "US",
       "state_code": "NH",
       "state_id": 1404,

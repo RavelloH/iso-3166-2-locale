@@ -12,7 +12,7 @@
     "phonecode": "47",
     "currency": "NOK",
     "currency_name": "Norwegian krone",
-    "currency_symbol": "ko",
+    "currency_symbol": "kr",
     "tld": ".no",
     "population": 5606944,
     "gdp": 504276,
@@ -136,7 +136,7 @@
     },
     {
       "id": 79044,
-      "name": "Запитайте",
+      "name": "Ask",
       "name_default": "Ask",
       "native": "Ask",
       "type": "adm2",
@@ -1036,7 +1036,7 @@
     },
     {
       "id": 79507,
-      "name": "Лижі",
+      "name": "Ski",
       "name_default": "Ski",
       "native": "Ski",
       "type": "adm2",

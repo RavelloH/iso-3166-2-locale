@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1045,7 +1045,7 @@
     },
     {
       "id": 112525,
-      "name": "पर वज्रपात",
+      "name": "Bolton",
       "name_default": "Bolton",
       "native": "Bolton",
       "type": "town",
@@ -1099,7 +1099,7 @@
     },
     {
       "id": 112617,
-      "name": "सीमा",
+      "name": "Bourne",
       "name_default": "Bourne",
       "native": "Bourne",
       "type": "town",
@@ -2621,7 +2621,7 @@
       "latitude": "42.29732000",
       "longitude": "-71.43701000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q988568",
+      "wikiDataId": "Q49350460",
       "country_code": "US",
       "state_code": "MA",
       "state_id": 1433,
@@ -2701,7 +2701,7 @@
     },
     {
       "id": 117213,
-      "name": "माशूक",
+      "name": "Gill",
       "name_default": "Gill",
       "native": "Gill",
       "type": "town",
@@ -3241,7 +3241,7 @@
     },
     {
       "id": 118214,
-      "name": "वेस्टपोर्ट के प्रमुख",
+      "name": "Head of Westport",
       "name_default": "Head of Westport",
       "native": "Head of Westport",
       "type": "town",
@@ -3493,7 +3493,7 @@
     },
     {
       "id": 118772,
-      "name": "पतवार",
+      "name": "Hull",
       "name_default": "Hull",
       "native": "Hull",
       "type": "town",
@@ -3611,7 +3611,7 @@
       "latitude": "42.36537530",
       "longitude": "-71.03282810",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6176380",
       "country_code": "US",
       "state_code": "MA",
       "state_id": 1433,
@@ -3619,7 +3619,7 @@
     },
     {
       "id": 119623,
-      "name": "किन्टाल",
+      "name": "Kingston",
       "name_default": "Kingston",
       "native": "Kingston",
       "type": "town",
@@ -4223,7 +4223,7 @@
       "latitude": "42.27232080",
       "longitude": "-71.08699530",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1499193",
       "country_code": "US",
       "state_code": "MA",
       "state_id": 1433,
@@ -5033,7 +5033,7 @@
       "latitude": "42.31398620",
       "longitude": "-71.21949940",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q7020446",
       "country_code": "US",
       "state_code": "MA",
       "state_id": 1433,
@@ -5051,7 +5051,7 @@
       "latitude": "42.35009680",
       "longitude": "-71.20366590",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q10336616",
       "country_code": "US",
       "state_code": "MA",
       "state_id": 1433,
@@ -5599,7 +5599,7 @@
     },
     {
       "id": 123483,
-      "name": "शुरुआत",
+      "name": "Onset",
       "name_default": "Onset",
       "native": "Onset",
       "type": "locality",
@@ -5725,7 +5725,7 @@
     },
     {
       "id": 123759,
-      "name": "बाज़ीगर",
+      "name": "Palmer",
       "name_default": "Palmer",
       "native": "Palmer",
       "type": "city",
@@ -6121,7 +6121,7 @@
     },
     {
       "id": 124929,
-      "name": "पढ़ना",
+      "name": "Reading",
       "name_default": "Reading",
       "native": "Reading",
       "type": "town",
@@ -6149,7 +6149,7 @@
       "latitude": "42.24037660",
       "longitude": "-71.13699640",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q2134571",
       "country_code": "US",
       "state_code": "MA",
       "state_id": 1433,
@@ -6175,7 +6175,7 @@
     },
     {
       "id": 125037,
-      "name": "सम्मान",
+      "name": "Revere",
       "name_default": "Revere",
       "native": "Revere",
       "type": "city",
@@ -6355,7 +6355,7 @@
     },
     {
       "id": 125586,
-      "name": "अमेरिका देश के आदिवासियों का सरदार",
+      "name": "Sagamore",
       "name_default": "Sagamore",
       "native": "Sagamore",
       "type": "locality",
@@ -6715,7 +6715,7 @@
     },
     {
       "id": 126582,
-      "name": "उलट-फेर",
+      "name": "Somerset",
       "name_default": "Somerset",
       "native": "Somerset",
       "type": "town",
@@ -7003,7 +7003,7 @@
     },
     {
       "id": 126826,
-      "name": "विग",
+      "name": "Spencer",
       "name_default": "Spencer",
       "native": "Spencer",
       "type": "town",
@@ -7039,7 +7039,7 @@
     },
     {
       "id": 127028,
-      "name": "वास्तविक",
+      "name": "Sterling",
       "name_default": "Sterling",
       "native": "Sterling",
       "type": "town",
@@ -7111,7 +7111,7 @@
     },
     {
       "id": 127112,
-      "name": "भरना",
+      "name": "Stow",
       "name_default": "Stow",
       "native": "Stow",
       "type": "town",
@@ -7327,7 +7327,7 @@
     },
     {
       "id": 127619,
-      "name": "तीन नदियाँ",
+      "name": "Three Rivers",
       "name_default": "Three Rivers",
       "native": "Three Rivers",
       "type": "city",
@@ -7499,7 +7499,7 @@
       "latitude": "42.31676480",
       "longitude": "-71.06060610",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q7898299",
       "country_code": "US",
       "state_code": "MA",
       "state_id": 1433,

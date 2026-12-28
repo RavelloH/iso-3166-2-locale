@@ -51,13 +51,6 @@
         "tzName": "Australian Central Standard Time"
       },
       {
-        "zoneName": "Australia/Currie",
-        "gmtOffset": 36000,
-        "gmtOffsetName": "UTC+10:00",
-        "abbreviation": "AEST",
-        "tzName": "Australian Eastern Standard Time"
-      },
-      {
         "zoneName": "Australia/Darwin",
         "gmtOffset": 34200,
         "gmtOffsetName": "UTC+09:30",
@@ -501,7 +494,7 @@
     },
     {
       "id": 4799,
-      "name": "Кухар",
+      "name": "Cook",
       "name_default": "Cook",
       "native": "Cook",
       "type": "locality",
@@ -1059,7 +1052,7 @@
     },
     {
       "id": 5629,
-      "name": "Тримач",
+      "name": "Holder",
       "name_default": "Holder",
       "native": "Holder",
       "type": "locality",
@@ -1473,7 +1466,7 @@
     },
     {
       "id": 6761,
-      "name": "Сторінка",
+      "name": "Page",
       "name_default": "Page",
       "native": "Page",
       "type": "locality",

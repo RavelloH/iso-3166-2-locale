@@ -43,7 +43,7 @@
     "fips_code": "10",
     "name": "वालून ब्रैबेंट",
     "name_default": "Walloon Brabant",
-    "native": "Walloon Brabant",
+    "native": "Brabant wallon",
     "type": "province",
     "level": "2",
     "parent_id": "1380",
@@ -128,6 +128,24 @@
       "country_id": 22
     },
     {
+      "id": 8702,
+      "name": "चैस्ट्रे-विलेरौक्स-ब्लानमोंट",
+      "name_default": "Chastre-Villeroux-Blanmont",
+      "native": "Chastre-Villeroux-Blanmont",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 6243,
+      "latitude": "50.60857000",
+      "longitude": "4.64198000",
+      "timezone": "Europe/Brussels",
+      "wikiDataId": null,
+      "country_code": "BE",
+      "state_code": "WBR",
+      "state_id": 1382,
+      "country_id": 22
+    },
+    {
       "id": 8704,
       "name": "चौमोंट-गिस्टौक्स",
       "name_default": "Chaumont-Gistoux",
@@ -147,7 +165,7 @@
     },
     {
       "id": 8714,
-      "name": "कोर्ट-सैंट-Étienne",
+      "name": "Court-Saint-Étienne",
       "name_default": "Court-Saint-Étienne",
       "native": "Court-Saint-Étienne",
       "type": "city",
@@ -291,7 +309,7 @@
     },
     {
       "id": 8942,
-      "name": "मोंट-Saint-Guibert",
+      "name": "Mont-Saint-Guibert",
       "name_default": "Mont-Saint-Guibert",
       "native": "Mont-Saint-Guibert",
       "type": "city",
@@ -435,7 +453,7 @@
     },
     {
       "id": 9098,
-      "name": "विल्लर्स-la-Ville",
+      "name": "Villers-la-Ville",
       "name_default": "Villers-la-Ville",
       "native": "Villers-La-Ville",
       "type": "municipality",

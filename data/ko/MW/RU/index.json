@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 67966,
+      "name": "리빙스토니아",
+      "name_default": "Livingstonia",
+      "native": "Livingstonia",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 5552,
+      "latitude": "-10.60602000",
+      "longitude": "34.10628000",
+      "timezone": "Africa/Blantyre",
+      "wikiDataId": "Q502416",
+      "country_code": "MW",
+      "state_code": "RU",
+      "state_id": 3089,
+      "country_id": 131
+    },
+    {
       "id": 67997,
       "name": "럼피",
       "name_default": "Rumphi",

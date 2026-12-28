@@ -5,7 +5,7 @@
     "code": "MA",
     "iso3": "MAR",
     "numeric_code": "504",
-    "name": "Morocco",
+    "name": "Maroko",
     "name_default": "Morocco",
     "native": "المغرب",
     "capital": "Rabat",
@@ -61,5 +61,42 @@
     "wikiDataId": "Q2424820",
     "country_code": "MA"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67102,
+      "name": "Chtouka-Ait-Baha",
+      "name_default": "Chtouka-Ait-Baha",
+      "native": "شتوكا-آيت-باها",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "30.02948000",
+      "longitude": "-9.30909000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": "Q2424820",
+      "country_code": "MA",
+      "state_code": "CHT",
+      "state_id": 3302,
+      "country_id": 149
+    },
+    {
+      "id": 67233,
+      "name": "Tanalt",
+      "name_default": "Tanalt",
+      "native": "تانالت",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "29.77548000",
+      "longitude": "-9.16796000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": "Q3514940",
+      "country_code": "MA",
+      "state_code": "CHT",
+      "state_id": 3302,
+      "country_id": 149
+    }
+  ]
 }

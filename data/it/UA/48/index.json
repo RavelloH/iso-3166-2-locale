@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,7 +57,7 @@
     "population": null,
     "latitude": "47.05606180",
     "longitude": "31.95666140",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q181633",
     "country_code": "UA"
   },
@@ -440,7 +426,7 @@
       "id": 110805,
       "name": "Južnoukraïns'k",
       "name_default": "Pivdennoukrainsk",
-      "native": "Южноукраїнськ",
+      "native": "Південноукраїнськ",
       "type": "city",
       "level": "4",
       "parent_id": null,

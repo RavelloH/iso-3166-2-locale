@@ -48,21 +48,21 @@
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AMT",
-        "tzName": "Amazon Time (Brazil)[3"
+        "tzName": "Amazon Time (Brazil)"
       },
       {
         "zoneName": "America/Campo_Grande",
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AMT",
-        "tzName": "Amazon Time (Brazil)[3"
+        "tzName": "Amazon Time (Brazil)"
       },
       {
         "zoneName": "America/Cuiaba",
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
-        "abbreviation": "BRT",
-        "tzName": "Brasilia Time"
+        "abbreviation": "AMT",
+        "tzName": "Amazon Time (Brazil)"
       },
       {
         "zoneName": "America/Eirunepe",
@@ -104,7 +104,7 @@
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AMT",
-        "tzName": "Amazon Time (Brazil)[3"
+        "tzName": "Amazon Time (Brazil)"
       },
       {
         "zoneName": "America/Recife",
@@ -270,7 +270,7 @@
     },
     {
       "id": 10135,
-      "name": "Algodão de Jandaíra",
+      "name": "Алгодан-ди-Жандаира",
       "name_default": "Algodão de Jandaíra",
       "native": "Algodão de Jandaíra",
       "type": "municipality",
@@ -414,7 +414,7 @@
     },
     {
       "id": 10386,
-      "name": "Areia de Baraúnas",
+      "name": "Арея-ди-Бараунас",
       "name_default": "Areia de Baraúnas",
       "native": "Areia de Baraúnas",
       "type": "municipality",
@@ -468,7 +468,7 @@
     },
     {
       "id": 10430,
-      "name": "Assunção",
+      "name": "Асунсан",
       "name_default": "Assunção",
       "native": "Assunção",
       "type": "municipality",
@@ -486,7 +486,7 @@
     },
     {
       "id": 10589,
-      "name": "Baía da Traição",
+      "name": "Баиа-да-Трайсан",
       "name_default": "Baía da Traição",
       "native": "Baía da Traição",
       "type": "municipality",
@@ -547,8 +547,8 @@
       "level": "2",
       "parent_id": null,
       "population": 12959,
-      "latitude": "-6.79042000",
-      "longitude": "-36.00175000",
+      "latitude": "-6.72000000",
+      "longitude": "-36.06083333",
       "timezone": "America/Fortaleza",
       "wikiDataId": "Q1800788",
       "country_code": "BR",
@@ -1350,7 +1350,7 @@
     },
     {
       "id": 11510,
-      "name": "Cuité de Mamanguape",
+      "name": "Куйте-ди-Мамангуапи",
       "name_default": "Cuité de Mamanguape",
       "native": "Cuité de Mamanguape",
       "type": "municipality",
@@ -1753,8 +1753,8 @@
       "level": "2",
       "parent_id": null,
       "population": 24842,
-      "latitude": "-7.30035000",
-      "longitude": "-38.25159000",
+      "latitude": "-7.30388889",
+      "longitude": "-38.15000000",
       "timezone": "America/Fortaleza",
       "wikiDataId": "Q2079014",
       "country_code": "BR",
@@ -1908,7 +1908,7 @@
     },
     {
       "id": 12683,
-      "name": "Junco do Seridó",
+      "name": "Жунку-ду-Серидо",
       "name_default": "Junco do Seridó",
       "native": "Junco do Seridó",
       "type": "municipality",
@@ -2250,7 +2250,7 @@
     },
     {
       "id": 13061,
-      "name": "Утренние",
+      "name": "Матиньяс",
       "name_default": "Matinhas",
       "native": "Matinhas",
       "type": "municipality",
@@ -2826,7 +2826,7 @@
     },
     {
       "id": 14046,
-      "name": "Poço Dantas",
+      "name": "Посу-Дантас",
       "name_default": "Poço Dantas",
       "native": "Poço Dantas",
       "type": "municipality",
@@ -2844,7 +2844,7 @@
     },
     {
       "id": 14052,
-      "name": "Poço de José de Moura",
+      "name": "Посу-ди-Жозе-ди-Мора",
       "name_default": "Poço de José de Moura",
       "native": "Poço de José de Moura",
       "type": "municipality",
@@ -3006,7 +3006,7 @@
     },
     {
       "id": 14223,
-      "name": "Riachão do Bacamarte",
+      "name": "Риашан-ду-Бакамарти",
       "name_default": "Riachão do Bacamarte",
       "native": "Riachão do Bacamarte",
       "type": "municipality",
@@ -3265,8 +3265,8 @@
       "level": "2",
       "parent_id": null,
       "population": 5075,
-      "latitude": "-7.66593000",
-      "longitude": "-38.35848000",
+      "latitude": "-7.55500000",
+      "longitude": "-38.33194444",
       "timezone": "America/Fortaleza",
       "wikiDataId": "Q2010753",
       "country_code": "BR",
@@ -3366,15 +3366,15 @@
     },
     {
       "id": 14870,
-      "name": "São Domingos do Cariri",
+      "name": "Сан-Домингус-ду-Карири",
       "name_default": "São Domingos do Cariri",
       "native": "São Domingos do Cariri",
       "type": "municipality",
       "level": "2",
       "parent_id": null,
       "population": 2700,
-      "latitude": "-7.56749000",
-      "longitude": "-36.36393000",
+      "latitude": "-7.63583333",
+      "longitude": "-36.43277778",
       "timezone": "America/Fortaleza",
       "wikiDataId": "Q377255",
       "country_code": "BR",
@@ -3402,15 +3402,15 @@
     },
     {
       "id": 15027,
-      "name": "São João do Cariri",
+      "name": "Сан-Жуан-ду-Карири",
       "name_default": "São João do Cariri",
       "native": "São João do Cariri",
       "type": "municipality",
       "level": "2",
       "parent_id": null,
       "population": 4348,
-      "latitude": "-7.48465000",
-      "longitude": "-36.48602000",
+      "latitude": "-7.39083333",
+      "longitude": "-36.53277778",
       "timezone": "America/Fortaleza",
       "wikiDataId": "Q2008734",
       "country_code": "BR",
@@ -3420,7 +3420,7 @@
     },
     {
       "id": 15042,
-      "name": "São João do Rio do Peixe",
+      "name": "Сан-Жуан-ду-Риу-ду-Пейши",
       "name_default": "São João do Rio do Peixe",
       "native": "São João do Rio do Peixe",
       "type": "municipality",
@@ -3456,7 +3456,7 @@
     },
     {
       "id": 14943,
-      "name": "São José da Lagoa Tapada",
+      "name": "Сан-Жозе-да-Лагоа-Тапада",
       "name_default": "São José da Lagoa Tapada",
       "native": "São José da Lagoa Tapada",
       "type": "municipality",
@@ -3546,7 +3546,7 @@
     },
     {
       "id": 14962,
-      "name": "São José do Bonfim",
+      "name": "Сан-Жозе-ду-Бонфин",
       "name_default": "São José do Bonfim",
       "native": "São José do Bonfim",
       "type": "municipality",
@@ -3564,7 +3564,7 @@
     },
     {
       "id": 14963,
-      "name": "São José do Brejo do Cruz",
+      "name": "Сан-Жозе-ду-Брежу-ду-Крус",
       "name_default": "São José do Brejo do Cruz",
       "native": "São José do Brejo do Cruz",
       "type": "municipality",
@@ -3582,7 +3582,7 @@
     },
     {
       "id": 14986,
-      "name": "São José do Sabugi",
+      "name": "Сан-Жозе-ду-Сабужи",
       "name_default": "São José do Sabugi",
       "native": "São José do Sabugi",
       "type": "municipality",
@@ -3690,7 +3690,7 @@
     },
     {
       "id": 15154,
-      "name": "São Sebastião do Umbuzeiro",
+      "name": "Сан-Себастьян-ду-Умбузейру",
       "name_default": "São Sebastião do Umbuzeiro",
       "native": "São Sebastião do Umbuzeiro",
       "type": "municipality",
@@ -3708,7 +3708,7 @@
     },
     {
       "id": 15173,
-      "name": "São Vicente do Seridó",
+      "name": "Серидо",
       "name_default": "São Vicente do Seridó",
       "native": "São Vicente do Seridó",
       "type": "municipality",
@@ -3931,8 +3931,8 @@
       "level": "2",
       "parent_id": null,
       "population": 3490,
-      "latitude": "-6.67592000",
-      "longitude": "-36.17875000",
+      "latitude": "-6.76888889",
+      "longitude": "-36.25388889",
       "timezone": "America/Fortaleza",
       "wikiDataId": "Q2010762",
       "country_code": "BR",
@@ -3985,8 +3985,8 @@
       "level": "2",
       "parent_id": null,
       "population": 7662,
-      "latitude": "-6.53805000",
-      "longitude": "-35.52277000",
+      "latitude": "-6.48777778",
+      "longitude": "-35.63694444",
       "timezone": "America/Fortaleza",
       "wikiDataId": "Q1816133",
       "country_code": "BR",

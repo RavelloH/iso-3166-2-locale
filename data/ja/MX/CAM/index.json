@@ -8,7 +8,7 @@
     "name": "メキシコ",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -512,7 +512,7 @@
     },
     {
       "id": 69087,
-      "name": "中国",
+      "name": "Chiná",
       "name_default": "Chiná",
       "native": "Chiná",
       "type": "locality",
@@ -584,7 +584,7 @@
     },
     {
       "id": 69463,
-      "name": "憲法",
+      "name": "Constitución",
       "name_default": "Constitución",
       "native": "Constitución",
       "type": "locality",
@@ -1144,7 +1144,7 @@
       "id": 72830,
       "name": "ポクボック",
       "name_default": "Pocboc",
-      "native": "POCBOC",
+      "native": "Pocboc",
       "type": "locality",
       "level": "3",
       "parent_id": "70664",
@@ -1612,7 +1612,7 @@
       "id": 76358,
       "name": "ゾー・ラグナ",
       "name_default": "Zoh-Laguna",
-      "native": "Laguna",
+      "native": "Zoh-Laguna",
       "type": "locality",
       "level": "3",
       "parent_id": "68726",

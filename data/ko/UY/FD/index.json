@@ -47,7 +47,7 @@
     "type": "department",
     "level": "1",
     "parent_id": null,
-    "population": 23372215,
+    "population": null,
     "latitude": "-33.83333300",
     "longitude": "-55.91666700",
     "timezone": "America/Montevideo",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 129771,
-      "name": "8월 25일",
+      "name": "25 de Agosto",
       "name_default": "25 de Agosto",
       "native": "25 de agosto",
       "type": "town",
@@ -75,7 +75,7 @@
     },
     {
       "id": 129772,
-      "name": "5월 25일",
+      "name": "25 de Mayo",
       "name_default": "25 de Mayo",
       "native": "25 de Mayo",
       "type": "town",
@@ -445,7 +445,7 @@
       "latitude": "-33.86301066",
       "longitude": "-55.54500360",
       "timezone": "America/Montevideo",
-      "wikiDataId": null,
+      "wikiDataId": "Q950640",
       "country_code": "UY",
       "state_code": "FD",
       "state_id": 3217,

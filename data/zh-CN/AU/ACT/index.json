@@ -51,13 +51,6 @@
         "tzName": "Australian Central Standard Time"
       },
       {
-        "zoneName": "Australia/Currie",
-        "gmtOffset": 36000,
-        "gmtOffsetName": "UTC+10:00",
-        "abbreviation": "AEST",
-        "tzName": "Australian Eastern Standard Time"
-      },
-      {
         "zoneName": "Australia/Darwin",
         "gmtOffset": 34200,
         "gmtOffsetName": "UTC+09:30",
@@ -141,7 +134,7 @@
   "cities": [
     {
       "id": 3915,
-      "name": "新南威尔士州",
+      "name": "阿克顿",
       "name_default": "Acton",
       "native": "Acton",
       "type": "locality",
@@ -213,7 +206,7 @@
     },
     {
       "id": 4098,
-      "name": "银行",
+      "name": "Banks",
       "name_default": "Banks",
       "native": "Banks",
       "type": "locality",
@@ -501,7 +494,7 @@
     },
     {
       "id": 4799,
-      "name": "厨师",
+      "name": "Cook",
       "name_default": "Cook",
       "native": "Cook",
       "type": "locality",
@@ -1023,7 +1016,7 @@
     },
     {
       "id": 5538,
-      "name": "小贩",
+      "name": "Hawker",
       "name_default": "Hawker",
       "native": "Hawker",
       "type": "locality",
@@ -1059,7 +1052,7 @@
     },
     {
       "id": 5629,
-      "name": "持有者",
+      "name": "Holder",
       "name_default": "Holder",
       "native": "Holder",
       "type": "locality",
@@ -1473,7 +1466,7 @@
     },
     {
       "id": 6761,
-      "name": "页",
+      "name": "Page",
       "name_default": "Page",
       "native": "Page",
       "type": "locality",
@@ -1707,7 +1700,7 @@
     },
     {
       "id": 7582,
-      "name": "车工",
+      "name": "Turner",
       "name_default": "Turner",
       "native": "Turner",
       "type": "locality",

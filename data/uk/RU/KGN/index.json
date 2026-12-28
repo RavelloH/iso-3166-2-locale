@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -332,7 +332,7 @@
       "latitude": "55.60889000",
       "longitude": "64.93750000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q37807392",
+      "wikiDataId": "Q27579084",
       "country_code": "RU",
       "state_code": "KGN",
       "state_id": 1915,
@@ -458,7 +458,7 @@
       "latitude": "55.28222000",
       "longitude": "65.31750000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q35715787",
+      "wikiDataId": "Q13637274",
       "country_code": "RU",
       "state_code": "KGN",
       "state_id": 1915,
@@ -490,7 +490,7 @@
       "type": "town",
       "level": "3",
       "parent_id": null,
-      "population": 86,
+      "population": null,
       "latitude": "55.33889000",
       "longitude": "63.91750000",
       "timezone": "Asia/Yekaterinburg",
@@ -508,7 +508,7 @@
       "type": "adm2",
       "level": null,
       "parent_id": null,
-      "population": 228,
+      "population": null,
       "latitude": "55.81028000",
       "longitude": "66.76528000",
       "timezone": "Asia/Yekaterinburg",
@@ -521,7 +521,7 @@
     {
       "id": 99945,
       "name": "Мокроусівський район",
-      "name_default": "Mokrousovskiy Rayon",
+      "name_default": "Mokrousovsky District",
       "native": "Мокроусовский район",
       "type": "city",
       "level": null,
@@ -719,7 +719,7 @@
     {
       "id": 102190,
       "name": "Варгашинський район",
-      "name_default": "Vargashinskiy Rayon",
+      "name_default": "Vargashinsky District",
       "native": "Варгашинский район",
       "type": "city",
       "level": null,

@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 9158,
+      "name": "بانفورا",
+      "name_default": "Banfora",
+      "native": "Banfora",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 117200,
+      "latitude": "10.63333000",
+      "longitude": "-4.76667000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q639674",
+      "country_code": "BF",
+      "state_code": "COM",
+      "state_id": 3167,
+      "country_id": 35
+    },
+    {
       "id": 164495,
       "name": "Niangoloko",
       "name_default": "Niangoloko",

@@ -41,9 +41,9 @@
     "iso2": "BAL",
     "iso3166_2": "BF-BAL",
     "fips_code": "45",
-    "name": "Bela",
+    "name": "Balé",
     "name_default": "Balé",
-    "native": "Ballet",
+    "native": "Balé",
     "type": "province",
     "level": "2",
     "parent_id": "3138",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q805913",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9164,
+      "name": "Boromo",
+      "name_default": "Boromo",
+      "native": "Boromo",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 20193,
+      "latitude": "11.74542000",
+      "longitude": "-2.93006000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q894055",
+      "country_code": "BF",
+      "state_code": "BAL",
+      "state_id": 3160,
+      "country_id": 35
+    }
+  ]
 }

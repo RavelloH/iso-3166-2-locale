@@ -47,12 +47,49 @@
     "type": "district municipality",
     "level": "2",
     "parent_id": "1586",
-    "population": 7544,
+    "population": 23577,
     "latitude": "55.62946790",
     "longitude": "22.93130950",
     "timezone": "Europe/Vilnius",
     "wikiDataId": "Q1387044",
     "country_code": "LT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66619,
+      "name": "ケルメ",
+      "name_default": "Kelmė",
+      "native": "Kelmė",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 7512,
+      "latitude": "55.63333000",
+      "longitude": "22.93333000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": "Q658230",
+      "country_code": "LT",
+      "state_code": "19",
+      "state_id": 1618,
+      "country_id": 126
+    },
+    {
+      "id": 66688,
+      "name": "ティトゥヴェネリアイ",
+      "name_default": "Tytuvėnėliai",
+      "native": "Tytuvėnėliai",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 2775,
+      "latitude": "55.62345000",
+      "longitude": "23.17162000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": null,
+      "country_code": "LT",
+      "state_code": "19",
+      "state_id": 1618,
+      "country_id": 126
+    }
+  ]
 }

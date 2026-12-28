@@ -41,7 +41,7 @@
     "iso2": "SOR",
     "iso3166_2": "BF-SOR",
     "fips_code": "73",
-    "name": "ソウロウ",
+    "name": "スル",
     "name_default": "Sourou",
     "native": "Sourou",
     "type": "province",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q558703",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9245,
+      "name": "トゥガン",
+      "name_default": "Tougan",
+      "native": "Tougan",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 26347,
+      "latitude": "13.07250000",
+      "longitude": "-3.06940000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q558346",
+      "country_code": "BF",
+      "state_code": "SOR",
+      "state_id": 3137,
+      "country_id": 35
+    }
+  ]
 }

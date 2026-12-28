@@ -107,7 +107,7 @@
     },
     {
       "id": 31968,
-      "name": "مادة مخدرة",
+      "name": "أغولينت",
       "name_default": "Agullent",
       "native": "Agullent",
       "type": "municipality",
@@ -251,7 +251,7 @@
     },
     {
       "id": 32021,
-      "name": "Albalat dels Tarongers",
+      "name": "ألبالات دلس تارونخرس",
       "name_default": "Albalat dels Tarongers",
       "native": "Albalat dels Tarongers",
       "type": "municipality",
@@ -1565,7 +1565,7 @@
     },
     {
       "id": 33224,
-      "name": "القنوات",
+      "name": "Canals",
       "name_default": "Canals",
       "native": "Canals",
       "type": "municipality",
@@ -1781,7 +1781,7 @@
     },
     {
       "id": 33432,
-      "name": "قلعة كونكويستا",
+      "name": "Castellonet de la Conquesta",
       "name_default": "Castellonet de la Conquesta",
       "native": "Castellonet de la Conquesta",
       "type": "municipality",
@@ -2647,7 +2647,7 @@
       "id": 34505,
       "name": "جراو دي مورفيدرو",
       "name_default": "Grao de Murviedro",
-      "native": "Grado de Murviedro",
+      "native": "Grao de Murviedro",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -2957,11 +2957,11 @@
       "type": "locality",
       "level": "4",
       "parent_id": null,
-      "population": 95,
+      "population": null,
       "latitude": "38.99547400",
       "longitude": "-0.55769620",
       "timezone": "Europe/Madrid",
-      "wikiDataId": "Q120173659",
+      "wikiDataId": "Q24017169",
       "country_code": "ES",
       "state_code": "V",
       "state_id": 1175,
@@ -3383,7 +3383,7 @@
     },
     {
       "id": 35292,
-      "name": "مشاة البحرية",
+      "name": "Marines",
       "name_default": "Marines",
       "native": "Marines",
       "type": "locality",
@@ -3815,7 +3815,7 @@
     },
     {
       "id": 152950,
-      "name": "رواية/رواية",
+      "name": "Novetlè",
       "name_default": "Novetlè",
       "native": "Novetlè",
       "type": "municipality",
@@ -4049,7 +4049,7 @@
     },
     {
       "id": 36189,
-      "name": "أكوام",
+      "name": "Piles",
       "name_default": "Piles",
       "native": "Piles",
       "type": "municipality",
@@ -4175,7 +4175,7 @@
     },
     {
       "id": 36488,
-      "name": "ربع وادي",
+      "name": "Quart de les Valls",
       "name_default": "Quart de les Valls",
       "native": "Quart de les Valls",
       "type": "municipality",
@@ -4193,7 +4193,7 @@
     },
     {
       "id": 36487,
-      "name": "ربع بوبليت",
+      "name": "Quart de Poblet",
       "name_default": "Quart de Poblet",
       "native": "Quart de Poblet",
       "type": "municipality",
@@ -4337,7 +4337,7 @@
     },
     {
       "id": 152958,
-      "name": "حقيقي",
+      "name": "Real",
       "name_default": "Real",
       "native": "Real",
       "type": "municipality",
@@ -4859,7 +4859,7 @@
     },
     {
       "id": 37387,
-      "name": "حانات فالديجنا",
+      "name": "Tavernes de la Valldigna",
       "name_default": "Tavernes de la Valldigna",
       "native": "Tavernes de la Valldigna",
       "type": "municipality",
@@ -4967,7 +4967,7 @@
     },
     {
       "id": 37564,
-      "name": "سيل",
+      "name": "Torrent",
       "name_default": "Torrent",
       "native": "Torrent",
       "type": "municipality",
@@ -5039,7 +5039,7 @@
     },
     {
       "id": 37659,
-      "name": "السياحة",
+      "name": "Turís",
       "name_default": "Turís",
       "native": "Turís",
       "type": "municipality",

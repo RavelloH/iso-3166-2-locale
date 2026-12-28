@@ -72,6 +72,42 @@
       "state_code": "322",
       "state_id": 392,
       "country_id": 229
+    },
+    {
+      "id": 110952,
+      "name": "パダー",
+      "name_default": "Pader",
+      "native": "Pader",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 11600,
+      "latitude": "3.05000000",
+      "longitude": "33.21667000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "322",
+      "state_id": 392,
+      "country_id": 229
+    },
+    {
+      "id": 110953,
+      "name": "パダー・パルウォ",
+      "name_default": "Pader Palwo",
+      "native": "Pader Palwo",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 11152,
+      "latitude": "2.80056000",
+      "longitude": "33.13500000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "322",
+      "state_id": 392,
+      "country_id": 229
     }
   ]
 }

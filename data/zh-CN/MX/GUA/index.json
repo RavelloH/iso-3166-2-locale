@@ -8,7 +8,7 @@
     "name": "墨西哥",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -298,7 +298,7 @@
       "id": 68253,
       "name": "阿米什",
       "name_default": "Ameche",
-      "native": "Amatake",
+      "native": "Ameche",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -710,7 +710,7 @@
     },
     {
       "id": 68899,
-      "name": "索莱达家庭中心",
+      "name": "Centro Familiar la Soledad",
       "name_default": "Centro Familiar la Soledad",
       "native": "Centro Familiar la Soledad",
       "type": "city",
@@ -980,7 +980,7 @@
     },
     {
       "id": 69302,
-      "name": "蓬特殖民地",
+      "name": "埃尔蓬特住宅社区",
       "name_default": "Colonia Fraccionamiento el Puente",
       "native": "Colonia Fraccionamiento el Puente",
       "type": "locality",
@@ -1034,7 +1034,7 @@
     },
     {
       "id": 69319,
-      "name": "拉丁美洲殖民地",
+      "name": "拉丁美洲社区",
       "name_default": "Colonia Latinoamericana",
       "native": "Colonia Latinoamericana",
       "type": "locality",
@@ -1070,7 +1070,7 @@
     },
     {
       "id": 69336,
-      "name": "莫雷洛斯·德·瓜达卢佩·德·里维拉殖民地",
+      "name": "莫雷洛斯·德·瓜达卢佩·德·里韦拉社区",
       "name_default": "Colonia Morelos de Guadalupe de Rivera",
       "native": "Colonia Morelos de Guadalupe de Rivera",
       "type": "locality",
@@ -1142,7 +1142,7 @@
     },
     {
       "id": 69350,
-      "name": "佩德罗·玛丽亚·阿纳亚殖民地",
+      "name": "佩德罗·玛丽亚·阿纳亚社区",
       "name_default": "Colonia Pedro María Anaya",
       "native": "Colonia Pedro María Anaya",
       "type": "locality",
@@ -1898,7 +1898,7 @@
     },
     {
       "id": 69901,
-      "name": "El Chinaco（El Pujido）",
+      "name": "El Chinaco (El Pujido)",
       "name_default": "El Chinaco (El Pujido)",
       "native": "El Chinaco (El Pujido)",
       "type": "locality",
@@ -2690,7 +2690,7 @@
     },
     {
       "id": 70432,
-      "name": "拉斯托雷斯大道分队",
+      "name": "Fraccionamiento Paseo de las Torres",
       "name_default": "Fraccionamiento Paseo de las Torres",
       "native": "Fraccionamiento Paseo de las Torres",
       "type": "city",
@@ -2708,7 +2708,7 @@
     },
     {
       "id": 70433,
-      "name": "拉文塔普拉德拉斯分会",
+      "name": "普拉德拉斯德拉文塔住宅区",
       "name_default": "Fraccionamiento Praderas de la Venta",
       "native": "Fraccionamiento Praderas de la Venta",
       "type": "locality",
@@ -2744,7 +2744,7 @@
     },
     {
       "id": 70446,
-      "name": "瓜纳华托分会别墅",
+      "name": "Fraccionamiento Villas de Guanajuato",
       "name_default": "Fraccionamiento Villas de Guanajuato",
       "native": "Fraccionamiento Villas de Guanajuato",
       "type": "locality",
@@ -2890,7 +2890,7 @@
       "id": 70574,
       "name": "瓜达卢佩",
       "name_default": "Guadalupe",
-      "native": "Guadalupo",
+      "native": "Guadalupe",
       "type": "locality",
       "level": "3",
       "parent_id": "169011",
@@ -3032,7 +3032,7 @@
     },
     {
       "id": 70659,
-      "name": "证券交易所庄园",
+      "name": "Hacienda de la Bolsa",
       "name_default": "Hacienda de la Bolsa",
       "native": "Hacienda de la Bolsa",
       "type": "locality",
@@ -3358,7 +3358,7 @@
       "id": 71149,
       "name": "豆科植物",
       "name_default": "Jícamas",
-      "native": "Esófasma",
+      "native": "Jícamas",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -4166,7 +4166,7 @@
     },
     {
       "id": 71539,
-      "name": "佩拉尔塔劳动",
+      "name": "Labor de Peralta",
       "name_default": "Labor de Peralta",
       "native": "Labor de Peralta",
       "type": "locality",
@@ -4184,7 +4184,7 @@
     },
     {
       "id": 71544,
-      "name": "避难所之梯",
+      "name": "Ladrilleras del Refugio",
       "name_default": "Ladrilleras del Refugio",
       "native": "Ladrilleras del Refugio",
       "type": "locality",
@@ -4328,7 +4328,7 @@
     },
     {
       "id": 71610,
-      "name": "爱情",
+      "name": "Las Liebres",
       "name_default": "Las Liebres",
       "native": "Las Liebres",
       "type": "locality",
@@ -4346,7 +4346,7 @@
     },
     {
       "id": 71620,
-      "name": "Las Masas（La Luz Masas）",
+      "name": "Las Masas (La Luz Masas)",
       "name_default": "Las Masas (La Luz Masas)",
       "native": "Las Masas (La Luz Masas)",
       "type": "locality",
@@ -5012,7 +5012,7 @@
     },
     {
       "id": 72066,
-      "name": "梅迪奥网站",
+      "name": "Medio Sitio",
       "name_default": "Medio Sitio",
       "native": "Medio Sitio",
       "type": "locality",
@@ -5048,7 +5048,7 @@
     },
     {
       "id": 72078,
-      "name": "美利奴羊毛",
+      "name": "Merino",
       "name_default": "Merino",
       "native": "Merino",
       "type": "locality",
@@ -5084,7 +5084,7 @@
     },
     {
       "id": 72110,
-      "name": "月亮清真寺",
+      "name": "Mezquite de Luna",
       "name_default": "Mezquite de Luna",
       "native": "Mezquite de Luna",
       "type": "locality",
@@ -5102,7 +5102,7 @@
     },
     {
       "id": 72111,
-      "name": "索特洛清真寺",
+      "name": "Mezquite de Sotelo",
       "name_default": "Mezquite de Sotelo",
       "native": "Mezquite de Sotelo",
       "type": "locality",
@@ -5138,7 +5138,7 @@
     },
     {
       "id": 72148,
-      "name": "光之矿物",
+      "name": "Mineral de la Luz",
       "name_default": "Mineral de la Luz",
       "native": "Mineral de la Luz",
       "type": "locality",
@@ -5480,7 +5480,7 @@
     },
     {
       "id": 72496,
-      "name": "避难所之眼",
+      "name": "Ojo de Agua del Refugio",
       "name_default": "Ojo de Agua del Refugio",
       "native": "Ojo de Agua del Refugio",
       "type": "locality",
@@ -5840,7 +5840,7 @@
     },
     {
       "id": 72800,
-      "name": "阿亚拉计划",
+      "name": "Plan de Ayala",
       "name_default": "Plan de Ayala",
       "native": "Plan de Ayala",
       "type": "locality",
@@ -5876,7 +5876,7 @@
     },
     {
       "id": 72805,
-      "name": "平面图",
+      "name": "Plancarte",
       "name_default": "Plancarte",
       "native": "Plancarte",
       "type": "locality",
@@ -5984,7 +5984,7 @@
     },
     {
       "id": 72896,
-      "name": "克雷斯波第一分数",
+      "name": "Primera Fracción de Crespo",
       "name_default": "Primera Fracción de Crespo",
       "native": "Primera Fracción de Crespo",
       "type": "locality",
@@ -6092,7 +6092,7 @@
     },
     {
       "id": 72963,
-      "name": "蒙特门",
+      "name": "Puerta del Monte",
       "name_default": "Puerta del Monte",
       "native": "Puerta del Monte",
       "type": "locality",
@@ -6220,7 +6220,7 @@
       "id": 72989,
       "name": "普罗阿瓜",
       "name_default": "Puroagua",
-      "native": "Arroyo",
+      "native": "Puroagua",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -7118,7 +7118,7 @@
     },
     {
       "id": 73542,
-      "name": "旧金山",
+      "name": "San Francisco",
       "name_default": "San Francisco",
       "native": "San Francisco",
       "type": "locality",
@@ -7136,7 +7136,7 @@
     },
     {
       "id": 73546,
-      "name": "旧金山 (Baños de Agua Caliente)",
+      "name": "San Francisco (Baños de Agua Caliente)",
       "name_default": "San Francisco (Baños de Agua Caliente)",
       "native": "San Francisco (Baños de Agua Caliente)",
       "type": "locality",
@@ -8900,7 +8900,7 @@
     },
     {
       "id": 75080,
-      "name": "维多利亚之井",
+      "name": "Silao de la Victoria",
       "name_default": "Silao de la Victoria",
       "native": "Silao de la Victoria",
       "type": "municipality",
@@ -9512,7 +9512,7 @@
     },
     {
       "id": 76088,
-      "name": "伊拉普阿托别墅",
+      "name": "Villas de Irapuato",
       "name_default": "Villas de Irapuato",
       "native": "Villas de Irapuato",
       "type": "city",

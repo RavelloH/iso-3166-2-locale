@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -93,7 +93,7 @@
     },
     {
       "id": 62410,
-      "name": "قلعه کاکون",
+      "name": "Cacoon Castle",
       "name_default": "Cacoon Castle",
       "native": "Cacoon Castle",
       "type": "locality",
@@ -111,7 +111,7 @@
     },
     {
       "id": 62422,
-      "name": "آبشار",
+      "name": "Cascade",
       "name_default": "Cascade",
       "native": "Cascade",
       "type": "locality",
@@ -165,7 +165,7 @@
     },
     {
       "id": 62443,
-      "name": "قلم چمبرز",
+      "name": "Chambers Pen",
       "name_default": "Chambers Pen",
       "native": "Chambers Pen",
       "type": "locality",
@@ -183,7 +183,7 @@
     },
     {
       "id": 62452,
-      "name": "قلعه چستر",
+      "name": "Chester Castle",
       "name_default": "Chester Castle",
       "native": "Chester Castle",
       "type": "locality",
@@ -201,7 +201,7 @@
     },
     {
       "id": 62479,
-      "name": "شقایق",
+      "name": "Copse",
       "name_default": "Copse",
       "native": "Copse",
       "type": "locality",
@@ -219,7 +219,7 @@
     },
     {
       "id": 62484,
-      "name": "خلیج پسرعموها",
+      "name": "Cousins Cove",
       "name_default": "Cousins Cove",
       "native": "Cousins Cove",
       "type": "locality",
@@ -561,13 +561,13 @@
     },
     {
       "id": 62890,
-      "name": "کنار برکه",
+      "name": "Pondside",
       "name_default": "Pondside",
       "native": "Pondside",
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 4520,
+      "population": null,
       "latitude": "18.40222000",
       "longitude": "-78.07344000",
       "timezone": "America/Jamaica",
@@ -625,7 +625,7 @@
       "latitude": "18.43750000",
       "longitude": "-78.08383000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7417150",
       "country_code": "JM",
       "state_code": "09",
       "state_id": 3749,
@@ -651,7 +651,7 @@
     },
     {
       "id": 63038,
-      "name": "موفقیت",
+      "name": "Success",
       "name_default": "Success",
       "native": "Success",
       "type": "locality",
@@ -669,7 +669,7 @@
     },
     {
       "id": 63120,
-      "name": "جنگل‌ها",
+      "name": "Woodlands",
       "name_default": "Woodlands",
       "native": "Woodlands",
       "type": "locality",

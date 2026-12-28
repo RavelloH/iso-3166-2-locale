@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -75,7 +75,7 @@
     },
     {
       "id": 62302,
-      "name": "गली",
+      "name": "Alley",
       "name_default": "Alley",
       "native": "Alley",
       "type": "locality",
@@ -129,7 +129,7 @@
     },
     {
       "id": 62331,
-      "name": "बैंकों",
+      "name": "Banks",
       "name_default": "Banks",
       "native": "Banks",
       "type": "city",
@@ -273,7 +273,7 @@
     },
     {
       "id": 62449,
-      "name": "महल",
+      "name": "Chateau",
       "name_default": "Chateau",
       "native": "Chateau",
       "type": "locality",
@@ -309,7 +309,7 @@
     },
     {
       "id": 62463,
-      "name": "कॉफी का टुकड़ा",
+      "name": "Coffee Piece",
       "name_default": "Coffee Piece",
       "native": "Coffee Piece",
       "type": "locality",
@@ -423,7 +423,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 44755,
+      "population": null,
       "latitude": "17.93982000",
       "longitude": "-77.24836000",
       "timezone": "America/Jamaica",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62565,
-      "name": "चार रास्ते",
+      "name": "Four Paths",
       "name_default": "Four Paths",
       "native": "Four Paths",
       "type": "locality",
@@ -525,7 +525,7 @@
     },
     {
       "id": 62585,
-      "name": "मुझे कुछ दे दो",
+      "name": "Gimme-me-bit",
       "name_default": "Gimme-me-bit",
       "native": "Gimme-me-bit",
       "type": "locality",
@@ -615,7 +615,7 @@
     },
     {
       "id": 62640,
-      "name": "खतरा",
+      "name": "Hazard",
       "name_default": "Hazard",
       "native": "Hazard",
       "type": "locality",
@@ -705,7 +705,7 @@
     },
     {
       "id": 62712,
-      "name": "आप LIMIT",
+      "name": "Limit",
       "name_default": "Limit",
       "native": "Limit",
       "type": "city",
@@ -837,7 +837,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 9701,
+      "population": null,
       "latitude": "17.94183000",
       "longitude": "-77.23276000",
       "timezone": "America/Jamaica",
@@ -1065,7 +1065,7 @@
     },
     {
       "id": 62858,
-      "name": "केले के मैदान का हिस्सा",
+      "name": "Part of Banana Ground",
       "name_default": "Part of Banana Ground",
       "native": "Part of Banana Ground",
       "type": "city",
@@ -1137,7 +1137,7 @@
     },
     {
       "id": 62875,
-      "name": "पताकाएँ",
+      "name": "Pennants",
       "name_default": "Pennants",
       "native": "Pennants",
       "type": "locality",
@@ -1245,7 +1245,7 @@
     },
     {
       "id": 62942,
-      "name": "चट्टान",
+      "name": "Rock",
       "name_default": "Rock",
       "native": "Rock",
       "type": "locality",
@@ -1291,7 +1291,7 @@
       "latitude": "17.77695000",
       "longitude": "-77.24816000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7355961",
       "country_code": "JM",
       "state_code": "13",
       "state_id": 3753,
@@ -1461,7 +1461,7 @@
     },
     {
       "id": 63053,
-      "name": "चौकी",
+      "name": "Tollgate",
       "name_default": "Tollgate",
       "native": "Tollgate",
       "type": "locality",

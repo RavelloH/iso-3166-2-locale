@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -41,7 +41,7 @@
     "iso2": "02",
     "iso3166_2": "JM-02",
     "fips_code": "08",
-    "name": "Святий Андрій",
+    "name": "Сент-Ендрю",
     "name_default": "Saint Andrew",
     "native": "Saint Andrew",
     "type": "parish",
@@ -99,7 +99,7 @@
       "type": "capital",
       "level": null,
       "parent_id": null,
-      "population": 937700,
+      "population": null,
       "latitude": "17.99150000",
       "longitude": "-76.79829000",
       "timezone": "America/Jamaica",
@@ -201,7 +201,7 @@
     },
     {
       "id": 62377,
-      "name": "Парк Буше",
+      "name": "Boucher Park",
       "name_default": "Boucher Park",
       "native": "Boucher Park",
       "type": "locality",
@@ -345,7 +345,7 @@
     },
     {
       "id": 62471,
-      "name": "Постійна пружина",
+      "name": "Constant Spring",
       "name_default": "Constant Spring",
       "native": "Constant Spring",
       "type": "locality",
@@ -399,7 +399,7 @@
     },
     {
       "id": 62476,
-      "name": "Прогалина в контенті",
+      "name": "Content Gap",
       "name_default": "Content Gap",
       "native": "Content Gap",
       "type": "locality",
@@ -435,7 +435,7 @@
     },
     {
       "id": 62493,
-      "name": "Перехрестя",
+      "name": "Cross Roads",
       "name_default": "Cross Roads",
       "native": "Cross Roads",
       "type": "locality",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62506,
-      "name": "Парк Делакрі/Юніон-Гарденс",
+      "name": "Delacree Park/ Union Gardens",
       "name_default": "Delacree Park/ Union Gardens",
       "native": "Delacree Park/ Union Gardens",
       "type": "capital",
@@ -489,7 +489,7 @@
     },
     {
       "id": 62507,
-      "name": "Ручка Делакрі",
+      "name": "Delacree Pen",
       "name_default": "Delacree Pen",
       "native": "Delacree Pen",
       "type": "locality",
@@ -543,7 +543,7 @@
     },
     {
       "id": 62523,
-      "name": "Парк Духані",
+      "name": "Duhaney Park",
       "name_default": "Duhaney Park",
       "native": "Duhaney Park",
       "type": "locality",
@@ -597,7 +597,7 @@
     },
     {
       "id": 62554,
-      "name": "Пором",
+      "name": "Ferry",
       "name_default": "Ferry",
       "native": "Ferry",
       "type": "locality",
@@ -633,7 +633,7 @@
     },
     {
       "id": 62563,
-      "name": "Форест-Гіллз/Висота плантації",
+      "name": "Forest Hills/ Plantation Height",
       "name_default": "Forest Hills/ Plantation Height",
       "native": "Forest Hills/ Plantation Height",
       "type": "city",
@@ -693,7 +693,7 @@
       "type": "capital",
       "level": null,
       "parent_id": null,
-      "population": 937700,
+      "population": null,
       "latitude": "18.03258000",
       "longitude": "-76.78887000",
       "timezone": "America/Jamaica",
@@ -741,7 +741,7 @@
     },
     {
       "id": 62630,
-      "name": "Вид на гавань",
+      "name": "Harbour View",
       "name_default": "Harbour View",
       "native": "Harbour View",
       "type": "city",
@@ -795,7 +795,7 @@
     },
     {
       "id": 62653,
-      "name": "Пасовища Надії/ UTECH",
+      "name": "Hope Pastures/ UTECH",
       "name_default": "Hope Pastures/ UTECH",
       "native": "Hope Pastures/ UTECH",
       "type": "city",
@@ -813,7 +813,7 @@
     },
     {
       "id": 62654,
-      "name": "Таверна «Надія»",
+      "name": "Hope Tavern",
       "name_default": "Hope Tavern",
       "native": "Hope Tavern",
       "type": "city",
@@ -849,7 +849,7 @@
     },
     {
       "id": 62663,
-      "name": "Ірландське місто",
+      "name": "Irish Town",
       "name_default": "Irish Town",
       "native": "Irish Town",
       "type": "locality",
@@ -891,7 +891,7 @@
       "type": "capital",
       "level": null,
       "parent_id": null,
-      "population": 937700,
+      "population": null,
       "latitude": "17.98422000",
       "longitude": "-76.79691000",
       "timezone": "America/Jamaica",
@@ -909,7 +909,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 11905,
+      "population": null,
       "latitude": "18.00041000",
       "longitude": "-76.79835000",
       "timezone": "America/Jamaica",
@@ -939,7 +939,7 @@
     },
     {
       "id": 62703,
-      "name": "Таверна Лоуренс",
+      "name": "Lawrence Tavern",
       "name_default": "Lawrence Tavern",
       "native": "Lawrence Tavern",
       "type": "locality",
@@ -1065,7 +1065,7 @@
     },
     {
       "id": 62761,
-      "name": "Банк Мейвіс",
+      "name": "Mavis Bank",
       "name_default": "Mavis Bank",
       "native": "Mavis Bank",
       "type": "locality",
@@ -1083,7 +1083,7 @@
     },
     {
       "id": 62762,
-      "name": "Парк Максфілд",
+      "name": "Maxfield Park",
       "name_default": "Maxfield Park",
       "native": "Maxfield Park",
       "type": "locality",
@@ -1305,7 +1305,7 @@
       "type": "capital",
       "level": null,
       "parent_id": null,
-      "population": 937700,
+      "population": null,
       "latitude": "18.03558000",
       "longitude": "-76.79563000",
       "timezone": "America/Jamaica",
@@ -1569,7 +1569,7 @@
     },
     {
       "id": 62983,
-      "name": "Ручка Seaward Pen",
+      "name": "Seaward Pen",
       "name_default": "Seaward Pen",
       "native": "Seaward Pen",
       "type": "city",
@@ -1587,7 +1587,7 @@
     },
     {
       "id": 62986,
-      "name": "Землі Сеймура",
+      "name": "Seymour Lands",
       "name_default": "Seymour Lands",
       "native": "Seymour Lands",
       "type": "locality",
@@ -1605,7 +1605,7 @@
     },
     {
       "id": 63026,
-      "name": "Святого Петра",
+      "name": "St. Peter's",
       "name_default": "St. Peter's",
       "native": "St. Peter's",
       "type": "locality",

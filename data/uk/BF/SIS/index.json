@@ -43,7 +43,7 @@
     "fips_code": "72",
     "name": "Сіссілі",
     "name_default": "Sissili",
-    "native": "Tissuli",
+    "native": "Sissili",
     "type": "province",
     "level": "2",
     "parent_id": "3115",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q964281",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9189,
+      "name": "Лео",
+      "name_default": "Léo",
+      "native": "Léo",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 51746,
+      "latitude": "11.10033000",
+      "longitude": "-2.10654000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q650951",
+      "country_code": "BF",
+      "state_code": "SIS",
+      "state_id": 3119,
+      "country_id": 35
+    }
+  ]
 }

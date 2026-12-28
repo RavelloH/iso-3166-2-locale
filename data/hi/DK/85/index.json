@@ -43,7 +43,7 @@
     "fips_code": "20",
     "name": "Zealand",
     "name_default": "Zealand",
-    "native": "Zealand",
+    "native": "Region Sjælland",
     "type": "region",
     "level": "1",
     "parent_id": null,
@@ -164,24 +164,6 @@
       "country_id": 59
     },
     {
-      "id": 30641,
-      "name": "फ़ैक्से कम्यून",
-      "name_default": "Faxe Kommune",
-      "native": "Faxe Kommune",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 38143,
-      "latitude": "55.29444000",
-      "longitude": "12.06111000",
-      "timezone": "Europe/Copenhagen",
-      "wikiDataId": "Q505000",
-      "country_code": "DK",
-      "state_code": "85",
-      "state_id": 1528,
-      "country_id": 59
-    },
-    {
       "id": 30642,
       "name": "फ़ैक्स लेडेप्लाड्स",
       "name_default": "Faxe Ladeplads",
@@ -194,6 +176,24 @@
       "longitude": "12.17013000",
       "timezone": "Europe/Copenhagen",
       "wikiDataId": "Q848213",
+      "country_code": "DK",
+      "state_code": "85",
+      "state_id": 1528,
+      "country_id": 59
+    },
+    {
+      "id": 30641,
+      "name": "फ़ैक्से कम्यून",
+      "name_default": "Faxe Municipality",
+      "native": "Faxe Kommune",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 38143,
+      "latitude": "55.29444000",
+      "longitude": "12.06111000",
+      "timezone": "Europe/Copenhagen",
+      "wikiDataId": "Q505000",
       "country_code": "DK",
       "state_code": "85",
       "state_id": 1528,
@@ -310,7 +310,7 @@
     {
       "id": 30677,
       "name": "ग्रीव कम्यून",
-      "name_default": "Greve Kommune",
+      "name_default": "Greve Municipality",
       "native": "Greve Kommune",
       "type": "city",
       "level": null,
@@ -328,7 +328,7 @@
     {
       "id": 30683,
       "name": "गुल्डबोर्गसुंड कोम्मुने",
-      "name_default": "Guldborgsund Kommune",
+      "name_default": "Guldborgsund Municipality",
       "native": "Guldborgsund Kommune",
       "type": "city",
       "level": null,
@@ -363,7 +363,7 @@
     },
     {
       "id": 30734,
-      "name": "Harlev",
+      "name": "हॉरलेव",
       "name_default": "Hårlev",
       "native": "Hårlev",
       "type": "town",
@@ -436,7 +436,7 @@
     {
       "id": 30717,
       "name": "होल्बैक कम्यून",
-      "name_default": "Holbæk Kommune",
+      "name_default": "Holbæk Municipality",
       "native": "Holbæk Kommune",
       "type": "city",
       "level": null,
@@ -489,7 +489,7 @@
     },
     {
       "id": 30742,
-      "name": "Horve",
+      "name": "हॉर्वे",
       "name_default": "Hørve",
       "native": "Hørve",
       "type": "town",
@@ -562,7 +562,7 @@
     {
       "id": 30754,
       "name": "कलुंडबोर्ग कम्यून",
-      "name_default": "Kalundborg Kommune",
+      "name_default": "Kalundborg Municipality",
       "native": "Kalundborg Kommune",
       "type": "city",
       "level": null,
@@ -634,7 +634,7 @@
     {
       "id": 30772,
       "name": "कोगे कोम्मुने",
-      "name_default": "Køge Kommune",
+      "name_default": "Køge Municipality",
       "native": "Køge Kommune",
       "type": "city",
       "level": null,
@@ -670,7 +670,7 @@
     {
       "id": 30777,
       "name": "लेजरे कम्यून",
-      "name_default": "Lejre Kommune",
+      "name_default": "Lejre Municipality",
       "native": "Lejre Kommune",
       "type": "city",
       "level": null,
@@ -688,7 +688,7 @@
     {
       "id": 30783,
       "name": "लोलैंड कम्यून",
-      "name_default": "Lolland Kommune",
+      "name_default": "Lolland Municipality",
       "native": "Lolland Kommune",
       "type": "city",
       "level": null,
@@ -723,7 +723,7 @@
     },
     {
       "id": 30805,
-      "name": "Nakskov",
+      "name": "नाक्सकोव",
       "name_default": "Nakskov",
       "native": "Nakskov",
       "type": "town",
@@ -760,7 +760,7 @@
     {
       "id": 30822,
       "name": "Næstved Kommune",
-      "name_default": "Næstved Kommune",
+      "name_default": "Næstved Municipality",
       "native": "Næstved Kommune",
       "type": "adm2",
       "level": null,
@@ -831,7 +831,7 @@
     },
     {
       "id": 30819,
-      "name": "Nykøbing Sjælland",
+      "name": "न्यकोबिंग सेलैंड",
       "name_default": "Nykøbing Sjælland",
       "native": "Nykøbing Sjælland",
       "type": "town",
@@ -868,7 +868,7 @@
     {
       "id": 30831,
       "name": "ओडशेरेड कोम्मुने",
-      "name_default": "Odsherred Kommune",
+      "name_default": "Odsherred Municipality",
       "native": "Odsherred Kommune",
       "type": "city",
       "level": null,
@@ -958,7 +958,7 @@
     {
       "id": 30846,
       "name": "रिंगस्टेड कम्यून",
-      "name_default": "Ringsted Kommune",
+      "name_default": "Ringsted Municipality",
       "native": "Ringsted Kommune",
       "type": "city",
       "level": null,
@@ -975,7 +975,7 @@
     },
     {
       "id": 30847,
-      "name": "Roskilde",
+      "name": "रोस्किल्डे",
       "name_default": "Roskilde",
       "native": "Roskilde",
       "type": "town",
@@ -994,7 +994,7 @@
     {
       "id": 30848,
       "name": "रोस्किल्डे कम्यून",
-      "name_default": "Roskilde Kommune",
+      "name_default": "Roskilde Municipality",
       "native": "Roskilde Kommune",
       "type": "city",
       "level": null,
@@ -1029,7 +1029,7 @@
     },
     {
       "id": 30854,
-      "name": "Rodbyhavn",
+      "name": "रोएडबीहैवन",
       "name_default": "Rødbyhavn",
       "native": "Rødbyhavn",
       "type": "town",
@@ -1083,7 +1083,7 @@
     },
     {
       "id": 30864,
-      "name": "Sakskobing",
+      "name": "सैक्सकोएबिंग",
       "name_default": "Sakskøbing",
       "native": "Sakskøbing",
       "type": "town",
@@ -1138,7 +1138,7 @@
     {
       "id": 30883,
       "name": "स्लैगेल्से कोम्मुने",
-      "name_default": "Slagelse Kommune",
+      "name_default": "Slagelse Municipality",
       "native": "Slagelse Kommune",
       "type": "city",
       "level": null,
@@ -1174,7 +1174,7 @@
     {
       "id": 30890,
       "name": "सोलरोड कम्यून",
-      "name_default": "Solrød Kommune",
+      "name_default": "Solrød Municipality",
       "native": "Solrød Kommune",
       "type": "adm2",
       "level": null,
@@ -1228,7 +1228,7 @@
     {
       "id": 30893,
       "name": "सोरो कोम्मुने",
-      "name_default": "Sorø Kommune",
+      "name_default": "Sorø Municipality",
       "native": "Sorø Kommune",
       "type": "adm1",
       "level": null,
@@ -1282,7 +1282,7 @@
     {
       "id": 30901,
       "name": "स्टीवंस कम्यून",
-      "name_default": "Stevns Kommune",
+      "name_default": "Stevns Municipality",
       "native": "Stevns Kommune",
       "type": "city",
       "level": null,
@@ -1443,7 +1443,7 @@
     },
     {
       "id": 30945,
-      "name": "धुन",
+      "name": "ट्यूने",
       "name_default": "Tune",
       "native": "Tune",
       "type": "town",
@@ -1534,7 +1534,7 @@
     {
       "id": 30986,
       "name": "वोर्डिंगबोर्ग कम्यून",
-      "name_default": "Vordingborg Kommune",
+      "name_default": "Vordingborg Municipality",
       "native": "Vordingborg Kommune",
       "type": "city",
       "level": null,

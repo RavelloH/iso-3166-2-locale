@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -47,7 +47,7 @@
     "type": "parish",
     "level": "1",
     "parent_id": null,
-    "population": 589670,
+    "population": null,
     "latitude": "18.04992570",
     "longitude": "-77.51101430",
     "timezone": "America/Jamaica",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 62303,
-      "name": "Ставок Алігаторів",
+      "name": "Alligator Pond",
       "name_default": "Alligator Pond",
       "native": "Alligator Pond",
       "type": "locality",
@@ -183,7 +183,7 @@
     },
     {
       "id": 62407,
-      "name": "Зіткнення",
+      "name": "Butt-Up",
       "name_default": "Butt-Up",
       "native": "Butt-Up",
       "type": "locality",
@@ -301,7 +301,7 @@
       "latitude": "18.19993000",
       "longitude": "-77.51924000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q5144732",
       "country_code": "JM",
       "state_code": "12",
       "state_id": 3754,
@@ -345,7 +345,7 @@
     },
     {
       "id": 62474,
-      "name": "Зміст",
+      "name": "Content",
       "name_default": "Content",
       "native": "Content",
       "type": "city",
@@ -381,7 +381,7 @@
     },
     {
       "id": 62492,
-      "name": "Хрестові ключі",
+      "name": "Cross Keys",
       "name_default": "Cross Keys",
       "native": "Cross Keys",
       "type": "locality",
@@ -453,7 +453,7 @@
     },
     {
       "id": 62543,
-      "name": "Вічнозелений",
+      "name": "Evergreen",
       "name_default": "Evergreen",
       "native": "Evergreen",
       "type": "locality",
@@ -489,7 +489,7 @@
     },
     {
       "id": 62571,
-      "name": "Французький парк",
+      "name": "French Park",
       "name_default": "French Park",
       "native": "French Park",
       "type": "locality",
@@ -525,7 +525,7 @@
     },
     {
       "id": 62595,
-      "name": "Добрий намір",
+      "name": "Good Intent",
       "name_default": "Good Intent",
       "native": "Good Intent",
       "type": "city",
@@ -603,7 +603,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 5923,
+      "population": null,
       "latitude": "17.98171000",
       "longitude": "-77.41208000",
       "timezone": "America/Jamaica",
@@ -615,7 +615,7 @@
     },
     {
       "id": 62635,
-      "name": "Гаррі Годинник",
+      "name": "Harry Watch",
       "name_default": "Harry Watch",
       "native": "Harry Watch",
       "type": "locality",
@@ -651,7 +651,7 @@
     },
     {
       "id": 62641,
-      "name": "Серцевий полегшення",
+      "name": "Heartease",
       "name_default": "Heartease",
       "native": "Heartease",
       "type": "city",
@@ -711,7 +711,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 47115,
+      "population": null,
       "latitude": "18.08318000",
       "longitude": "-77.50320000",
       "timezone": "America/Jamaica",
@@ -849,7 +849,7 @@
     },
     {
       "id": 62763,
-      "name": "Перше травня",
+      "name": "May Day",
       "name_default": "May Day",
       "native": "May Day",
       "type": "locality",
@@ -993,7 +993,7 @@
     },
     {
       "id": 62856,
-      "name": "Частина бананової землі",
+      "name": "Part Of Banana Ground",
       "name_default": "Part Of Banana Ground",
       "native": "Part Of Banana Ground",
       "type": "city",
@@ -1011,7 +1011,7 @@
     },
     {
       "id": 62857,
-      "name": "Частина водостічних жолобів",
+      "name": "Part Of Gutters",
       "name_default": "Part Of Gutters",
       "native": "Part Of Gutters",
       "type": "city",
@@ -1047,13 +1047,13 @@
     },
     {
       "id": 62882,
-      "name": "Щука",
+      "name": "Pike",
       "name_default": "Pike",
       "native": "Pike",
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 3449,
+      "population": null,
       "latitude": "18.23229000",
       "longitude": "-77.53790000",
       "timezone": "America/Jamaica",
@@ -1101,7 +1101,7 @@
     },
     {
       "id": 62905,
-      "name": "Перспектива",
+      "name": "Prospect",
       "name_default": "Prospect",
       "native": "Prospect",
       "type": "locality",
@@ -1173,7 +1173,7 @@
     },
     {
       "id": 62958,
-      "name": "Королівська квартира",
+      "name": "Royal Flat",
       "name_default": "Royal Flat",
       "native": "Royal Flat",
       "type": "locality",
@@ -1263,7 +1263,7 @@
     },
     {
       "id": 63018,
-      "name": "Шпорцеве дерево",
+      "name": "Spur Tree",
       "name_default": "Spur Tree",
       "native": "Spur Tree",
       "type": "locality",
@@ -1281,7 +1281,7 @@
     },
     {
       "id": 63025,
-      "name": "Собор Святого Павла",
+      "name": "St. Paul's",
       "name_default": "St. Paul's",
       "native": "St. Paul's",
       "type": "locality",
@@ -1299,7 +1299,7 @@
     },
     {
       "id": 63043,
-      "name": "Надія Свабі",
+      "name": "Swaby's Hope",
       "name_default": "Swaby's Hope",
       "native": "Swaby's Hope",
       "type": "locality",
@@ -1323,7 +1323,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 47115,
+      "population": null,
       "latitude": "18.11622000",
       "longitude": "-77.50344000",
       "timezone": "America/Jamaica",

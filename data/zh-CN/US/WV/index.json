@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -361,7 +361,7 @@
     },
     {
       "id": 111992,
-      "name": "海狸",
+      "name": "Beaver",
       "name_default": "Beaver",
       "native": "Beaver",
       "type": "locality",
@@ -415,7 +415,7 @@
     },
     {
       "id": 112079,
-      "name": "美女",
+      "name": "贝尔镇",
       "name_default": "Belle",
       "native": "Belle",
       "type": "town",
@@ -667,7 +667,7 @@
     },
     {
       "id": 112954,
-      "name": "刷叉",
+      "name": "Brush Fork",
       "name_default": "Brush Fork",
       "native": "Brush Fork",
       "type": "locality",
@@ -703,7 +703,7 @@
     },
     {
       "id": 113011,
-      "name": "水牛",
+      "name": "Buffalo",
       "name_default": "Buffalo",
       "native": "Buffalo",
       "type": "town",
@@ -865,7 +865,7 @@
     },
     {
       "id": 114167,
-      "name": "黏土",
+      "name": "Clay",
       "name_default": "Clay",
       "native": "Clay",
       "type": "town",
@@ -919,7 +919,7 @@
     },
     {
       "id": 114330,
-      "name": "煤炭叉",
+      "name": "Coal Fork",
       "name_default": "Coal Fork",
       "native": "Coal Fork",
       "type": "locality",
@@ -937,7 +937,7 @@
     },
     {
       "id": 114753,
-      "name": "蟹园",
+      "name": "Crab Orchard",
       "name_default": "Crab Orchard",
       "native": "Crab Orchard",
       "type": "locality",
@@ -973,7 +973,7 @@
     },
     {
       "id": 114850,
-      "name": "十字路口",
+      "name": "Cross Lanes",
       "name_default": "Cross Lanes",
       "native": "Cross Lanes",
       "type": "locality",
@@ -2053,7 +2053,7 @@
     },
     {
       "id": 122909,
-      "name": "硝基",
+      "name": "奈特罗",
       "name_default": "Nitro",
       "native": "Nitro",
       "type": "city",
@@ -2251,7 +2251,7 @@
     },
     {
       "id": 124208,
-      "name": "捏",
+      "name": "Pinch",
       "name_default": "Pinch",
       "native": "Pinch",
       "type": "locality",
@@ -2341,7 +2341,7 @@
     },
     {
       "id": 124713,
-      "name": "繁荣",
+      "name": "Prosperity",
       "name_default": "Prosperity",
       "native": "Prosperity",
       "type": "locality",
@@ -2863,7 +2863,7 @@
     },
     {
       "id": 127739,
-      "name": "龙卷风",
+      "name": "Tornado",
       "name_default": "Tornado",
       "native": "Tornado",
       "type": "locality",

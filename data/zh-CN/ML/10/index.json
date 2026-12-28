@@ -54,5 +54,24 @@
     "wikiDataId": "Q2424657",
     "country_code": "ML"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67585,
+      "name": "阿拉万",
+      "name_default": "Araouane",
+      "native": "Araouane",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 4026,
+      "latitude": "18.90476000",
+      "longitude": "-3.52649000",
+      "timezone": "Africa/Bamako",
+      "wikiDataId": "Q626121",
+      "country_code": "ML",
+      "state_code": "10",
+      "state_id": 256,
+      "country_id": 134
+    }
+  ]
 }

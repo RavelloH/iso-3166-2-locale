@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -325,7 +325,7 @@
     },
     {
       "id": 111290,
-      "name": "친목",
+      "name": "Amity",
       "name_default": "Amity",
       "native": "Amity",
       "type": "city",
@@ -451,7 +451,7 @@
     },
     {
       "id": 111797,
-      "name": "은행",
+      "name": "Banks",
       "name_default": "Banks",
       "native": "Banks",
       "type": "city",
@@ -1081,7 +1081,7 @@
     },
     {
       "id": 114903,
-      "name": "비둘기",
+      "name": "Culver",
       "name_default": "Culver",
       "native": "Culver",
       "type": "city",
@@ -1207,7 +1207,7 @@
     },
     {
       "id": 115467,
-      "name": "물을 빼다",
+      "name": "Drain",
       "name_default": "Drain",
       "native": "Drain",
       "type": "city",
@@ -1423,7 +1423,7 @@
     },
     {
       "id": 116772,
-      "name": "화석",
+      "name": "Fossil",
       "name_default": "Fossil",
       "native": "Fossil",
       "type": "city",
@@ -1441,7 +1441,7 @@
     },
     {
       "id": 116789,
-      "name": "네거리",
+      "name": "Four Corners",
       "name_default": "Four Corners",
       "native": "Four Corners",
       "type": "locality",
@@ -1549,7 +1549,7 @@
     },
     {
       "id": 117320,
-      "name": "활주",
+      "name": "Glide",
       "name_default": "Glide",
       "native": "Glide",
       "type": "locality",
@@ -1639,7 +1639,7 @@
     },
     {
       "id": 117589,
-      "name": "녹색",
+      "name": "Green",
       "name_default": "Green",
       "native": "Green",
       "type": "locality",
@@ -1693,7 +1693,7 @@
     },
     {
       "id": 117987,
-      "name": "항구",
+      "name": "Harbor",
       "name_default": "Harbor",
       "native": "Harbor",
       "type": "locality",
@@ -1855,7 +1855,7 @@
     },
     {
       "id": 118897,
-      "name": "독립",
+      "name": "Independence",
       "name_default": "Independence",
       "native": "Independence",
       "type": "city",
@@ -2161,7 +2161,7 @@
     },
     {
       "id": 120034,
-      "name": "호숫가",
+      "name": "Lakeside",
       "name_default": "Lakeside",
       "native": "Lakeside",
       "type": "city",
@@ -2215,7 +2215,7 @@
     },
     {
       "id": 120377,
-      "name": "사순절",
+      "name": "Lents",
       "name_default": "Lents",
       "native": "Lents",
       "type": "section",
@@ -2225,7 +2225,7 @@
       "latitude": "45.47984000",
       "longitude": "-122.56731000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q6523399",
       "country_code": "US",
       "state_code": "OR",
       "state_id": 1415,
@@ -2287,7 +2287,7 @@
     },
     {
       "id": 120944,
-      "name": "리옹",
+      "name": "Lyons",
       "name_default": "Lyons",
       "native": "Lyons",
       "type": "city",
@@ -2467,7 +2467,7 @@
     },
     {
       "id": 121981,
-      "name": "사명",
+      "name": "Mission",
       "name_default": "Mission",
       "native": "Mission",
       "type": "locality",
@@ -3079,7 +3079,7 @@
     },
     {
       "id": 124985,
-      "name": "세쿼이아",
+      "name": "Redwood",
       "name_default": "Redwood",
       "native": "Redwood",
       "type": "locality",
@@ -3115,7 +3115,7 @@
     },
     {
       "id": 125113,
-      "name": "수수께끼",
+      "name": "Riddle",
       "name_default": "Riddle",
       "native": "Riddle",
       "type": "city",
@@ -3277,7 +3277,7 @@
     },
     {
       "id": 125880,
-      "name": "남자 이름",
+      "name": "Sandy",
       "name_default": "Sandy",
       "native": "Sandy",
       "type": "city",
@@ -3421,7 +3421,7 @@
     },
     {
       "id": 126468,
-      "name": "자매들",
+      "name": "Sisters",
       "name_default": "Sisters",
       "native": "Sisters",
       "type": "city",
@@ -3529,7 +3529,7 @@
     },
     {
       "id": 127159,
-      "name": "장엄",
+      "name": "Sublimity",
       "name_default": "Sublimity",
       "native": "Sublimity",
       "type": "city",
@@ -3583,7 +3583,7 @@
     },
     {
       "id": 127337,
-      "name": "달콤한 집",
+      "name": "Sweet Home",
       "name_default": "Sweet Home",
       "native": "Sweet Home",
       "type": "city",
@@ -3601,7 +3601,7 @@
     },
     {
       "id": 127386,
-      "name": "재능",
+      "name": "Talent",
       "name_default": "Talent",
       "native": "Talent",
       "type": "city",
@@ -3619,7 +3619,7 @@
     },
     {
       "id": 127413,
-      "name": "접선",
+      "name": "Tangent",
       "name_default": "Tangent",
       "native": "Tangent",
       "type": "city",
@@ -3673,7 +3673,7 @@
     },
     {
       "id": 127621,
-      "name": "세 개의 강",
+      "name": "Three Rivers",
       "name_default": "Three Rivers",
       "native": "Three Rivers",
       "type": "locality",
@@ -3799,7 +3799,7 @@
     },
     {
       "id": 127902,
-      "name": "돌리는 사람",
+      "name": "Turner",
       "name_default": "Turner",
       "native": "Turner",
       "type": "city",
@@ -3835,7 +3835,7 @@
     },
     {
       "id": 127978,
-      "name": "노동 조합",
+      "name": "Union",
       "name_default": "Union",
       "native": "Union",
       "type": "city",
@@ -3853,7 +3853,7 @@
     },
     {
       "id": 128086,
-      "name": "골짜기",
+      "name": "Vale",
       "name_default": "Vale",
       "native": "Vale",
       "type": "city",
@@ -3943,7 +3943,7 @@
     },
     {
       "id": 128485,
-      "name": "남자 이름",
+      "name": "Warren",
       "name_default": "Warren",
       "native": "Warren",
       "type": "locality",

@@ -26,8 +26,8 @@
         "zoneName": "America/Asuncion",
         "gmtOffset": -10800,
         "gmtOffsetName": "UTC-03:00",
-        "abbreviation": "PYST",
-        "tzName": "Paraguay Summer Time"
+        "abbreviation": "PYT",
+        "tzName": "Paraguay Time"
       }
     ],
     "latitude": "-23.00000000",
@@ -265,7 +265,7 @@
       "latitude": "-25.39490000",
       "longitude": "-57.53574000",
       "timezone": "America/Asuncion",
-      "wikiDataId": "Q541522",
+      "wikiDataId": "Q123643626",
       "country_code": "PY",
       "state_code": "11",
       "state_id": 2777,
@@ -327,7 +327,7 @@
     },
     {
       "id": 89843,
-      "name": "伊莉莎别墅",
+      "name": "Villa Elisa",
       "name_default": "Villa Elisa",
       "native": "Villa Elisa",
       "type": "city",
@@ -365,7 +365,7 @@
       "id": 89854,
       "name": "伊帕卡拉伊",
       "name_default": "Ypacarai",
-      "native": "Ypacrara",
+      "native": "Ypacarai",
       "type": "city",
       "level": null,
       "parent_id": null,

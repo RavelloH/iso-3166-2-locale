@@ -54,5 +54,24 @@
     "wikiDataId": "Q1142008",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9246,
+      "name": "亚科",
+      "name_default": "Yako",
+      "native": "Yako",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 38689,
+      "latitude": "12.95910000",
+      "longitude": "-2.26075000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q940973",
+      "country_code": "BF",
+      "state_code": "PAS",
+      "state_id": 3117,
+      "country_id": 35
+    }
+  ]
 }

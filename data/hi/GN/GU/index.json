@@ -43,7 +43,7 @@
     "fips_code": "13",
     "name": "गुएकेडौ",
     "name_default": "Guéckédou",
-    "native": "Guidyou",
+    "native": "Guéckédou",
     "type": "prefecture",
     "level": "2",
     "parent_id": "2684",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q623142",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52335,
+      "name": "गुएकेडौ",
+      "name_default": "Gueckedou",
+      "native": "Guéckédou",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 79140,
+      "latitude": "8.56744000",
+      "longitude": "-10.13360000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q740687",
+      "country_code": "GN",
+      "state_code": "GU",
+      "state_id": 2711,
+      "country_id": 92
+    }
+  ]
 }

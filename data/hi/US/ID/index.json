@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -246,7 +246,7 @@
     "population": 2001619,
     "latitude": "43.64476420",
     "longitude": "-114.01540700",
-    "timezone": "America/Denver",
+    "timezone": "America/Boise",
     "wikiDataId": "Q1221",
     "country_code": "US"
   },
@@ -469,7 +469,7 @@
     },
     {
       "id": 113514,
-      "name": "झरना",
+      "name": "Cascade",
       "name_default": "Cascade",
       "native": "Cascade",
       "type": "city",
@@ -547,7 +547,7 @@
       "type": "locality",
       "level": "3",
       "parent_id": null,
-      "population": 21260,
+      "population": null,
       "latitude": "42.72825000",
       "longitude": "-111.53245000",
       "timezone": "America/Boise",
@@ -559,7 +559,7 @@
     },
     {
       "id": 114711,
-      "name": "परिषद",
+      "name": "Council",
       "name_default": "Council",
       "native": "Council",
       "type": "city",
@@ -631,7 +631,7 @@
     },
     {
       "id": 115598,
-      "name": "गरुड़",
+      "name": "Eagle",
       "name_default": "Eagle",
       "native": "Eagle",
       "type": "city",
@@ -883,7 +883,7 @@
     },
     {
       "id": 118378,
-      "name": "छिपा हुआ वसंत",
+      "name": "Hidden Spring",
       "name_default": "Hidden Spring",
       "native": "Hidden Spring",
       "type": "locality",
@@ -1207,7 +1207,7 @@
     },
     {
       "id": 121695,
-      "name": "मध्याह्न",
+      "name": "Meridian",
       "name_default": "Meridian",
       "native": "Meridian",
       "type": "city",
@@ -1261,7 +1261,7 @@
     },
     {
       "id": 122228,
-      "name": "अधिक ज़मीन",
+      "name": "Moreland",
       "name_default": "Moreland",
       "native": "Moreland",
       "type": "locality",
@@ -1389,7 +1389,7 @@
       "id": 123572,
       "name": "ओरोफिनो",
       "name_default": "Orofino",
-      "native": "OROFINO",
+      "native": "Orofino",
       "type": "city",
       "level": "3",
       "parent_id": null,
@@ -1837,7 +1837,7 @@
     },
     {
       "id": 126978,
-      "name": "तारा",
+      "name": "Star",
       "name_default": "Star",
       "native": "Star",
       "type": "city",

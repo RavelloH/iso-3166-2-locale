@@ -51,13 +51,6 @@
         "tzName": "Australian Central Standard Time"
       },
       {
-        "zoneName": "Australia/Currie",
-        "gmtOffset": 36000,
-        "gmtOffsetName": "UTC+10:00",
-        "abbreviation": "AEST",
-        "tzName": "Australian Eastern Standard Time"
-      },
-      {
         "zoneName": "Australia/Darwin",
         "gmtOffset": 34200,
         "gmtOffsetName": "UTC+09:30",
@@ -411,7 +404,7 @@
     },
     {
       "id": 4846,
-      "name": "바지",
+      "name": "Cossack",
       "name_default": "Cossack",
       "native": "Cossack",
       "type": "locality",
@@ -465,7 +458,7 @@
     },
     {
       "id": 5027,
-      "name": "운전사",
+      "name": "Driver",
       "name_default": "Driver",
       "native": "Driver",
       "type": "locality",
@@ -627,7 +620,7 @@
     },
     {
       "id": 5443,
-      "name": "회색",
+      "name": "Gray",
       "name_default": "Gray",
       "native": "Gray",
       "type": "locality",
@@ -987,7 +980,7 @@
     },
     {
       "id": 6094,
-      "name": "리옹",
+      "name": "Lyons",
       "name_default": "Lyons",
       "native": "Lyons",
       "type": "locality",
@@ -1113,7 +1106,7 @@
     },
     {
       "id": 6336,
-      "name": "부지런히 일하다",
+      "name": "Moil",
       "name_default": "Moil",
       "native": "Moil",
       "type": "locality",
@@ -1195,7 +1188,7 @@
       "latitude": "-14.73081000",
       "longitude": "134.73102000",
       "timezone": "Australia/Darwin",
-      "wikiDataId": null,
+      "wikiDataId": "Q21074864",
       "country_code": "AU",
       "state_code": "NT",
       "state_id": 3910,
@@ -1419,7 +1412,7 @@
     },
     {
       "id": 7521,
-      "name": "티위족",
+      "name": "Tiwi",
       "name_default": "Tiwi",
       "native": "Tiwi",
       "type": "locality",
@@ -1473,7 +1466,7 @@
     },
     {
       "id": 7643,
-      "name": "여자 이름",
+      "name": "Virginia",
       "name_default": "Virginia",
       "native": "Virginia",
       "type": "locality",

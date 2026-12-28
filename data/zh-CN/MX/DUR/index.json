@@ -8,7 +8,7 @@
     "name": "墨西哥",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -224,7 +224,7 @@
     },
     {
       "id": 68510,
-      "name": "国家银行",
+      "name": "Banco Nacional",
       "name_default": "Banco Nacional",
       "native": "Banco Nacional",
       "type": "locality",
@@ -368,7 +368,7 @@
     },
     {
       "id": 69199,
-      "name": "瓜达卢佩圣母大教堂",
+      "name": "Ciénega de Nuestra Señora de Guadalupe",
       "name_default": "Ciénega de Nuestra Señora de Guadalupe",
       "native": "Ciénega de Nuestra Señora de Guadalupe",
       "type": "locality",
@@ -392,7 +392,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 194,
+      "population": null,
       "latitude": "24.05472000",
       "longitude": "-104.05186000",
       "timezone": "America/Monterrey",
@@ -404,7 +404,7 @@
     },
     {
       "id": 69133,
-      "name": "二月五日节",
+      "name": "Cinco de Febrero",
       "name_default": "Cinco de Febrero",
       "native": "Cinco de Febrero",
       "type": "locality",
@@ -422,7 +422,7 @@
     },
     {
       "id": 69134,
-      "name": "五月五日节",
+      "name": "Cinco de Mayo",
       "name_default": "Cinco de Mayo",
       "native": "Cinco de Mayo",
       "type": "locality",
@@ -620,7 +620,7 @@
     },
     {
       "id": 69986,
-      "name": "El Huarache（El Guarache）",
+      "name": "El Huarache (El Guarache)",
       "name_default": "El Huarache (El Guarache)",
       "native": "El Huarache (El Guarache)",
       "type": "locality",
@@ -800,7 +800,7 @@
     },
     {
       "id": 70379,
-      "name": "Eureka de Media Luna（尤里卡）",
+      "name": "Eureka de Media Luna (Eureka)",
       "name_default": "Eureka de Media Luna (Eureka)",
       "native": "Eureka de Media Luna (Eureka)",
       "type": "locality",
@@ -1448,7 +1448,7 @@
     },
     {
       "id": 71455,
-      "name": "人民报",
+      "name": "La Popular",
       "name_default": "La Popular",
       "native": "La Popular",
       "type": "locality",
@@ -1718,7 +1718,7 @@
     },
     {
       "id": 72343,
-      "name": "上帝之名",
+      "name": "Nombre de Dios",
       "name_default": "Nombre de Dios",
       "native": "Nombre de Dios",
       "type": "locality",
@@ -1916,7 +1916,7 @@
     },
     {
       "id": 72701,
-      "name": "罗瓦伊克斯牧师",
+      "name": "Pastor Rovaix",
       "name_default": "Pastor Rovaix",
       "native": "Pastor Rovaix",
       "type": "city",
@@ -2024,7 +2024,7 @@
     },
     {
       "id": 72943,
-      "name": "新镇",
+      "name": "Pueblo Nuevo",
       "name_default": "Pueblo Nuevo",
       "native": "Pueblo Nuevo",
       "type": "municipality",
@@ -2078,7 +2078,7 @@
     },
     {
       "id": 73146,
-      "name": "牛仔竞技表演",
+      "name": "Rodeo",
       "name_default": "Rodeo",
       "native": "Rodeo",
       "type": "locality",
@@ -2204,7 +2204,7 @@
     },
     {
       "id": 73613,
-      "name": "旧金山德奥里藏特 (Horizonte)",
+      "name": "圣弗朗西斯科德奥里森特",
       "name_default": "San Francisco de Horizonte (Horizonte)",
       "native": "San Francisco de Horizonte (Horizonte)",
       "type": "locality",
@@ -2240,7 +2240,7 @@
     },
     {
       "id": 73571,
-      "name": "旧金山·哈维尔",
+      "name": "圣弗朗西斯科·哈维尔",
       "name_default": "San Francisco Javier",
       "native": "San Francisco Javier",
       "type": "locality",
@@ -2592,7 +2592,7 @@
       "latitude": "25.94944000",
       "longitude": "-105.36444000",
       "timezone": "America/Monterrey",
-      "wikiDataId": "Q2741046",
+      "wikiDataId": "Q18419392",
       "country_code": "MX",
       "state_code": "DUR",
       "state_id": 3453,
@@ -2906,7 +2906,7 @@
     },
     {
       "id": 75767,
-      "name": "运输",
+      "name": "Transporte",
       "name_default": "Transporte",
       "native": "Transporte",
       "type": "locality",
@@ -3050,7 +3050,7 @@
     },
     {
       "id": 76004,
-      "name": "格雷戈里奥·加西亚别墅",
+      "name": "格雷戈里奥·加西亚镇",
       "name_default": "Villa Gregorio García",
       "native": "Villa Gregorio García",
       "type": "locality",
@@ -3068,7 +3068,7 @@
     },
     {
       "id": 76015,
-      "name": "伊达尔戈别墅",
+      "name": "Villa Hidalgo",
       "name_default": "Villa Hidalgo",
       "native": "Villa Hidalgo",
       "type": "locality",
@@ -3078,7 +3078,7 @@
       "latitude": "26.24833000",
       "longitude": "-104.91441000",
       "timezone": "America/Monterrey",
-      "wikiDataId": null,
+      "wikiDataId": "Q2120791",
       "country_code": "MX",
       "state_code": "DUR",
       "state_id": 3453,
@@ -3104,7 +3104,7 @@
     },
     {
       "id": 76035,
-      "name": "蒙特莫雷洛斯别墅",
+      "name": "蒙特莫雷洛斯镇",
       "name_default": "Villa Montemorelos",
       "native": "Villa Montemorelos",
       "type": "locality",
@@ -3140,7 +3140,7 @@
     },
     {
       "id": 76053,
-      "name": "联合别墅",
+      "name": "Villa Unión",
       "name_default": "Villa Unión",
       "native": "Villa Unión",
       "type": "locality",

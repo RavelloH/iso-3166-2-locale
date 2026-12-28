@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -230,7 +195,7 @@
     "iso2": "NT",
     "iso3166_2": "CA-NT",
     "fips_code": "13",
-    "name": "Tiriadoù ar C'hornôg",
+    "name": "Tiriadoù ar Gwalarn",
     "name_default": "Northwest Territories",
     "native": "Northwest Territories",
     "type": "territory",
@@ -239,7 +204,7 @@
     "population": 41070,
     "latitude": "65.00000040",
     "longitude": "-118.00000000",
-    "timezone": "America/Yellowknife",
+    "timezone": "America/Edmonton",
     "wikiDataId": "Q2007",
     "country_code": "CA"
   },
@@ -256,7 +221,7 @@
       "latitude": "62.80250000",
       "longitude": "-116.04639000",
       "timezone": "America/Edmonton",
-      "wikiDataId": null,
+      "wikiDataId": "Q814458",
       "country_code": "CA",
       "state_code": "NT",
       "state_id": 878,

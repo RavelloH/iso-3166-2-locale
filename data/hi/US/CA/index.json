@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -255,7 +255,7 @@
       "id": 110992,
       "name": "अकालानेस रिज",
       "name_default": "Acalanes Ridge",
-      "native": "ACALANES RIDGE",
+      "native": "Acalanes Ridge",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -649,7 +649,7 @@
     },
     {
       "id": 111271,
-      "name": "अमेरिकी घाटी",
+      "name": "American Canyon",
       "name_default": "American Canyon",
       "native": "American Canyon",
       "type": "city",
@@ -757,7 +757,7 @@
     },
     {
       "id": 111364,
-      "name": "मृग",
+      "name": "Antelope",
       "name_default": "Antelope",
       "native": "Antelope",
       "type": "locality",
@@ -973,7 +973,7 @@
     },
     {
       "id": 111491,
-      "name": "खुशबू",
+      "name": "Aromas",
       "name_default": "Aromas",
       "native": "Aromas",
       "type": "locality",
@@ -1361,7 +1361,7 @@
       "latitude": "34.86971000",
       "longitude": "-117.05615000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q49345465",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -1567,7 +1567,7 @@
     },
     {
       "id": 112153,
-      "name": "उद्यान",
+      "name": "Belvedere",
       "name_default": "Belvedere",
       "native": "Belvedere",
       "type": "city",
@@ -1873,7 +1873,7 @@
     },
     {
       "id": 112387,
-      "name": "काला बाज",
+      "name": "Blackhawk",
       "name_default": "Blackhawk",
       "native": "Blackhawk",
       "type": "locality",
@@ -2107,7 +2107,7 @@
     },
     {
       "id": 112579,
-      "name": "Boronda में",
+      "name": "Boronda",
       "name_default": "Boronda",
       "native": "Boronda",
       "type": "locality",
@@ -2449,7 +2449,7 @@
     },
     {
       "id": 113003,
-      "name": "अच्छा दृश्य",
+      "name": "Buena Vista",
       "name_default": "Buena Vista",
       "native": "Buena Vista",
       "type": "section",
@@ -3817,7 +3817,7 @@
     },
     {
       "id": 114340,
-      "name": "मोटा सोना",
+      "name": "Coarsegold",
       "name_default": "Coarsegold",
       "native": "Coarsegold",
       "type": "locality",
@@ -3961,7 +3961,7 @@
     },
     {
       "id": 114525,
-      "name": "व्यापार",
+      "name": "Commerce",
       "name_default": "Commerce",
       "native": "Commerce",
       "type": "city",
@@ -4033,7 +4033,7 @@
     },
     {
       "id": 114596,
-      "name": "ठंडा",
+      "name": "Cool",
       "name_default": "Cool",
       "native": "Cool",
       "type": "city",
@@ -4231,7 +4231,7 @@
     },
     {
       "id": 114702,
-      "name": "Cottonwood",
+      "name": "कॉटनवुड",
       "name_default": "Cottonwood",
       "native": "Cottonwood",
       "type": "locality",
@@ -4249,7 +4249,7 @@
     },
     {
       "id": 114715,
-      "name": "देश संघ",
+      "name": "Country Club",
       "name_default": "Country Club",
       "native": "Country Club",
       "type": "locality",
@@ -4465,7 +4465,7 @@
     },
     {
       "id": 114954,
-      "name": "सरो",
+      "name": "Cypress",
       "name_default": "Cypress",
       "native": "Cypress",
       "type": "city",
@@ -4573,7 +4573,7 @@
     },
     {
       "id": 115178,
-      "name": "हिरन का उद्यान",
+      "name": "Deer Park",
       "name_default": "Deer Park",
       "native": "Deer Park",
       "type": "locality",
@@ -4789,7 +4789,7 @@
     },
     {
       "id": 115280,
-      "name": "रेगिस्तान का किनारा",
+      "name": "Desert Edge",
       "name_default": "Desert Edge",
       "native": "Desert Edge",
       "type": "locality",
@@ -4807,7 +4807,7 @@
     },
     {
       "id": 115282,
-      "name": "रेगिस्तानी गर्म झरने",
+      "name": "Desert Hot Springs",
       "name_default": "Desert Hot Springs",
       "native": "Desert Hot Springs",
       "type": "city",
@@ -4825,7 +4825,7 @@
     },
     {
       "id": 115283,
-      "name": "रेगिस्तानी तट",
+      "name": "Desert Shores",
       "name_default": "Desert Shores",
       "native": "Desert Shores",
       "type": "locality",
@@ -4933,7 +4933,7 @@
     },
     {
       "id": 115353,
-      "name": "खोज खंड",
+      "name": "Discovery Bay",
       "name_default": "Discovery Bay",
       "native": "Discovery Bay",
       "type": "locality",
@@ -5797,7 +5797,7 @@
     },
     {
       "id": 116110,
-      "name": "साम्राज्य",
+      "name": "Empire",
       "name_default": "Empire",
       "native": "Empire",
       "type": "locality",
@@ -6355,7 +6355,7 @@
     },
     {
       "id": 116671,
-      "name": "जंगल की पहाड़ी",
+      "name": "Foresthill",
       "name_default": "Foresthill",
       "native": "Foresthill",
       "type": "locality",
@@ -6499,7 +6499,7 @@
     },
     {
       "id": 116797,
-      "name": "बहेलिया",
+      "name": "Fowler",
       "name_default": "Fowler",
       "native": "Fowler",
       "type": "city",
@@ -6535,7 +6535,7 @@
     },
     {
       "id": 116903,
-      "name": "स्वतंत्रता",
+      "name": "Freedom",
       "name_default": "Freedom",
       "native": "Freedom",
       "type": "locality",
@@ -7291,7 +7291,7 @@
     },
     {
       "id": 117982,
-      "name": "खुशहाल पड़ाव",
+      "name": "Happy Camp",
       "name_default": "Happy Camp",
       "native": "Happy Camp",
       "type": "locality",
@@ -7381,7 +7381,7 @@
     },
     {
       "id": 118186,
-      "name": "दोशाखा",
+      "name": "Hayfork",
       "name_default": "Hayfork",
       "native": "Hayfork",
       "type": "locality",
@@ -7471,7 +7471,7 @@
     },
     {
       "id": 118311,
-      "name": "सूचना देना",
+      "name": "Herald",
       "name_default": "Herald",
       "native": "Herald",
       "type": "locality",
@@ -7561,7 +7561,7 @@
     },
     {
       "id": 118377,
-      "name": "छिपे हुए घास के मैदान",
+      "name": "Hidden Meadows",
       "name_default": "Hidden Meadows",
       "native": "Hidden Meadows",
       "type": "locality",
@@ -7741,7 +7741,7 @@
     },
     {
       "id": 118586,
-      "name": "घर और बगिया",
+      "name": "Home Garden",
       "name_default": "Home Garden",
       "native": "Home Garden",
       "type": "locality",
@@ -7777,7 +7777,7 @@
     },
     {
       "id": 118590,
-      "name": "मातृभूमि",
+      "name": "Homeland",
       "name_default": "Homeland",
       "native": "Homeland",
       "type": "locality",
@@ -7939,7 +7939,7 @@
     },
     {
       "id": 118883,
-      "name": "शाही",
+      "name": "Imperial",
       "name_default": "Imperial",
       "native": "Imperial",
       "type": "city",
@@ -9289,7 +9289,7 @@
     },
     {
       "id": 120147,
-      "name": "Larkfield-Wikiup में",
+      "name": "Larkfield-Wikiup",
       "name_default": "Larkfield-Wikiup",
       "native": "Larkfield-Wikiup",
       "type": "locality",
@@ -10153,7 +10153,7 @@
     },
     {
       "id": 120798,
-      "name": "खोई हुई पहाड़ियाँ",
+      "name": "Lost Hills",
       "name_default": "Lost Hills",
       "native": "Lost Hills",
       "type": "locality",
@@ -10225,7 +10225,7 @@
     },
     {
       "id": 120865,
-      "name": "एक प्रकार की घास जिस को पशु खाते हैं",
+      "name": "Lucerne",
       "name_default": "Lucerne",
       "native": "Lucerne",
       "type": "locality",
@@ -11755,7 +11755,7 @@
     },
     {
       "id": 122614,
-      "name": "सुइयों",
+      "name": "Needles",
       "name_default": "Needles",
       "native": "Needles",
       "type": "city",
@@ -11827,7 +11827,7 @@
     },
     {
       "id": 122834,
-      "name": "नए आदमी",
+      "name": "Newman",
       "name_default": "Newman",
       "native": "Newman",
       "type": "city",
@@ -11863,7 +11863,7 @@
     },
     {
       "id": 122885,
-      "name": "अच्छा",
+      "name": "Nice",
       "name_default": "Nice",
       "native": "Nice",
       "type": "locality",
@@ -12053,7 +12053,7 @@
       "latitude": "34.23639000",
       "longitude": "-118.48472000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7055628",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -12331,7 +12331,7 @@
     },
     {
       "id": 123313,
-      "name": "शाद्वल",
+      "name": "Oasis",
       "name_default": "Oasis",
       "native": "Oasis",
       "type": "locality",
@@ -12349,7 +12349,7 @@
     },
     {
       "id": 123321,
-      "name": "पच्छमवासी",
+      "name": "Occidental",
       "name_default": "Occidental",
       "native": "Occidental",
       "type": "locality",
@@ -12493,7 +12493,7 @@
     },
     {
       "id": 123495,
-      "name": "ओपल चट्टानें",
+      "name": "Opal Cliffs",
       "name_default": "Opal Cliffs",
       "native": "Opal Cliffs",
       "type": "locality",
@@ -12549,7 +12549,7 @@
       "id": 123530,
       "name": "ऑरेंजवेल",
       "name_default": "Orangevale",
-      "native": "OrangeVale",
+      "native": "Orangevale",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -12889,7 +12889,7 @@
     },
     {
       "id": 123818,
-      "name": "स्वर्ग",
+      "name": "Paradise",
       "name_default": "Paradise",
       "native": "Paradise",
       "type": "town",
@@ -12943,7 +12943,7 @@
     },
     {
       "id": 123881,
-      "name": "फ़ुटपाथ",
+      "name": "Parkway",
       "name_default": "Parkway",
       "native": "Parkway",
       "type": "locality",
@@ -15841,7 +15841,7 @@
     },
     {
       "id": 126083,
-      "name": "समुद्र तट की पहाड़ी",
+      "name": "Seacliff",
       "name_default": "Seacliff",
       "native": "Seacliff",
       "type": "locality",
@@ -15985,7 +15985,7 @@
     },
     {
       "id": 126176,
-      "name": "सात पेड़",
+      "name": "Seven Trees",
       "name_default": "Seven Trees",
       "native": "Seven Trees",
       "type": "section",
@@ -16031,7 +16031,7 @@
       "latitude": "34.26195000",
       "longitude": "-118.35175000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7460524",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16229,7 +16229,7 @@
       "latitude": "34.08668000",
       "longitude": "-118.27023000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q1143552",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16291,7 +16291,7 @@
     },
     {
       "id": 126499,
-      "name": "झूठी नींद",
+      "name": "Sleepy Hollow",
       "name_default": "Sleepy Hollow",
       "native": "Sleepy Hollow",
       "type": "locality",
@@ -16463,7 +16463,7 @@
       "latitude": "32.89991000",
       "longitude": "-117.19451000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7563690",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -17497,7 +17497,7 @@
     },
     {
       "id": 127610,
-      "name": "हज़ार हथेलियाँ",
+      "name": "थाउज़ेंड पाम्स",
       "name_default": "Thousand Palms",
       "native": "Thousand Palms",
       "type": "locality",
@@ -17515,7 +17515,7 @@
     },
     {
       "id": 127620,
-      "name": "तीन नदियाँ",
+      "name": "Three Rivers",
       "name_default": "Three Rivers",
       "native": "Three Rivers",
       "type": "locality",
@@ -18317,7 +18317,7 @@
       "latitude": "37.71715000",
       "longitude": "-122.40433000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7936299",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -18361,7 +18361,7 @@
     },
     {
       "id": 128414,
-      "name": "अखरोट",
+      "name": "Walnut",
       "name_default": "Walnut",
       "native": "Walnut",
       "type": "city",
@@ -18505,7 +18505,7 @@
     },
     {
       "id": 128751,
-      "name": "खर-पतवार",
+      "name": "Weed",
       "name_default": "Weed",
       "native": "Weed",
       "type": "city",

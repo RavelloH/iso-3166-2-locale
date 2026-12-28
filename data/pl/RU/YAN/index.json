@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -242,7 +242,7 @@
       "latitude": "66.56056000",
       "longitude": "67.79750000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q31871776",
+      "wikiDataId": "Q1954163",
       "country_code": "RU",
       "state_code": "YAN",
       "state_id": 1847,
@@ -368,7 +368,7 @@
       "latitude": "68.45972000",
       "longitude": "73.59028000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q35736207",
+      "wikiDataId": "Q4309443",
       "country_code": "RU",
       "state_code": "YAN",
       "state_id": 1847,
@@ -432,7 +432,7 @@
       "id": 100378,
       "name": "Nyda",
       "name_default": "Nyda",
-      "native": "Нюда",
+      "native": "Ныда",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -440,7 +440,7 @@
       "latitude": "66.62472000",
       "longitude": "72.92278000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q37899510",
+      "wikiDataId": "Q4328235",
       "country_code": "RU",
       "state_code": "YAN",
       "state_id": 1847,
@@ -458,7 +458,7 @@
       "latitude": "65.85002000",
       "longitude": "74.48593000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": null,
+      "wikiDataId": "Q1663366",
       "country_code": "RU",
       "state_code": "YAN",
       "state_id": 1847,
@@ -467,7 +467,7 @@
     {
       "id": 100844,
       "name": "Priuralskiy Rayon",
-      "name_default": "Priural’skiy Rayon",
+      "name_default": "Priuralsky District",
       "native": "Приуральский район",
       "type": "city",
       "level": null,
@@ -494,7 +494,7 @@
       "latitude": "64.48028000",
       "longitude": "76.68972000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q37961991",
+      "wikiDataId": "Q991558",
       "country_code": "RU",
       "state_code": "YAN",
       "state_id": 1847,
@@ -530,7 +530,7 @@
       "latitude": "65.61182000",
       "longitude": "72.68417000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": null,
+      "wikiDataId": "Q4441108",
       "country_code": "RU",
       "state_code": "YAN",
       "state_id": 1847,
@@ -602,7 +602,7 @@
       "latitude": "66.86540000",
       "longitude": "70.83784000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q33523019",
+      "wikiDataId": "Q2606964",
       "country_code": "RU",
       "state_code": "YAN",
       "state_id": 1847,

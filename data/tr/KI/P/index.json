@@ -23,7 +23,7 @@
     "nationality": "I-Kiribati",
     "timezones": [
       {
-        "zoneName": "Pacific/Enderbury",
+        "zoneName": "Pacific/Kanton",
         "gmtOffset": 46800,
         "gmtOffsetName": "UTC+13:00",
         "abbreviation": "PHOT",
@@ -55,7 +55,7 @@
     "iso2": "P",
     "iso3166_2": "KI-P",
     "fips_code": "03",
-    "name": "Anka kuşu",
+    "name": "Phoenix Adaları",
     "name_default": "Phoenix",
     "native": "Phoenix",
     "type": "island",
@@ -64,7 +64,7 @@
     "population": null,
     "latitude": "-3.72134440",
     "longitude": "-170.71170520",
-    "timezone": "Pacific/Enderbury",
+    "timezone": "Pacific/Kanton",
     "wikiDataId": "Q271674",
     "country_code": "KI"
   },
@@ -73,7 +73,7 @@
       "id": 65057,
       "name": "Kanton",
       "name_default": "Kanton",
-      "native": "Canton",
+      "native": "Kanton",
       "type": "city",
       "level": null,
       "parent_id": null,

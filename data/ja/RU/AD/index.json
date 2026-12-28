@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -268,7 +268,7 @@
     },
     {
       "id": 97507,
-      "name": "アディゲイスク共和党都市管区",
+      "name": "Adygeysk Republican Urban Okrug",
       "name_default": "Adygeysk Republican Urban Okrug",
       "native": "Адыгейский республиканский городской округ",
       "type": "adm2",
@@ -296,7 +296,7 @@
       "latitude": "45.04832000",
       "longitude": "39.65143000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q31913862",
+      "wikiDataId": "Q2883316",
       "country_code": "RU",
       "state_code": "AD",
       "state_id": 1852,
@@ -376,8 +376,8 @@
     },
     {
       "id": 98487,
-      "name": "ジャギンスキー・レーヨン",
-      "name_default": "Giaginskiy Rayon",
+      "name": "ギアギンスキー地区",
+      "name_default": "Giaginsky District",
       "native": "Гиагинский район",
       "type": "adm2",
       "level": null,
@@ -458,7 +458,7 @@
       "latitude": "44.51020000",
       "longitude": "40.71420000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q35695378",
+      "wikiDataId": "Q4498752",
       "country_code": "RU",
       "state_code": "AD",
       "state_id": 1852,
@@ -484,8 +484,8 @@
     },
     {
       "id": 99228,
-      "name": "コシェカブリスキー・レーヨン",
-      "name_default": "Koshekhabl’skiy Rayon",
+      "name": "コシェハブリスキー地区",
+      "name_default": "Koshekhablsky District",
       "native": "Кошехабльский район",
       "type": "city",
       "level": null,
@@ -495,24 +495,6 @@
       "longitude": "40.50000000",
       "timezone": "Europe/Moscow",
       "wikiDataId": "Q717355",
-      "country_code": "RU",
-      "state_code": "AD",
-      "state_id": 1852,
-      "country_id": 182
-    },
-    {
-      "id": 99315,
-      "name": "クラスノグヴァルデイスキー・ラヨン",
-      "name_default": "Krasnogvardeyskiy Rayon",
-      "native": "Красногвардейский район",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 4814,
-      "latitude": "45.08333000",
-      "longitude": "39.75000000",
-      "timezone": "Europe/Moscow",
-      "wikiDataId": "Q1074879",
       "country_code": "RU",
       "state_code": "AD",
       "state_id": 1852,
@@ -531,6 +513,24 @@
       "longitude": "39.57246000",
       "timezone": "Europe/Moscow",
       "wikiDataId": "Q2027801",
+      "country_code": "RU",
+      "state_code": "AD",
+      "state_id": 1852,
+      "country_id": 182
+    },
+    {
+      "id": 99315,
+      "name": "クラスノグヴァルデイスキー・ラヨン",
+      "name_default": "Krasnogvardeysky District",
+      "native": "Красногвардейский район",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "45.08333000",
+      "longitude": "39.75000000",
+      "timezone": "Europe/Moscow",
+      "wikiDataId": "Q1074879",
       "country_code": "RU",
       "state_code": "AD",
       "state_id": 1852,
@@ -592,8 +592,8 @@
     },
     {
       "id": 99821,
-      "name": "マイコプスキー・レーヨン",
-      "name_default": "Maykopskiy Rayon",
+      "name": "マイコプスキー地区",
+      "name_default": "Maykopsky District",
       "native": "Майкопский район",
       "type": "city",
       "level": null,
@@ -682,8 +682,8 @@
     },
     {
       "id": 101340,
-      "name": "ショヴゲノフスキー・レーヨン",
-      "name_default": "Shovgenovskiy Rayon",
+      "name": "ショフゲノフスキー地区",
+      "name_default": "Shovgenovsky District",
       "native": "Шовгеновский район",
       "type": "city",
       "level": null,
@@ -719,7 +719,7 @@
     {
       "id": 101743,
       "name": "タフタムカイスキー・ラヨン",
-      "name_default": "Takhtamukayskiy Rayon",
+      "name_default": "Takhtamukaysky District",
       "native": "Тахтамукайский район",
       "type": "city",
       "level": null,
@@ -736,8 +736,8 @@
     },
     {
       "id": 101844,
-      "name": "テウチェジスキー・レーヨン",
-      "name_default": "Teuchezhskiy Rayon",
+      "name": "テウチェジスキー地区",
+      "name_default": "Teuchezhsky District",
       "native": "Теучежский район",
       "type": "city",
       "level": null,

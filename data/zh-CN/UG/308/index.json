@@ -54,5 +54,24 @@
     "wikiDataId": "Q1375850",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110937,
+      "name": "莫罗托",
+      "name_default": "Moroto",
+      "native": "Moroto",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 16300,
+      "latitude": "2.53453000",
+      "longitude": "34.66659000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q2193389",
+      "country_code": "UG",
+      "state_code": "308",
+      "state_id": 395,
+      "country_id": 229
+    }
+  ]
 }

@@ -8,7 +8,7 @@
     "name": "墨西哥",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -242,7 +242,7 @@
     },
     {
       "id": 68082,
-      "name": "埃斯皮诺萨拱门",
+      "name": "Aculco de Espinoza",
       "name_default": "Aculco de Espinoza",
       "native": "Aculco de Espinoza",
       "type": "locality",
@@ -529,24 +529,6 @@
       "country_id": 142
     },
     {
-      "id": 169176,
-      "name": "阿梅卡梅卡",
-      "name_default": "Amecameca",
-      "native": "Amecameca",
-      "type": "municipality",
-      "level": "2",
-      "parent_id": null,
-      "population": 53441,
-      "latitude": "19.11666667",
-      "longitude": "-98.76666667",
-      "timezone": "America/Mexico_City",
-      "wikiDataId": "Q93867",
-      "country_code": "MX",
-      "state_code": "MEX",
-      "state_id": 3450,
-      "country_id": 142
-    },
-    {
       "id": 68252,
       "name": "阿梅卡梅卡",
       "name_default": "Amecameca",
@@ -559,6 +541,24 @@
       "longitude": "-98.76649000",
       "timezone": "America/Mexico_City",
       "wikiDataId": "Q4064121",
+      "country_code": "MX",
+      "state_code": "MEX",
+      "state_id": 3450,
+      "country_id": 142
+    },
+    {
+      "id": 169176,
+      "name": "阿梅卡梅卡",
+      "name_default": "Amecameca",
+      "native": "Amecameca",
+      "type": "municipality",
+      "level": "2",
+      "parent_id": null,
+      "population": 53441,
+      "latitude": "19.11666667",
+      "longitude": "-98.76666667",
+      "timezone": "America/Mexico_City",
+      "wikiDataId": "Q93867",
       "country_code": "MX",
       "state_code": "MEX",
       "state_id": 3450,
@@ -820,7 +820,7 @@
       "id": 68418,
       "name": "阿特拉通戈",
       "name_default": "Atlatongo",
-      "native": "Atlingo",
+      "native": "Atlatongo",
       "type": "locality",
       "level": "3",
       "parent_id": "75382",
@@ -846,7 +846,7 @@
       "latitude": "19.02188000",
       "longitude": "-98.77859000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q23047418",
+      "wikiDataId": "Q2606760",
       "country_code": "MX",
       "state_code": "MEX",
       "state_id": 3450,
@@ -2106,7 +2106,7 @@
       "latitude": "19.18333000",
       "longitude": "-99.81667000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20257912",
+      "wikiDataId": null,
       "country_code": "MX",
       "state_code": "MEX",
       "state_id": 3450,
@@ -2636,7 +2636,7 @@
     },
     {
       "id": 69268,
-      "name": "五月三日殖民地",
+      "name": "五月三日社区",
       "name_default": "Colonia 3 de Mayo",
       "native": "Colonia 3 de Mayo",
       "type": "locality",
@@ -2654,7 +2654,7 @@
     },
     {
       "id": 69269,
-      "name": "Colonia 3 de Mayo（拉克鲁斯）",
+      "name": "Colonia 3 de Mayo (La Cruz)",
       "name_default": "Colonia 3 de Mayo (La Cruz)",
       "native": "Colonia 3 de Mayo (La Cruz)",
       "type": "locality",
@@ -2672,7 +2672,7 @@
     },
     {
       "id": 69271,
-      "name": "阿道夫·洛佩斯·马特奥斯殖民地",
+      "name": "阿道夫·洛佩斯·马特奥斯社区",
       "name_default": "Colonia Adolfo López Mateos",
       "native": "Colonia Adolfo López Mateos",
       "type": "locality",
@@ -2726,7 +2726,7 @@
     },
     {
       "id": 69405,
-      "name": "阿尔瓦罗·奥夫雷贡殖民地",
+      "name": "阿尔瓦罗·奥夫雷贡社区",
       "name_default": "Colonia Álvaro Obregón",
       "native": "Colonia Álvaro Obregón",
       "type": "city",
@@ -2870,7 +2870,7 @@
     },
     {
       "id": 69292,
-      "name": "科洛尼亚医生古斯塔沃·巴兹",
+      "name": "多克托尔·古斯塔沃·巴斯社区",
       "name_default": "Colonia Doctor Gustavo Baz",
       "native": "Colonia Doctor Gustavo Baz",
       "type": "locality",
@@ -2906,7 +2906,7 @@
     },
     {
       "id": 69388,
-      "name": "皮拉梅殖民地",
+      "name": "Colonia el Pirame",
       "name_default": "Colonia el Pirame",
       "native": "Colonia el Pirame",
       "type": "locality",
@@ -3032,7 +3032,7 @@
     },
     {
       "id": 69308,
-      "name": "维多利亚瓜达卢佩殖民地 (拉卡皮利亚)",
+      "name": "瓜达卢佩·维多利亚社区·拉卡皮利亚",
       "name_default": "Colonia Guadalupe Victoria (La Capilla)",
       "native": "Colonia Guadalupe Victoria (La Capilla)",
       "type": "locality",
@@ -3050,7 +3050,7 @@
     },
     {
       "id": 69309,
-      "name": "古斯塔沃·巴兹·普拉达殖民地",
+      "name": "古斯塔沃·巴斯·普拉达社区",
       "name_default": "Colonia Gustavo Baz Prada",
       "native": "Colonia Gustavo Baz Prada",
       "type": "city",
@@ -3140,7 +3140,7 @@
     },
     {
       "id": 69325,
-      "name": "卡德纳斯拉萨罗殖民地",
+      "name": "拉萨罗·卡德纳斯社区",
       "name_default": "Colonia Lázaro Cárdenas",
       "native": "Colonia Lázaro Cárdenas",
       "type": "locality",
@@ -3176,7 +3176,7 @@
     },
     {
       "id": 69326,
-      "name": "拉萨罗·卡德纳斯殖民地（洛斯奥尔诺斯）",
+      "name": "拉萨罗·卡德纳斯社区·洛斯奥尔诺斯",
       "name_default": "Colonia Lázaro Cárdenas (Los Hornos)",
       "native": "Colonia Lázaro Cárdenas (Los Hornos)",
       "type": "locality",
@@ -3194,7 +3194,7 @@
     },
     {
       "id": 69399,
-      "name": "阿吉卢乔斯殖民地",
+      "name": "Colonia los Aguiluchos",
       "name_default": "Colonia los Aguiluchos",
       "native": "Colonia los Aguiluchos",
       "type": "locality",
@@ -3338,7 +3338,7 @@
     },
     {
       "id": 69360,
-      "name": "Colonia Río Lerma（Tic Ti）",
+      "name": "Colonia Río Lerma (Tic Ti)",
       "name_default": "Colonia Río Lerma (Tic Ti)",
       "native": "Colonia Río Lerma (Tic Ti)",
       "type": "locality",
@@ -3356,7 +3356,7 @@
     },
     {
       "id": 69363,
-      "name": "旧金山阿西斯殖民地",
+      "name": "Colonia San Francisco de Asís",
       "name_default": "Colonia San Francisco de Asís",
       "native": "Colonia San Francisco de Asís",
       "type": "locality",
@@ -3392,7 +3392,7 @@
     },
     {
       "id": 69373,
-      "name": "特奥潘图尔特卡殖民地",
+      "name": "图尔特卡特奥潘社区",
       "name_default": "Colonia Tulteca Teopan",
       "native": "Colonia Tulteca Teopan",
       "type": "locality",
@@ -3410,7 +3410,7 @@
     },
     {
       "id": 69379,
-      "name": "温塞斯劳·拉布拉殖民地",
+      "name": "温塞斯劳·拉布拉社区",
       "name_default": "Colonia Wenceslao Labra",
       "native": "Colonia Wenceslao Labra",
       "type": "locality",
@@ -3428,7 +3428,7 @@
     },
     {
       "id": 69409,
-      "name": "彩色",
+      "name": "Colorines",
       "name_default": "Colorines",
       "native": "Colorines",
       "type": "locality",
@@ -3536,7 +3536,7 @@
     },
     {
       "id": 69455,
-      "name": "联合居住生态SUTEYM",
+      "name": "Conjunto Habitacional Ecológico SUTEYM",
       "name_default": "Conjunto Habitacional Ecológico SUTEYM",
       "native": "Conjunto Habitacional Ecológico SUTEYM",
       "type": "locality",
@@ -3554,7 +3554,7 @@
     },
     {
       "id": 69458,
-      "name": "罗马城市联合 I",
+      "name": "Conjunto Urbano la Loma I",
       "name_default": "Conjunto Urbano la Loma I",
       "native": "Conjunto Urbano la Loma I",
       "type": "locality",
@@ -3626,7 +3626,7 @@
     },
     {
       "id": 69523,
-      "name": "郊狼",
+      "name": "Coyotillos",
       "name_default": "Coyotillos",
       "native": "Coyotillos",
       "type": "locality",
@@ -3662,7 +3662,7 @@
     },
     {
       "id": 69552,
-      "name": "多洛雷斯剧团",
+      "name": "Cuadrilla de Dolores",
       "name_default": "Cuadrilla de Dolores",
       "native": "Cuadrilla de Dolores",
       "type": "locality",
@@ -3708,7 +3708,7 @@
       "latitude": "19.67052000",
       "longitude": "-99.17989000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q27769681",
+      "wikiDataId": "Q2202119",
       "country_code": "MX",
       "state_code": "MEX",
       "state_id": 3450,
@@ -3772,7 +3772,7 @@
       "id": 69610,
       "name": "库埃库埃库阿蒂特拉",
       "name_default": "Cuecuecuatitla",
-      "native": "Cuepartuaticva",
+      "native": "Cuecuecuatitla",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -3826,7 +3826,7 @@
       "id": 69682,
       "name": "德蒂尼亚（圣安东尼奥德蒂尼亚）",
       "name_default": "Detiña (San Antonio Detiña)",
-      "native": "Parada (San Antonio se detuvo)",
+      "native": "Detiña (San Antonio Detiña)",
       "type": "locality",
       "level": "3",
       "parent_id": "169170",
@@ -4058,7 +4058,7 @@
     },
     {
       "id": 69753,
-      "name": "伊达尔戈州埃卡钦戈",
+      "name": "Ecatzingo de Hidalgo",
       "name_default": "Ecatzingo de Hidalgo",
       "native": "Ecatzingo de Hidalgo",
       "type": "locality",
@@ -4076,7 +4076,7 @@
     },
     {
       "id": 69802,
-      "name": "进步的进步",
+      "name": "Ejido de Coscomate del Progreso",
       "name_default": "Ejido de Coscomate del Progreso",
       "native": "Ejido de Coscomate del Progreso",
       "type": "locality",
@@ -4130,7 +4130,7 @@
     },
     {
       "id": 69807,
-      "name": "农场公社",
+      "name": "Ejido de la Finca",
       "name_default": "Ejido de la Finca",
       "native": "Ejido de la Finca",
       "type": "locality",
@@ -4292,7 +4292,7 @@
     },
     {
       "id": 69783,
-      "name": "埃吉多·帕尔马（Ejido 旧金山）",
+      "name": "埃希多·帕尔马",
       "name_default": "Ejido Palma (Ejido San Francisco)",
       "native": "Ejido Palma (Ejido San Francisco)",
       "type": "locality",
@@ -4670,7 +4670,7 @@
     },
     {
       "id": 70025,
-      "name": "妥协的平原",
+      "name": "El Llano del Compromiso",
       "name_default": "El Llano del Compromiso",
       "native": "El Llano del Compromiso",
       "type": "locality",
@@ -4796,7 +4796,7 @@
     },
     {
       "id": 70075,
-      "name": "伊达尔戈黄金酒店",
+      "name": "El Oro de Hidalgo",
       "name_default": "El Oro de Hidalgo",
       "native": "El Oro de Hidalgo",
       "type": "locality",
@@ -5192,7 +5192,7 @@
     },
     {
       "id": 70307,
-      "name": "焓",
+      "name": "Enthavi",
       "name_default": "Enthavi",
       "native": "Enthavi",
       "type": "locality",
@@ -5300,7 +5300,7 @@
     },
     {
       "id": 70462,
-      "name": "圣罗克支队 (El Prieto)",
+      "name": "Fracción San Roque (El Prieto)",
       "name_default": "Fracción San Roque (El Prieto)",
       "native": "Fracción San Roque (El Prieto)",
       "type": "locality",
@@ -5318,7 +5318,7 @@
     },
     {
       "id": 70416,
-      "name": "太阳山分队",
+      "name": "Fraccionamiento Colinas del Sol",
       "name_default": "Fraccionamiento Colinas del Sol",
       "native": "Fraccionamiento Colinas del Sol",
       "type": "locality",
@@ -5354,7 +5354,7 @@
     },
     {
       "id": 70453,
-      "name": "特立尼达分部",
+      "name": "Fraccionamiento la Trinidad",
       "name_default": "Fraccionamiento la Trinidad",
       "native": "Fraccionamiento la Trinidad",
       "type": "locality",
@@ -5390,7 +5390,7 @@
     },
     {
       "id": 70439,
-      "name": "林科纳达德尔瓦莱分会",
+      "name": "Fraccionamiento Rinconada del Valle",
       "name_default": "Fraccionamiento Rinconada del Valle",
       "native": "Fraccionamiento Rinconada del Valle",
       "type": "locality",
@@ -5408,7 +5408,7 @@
     },
     {
       "id": 70460,
-      "name": "洛斯恩西诺斯高尔夫俱乐部",
+      "name": "Fraccionamiento y Club de Golf los Encinos",
       "name_default": "Fraccionamiento y Club de Golf los Encinos",
       "native": "Fraccionamiento y Club de Golf los Encinos",
       "type": "locality",
@@ -5588,7 +5588,7 @@
     },
     {
       "id": 70637,
-      "name": "Gunyo Poniente (圣何塞 Gunyo)",
+      "name": "Gunyo Poniente (San José Gunyo)",
       "name_default": "Gunyo Poniente (San José Gunyo)",
       "native": "Gunyo Poniente (San José Gunyo)",
       "type": "locality",
@@ -5660,7 +5660,7 @@
     },
     {
       "id": 70782,
-      "name": "灰痘病",
+      "name": "Hueypoxtla",
       "name_default": "Hueypoxtla",
       "native": "Hueypoxtla",
       "type": "locality",
@@ -6398,7 +6398,7 @@
     },
     {
       "id": 71169,
-      "name": "拉阿尔巴拉达 (旧金山拉阿尔巴拉达)",
+      "name": "拉阿尔巴拉达",
       "name_default": "La Albarrada (San Francisco la Albarrada)",
       "native": "La Albarrada (San Francisco la Albarrada)",
       "type": "locality",
@@ -6632,7 +6632,7 @@
     },
     {
       "id": 71238,
-      "name": "伊达尔戈州的康塞普西翁",
+      "name": "La Concepción de Hidalgo",
       "name_default": "La Concepción de Hidalgo",
       "native": "La Concepción de Hidalgo",
       "type": "locality",
@@ -7064,7 +7064,7 @@
     },
     {
       "id": 71433,
-      "name": "牧师会",
+      "name": "La Pastoría",
       "name_default": "La Pastoría",
       "native": "La Pastoría",
       "type": "locality",
@@ -7190,7 +7190,7 @@
     },
     {
       "id": 71468,
-      "name": "净化",
+      "name": "La Purificación",
       "name_default": "La Purificación",
       "native": "La Purificación",
       "type": "city",
@@ -7262,7 +7262,7 @@
     },
     {
       "id": 71517,
-      "name": "维齐齐拉潘联合",
+      "name": "La Unidad Huitzizilapan",
       "name_default": "La Unidad Huitzizilapan",
       "native": "La Unidad Huitzizilapan",
       "type": "locality",
@@ -8000,7 +8000,7 @@
     },
     {
       "id": 71969,
-      "name": "Manzana Quinta（La Cañada）",
+      "name": "Manzana Quinta (La Cañada)",
       "name_default": "Manzana Quinta (La Cañada)",
       "native": "Manzana Quinta (La Cañada)",
       "type": "locality",
@@ -8036,7 +8036,7 @@
     },
     {
       "id": 71971,
-      "name": "Manzana Sexta 部分中心",
+      "name": "Manzana Sexta Parte Centro",
       "name_default": "Manzana Sexta Parte Centro",
       "native": "Manzana Sexta Parte Centro",
       "type": "locality",
@@ -8108,7 +8108,7 @@
     },
     {
       "id": 72034,
-      "name": "莱昂市长",
+      "name": "Mayorazgo de León",
       "name_default": "Mayorazgo de León",
       "native": "Mayorazgo de León",
       "type": "locality",
@@ -8252,7 +8252,7 @@
     },
     {
       "id": 72104,
-      "name": "工厂",
+      "name": "Mezapa la Fábrica",
       "name_default": "Mezapa la Fábrica",
       "native": "Mezapa la Fábrica",
       "type": "locality",
@@ -9026,7 +9026,7 @@
     },
     {
       "id": 169224,
-      "name": "罂粟花",
+      "name": "Papalotla",
       "name_default": "Papalotla",
       "native": "Papalotla",
       "type": "municipality",
@@ -9080,7 +9080,7 @@
     },
     {
       "id": 72646,
-      "name": "Paraje Trejo（El Chaparral）",
+      "name": "Paraje Trejo (El Chaparral)",
       "name_default": "Paraje Trejo (El Chaparral)",
       "native": "Paraje Trejo (El Chaparral)",
       "type": "locality",
@@ -9206,7 +9206,7 @@
     },
     {
       "id": 72839,
-      "name": "插图政治",
+      "name": "Polotitlán de la Ilustración",
       "name_default": "Polotitlán de la Ilustración",
       "native": "Polotitlán de la Ilustración",
       "type": "locality",
@@ -9314,7 +9314,7 @@
     },
     {
       "id": 72880,
-      "name": "旧金山普拉多斯",
+      "name": "普拉多斯圣弗朗西斯科",
       "name_default": "Prados San Francisco",
       "native": "Prados San Francisco",
       "type": "locality",
@@ -9332,7 +9332,7 @@
     },
     {
       "id": 72897,
-      "name": "肛门拳赛",
+      "name": "Primera de Analco",
       "name_default": "Primera de Analco",
       "native": "Primera de Analco",
       "type": "locality",
@@ -11132,7 +11132,7 @@
     },
     {
       "id": 73545,
-      "name": "旧金山",
+      "name": "San Francisco",
       "name_default": "San Francisco",
       "native": "San Francisco",
       "type": "locality",
@@ -11150,7 +11150,7 @@
     },
     {
       "id": 73549,
-      "name": "旧金山阿库奥特拉",
+      "name": "圣弗朗西斯科阿库奥特拉",
       "name_default": "San Francisco Acuautla",
       "native": "San Francisco Acuautla",
       "type": "locality",
@@ -11204,7 +11204,7 @@
     },
     {
       "id": 73554,
-      "name": "旧金山·切杰",
+      "name": "圣弗朗西斯科·切杰",
       "name_default": "San Francisco Chejé",
       "native": "San Francisco Chejé",
       "type": "locality",
@@ -11330,7 +11330,7 @@
     },
     {
       "id": 73583,
-      "name": "旧金山奥克斯托蒂尔潘",
+      "name": "圣弗朗西斯科奥克斯托蒂尔潘",
       "name_default": "San Francisco Oxtotilpan",
       "native": "San Francisco Oxtotilpan",
       "type": "locality",
@@ -11348,7 +11348,7 @@
     },
     {
       "id": 73589,
-      "name": "旧金山普特拉",
+      "name": "圣弗朗西斯科普特拉",
       "name_default": "San Francisco Putla",
       "native": "San Francisco Putla",
       "type": "locality",
@@ -11366,7 +11366,7 @@
     },
     {
       "id": 73591,
-      "name": "旧金山索利斯",
+      "name": "圣弗朗西斯科索利斯",
       "name_default": "San Francisco Solis",
       "native": "San Francisco Solis",
       "type": "locality",
@@ -11420,7 +11420,7 @@
     },
     {
       "id": 73597,
-      "name": "旧金山特佩克索西卡",
+      "name": "圣弗朗西斯科特佩克索西卡",
       "name_default": "San Francisco Tepexoxica",
       "native": "San Francisco Tepexoxica",
       "type": "locality",
@@ -11438,7 +11438,7 @@
     },
     {
       "id": 73599,
-      "name": "旧金山特泰特拉",
+      "name": "圣弗朗西斯科特泰特拉",
       "name_default": "San Francisco Tetetla",
       "native": "San Francisco Tetetla",
       "type": "locality",
@@ -11474,7 +11474,7 @@
     },
     {
       "id": 73602,
-      "name": "旧金山特拉尔蒂卡",
+      "name": "圣弗朗西斯科特拉尔蒂卡",
       "name_default": "San Francisco Tlaltica",
       "native": "San Francisco Tlaltica",
       "type": "locality",
@@ -13402,7 +13402,7 @@
       "id": 74077,
       "name": "San Marcos Yachihuacaltepec",
       "name_default": "San Marcos Yachihuacaltepec",
-      "native": "San Marcos YachihuacalTepec",
+      "native": "San Marcos Yachihuacaltepec",
       "type": "locality",
       "level": "3",
       "parent_id": "75723",
@@ -14410,7 +14410,7 @@
       "id": 74222,
       "name": "圣米格尔索尔特佩克",
       "name_default": "San Miguel Xoltepec",
-      "native": "En San Miguel Xoltpec",
+      "native": "San Miguel Xoltepec",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -15686,7 +15686,7 @@
     },
     {
       "id": 74536,
-      "name": "圣安娜 Ixtlahuatzingo (圣安娜)",
+      "name": "Santa Ana Ixtlahuatzingo (Santa Ana)",
       "name_default": "Santa Ana Ixtlahuatzingo (Santa Ana)",
       "native": "Santa Ana Ixtlahuatzingo (Santa Ana)",
       "type": "locality",
@@ -15814,7 +15814,7 @@
       "id": 74545,
       "name": "圣安娜特拉奇亚瓦尔帕",
       "name_default": "Santa Ana Tlachiahualpa",
-      "native": "Santa ana tlachiiahualpa",
+      "native": "Santa Ana Tlachiahualpa",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -16208,7 +16208,7 @@
     },
     {
       "id": 74683,
-      "name": "圣胡安娜第一阶段",
+      "name": "Santa Juana Primera Sección",
       "name_default": "Santa Juana Primera Sección",
       "native": "Santa Juana Primera Sección",
       "type": "locality",
@@ -18566,7 +18566,7 @@
     },
     {
       "id": 75466,
-      "name": "萨拉戈萨第三季",
+      "name": "Tercera Manzana de Zaragoza",
       "name_default": "Tercera Manzana de Zaragoza",
       "native": "Tercera Manzana de Zaragoza",
       "type": "locality",
@@ -19196,7 +19196,7 @@
     },
     {
       "id": 75765,
-      "name": "变形记",
+      "name": "Transfiguración",
       "name_default": "Transfiguración",
       "native": "Transfiguración",
       "type": "locality",
@@ -19214,7 +19214,7 @@
     },
     {
       "id": 75772,
-      "name": "三颗星",
+      "name": "Tres Estrellas",
       "name_default": "Tres Estrellas",
       "native": "Tres Estrellas",
       "type": "locality",
@@ -19340,7 +19340,7 @@
     },
     {
       "id": 75868,
-      "name": "阿卡基尔潘联盟",
+      "name": "Unidad Acaquilpan",
       "name_default": "Unidad Acaquilpan",
       "native": "Unidad Acaquilpan",
       "type": "locality",
@@ -19502,7 +19502,7 @@
     },
     {
       "id": 75997,
-      "name": "夸特莫克别墅",
+      "name": "夸特莫克镇",
       "name_default": "Villa Cuauhtémoc",
       "native": "Villa Cuauhtémoc",
       "type": "locality",
@@ -19538,7 +19538,7 @@
     },
     {
       "id": 76060,
-      "name": "胡亚雷斯阿尔莫洛亚别墅",
+      "name": "阿尔莫洛亚德华雷斯镇",
       "name_default": "Villa de Almoloya de Juárez",
       "native": "Villa de Almoloya de Juárez",
       "type": "locality",
@@ -19556,7 +19556,7 @@
     },
     {
       "id": 76073,
-      "name": "卡尔邦别墅",
+      "name": "卡尔邦镇",
       "name_default": "Villa del Carbón",
       "native": "Villa del Carbón",
       "type": "locality",
@@ -19628,7 +19628,7 @@
     },
     {
       "id": 76027,
-      "name": "卢维亚诺斯别墅",
+      "name": "Villa Luvianos",
       "name_default": "Villa Luvianos",
       "native": "Villa Luvianos",
       "type": "locality",
@@ -19664,7 +19664,7 @@
     },
     {
       "id": 76048,
-      "name": "乌尔比德尔雷别墅",
+      "name": "维利亚乌尔比德尔雷",
       "name_default": "Villa URBI del Rey",
       "native": "Villa URBI del Rey",
       "type": "locality",
@@ -19682,7 +19682,7 @@
     },
     {
       "id": 76056,
-      "name": "维多利亚别墅",
+      "name": "Villa Victoria",
       "name_default": "Villa Victoria",
       "native": "Villa Victoria",
       "type": "locality",
@@ -19718,7 +19718,7 @@
     },
     {
       "id": 76089,
-      "name": "拉古纳别墅",
+      "name": "维利亚斯德拉拉古纳",
       "name_default": "Villas de la Laguna",
       "native": "Villas de la Laguna",
       "type": "locality",
@@ -19736,7 +19736,7 @@
     },
     {
       "id": 76091,
-      "name": "坎波别墅",
+      "name": "维利亚斯德尔坎波",
       "name_default": "Villas del Campo",
       "native": "Villas del Campo",
       "type": "locality",
@@ -19810,7 +19810,7 @@
       "id": 76132,
       "name": "希莫杰",
       "name_default": "Xhimojay",
-      "native": "Jimoyy",
+      "native": "Xhimójay",
       "type": "locality",
       "level": "3",
       "parent_id": "194217",
@@ -20134,7 +20134,7 @@
       "id": 76330,
       "name": "曾特拉尔潘",
       "name_default": "Zentlalpan",
-      "native": "Zepalano",
+      "native": "Zentlalpan",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -20206,7 +20206,7 @@
       "id": 76379,
       "name": "佐亚辛戈",
       "name_default": "Zoyatzingo",
-      "native": "Zoynatina",
+      "native": "Zoyatzingo",
       "type": "city",
       "level": null,
       "parent_id": null,

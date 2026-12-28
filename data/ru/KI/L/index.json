@@ -23,7 +23,7 @@
     "nationality": "I-Kiribati",
     "timezones": [
       {
-        "zoneName": "Pacific/Enderbury",
+        "zoneName": "Pacific/Kanton",
         "gmtOffset": 46800,
         "gmtOffsetName": "UTC+13:00",
         "abbreviation": "PHOT",
@@ -71,7 +71,7 @@
   "cities": [
     {
       "id": 65048,
-      "name": "Банановая деревня",
+      "name": "Banana Village",
       "name_default": "Banana Village",
       "native": "Banana Village",
       "type": "city",
@@ -145,7 +145,7 @@
       "id": 65072,
       "name": "Табуаэран",
       "name_default": "Tabuaeran",
-      "native": "Tabuaan",
+      "native": "Tabuaeran",
       "type": "adm3",
       "level": null,
       "parent_id": null,

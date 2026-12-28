@@ -43,7 +43,7 @@
     "fips_code": "27",
     "name": "Телимеле",
     "name_default": "Télimélé",
-    "native": "Bord d'hiver",
+    "native": "Télimélé",
     "type": "prefecture",
     "level": "2",
     "parent_id": "2701",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q922545",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52372,
+      "name": "Телимеле",
+      "name_default": "Télimélé",
+      "native": "Télimélé",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 30311,
+      "latitude": "10.90000000",
+      "longitude": "-13.03333000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q7862201",
+      "country_code": "GN",
+      "state_code": "TE",
+      "state_id": 2687,
+      "country_id": 92
+    }
+  ]
 }

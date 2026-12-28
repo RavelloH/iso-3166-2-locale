@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -387,7 +387,7 @@
       "type": "town",
       "level": "2",
       "parent_id": null,
-      "population": 7779,
+      "population": null,
       "latitude": "18.46960000",
       "longitude": "-77.65909000",
       "timezone": "America/Jamaica",
@@ -417,7 +417,7 @@
     },
     {
       "id": 62921,
-      "name": "Притулок",
+      "name": "Refuge",
       "name_default": "Refuge",
       "native": "Refuge",
       "type": "locality",
@@ -453,7 +453,7 @@
     },
     {
       "id": 62963,
-      "name": "Солончак",
+      "name": "Salt Marsh",
       "name_default": "Salt Marsh",
       "native": "Salt Marsh",
       "type": "locality",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62966,
-      "name": "Проспект Семюелса",
+      "name": "Samuels Prospect",
       "name_default": "Samuels Prospect",
       "native": "Samuels Prospect",
       "type": "city",
@@ -517,7 +517,7 @@
       "latitude": "18.38227000",
       "longitude": "-77.63643000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q1278713",
       "country_code": "JM",
       "state_code": "07",
       "state_id": 3755,
@@ -651,7 +651,7 @@
     },
     {
       "id": 63078,
-      "name": "Зачекайте трохи",
+      "name": "Wait-A-Bit",
       "name_default": "Wait-A-Bit",
       "native": "Wait-A-Bit",
       "type": "town",
@@ -679,7 +679,7 @@
       "latitude": "18.41460000",
       "longitude": "-77.70908000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7961022",
       "country_code": "JM",
       "state_code": "07",
       "state_id": 3755,
@@ -705,7 +705,7 @@
     },
     {
       "id": 63110,
-      "name": "Біг Вілсона",
+      "name": "Wilson's Run",
       "name_default": "Wilson's Run",
       "native": "Wilson's Run",
       "type": "locality",
@@ -723,7 +723,7 @@
     },
     {
       "id": 63116,
-      "name": "Дротяна огорожа",
+      "name": "Wirefence",
       "name_default": "Wirefence",
       "native": "Wirefence",
       "type": "locality",

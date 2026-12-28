@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -47,7 +47,7 @@
     "type": "parish",
     "level": "1",
     "parent_id": null,
-    "population": 589670,
+    "population": null,
     "latitude": "18.04992570",
     "longitude": "-77.51101430",
     "timezone": "America/Jamaica",
@@ -301,7 +301,7 @@
       "latitude": "18.19993000",
       "longitude": "-77.51924000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q5144732",
       "country_code": "JM",
       "state_code": "12",
       "state_id": 3754,
@@ -345,7 +345,7 @@
     },
     {
       "id": 62474,
-      "name": "Содержание",
+      "name": "Content",
       "name_default": "Content",
       "native": "Content",
       "type": "city",
@@ -381,7 +381,7 @@
     },
     {
       "id": 62492,
-      "name": "Крестовые ключи",
+      "name": "Cross Keys",
       "name_default": "Cross Keys",
       "native": "Cross Keys",
       "type": "locality",
@@ -489,7 +489,7 @@
     },
     {
       "id": 62571,
-      "name": "Французский парк",
+      "name": "French Park",
       "name_default": "French Park",
       "native": "French Park",
       "type": "locality",
@@ -525,7 +525,7 @@
     },
     {
       "id": 62595,
-      "name": "Хорошее намерение",
+      "name": "Good Intent",
       "name_default": "Good Intent",
       "native": "Good Intent",
       "type": "city",
@@ -603,7 +603,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 5923,
+      "population": null,
       "latitude": "17.98171000",
       "longitude": "-77.41208000",
       "timezone": "America/Jamaica",
@@ -651,7 +651,7 @@
     },
     {
       "id": 62641,
-      "name": "Анютины глазки",
+      "name": "Heartease",
       "name_default": "Heartease",
       "native": "Heartease",
       "type": "city",
@@ -711,7 +711,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 47115,
+      "population": null,
       "latitude": "18.08318000",
       "longitude": "-77.50320000",
       "timezone": "America/Jamaica",
@@ -849,7 +849,7 @@
     },
     {
       "id": 62763,
-      "name": "Первое мая",
+      "name": "May Day",
       "name_default": "May Day",
       "native": "May Day",
       "type": "locality",
@@ -993,7 +993,7 @@
     },
     {
       "id": 62856,
-      "name": "Часть банановой земли",
+      "name": "Part Of Banana Ground",
       "name_default": "Part Of Banana Ground",
       "native": "Part Of Banana Ground",
       "type": "city",
@@ -1011,7 +1011,7 @@
     },
     {
       "id": 62857,
-      "name": "Часть желобов",
+      "name": "Part Of Gutters",
       "name_default": "Part Of Gutters",
       "native": "Part Of Gutters",
       "type": "city",
@@ -1047,13 +1047,13 @@
     },
     {
       "id": 62882,
-      "name": "Щука",
+      "name": "Pike",
       "name_default": "Pike",
       "native": "Pike",
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 3449,
+      "population": null,
       "latitude": "18.23229000",
       "longitude": "-77.53790000",
       "timezone": "America/Jamaica",
@@ -1173,7 +1173,7 @@
     },
     {
       "id": 62958,
-      "name": "Королевская квартира",
+      "name": "Royal Flat",
       "name_default": "Royal Flat",
       "native": "Royal Flat",
       "type": "locality",
@@ -1245,7 +1245,7 @@
     },
     {
       "id": 63014,
-      "name": "Весенняя земля",
+      "name": "Spring Ground",
       "name_default": "Spring Ground",
       "native": "Spring Ground",
       "type": "locality",
@@ -1263,7 +1263,7 @@
     },
     {
       "id": 63018,
-      "name": "Шпорцевое дерево",
+      "name": "Spur Tree",
       "name_default": "Spur Tree",
       "native": "Spur Tree",
       "type": "locality",
@@ -1281,7 +1281,7 @@
     },
     {
       "id": 63025,
-      "name": "Собор Святого Павла",
+      "name": "St. Paul's",
       "name_default": "St. Paul's",
       "native": "St. Paul's",
       "type": "locality",
@@ -1299,7 +1299,7 @@
     },
     {
       "id": 63043,
-      "name": "Надежда Сваби",
+      "name": "Swaby's Hope",
       "name_default": "Swaby's Hope",
       "native": "Swaby's Hope",
       "type": "locality",
@@ -1323,7 +1323,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 47115,
+      "population": null,
       "latitude": "18.11622000",
       "longitude": "-77.50344000",
       "timezone": "America/Jamaica",

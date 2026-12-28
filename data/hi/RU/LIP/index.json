@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -222,7 +222,7 @@
     "type": "administrative region",
     "level": "1",
     "parent_id": null,
-    "population": 508887,
+    "population": 1157865,
     "latitude": "52.69351780",
     "longitude": "39.11226640",
     "timezone": "Europe/Moscow",
@@ -268,7 +268,7 @@
     },
     {
       "id": 98116,
-      "name": "लिपेत्स्क",
+      "name": "Chaplygin",
       "name_default": "Chaplygin",
       "native": "Чаплыгин",
       "type": "city",
@@ -286,7 +286,7 @@
     },
     {
       "id": 98244,
-      "name": "लिपेत्स्क",
+      "name": "Dankov",
       "name_default": "Dankov",
       "native": "Данков",
       "type": "city",
@@ -340,7 +340,7 @@
     },
     {
       "id": 98301,
-      "name": "लिपेत्स्क",
+      "name": "Dolgorukovo",
       "name_default": "Dolgorukovo",
       "native": "Долгоруково",
       "type": "village",
@@ -358,7 +358,7 @@
     },
     {
       "id": 98315,
-      "name": "स्टावरोपोल",
+      "name": "Donskoye",
       "name_default": "Donskoye",
       "native": "Донское",
       "type": "village",
@@ -376,7 +376,7 @@
     },
     {
       "id": 98596,
-      "name": "लिपेत्स्क",
+      "name": "Gryazi",
       "name_default": "Gryazi",
       "native": "Грязи",
       "type": "city",
@@ -394,7 +394,7 @@
     },
     {
       "id": 98751,
-      "name": "लिपेत्स्क",
+      "name": "Izmalkovo",
       "name_default": "Izmalkovo",
       "native": "Измалково",
       "type": "village",
@@ -466,7 +466,7 @@
     },
     {
       "id": 98987,
-      "name": "Khlevnoy",
+      "name": "ख़्लेव्नोये",
       "name_default": "Khlevnoye",
       "native": "Хлевное",
       "type": "village",
@@ -538,8 +538,8 @@
     },
     {
       "id": 99553,
-      "name": "लेबेद्यांस्की रेयन",
-      "name_default": "Lebedyanskiy Rayon",
+      "name": "लेबेद्यांस्की जिला",
+      "name_default": "Lebedyansky District",
       "native": "Лебедянский район",
       "type": "city",
       "level": null,
@@ -575,7 +575,7 @@
     {
       "id": 99610,
       "name": "लेव-टॉल्स्टोव्स्की रेयोन",
-      "name_default": "Lev-Tolstovskiy Rayon",
+      "name_default": "Lev-Tolstovsky District",
       "native": "Лев-Толстовский район",
       "type": "area",
       "level": null,
@@ -610,8 +610,8 @@
     },
     {
       "id": 99633,
-      "name": "लिपेत्स्की रेयान",
-      "name_default": "Lipetskiy Rayon",
+      "name": "लिपेत्स्की जिला",
+      "name_default": "Lipetsky District",
       "native": "Липецкий район",
       "type": "city",
       "level": null,
@@ -682,7 +682,7 @@
     },
     {
       "id": 101553,
-      "name": "लिपेत्स्क",
+      "name": "स्तानोवोये",
       "name_default": "Stanovoye",
       "native": "Становое",
       "type": "village",
@@ -700,7 +700,7 @@
     },
     {
       "id": 101730,
-      "name": "लिपेत्स्क",
+      "name": "Syrskoye",
       "name_default": "Syrskoye",
       "native": "Сырское",
       "type": "village",
@@ -790,8 +790,8 @@
     },
     {
       "id": 102539,
-      "name": "येलेत्स्की रेयन",
-      "name_default": "Yeletskiy Rayon",
+      "name": "येलेत्स्की जिला",
+      "name_default": "Yeletsky District",
       "native": "Елецкий район",
       "type": "adm2",
       "level": null,
@@ -808,7 +808,7 @@
     },
     {
       "id": 102626,
-      "name": "लिपेत्स्क",
+      "name": "Zadonsk",
       "name_default": "Zadonsk",
       "native": "Задонск",
       "type": "city",

@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1227,7 +1227,7 @@
       "id": 116182,
       "name": "에스카토파",
       "name_default": "Escatawpa",
-      "native": "ESCATAWPA",
+      "native": "Escatawpa",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -1909,7 +1909,7 @@
     },
     {
       "id": 119564,
-      "name": "가마",
+      "name": "Kiln",
       "name_default": "Kiln",
       "native": "Kiln",
       "type": "locality",
@@ -2233,7 +2233,7 @@
     },
     {
       "id": 121036,
-      "name": "목련",
+      "name": "Magnolia",
       "name_default": "Magnolia",
       "native": "Magnolia",
       "type": "city",
@@ -2287,7 +2287,7 @@
     },
     {
       "id": 121272,
-      "name": "점수",
+      "name": "Marks",
       "name_default": "Marks",
       "native": "Marks",
       "type": "city",
@@ -2755,7 +2755,7 @@
     },
     {
       "id": 123439,
-      "name": "올리브 가지",
+      "name": "Olive Branch",
       "name_default": "Olive Branch",
       "native": "Olive Branch",
       "type": "city",
@@ -2827,7 +2827,7 @@
     },
     {
       "id": 123963,
-      "name": "진주",
+      "name": "Pearl",
       "name_default": "Pearl",
       "native": "Pearl",
       "type": "city",
@@ -2845,7 +2845,7 @@
     },
     {
       "id": 123967,
-      "name": "진주강",
+      "name": "Pearl River",
       "name_default": "Pearl River",
       "native": "Pearl River",
       "type": "locality",
@@ -2899,7 +2899,7 @@
     },
     {
       "id": 124100,
-      "name": "꽃잎",
+      "name": "Petal",
       "name_default": "Petal",
       "native": "Petal",
       "type": "city",
@@ -2935,7 +2935,7 @@
     },
     {
       "id": 124153,
-      "name": "하찮은",
+      "name": "Picayune",
       "name_default": "Picayune",
       "native": "Picayune",
       "type": "city",
@@ -3349,7 +3349,7 @@
     },
     {
       "id": 125958,
-      "name": "소스에",
+      "name": "Saucier",
       "name_default": "Saucier",
       "native": "Saucier",
       "type": "locality",
@@ -3493,7 +3493,7 @@
     },
     {
       "id": 127092,
-      "name": "돌담",
+      "name": "Stonewall",
       "name_default": "Stonewall",
       "native": "Stonewall",
       "type": "town",
@@ -3511,7 +3511,7 @@
     },
     {
       "id": 127211,
-      "name": "정상 회담",
+      "name": "Summit",
       "name_default": "Summit",
       "native": "Summit",
       "type": "town",
@@ -3601,7 +3601,7 @@
     },
     {
       "id": 127530,
-      "name": "테리 직물",
+      "name": "Terry",
       "name_default": "Terry",
       "native": "Terry",
       "type": "town",
@@ -3709,7 +3709,7 @@
     },
     {
       "id": 127972,
-      "name": "노동 조합",
+      "name": "Union",
       "name_default": "Union",
       "native": "Union",
       "type": "town",
@@ -3727,7 +3727,7 @@
     },
     {
       "id": 128024,
-      "name": "대학교",
+      "name": "University",
       "name_default": "University",
       "native": "University",
       "type": "locality",
@@ -3817,7 +3817,7 @@
     },
     {
       "id": 128319,
-      "name": "걸어 건너기",
+      "name": "Wade",
       "name_default": "Wade",
       "native": "Wade",
       "type": "locality",
@@ -3835,7 +3835,7 @@
     },
     {
       "id": 128412,
-      "name": "벽",
+      "name": "Walls",
       "name_default": "Walls",
       "native": "Walls",
       "type": "town",

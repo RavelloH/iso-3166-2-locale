@@ -85,7 +85,7 @@
       "latitude": "51.67468000",
       "longitude": "-0.60742000",
       "timezone": "Europe/London",
-      "wikiDataId": "Q470188",
+      "wikiDataId": "Q24662598",
       "country_code": "GB",
       "state_code": "BKM",
       "state_id": 2405,
@@ -506,6 +506,24 @@
       "country_id": 232
     },
     {
+      "id": 50088,
+      "name": "إيفر هيث",
+      "name_default": "Iver Heath",
+      "native": "Iver Heath",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 8065,
+      "latitude": "51.53642000",
+      "longitude": "-0.51790000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "BKM",
+      "state_id": 2405,
+      "country_id": 232
+    },
+    {
       "id": 50089,
       "name": "ايوينو",
       "name_default": "Ivinghoe",
@@ -723,7 +741,7 @@
     },
     {
       "id": 50992,
-      "name": "الأمراء ريسبورو",
+      "name": "Princes Risborough",
       "name_default": "Princes Risborough",
       "native": "Princes Risborough",
       "type": "town",

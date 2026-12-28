@@ -47,49 +47,12 @@
     "type": "county",
     "level": "1",
     "parent_id": null,
-    "population": 97759,
+    "population": 164825,
     "latitude": "58.38012070",
     "longitude": "26.72245000",
     "timezone": "Europe/Tallinn",
     "wikiDataId": "Q192370",
     "country_code": "EE"
   },
-  "cities": [
-    {
-      "id": 31646,
-      "name": "کوروکولا",
-      "name_default": "Kõrveküla",
-      "native": "Kõrveküla",
-      "type": "adm2",
-      "level": null,
-      "parent_id": null,
-      "population": 571,
-      "latitude": "58.42417000",
-      "longitude": "26.78222000",
-      "timezone": "Europe/Tallinn",
-      "wikiDataId": "Q6453800",
-      "country_code": "EE",
-      "state_code": "79",
-      "state_id": 3557,
-      "country_id": 69
-    },
-    {
-      "id": 31642,
-      "name": "کورپالو",
-      "name_default": "Kurepalu",
-      "native": "Kurepalu",
-      "type": "adm2",
-      "level": null,
-      "parent_id": null,
-      "population": null,
-      "latitude": "58.31861000",
-      "longitude": "26.84083000",
-      "timezone": "Europe/Tallinn",
-      "wikiDataId": "Q165937",
-      "country_code": "EE",
-      "state_code": "79",
-      "state_id": 3557,
-      "country_id": 69
-    }
-  ]
+  "cities": []
 }

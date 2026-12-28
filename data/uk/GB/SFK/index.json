@@ -182,6 +182,24 @@
       "country_id": 232
     },
     {
+      "id": 48764,
+      "name": "Бурес Сент-Мері",
+      "name_default": "Bures Saint Mary",
+      "native": "Bures Saint Mary",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1433,
+      "latitude": "51.97240000",
+      "longitude": "0.77488000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q2315726",
+      "country_code": "GB",
+      "state_code": "SFK",
+      "state_id": 2467,
+      "country_id": 232
+    },
+    {
       "id": 48799,
       "name": "Бері-Сент-Едмендс",
       "name_default": "Bury St Edmunds",
@@ -777,7 +795,7 @@
     },
     {
       "id": 50670,
-      "name": "Ринок Нідхема",
+      "name": "Needham Market",
       "name_default": "Needham Market",
       "native": "Needham Market",
       "type": "town",
@@ -993,7 +1011,7 @@
     },
     {
       "id": 51894,
-      "name": "Вікхемський ринок",
+      "name": "Wickham Market",
       "name_default": "Wickham Market",
       "native": "Wickham Market",
       "type": "village",

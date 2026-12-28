@@ -5,7 +5,7 @@
     "code": "UG",
     "iso3": "UGA",
     "numeric_code": "800",
-    "name": "Uganda",
+    "name": "Ouganda",
     "name_default": "Uganda",
     "native": "Uganda",
     "capital": "Kampala",
@@ -41,18 +41,37 @@
     "iso2": "307",
     "iso3166_2": "UG-307",
     "fips_code": "47",
-    "name": "Lire",
+    "name": "Lira",
     "name_default": "Lira",
     "native": "Lira",
     "type": "district",
     "level": "1",
     "parent_id": "332",
-    "population": null,
+    "population": 242216,
     "latitude": "2.24569180",
     "longitude": "32.89624400",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q206519",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110925,
+      "name": "Lira",
+      "name_default": "Lira",
+      "native": "Lira",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 116500,
+      "latitude": "2.24990000",
+      "longitude": "32.89985000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q1015699",
+      "country_code": "UG",
+      "state_code": "307",
+      "state_id": 342,
+      "country_id": 229
+    }
+  ]
 }

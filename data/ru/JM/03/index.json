@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -93,7 +93,7 @@
     },
     {
       "id": 62311,
-      "name": "Зал Амити",
+      "name": "Amity Hall",
       "name_default": "Amity Hall",
       "native": "Amity Hall",
       "type": "locality",
@@ -157,7 +157,7 @@
       "latitude": "17.89279000",
       "longitude": "-76.28922000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q15196775",
       "country_code": "JM",
       "state_code": "03",
       "state_id": 3750,
@@ -219,7 +219,7 @@
     },
     {
       "id": 62455,
-      "name": "Церковный уголок",
+      "name": "Church Corner",
       "name_default": "Church Corner",
       "native": "Church Corner",
       "type": "locality",
@@ -247,7 +247,7 @@
       "latitude": "17.90241000",
       "longitude": "-76.25001000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q5211762",
       "country_code": "JM",
       "state_code": "03",
       "state_id": 3750,
@@ -327,7 +327,7 @@
     },
     {
       "id": 62535,
-      "name": "Одиннадцать миль",
+      "name": "Eleven Miles",
       "name_default": "Eleven Miles",
       "native": "Eleven Miles",
       "type": "locality",
@@ -351,7 +351,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2895,
+      "population": null,
       "latitude": "17.94055000",
       "longitude": "-76.51169000",
       "timezone": "America/Jamaica",
@@ -363,7 +363,7 @@
     },
     {
       "id": 62592,
-      "name": "Золотая Роща",
+      "name": "Golden Grove",
       "name_default": "Golden Grove",
       "native": "Golden Grove",
       "type": "locality",
@@ -435,7 +435,7 @@
     },
     {
       "id": 62649,
-      "name": "Склон холма",
+      "name": "Hillside",
       "name_default": "Hillside",
       "native": "Hillside",
       "type": "locality",
@@ -657,7 +657,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2895,
+      "population": null,
       "latitude": "17.87570000",
       "longitude": "-76.51736000",
       "timezone": "America/Jamaica",
@@ -669,7 +669,7 @@
     },
     {
       "id": 62869,
-      "name": "Грушевое дерево",
+      "name": "Pear Tree",
       "name_default": "Pear Tree",
       "native": "Pear Tree",
       "type": "city",
@@ -693,7 +693,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2634,
+      "population": null,
       "latitude": "17.89152000",
       "longitude": "-76.58351000",
       "timezone": "America/Jamaica",
@@ -741,7 +741,7 @@
     },
     {
       "id": 62912,
-      "name": "Бродить",
+      "name": "Ramble",
       "name_default": "Ramble",
       "native": "Ramble",
       "type": "city",
@@ -759,7 +759,7 @@
     },
     {
       "id": 62925,
-      "name": "Отступление",
+      "name": "Retreat",
       "name_default": "Retreat",
       "native": "Retreat",
       "type": "locality",

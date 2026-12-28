@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -685,7 +685,7 @@
     },
     {
       "id": 112620,
-      "name": "활 늪",
+      "name": "Bow Bog",
       "name_default": "Bow Bog",
       "native": "Bow Bog",
       "type": "locality",
@@ -973,7 +973,7 @@
     },
     {
       "id": 113905,
-      "name": "침대 겸용 소파",
+      "name": "Chesterfield",
       "name_default": "Chesterfield",
       "native": "Chesterfield",
       "type": "town",
@@ -1682,8 +1682,8 @@
       "level": "3",
       "parent_id": null,
       "population": 1083,
-      "latitude": "44.17704500",
-      "longitude": "-71.61873300",
+      "latitude": "44.22722222",
+      "longitude": "-71.74833333",
       "timezone": "America/New_York",
       "wikiDataId": "Q2323254",
       "country_code": "US",
@@ -1711,7 +1711,7 @@
     },
     {
       "id": 116901,
-      "name": "자유",
+      "name": "Freedom",
       "name_default": "Freedom",
       "native": "Freedom",
       "type": "town",
@@ -2557,7 +2557,7 @@
     },
     {
       "id": 120304,
-      "name": "이씨",
+      "name": "Lee",
       "name_default": "Lee",
       "native": "Lee",
       "type": "town",
@@ -2737,7 +2737,7 @@
     },
     {
       "id": 120912,
-      "name": "라임병",
+      "name": "Lyme",
       "name_default": "Lyme",
       "native": "Lyme",
       "type": "town",
@@ -2863,7 +2863,7 @@
     },
     {
       "id": 121374,
-      "name": "석공",
+      "name": "Mason",
       "name_default": "Mason",
       "native": "Mason",
       "type": "town",
@@ -3259,7 +3259,7 @@
     },
     {
       "id": 122836,
-      "name": "미시간",
+      "name": "Newmarket",
       "name_default": "Newmarket",
       "native": "Newmarket",
       "type": "town",
@@ -3590,8 +3590,8 @@
       "level": "3",
       "parent_id": null,
       "population": 800,
-      "latitude": "45.14532600",
-      "longitude": "-71.25487700",
+      "latitude": "45.05111111",
+      "longitude": "-71.39138889",
       "timezone": "America/New_York",
       "wikiDataId": "Q2323309",
       "country_code": "US",
@@ -3835,7 +3835,7 @@
     },
     {
       "id": 125561,
-      "name": "호밀",
+      "name": "Rye",
       "name_default": "Rye",
       "native": "Rye",
       "type": "town",
@@ -4187,7 +4187,7 @@
       "latitude": "43.01499300",
       "longitude": "-70.90260200",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q2417239",
       "country_code": "US",
       "state_code": "NH",
       "state_id": 1404,
@@ -4357,7 +4357,7 @@
     },
     {
       "id": 127499,
-      "name": "절",
+      "name": "Temple",
       "name_default": "Temple",
       "native": "Temple",
       "type": "town",
@@ -4465,7 +4465,7 @@
     },
     {
       "id": 128021,
-      "name": "단일성",
+      "name": "Unity",
       "name_default": "Unity",
       "native": "Unity",
       "type": "town",
@@ -4717,7 +4717,7 @@
     },
     {
       "id": 129345,
-      "name": "윌턴 양탄자",
+      "name": "Wilton",
       "name_default": "Wilton",
       "native": "Wilton",
       "type": "town",

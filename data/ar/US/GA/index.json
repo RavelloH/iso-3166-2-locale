@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1117,7 +1117,7 @@
     },
     {
       "id": 113169,
-      "name": "القاهرة",
+      "name": "Cairo",
       "name_default": "Cairo",
       "native": "Cairo",
       "type": "city",
@@ -1693,7 +1693,7 @@
     },
     {
       "id": 114716,
-      "name": "عقارات النادي الريفي",
+      "name": "Country Club Estates",
       "name_default": "Country Club Estates",
       "native": "Country Club Estates",
       "type": "locality",
@@ -2431,7 +2431,7 @@
     },
     {
       "id": 116276,
-      "name": "تجربة",
+      "name": "Experiment",
       "name_default": "Experiment",
       "native": "Experiment",
       "type": "locality",
@@ -2521,7 +2521,7 @@
     },
     {
       "id": 116522,
-      "name": "ميدان الرماية",
+      "name": "Firing Range",
       "name_default": "Firing Range",
       "native": "Firing Range",
       "type": "city",
@@ -2531,7 +2531,7 @@
       "latitude": "33.43752000",
       "longitude": "-82.69068000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q49395701",
       "country_code": "US",
       "state_code": "GA",
       "state_id": 1455,
@@ -3079,7 +3079,7 @@
     },
     {
       "id": 117963,
-      "name": "مطحنة هانا",
+      "name": "Hannahs Mill",
       "name_default": "Hannahs Mill",
       "native": "Hannahs Mill",
       "type": "locality",
@@ -3457,7 +3457,7 @@
     },
     {
       "id": 119030,
-      "name": "جزيرة الأمل",
+      "name": "Isle of Hope",
       "name_default": "Isle of Hope",
       "native": "Isle of Hope",
       "type": "locality",
@@ -3745,7 +3745,7 @@
     },
     {
       "id": 120037,
-      "name": "إطلالة على البحيرة",
+      "name": "Lakeview",
       "name_default": "Lakeview",
       "native": "Lakeview",
       "type": "locality",
@@ -4007,7 +4007,7 @@
       "latitude": "33.94065830",
       "longitude": "-84.70243590",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q65082532",
       "country_code": "US",
       "state_code": "GA",
       "state_id": 1455,
@@ -4645,7 +4645,7 @@
     },
     {
       "id": 122424,
-      "name": "منتزه الجبل",
+      "name": "Mountain Park",
       "name_default": "Mountain Park",
       "native": "Mountain Park",
       "type": "locality",
@@ -5599,7 +5599,7 @@
     },
     {
       "id": 125714,
-      "name": "مطاحن سانت سيمون",
+      "name": "Saint Simon Mills",
       "name_default": "Saint Simon Mills",
       "native": "Saint Simon Mills",
       "type": "locality",

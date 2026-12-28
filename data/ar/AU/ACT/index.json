@@ -51,13 +51,6 @@
         "tzName": "Australian Central Standard Time"
       },
       {
-        "zoneName": "Australia/Currie",
-        "gmtOffset": 36000,
-        "gmtOffsetName": "UTC+10:00",
-        "abbreviation": "AEST",
-        "tzName": "Australian Eastern Standard Time"
-      },
-      {
         "zoneName": "Australia/Darwin",
         "gmtOffset": 34200,
         "gmtOffsetName": "UTC+09:30",
@@ -213,7 +206,7 @@
     },
     {
       "id": 4098,
-      "name": "البنوك",
+      "name": "Banks",
       "name_default": "Banks",
       "native": "Banks",
       "type": "locality",
@@ -501,7 +494,7 @@
     },
     {
       "id": 4799,
-      "name": "يطبخ",
+      "name": "Cook",
       "name_default": "Cook",
       "native": "Cook",
       "type": "locality",
@@ -789,7 +782,7 @@
     },
     {
       "id": 5270,
-      "name": "الغابة",
+      "name": "Forrest",
       "name_default": "Forrest",
       "native": "Forrest",
       "type": "locality",
@@ -1023,7 +1016,7 @@
     },
     {
       "id": 5538,
-      "name": "بائع متجول",
+      "name": "Hawker",
       "name_default": "Hawker",
       "native": "Hawker",
       "type": "locality",
@@ -1059,7 +1052,7 @@
     },
     {
       "id": 5629,
-      "name": "حامل",
+      "name": "Holder",
       "name_default": "Holder",
       "native": "Holder",
       "type": "locality",
@@ -1113,7 +1106,7 @@
     },
     {
       "id": 5707,
-      "name": "إسحاق",
+      "name": "Isaacs",
       "name_default": "Isaacs",
       "native": "Isaacs",
       "type": "locality",
@@ -1473,7 +1466,7 @@
     },
     {
       "id": 6761,
-      "name": "صفحة",
+      "name": "Page",
       "name_default": "Page",
       "native": "Page",
       "type": "locality",

@@ -8,7 +8,7 @@
     "name": "Meksyk",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -424,7 +424,7 @@
       "id": 69510,
       "name": "Cotorina",
       "name_default": "Cotorina",
-      "native": "Cotorino",
+      "native": "Cotorina",
       "type": "locality",
       "level": "3",
       "parent_id": "68127",
@@ -1214,7 +1214,7 @@
     },
     {
       "id": 72353,
-      "name": "Noria del Borrego (Norie)",
+      "name": "Noria del Borrego (Norias)",
       "name_default": "Noria del Borrego (Norias)",
       "native": "Noria del Borrego (Norias)",
       "type": "locality",

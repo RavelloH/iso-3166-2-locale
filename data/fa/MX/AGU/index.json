@@ -8,7 +8,7 @@
     "name": "مکزیک",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -314,7 +314,7 @@
     },
     {
       "id": 68844,
-      "name": "کارتاخنا [Fraccionamiento]",
+      "name": "کارتاخنا",
       "name_default": "Cartagena [Fraccionamiento]",
       "native": "Cartagena [Fraccionamiento]",
       "type": "locality",
@@ -424,7 +424,7 @@
       "id": 69510,
       "name": "کوتورینا",
       "name_default": "Cotorina",
-      "native": "Cotorino",
+      "native": "Cotorina",
       "type": "locality",
       "level": "3",
       "parent_id": "68127",
@@ -584,7 +584,7 @@
     },
     {
       "id": 70154,
-      "name": "پناهگاه پنیوئلاس",
+      "name": "El Refugio de Peñuelas",
       "name_default": "El Refugio de Peñuelas",
       "native": "El Refugio de Peñuelas",
       "type": "locality",
@@ -1448,7 +1448,7 @@
     },
     {
       "id": 72777,
-      "name": "پیلوت‌ها",
+      "name": "Pilotos",
       "name_default": "Pilotos",
       "native": "Pilotos",
       "type": "locality",
@@ -1736,7 +1736,7 @@
     },
     {
       "id": 74475,
-      "name": "سن سباستین [Fraccionamiento]",
+      "name": "سن سباستین",
       "name_default": "San Sebastián [Fraccionamiento]",
       "native": "San Sebastián [Fraccionamiento]",
       "type": "city",
@@ -1772,7 +1772,7 @@
     },
     {
       "id": 74680,
-      "name": "سانتا ایزابل [Fraccionamiento]",
+      "name": "سانتا ایزابل",
       "name_default": "Santa Isabel [Fraccionamiento]",
       "native": "Santa Isabel [Fraccionamiento]",
       "type": "locality",
@@ -1844,7 +1844,7 @@
     },
     {
       "id": 75415,
-      "name": "تپات‌ها",
+      "name": "Tepetates",
       "name_default": "Tepetates",
       "native": "Tepetates",
       "type": "locality",

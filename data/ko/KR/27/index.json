@@ -67,7 +67,7 @@
       "latitude": "35.87028000",
       "longitude": "128.59111000",
       "timezone": "Asia/Seoul",
-      "wikiDataId": null,
+      "wikiDataId": "Q20927",
       "country_code": "KR",
       "state_code": "27",
       "state_id": 3846,
@@ -76,7 +76,7 @@
     {
       "id": 65302,
       "name": "달서구",
-      "name_default": "Dalseo-gu",
+      "name_default": "Dalseo District",
       "native": "달서구",
       "type": "municipality",
       "level": "2",
@@ -94,7 +94,7 @@
     {
       "id": 65303,
       "name": "달성군",
-      "name_default": "Dalseong-gun",
+      "name_default": "Dalseong County",
       "native": "달성군",
       "type": "county",
       "level": null,
@@ -112,7 +112,7 @@
     {
       "id": 65307,
       "name": "동구",
-      "name_default": "Dong-gu",
+      "name_default": "Dong District",
       "native": "동구",
       "type": "municipality",
       "level": "2",
@@ -130,7 +130,7 @@
     {
       "id": 65355,
       "name": "군위군",
-      "name_default": "Gunwi-gun",
+      "name_default": "Gunwi County",
       "native": "군위군",
       "type": "municipality",
       "level": "2",
@@ -166,7 +166,7 @@
     {
       "id": 65422,
       "name": "중구",
-      "name_default": "Jung-gu",
+      "name_default": "Jung District",
       "native": "중구",
       "type": "municipality",
       "level": "2",
@@ -202,7 +202,7 @@
     {
       "id": 65485,
       "name": "서구",
-      "name_default": "Seo-gu",
+      "name_default": "Seo District",
       "native": "서구",
       "type": "municipality",
       "level": "2",
@@ -220,7 +220,7 @@
     {
       "id": 65511,
       "name": "수성구",
-      "name_default": "Suseong-gu",
+      "name_default": "Suseong District",
       "native": "수성구",
       "type": "municipality",
       "level": "2",

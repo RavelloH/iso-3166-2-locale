@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -271,7 +271,7 @@
     },
     {
       "id": 111049,
-      "name": "يتقدم",
+      "name": "Advance",
       "name_default": "Advance",
       "native": "Advance",
       "type": "locality",
@@ -397,7 +397,7 @@
     },
     {
       "id": 111432,
-      "name": "نزل آرتشر",
+      "name": "Archer Lodge",
       "name_default": "Archer Lodge",
       "native": "Archer Lodge",
       "type": "town",
@@ -2359,7 +2359,7 @@
     },
     {
       "id": 116089,
-      "name": "جزيرة الزمرد",
+      "name": "إمرالد أيسل",
       "name_default": "Emerald Isle",
       "native": "Emerald Isle",
       "type": "town",
@@ -3295,7 +3295,7 @@
     },
     {
       "id": 118208,
-      "name": "خشب البندق",
+      "name": "Hazelwood",
       "name_default": "Hazelwood",
       "native": "Hazelwood",
       "type": "locality",
@@ -3341,7 +3341,7 @@
       "latitude": "36.32959000",
       "longitude": "-78.39916000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q13218986",
+      "wikiDataId": "Q12891494",
       "country_code": "US",
       "state_code": "NC",
       "state_id": 1447,
@@ -3529,7 +3529,7 @@
     },
     {
       "id": 118672,
-      "name": "حدوة الحصان",
+      "name": "Horse Shoe",
       "name_default": "Horse Shoe",
       "native": "Horse Shoe",
       "type": "locality",
@@ -4277,7 +4277,7 @@
       "latitude": "33.91045000",
       "longitude": "-78.11777000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6672259",
       "country_code": "US",
       "state_code": "NC",
       "state_id": 1447,
@@ -5241,7 +5241,7 @@
       "id": 122647,
       "name": "Neuse Forest",
       "name_default": "Neuse Forest",
-      "native": "NEUSE FOREST",
+      "native": "Neuse Forest",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -7039,7 +7039,7 @@
     },
     {
       "id": 126940,
-      "name": "الحظائر",
+      "name": "Stallings",
       "name_default": "Stallings",
       "native": "Stallings",
       "type": "town",
@@ -7579,7 +7579,7 @@
     },
     {
       "id": 127948,
-      "name": "مبتدأ",
+      "name": "Tyro",
       "name_default": "Tyro",
       "native": "Tyro",
       "type": "locality",

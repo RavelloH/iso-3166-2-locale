@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -451,7 +451,7 @@
     },
     {
       "id": 111797,
-      "name": "बैंकों",
+      "name": "Banks",
       "name_default": "Banks",
       "native": "Banks",
       "type": "city",
@@ -973,7 +973,7 @@
     },
     {
       "id": 114623,
-      "name": "शंख",
+      "name": "Coquille",
       "name_default": "Coquille",
       "native": "Coquille",
       "type": "city",
@@ -1207,7 +1207,7 @@
     },
     {
       "id": 115467,
-      "name": "नाली",
+      "name": "Drain",
       "name_default": "Drain",
       "native": "Drain",
       "type": "city",
@@ -1423,7 +1423,7 @@
     },
     {
       "id": 116772,
-      "name": "जीवाश्म",
+      "name": "Fossil",
       "name_default": "Fossil",
       "native": "Fossil",
       "type": "city",
@@ -1441,7 +1441,7 @@
     },
     {
       "id": 116789,
-      "name": "चार कोने",
+      "name": "Four Corners",
       "name_default": "Four Corners",
       "native": "Four Corners",
       "type": "locality",
@@ -1549,7 +1549,7 @@
     },
     {
       "id": 117320,
-      "name": "फिसलन",
+      "name": "Glide",
       "name_default": "Glide",
       "native": "Glide",
       "type": "locality",
@@ -1693,7 +1693,7 @@
     },
     {
       "id": 117987,
-      "name": "बंदरगाह",
+      "name": "Harbor",
       "name_default": "Harbor",
       "native": "Harbor",
       "type": "locality",
@@ -1855,7 +1855,7 @@
     },
     {
       "id": 118897,
-      "name": "स्वतंत्रता",
+      "name": "Independence",
       "name_default": "Independence",
       "native": "Independence",
       "type": "city",
@@ -2225,7 +2225,7 @@
       "latitude": "45.47984000",
       "longitude": "-122.56731000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q6523399",
       "country_code": "US",
       "state_code": "OR",
       "state_id": 1415,
@@ -2359,7 +2359,7 @@
     },
     {
       "id": 121701,
-      "name": "एक प्रकार का बाज़",
+      "name": "Merlin",
       "name_default": "Merlin",
       "native": "Merlin",
       "type": "locality",
@@ -2431,7 +2431,7 @@
     },
     {
       "id": 121922,
-      "name": "मिल्टन-Freewater",
+      "name": "Milton-Freewater",
       "name_default": "Milton-Freewater",
       "native": "Milton-Freewater",
       "type": "city",
@@ -2467,7 +2467,7 @@
     },
     {
       "id": 121981,
-      "name": "उद्देश्य",
+      "name": "Mission",
       "name_default": "Mission",
       "native": "Mission",
       "type": "locality",
@@ -2935,7 +2935,7 @@
     },
     {
       "id": 124149,
-      "name": "अचंभा",
+      "name": "फ़ीनिक्स",
       "name_default": "Phoenix",
       "native": "Phoenix",
       "type": "city",
@@ -3115,7 +3115,7 @@
     },
     {
       "id": 125113,
-      "name": "पहेली",
+      "name": "Riddle",
       "name_default": "Riddle",
       "native": "Riddle",
       "type": "city",
@@ -3277,7 +3277,7 @@
     },
     {
       "id": 125880,
-      "name": "रेतीले",
+      "name": "Sandy",
       "name_default": "Sandy",
       "native": "Sandy",
       "type": "city",
@@ -3331,7 +3331,7 @@
     },
     {
       "id": 126203,
-      "name": "छायादार कोव",
+      "name": "Shady Cove",
       "name_default": "Shady Cove",
       "native": "Shady Cove",
       "type": "city",
@@ -3421,7 +3421,7 @@
     },
     {
       "id": 126468,
-      "name": "बहनें",
+      "name": "Sisters",
       "name_default": "Sisters",
       "native": "Sisters",
       "type": "city",
@@ -3529,7 +3529,7 @@
     },
     {
       "id": 127159,
-      "name": "गौरव",
+      "name": "Sublimity",
       "name_default": "Sublimity",
       "native": "Sublimity",
       "type": "city",
@@ -3601,7 +3601,7 @@
     },
     {
       "id": 127386,
-      "name": "प्रतिभा",
+      "name": "Talent",
       "name_default": "Talent",
       "native": "Talent",
       "type": "city",
@@ -3619,7 +3619,7 @@
     },
     {
       "id": 127413,
-      "name": "स्पर्शरेखा",
+      "name": "Tangent",
       "name_default": "Tangent",
       "native": "Tangent",
       "type": "city",
@@ -3673,7 +3673,7 @@
     },
     {
       "id": 127621,
-      "name": "तीन नदियाँ",
+      "name": "Three Rivers",
       "name_default": "Three Rivers",
       "native": "Three Rivers",
       "type": "locality",
@@ -3835,7 +3835,7 @@
     },
     {
       "id": 127978,
-      "name": "मिलन",
+      "name": "Union",
       "name_default": "Union",
       "native": "Union",
       "type": "city",
@@ -3853,7 +3853,7 @@
     },
     {
       "id": 128086,
-      "name": "घाटी",
+      "name": "Vale",
       "name_default": "Vale",
       "native": "Vale",
       "type": "city",

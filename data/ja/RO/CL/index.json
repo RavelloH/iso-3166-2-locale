@@ -885,7 +885,7 @@
     },
     {
       "id": 94231,
-      "name": "胃底部",
+      "name": "Fundulea",
       "name_default": "Fundulea",
       "native": "Fundulea",
       "type": "locality",
@@ -909,7 +909,7 @@
       "type": "town",
       "level": "2",
       "parent_id": null,
-      "population": 800,
+      "population": null,
       "latitude": "44.46456000",
       "longitude": "26.49901000",
       "timezone": "Europe/Bucharest",
@@ -1119,7 +1119,7 @@
     },
     {
       "id": 94666,
-      "name": "独立",
+      "name": "Independența",
       "name_default": "Independența",
       "native": "Independența",
       "type": "village",

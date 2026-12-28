@@ -93,7 +93,7 @@
     },
     {
       "id": 48616,
-      "name": "منتجع بوسطن الصحي",
+      "name": "Boston Spa",
       "name_default": "Boston Spa",
       "native": "Boston Spa",
       "type": "village",
@@ -147,7 +147,7 @@
     },
     {
       "id": 48914,
-      "name": "كنيسة أليرتون",
+      "name": "Chapel Allerton",
       "name_default": "Chapel Allerton",
       "native": "Chapel Allerton",
       "type": "section",
@@ -247,7 +247,7 @@
       "latitude": "53.78359000",
       "longitude": "-1.56791000",
       "timezone": "Europe/London",
-      "wikiDataId": null,
+      "wikiDataId": "Q2210392",
       "country_code": "GB",
       "state_code": "LDS",
       "state_id": 2503,
@@ -344,6 +344,24 @@
       "country_id": 232
     },
     {
+      "id": 50559,
+      "name": "ميثلي",
+      "name_default": "Methley",
+      "native": "Methley",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1200,
+      "latitude": "53.72887000",
+      "longitude": "-1.40318000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q6823666",
+      "country_code": "GB",
+      "state_code": "LDS",
+      "state_id": 2503,
+      "country_id": 232
+    },
+    {
       "id": 50631,
       "name": "مورلي",
       "name_default": "Morley",
@@ -381,7 +399,7 @@
     },
     {
       "id": 50948,
-      "name": "حمام سباحة",
+      "name": "Pool",
       "name_default": "Pool",
       "native": "Pool",
       "type": "adm3",
@@ -507,7 +525,7 @@
     },
     {
       "id": 51607,
-      "name": "قوس ثورب",
+      "name": "Thorp Arch",
       "name_default": "Thorp Arch",
       "native": "Thorp Arch",
       "type": "adm3",

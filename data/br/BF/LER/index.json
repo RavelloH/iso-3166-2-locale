@@ -43,7 +43,7 @@
     "fips_code": "61",
     "name": "Léraba",
     "name_default": "Léraba",
-    "native": "Trib",
+    "native": "Léraba",
     "type": "province",
     "level": "2",
     "parent_id": "3153",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q977607",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9241,
+      "name": "Sindou",
+      "name_default": "Sindou",
+      "native": "Sindou",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 7053,
+      "latitude": "10.66667000",
+      "longitude": "-5.16667000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q1507575",
+      "country_code": "BF",
+      "state_code": "LER",
+      "state_id": 3159,
+      "country_id": 35
+    }
+  ]
 }

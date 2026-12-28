@@ -54,5 +54,24 @@
     "wikiDataId": "Q1780649",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52365,
+      "name": "سیگوییری",
+      "name_default": "Siguiri",
+      "native": "Siguiri",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 183875,
+      "latitude": "11.42282000",
+      "longitude": "-9.16852000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q1100303",
+      "country_code": "GN",
+      "state_code": "SI",
+      "state_id": 2707,
+      "country_id": 92
+    }
+  ]
 }

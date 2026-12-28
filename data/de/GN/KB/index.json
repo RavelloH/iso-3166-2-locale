@@ -54,5 +54,24 @@
     "wikiDataId": "Q623409",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52341,
+      "name": "Koubia",
+      "name_default": "Koubia",
+      "native": "Koubia",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 9909,
+      "latitude": "11.58632000",
+      "longitude": "-11.89485000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q623409",
+      "country_code": "GN",
+      "state_code": "KB",
+      "state_id": 2692,
+      "country_id": 92
+    }
+  ]
 }

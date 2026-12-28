@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -85,7 +85,7 @@
       "latitude": "18.22985000",
       "longitude": "-77.74816000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q4672706",
       "country_code": "JM",
       "state_code": "11",
       "state_id": 3743,
@@ -291,7 +291,7 @@
     },
     {
       "id": 62405,
-      "name": "焼け落ちたサバンナ",
+      "name": "Burnt Savannah",
       "name_default": "Burnt Savannah",
       "native": "Burnt Savannah",
       "type": "locality",
@@ -365,7 +365,7 @@
       "id": 62534,
       "name": "エルダースリー",
       "name_default": "Elderslie",
-      "native": "EldersLie",
+      "native": "Elderslie",
       "type": "locality",
       "level": "2",
       "parent_id": null,
@@ -633,7 +633,7 @@
     },
     {
       "id": 62805,
-      "name": "山腹",
+      "name": "Mountainside",
       "name_default": "Mountainside",
       "native": "Mountainside",
       "type": "locality",
@@ -831,7 +831,7 @@
     },
     {
       "id": 62889,
-      "name": "池のそば",
+      "name": "Pondside",
       "name_default": "Pondside",
       "native": "Pondside",
       "type": "locality",
@@ -903,7 +903,7 @@
     },
     {
       "id": 62923,
-      "name": "退職",
+      "name": "Retirement",
       "name_default": "Retirement",
       "native": "Retirement",
       "type": "locality",

@@ -8,7 +8,7 @@
     "name": "Mexique",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -424,7 +424,7 @@
       "id": 69510,
       "name": "Cotorina",
       "name_default": "Cotorina",
-      "native": "Cotorino",
+      "native": "Cotorina",
       "type": "locality",
       "level": "3",
       "parent_id": "68127",
@@ -440,7 +440,7 @@
     },
     {
       "id": 69539,
-      "name": "Croisière Las Pilas",
+      "name": "Crucero Las Pilas",
       "name_default": "Crucero Las Pilas",
       "native": "Crucero Las Pilas",
       "type": "locality",
@@ -602,7 +602,7 @@
     },
     {
       "id": 70155,
-      "name": "Le Refuge de Providencia (Providencia)",
+      "name": "El Refugio de Providencia (Providencia)",
       "name_default": "El Refugio de Providencia (Providencia)",
       "native": "El Refugio de Providencia (Providencia)",
       "type": "locality",

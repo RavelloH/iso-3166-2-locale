@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 131822,
-      "name": "Dzielnica Wschodnia",
+      "name": "East",
       "name_default": "East",
       "native": "पूर्वी जिला",
       "type": "district",
@@ -183,7 +183,7 @@
     },
     {
       "id": 133235,
-      "name": "Dzielnica Północna",
+      "name": "North",
       "name_default": "North",
       "native": "उत्तरी जिला",
       "type": "district",
@@ -193,7 +193,7 @@
       "latitude": "27.66667000",
       "longitude": "88.50000000",
       "timezone": "Asia/Kolkata",
-      "wikiDataId": "Q693367",
+      "wikiDataId": null,
       "country_code": "IN",
       "state_code": "SK",
       "state_id": 4034,
@@ -237,7 +237,7 @@
     },
     {
       "id": 134008,
-      "name": "Dzielnica Południowa",
+      "name": "South",
       "name_default": "South",
       "native": "दक्षिण जिला",
       "type": "district",
@@ -247,7 +247,7 @@
       "latitude": "27.33333000",
       "longitude": "88.41667000",
       "timezone": "Asia/Kolkata",
-      "wikiDataId": "Q2061938",
+      "wikiDataId": null,
       "country_code": "IN",
       "state_code": "SK",
       "state_id": 4034,
@@ -255,7 +255,7 @@
     },
     {
       "id": 134405,
-      "name": "Dzielnica Zachodnia",
+      "name": "West",
       "name_default": "West",
       "native": "पश्चिमी जिला",
       "type": "district",
@@ -265,7 +265,7 @@
       "latitude": "27.33333000",
       "longitude": "88.25000000",
       "timezone": "Asia/Kolkata",
-      "wikiDataId": "Q549807",
+      "wikiDataId": null,
       "country_code": "IN",
       "state_code": "SK",
       "state_id": 4034,

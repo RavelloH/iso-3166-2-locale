@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -1056,7 +1042,7 @@
       "type": "adm3",
       "level": null,
       "parent_id": null,
-      "population": 2222,
+      "population": null,
       "latitude": "45.78706000",
       "longitude": "34.39197000",
       "timezone": "Europe/Simferopol",
@@ -3900,7 +3886,7 @@
       "type": "adm3",
       "level": null,
       "parent_id": null,
-      "population": 1755,
+      "population": null,
       "latitude": "45.59825000",
       "longitude": "33.83249000",
       "timezone": "Europe/Simferopol",
@@ -4656,7 +4642,7 @@
       "type": "district",
       "level": null,
       "parent_id": null,
-      "population": 1063,
+      "population": null,
       "latitude": "44.95690000",
       "longitude": "34.10225000",
       "timezone": "Europe/Simferopol",

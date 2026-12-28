@@ -5,11 +5,11 @@
     "code": "SX",
     "iso3": "SXM",
     "numeric_code": "534",
-    "name": "Sint Maarten (Dutch part)",
+    "name": "Sint Maarten",
     "name_default": "Sint Maarten (Dutch part)",
     "native": "Sint Maarten",
     "capital": "Philipsburg",
-    "phonecode": "1721",
+    "phonecode": "1",
     "currency": "XCG",
     "currency_name": "Caribbean guilder",
     "currency_symbol": "Cg",
@@ -23,7 +23,7 @@
     "nationality": "Sint Maarten",
     "timezones": [
       {
-        "zoneName": "America/Anguilla",
+        "zoneName": "America/Lower_Princes",
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",

@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -426,7 +391,7 @@
     },
     {
       "id": 16187,
-      "name": "Baie-सेंट पॉल",
+      "name": "Baie-Saint-Paul",
       "name_default": "Baie-Saint-Paul",
       "native": "Baie-Saint-Paul",
       "type": "city",
@@ -642,7 +607,7 @@
     },
     {
       "id": 16223,
-      "name": "Bois-des-फ़िलिओन",
+      "name": "Bois-des-Filion",
       "name_default": "Bois-des-Filion",
       "native": "Bois-des-Filion",
       "type": "city",
@@ -1038,7 +1003,7 @@
     },
     {
       "id": 16293,
-      "name": "दुकानदार",
+      "name": "चैंडलर",
       "name_default": "Chandler",
       "native": "Chandler",
       "type": "city",
@@ -1110,7 +1075,7 @@
     },
     {
       "id": 16311,
-      "name": "टोरंटो",
+      "name": "Châteauguay",
       "name_default": "Châteauguay",
       "native": "Châteauguay",
       "type": "city",
@@ -1254,7 +1219,7 @@
     },
     {
       "id": 16332,
-      "name": "Cookshire-ईटन",
+      "name": "Cookshire-Eaton",
       "name_default": "Cookshire-Eaton",
       "native": "Cookshire-Eaton",
       "type": "city",
@@ -2352,7 +2317,7 @@
     },
     {
       "id": 16582,
-      "name": "Lac-साइमन",
+      "name": "Lac-Simon",
       "name_default": "Lac-Simon",
       "native": "Lac-Simon",
       "type": "locality",
@@ -2388,7 +2353,7 @@
     },
     {
       "id": 16584,
-      "name": "टोरंटो",
+      "name": "Lacolle",
       "name_default": "Lacolle",
       "native": "Lacolle",
       "type": "municipality",
@@ -2478,7 +2443,7 @@
     },
     {
       "id": 17224,
-      "name": "ले पठार",
+      "name": "le Plateau",
       "name_default": "le Plateau",
       "native": "le Plateau",
       "type": "locality",
@@ -2622,7 +2587,7 @@
     },
     {
       "id": 16628,
-      "name": "Longueuil",
+      "name": "लोंगई",
       "name_default": "Longueuil",
       "native": "Longueuil",
       "type": "city",
@@ -3126,7 +3091,7 @@
     },
     {
       "id": 16705,
-      "name": "मोंट-Saint-Hilaire",
+      "name": "Mont-Saint-Hilaire",
       "name_default": "Mont-Saint-Hilaire",
       "native": "Mont-Saint-Hilaire",
       "type": "city",
@@ -3187,10 +3152,10 @@
       "level": "3",
       "parent_id": null,
       "population": 1800055,
-      "latitude": "45.50008000",
-      "longitude": "-73.68248000",
+      "latitude": "45.50884000",
+      "longitude": "-73.58781000",
       "timezone": "America/Toronto",
-      "wikiDataId": "Q2826806",
+      "wikiDataId": "Q340",
       "country_code": "CA",
       "state_code": "QC",
       "state_id": 873,
@@ -3378,7 +3343,7 @@
     },
     {
       "id": 16764,
-      "name": "Notre-Dame-ड-ग्रैस",
+      "name": "Notre-Dame-de-Grâce",
       "name_default": "Notre-Dame-de-Grâce",
       "native": "Notre-Dame-de-Grâce",
       "type": "section",
@@ -3708,7 +3673,7 @@
       "type": "locality",
       "level": "4",
       "parent_id": "16947",
-      "population": 7104,
+      "population": null,
       "latitude": "48.50009000",
       "longitude": "-71.78241000",
       "timezone": "America/Toronto",
@@ -3846,7 +3811,7 @@
     },
     {
       "id": 16881,
-      "name": "पश्चाताप",
+      "name": "Repentigny",
       "name_default": "Repentigny",
       "native": "Repentigny",
       "type": "city",
@@ -3954,7 +3919,7 @@
     },
     {
       "id": 16895,
-      "name": "Rivière-रूज",
+      "name": "Rivière-Rouge",
       "name_default": "Rivière-Rouge",
       "native": "Rivière-Rouge",
       "type": "city",
@@ -4170,7 +4135,7 @@
     },
     {
       "id": 16919,
-      "name": "सेंट-André-Avellin",
+      "name": "Saint-André-Avellin",
       "name_default": "Saint-André-Avellin",
       "native": "Saint-André-Avellin",
       "type": "municipality",
@@ -4188,7 +4153,7 @@
     },
     {
       "id": 16920,
-      "name": "सेंट-Anselme",
+      "name": "Saint-Anselme",
       "name_default": "Saint-Anselme",
       "native": "Saint-Anselme",
       "type": "municipality",
@@ -4224,7 +4189,7 @@
     },
     {
       "id": 16923,
-      "name": "सेंट-Augustin",
+      "name": "Saint-Augustin",
       "name_default": "Saint-Augustin",
       "native": "Saint-Augustin",
       "type": "city",
@@ -4260,7 +4225,7 @@
     },
     {
       "id": 16925,
-      "name": "Saint-Barnabé-सूद",
+      "name": "Saint-Barnabé-Sud",
       "name_default": "Saint-Barnabé-Sud",
       "native": "Saint-Barnabé-Sud",
       "type": "city",
@@ -4548,7 +4513,7 @@
     },
     {
       "id": 16940,
-      "name": "सेंट-Elzear",
+      "name": "Saint-Elzéar",
       "name_default": "Saint-Elzéar",
       "native": "Saint-Elzéar",
       "type": "city",
@@ -4584,7 +4549,7 @@
     },
     {
       "id": 16941,
-      "name": "सेंट-Eustache",
+      "name": "Saint-Eustache",
       "name_default": "Saint-Eustache",
       "native": "Saint-Eustache",
       "type": "city",
@@ -4764,7 +4729,7 @@
     },
     {
       "id": 16951,
-      "name": "सेंट-Hyacinthe",
+      "name": "Saint-Hyacinthe",
       "name_default": "Saint-Hyacinthe",
       "native": "Saint-Hyacinthe",
       "type": "city",
@@ -5142,7 +5107,7 @@
     },
     {
       "id": 16973,
-      "name": "सेंट-Nazaire",
+      "name": "Saint-Nazaire",
       "name_default": "Saint-Nazaire",
       "native": "Saint-Nazaire",
       "type": "municipality",
@@ -5268,7 +5233,7 @@
     },
     {
       "id": 16980,
-      "name": "Saint-प्रधानमंत्री",
+      "name": "Saint-Prime",
       "name_default": "Saint-Prime",
       "native": "Saint-Prime",
       "type": "municipality",
@@ -5304,7 +5269,7 @@
     },
     {
       "id": 16982,
-      "name": "सेंट-Raymond",
+      "name": "Saint-Raymond",
       "name_default": "Saint-Raymond",
       "native": "Saint-Raymond",
       "type": "city",
@@ -5430,7 +5395,7 @@
     },
     {
       "id": 16989,
-      "name": "सेंट-Tite",
+      "name": "Saint-Tite",
       "name_default": "Saint-Tite",
       "native": "Saint-Tite",
       "type": "city",
@@ -5466,7 +5431,7 @@
     },
     {
       "id": 16991,
-      "name": "सेंट Zotique",
+      "name": "Saint-Zotique",
       "name_default": "Saint-Zotique",
       "native": "Saint-Zotique",
       "type": "city",
@@ -5754,7 +5719,7 @@
     },
     {
       "id": 17008,
-      "name": "Sainte-मार्टिन",
+      "name": "Sainte-Martine",
       "name_default": "Sainte-Martine",
       "native": "Sainte-Martine",
       "type": "municipality",
@@ -5772,7 +5737,7 @@
     },
     {
       "id": 17009,
-      "name": "Sainte-सोफी",
+      "name": "Sainte-Sophie",
       "name_default": "Sainte-Sophie",
       "native": "Sainte-Sophie",
       "type": "municipality",
@@ -6240,7 +6205,7 @@
     },
     {
       "id": 17144,
-      "name": "वले-Jonction",
+      "name": "Vallée-Jonction",
       "name_default": "Vallée-Jonction",
       "native": "Vallée-Jonction",
       "type": "municipality",
@@ -6294,7 +6259,7 @@
     },
     {
       "id": 17152,
-      "name": "Venise-en-क्यूबेक",
+      "name": "Venise-en-Québec",
       "name_default": "Venise-en-Québec",
       "native": "Venise-en-Québec",
       "type": "municipality",

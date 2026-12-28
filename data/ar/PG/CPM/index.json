@@ -27,7 +27,7 @@
         "gmtOffset": 39600,
         "gmtOffsetName": "UTC+11:00",
         "abbreviation": "BST",
-        "tzName": "Bougainville Standard Time[6"
+        "tzName": "Bougainville Standard Time"
       },
       {
         "zoneName": "Pacific/Port_Moresby",
@@ -48,7 +48,7 @@
     "iso2": "CPM",
     "iso3166_2": "PG-CPM",
     "fips_code": "01",
-    "name": "مركزي",
+    "name": "المحافظة الوسطى",
     "name_default": "Central",
     "native": "Central",
     "type": "province",
@@ -102,7 +102,7 @@
       "id": 81055,
       "name": "كايروكو-هيري",
       "name_default": "Kairuku-Hiri",
-      "native": "Seal-seal",
+      "native": "Kairuku-Hiri",
       "type": "area",
       "level": null,
       "parent_id": null,
@@ -110,7 +110,7 @@
       "latitude": "-9.13648000",
       "longitude": "147.27905000",
       "timezone": "Pacific/Port_Moresby",
-      "wikiDataId": null,
+      "wikiDataId": "Q1776183",
       "country_code": "PG",
       "state_code": "CPM",
       "state_id": 4847,

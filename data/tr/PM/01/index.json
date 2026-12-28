@@ -5,7 +5,7 @@
     "code": "PM",
     "iso3": "SPM",
     "numeric_code": "666",
-    "name": "Saint Pierre Ve Miquelon",
+    "name": "Saint Pierre ve Miquelon",
     "name_default": "Saint Pierre and Miquelon",
     "native": "Saint-Pierre-et-Miquelon",
     "capital": "Saint-Pierre",
@@ -26,8 +26,8 @@
         "zoneName": "America/Miquelon",
         "gmtOffset": -10800,
         "gmtOffsetName": "UTC-03:00",
-        "abbreviation": "PMDT",
-        "tzName": "Pierre & Miquelon Daylight Time"
+        "abbreviation": "PMST",
+        "tzName": "Saint Pierre & Miquelon Standard Time"
       }
     ],
     "latitude": "46.83333333",
@@ -63,7 +63,7 @@
       "type": null,
       "level": null,
       "parent_id": null,
-      "population": null,
+      "population": 596,
       "latitude": "47.09722222",
       "longitude": "-56.38138889",
       "timezone": "America/Miquelon",
@@ -81,7 +81,7 @@
       "type": null,
       "level": null,
       "parent_id": null,
-      "population": null,
+      "population": 5194,
       "latitude": "46.77833333",
       "longitude": "-56.17750000",
       "timezone": "America/Miquelon",

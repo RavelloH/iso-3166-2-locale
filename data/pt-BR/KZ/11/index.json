@@ -12,7 +12,7 @@
     "phonecode": "7",
     "currency": "KZT",
     "currency_name": "Kazakhstani tenge",
-    "currency_symbol": "лв",
+    "currency_symbol": "₸",
     "tld": ".kz",
     "population": 20407844,
     "gdp": 300538,
@@ -33,15 +33,15 @@
         "zoneName": "Asia/Aqtau",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Aqtobe",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Atyrau",
@@ -54,8 +54,8 @@
         "zoneName": "Asia/Oral",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "ORAT",
-        "tzName": "Oral Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Qostanay",
@@ -127,7 +127,7 @@
       "latitude": "53.29617000",
       "longitude": "69.59997000",
       "timezone": "Asia/Almaty",
-      "wikiDataId": "Q622740",
+      "wikiDataId": "Q6354066",
       "country_code": "KZ",
       "state_code": "11",
       "state_id": 145,
@@ -155,7 +155,7 @@
       "id": 65619,
       "name": "Astrakhanka",
       "name_default": "Astrakhanka",
-      "native": "Астрахань",
+      "native": "Астраханка",
       "type": "village",
       "level": "4",
       "parent_id": null,
@@ -207,7 +207,7 @@
     },
     {
       "id": 65647,
-      "name": "Melhor ser",
+      "name": "Bestobe",
       "name_default": "Bestobe",
       "native": "Бестөбе",
       "type": "town",
@@ -397,7 +397,7 @@
       "latitude": "51.69946000",
       "longitude": "70.99457000",
       "timezone": "Asia/Almaty",
-      "wikiDataId": null,
+      "wikiDataId": "Q3811195",
       "country_code": "KZ",
       "state_code": "11",
       "state_id": 145,
@@ -433,7 +433,7 @@
       "latitude": "52.83489000",
       "longitude": "70.78861000",
       "timezone": "Asia/Almaty",
-      "wikiDataId": "Q27352739",
+      "wikiDataId": "Q4442183",
       "country_code": "KZ",
       "state_code": "11",
       "state_id": 145,

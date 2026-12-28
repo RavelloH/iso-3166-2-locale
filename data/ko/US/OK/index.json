@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -239,7 +239,7 @@
     "fips_code": "40",
     "name": "오클라호마",
     "name_default": "Oklahoma",
-    "native": "Oklahola",
+    "native": "Oklahoma",
     "type": "state",
     "level": "1",
     "parent_id": null,
@@ -667,7 +667,7 @@
     },
     {
       "id": 112702,
-      "name": "갈아 바수다",
+      "name": "Bray",
       "name_default": "Bray",
       "native": "Bray",
       "type": "town",
@@ -721,7 +721,7 @@
     },
     {
       "id": 112842,
-      "name": "부러진 활",
+      "name": "Broken Bow",
       "name_default": "Broken Bow",
       "native": "Broken Bow",
       "type": "city",
@@ -739,7 +739,7 @@
     },
     {
       "id": 113008,
-      "name": "물소",
+      "name": "Buffalo",
       "name_default": "Buffalo",
       "native": "Buffalo",
       "type": "town",
@@ -811,7 +811,7 @@
     },
     {
       "id": 113155,
-      "name": "은닉처",
+      "name": "Cache",
       "name_default": "Cache",
       "native": "Cache",
       "type": "city",
@@ -1207,7 +1207,7 @@
     },
     {
       "id": 114523,
-      "name": "상업",
+      "name": "Commerce",
       "name_default": "Commerce",
       "native": "Commerce",
       "type": "city",
@@ -1279,7 +1279,7 @@
     },
     {
       "id": 114794,
-      "name": "초승달",
+      "name": "Crescent",
       "name_default": "Crescent",
       "native": "Crescent",
       "type": "city",
@@ -1801,7 +1801,7 @@
     },
     {
       "id": 117491,
-      "name": "화강암",
+      "name": "Granite",
       "name_default": "Granite",
       "native": "Granite",
       "type": "town",
@@ -1819,7 +1819,7 @@
     },
     {
       "id": 117754,
-      "name": "작은 숲",
+      "name": "Grove",
       "name_default": "Grove",
       "native": "Grove",
       "type": "city",
@@ -2197,7 +2197,7 @@
     },
     {
       "id": 119153,
-      "name": "어치",
+      "name": "Jay",
       "name_default": "Jay",
       "native": "Jay",
       "type": "city",
@@ -2251,7 +2251,7 @@
     },
     {
       "id": 119344,
-      "name": "정당성",
+      "name": "Justice",
       "name_default": "Justice",
       "native": "Justice",
       "type": "locality",
@@ -2773,7 +2773,7 @@
     },
     {
       "id": 121691,
-      "name": "자오선",
+      "name": "Meridian",
       "name_default": "Meridian",
       "native": "Meridian",
       "type": "city",
@@ -3061,7 +3061,7 @@
     },
     {
       "id": 122916,
-      "name": "고귀한",
+      "name": "Noble",
       "name_default": "Noble",
       "native": "Noble",
       "type": "city",
@@ -3261,7 +3261,7 @@
       "id": 123492,
       "name": "울로가",
       "name_default": "Oologah",
-      "native": "OOLOGAH",
+      "native": "Oologah",
       "type": "town",
       "level": "3",
       "parent_id": null,
@@ -3367,7 +3367,7 @@
     },
     {
       "id": 123934,
-      "name": "폰니족",
+      "name": "Pawnee",
       "name_default": "Pawnee",
       "native": "Pawnee",
       "type": "city",
@@ -3439,7 +3439,7 @@
     },
     {
       "id": 124270,
-      "name": "분홍색",
+      "name": "Pink",
       "name_default": "Pink",
       "native": "Pink",
       "type": "town",
@@ -3727,7 +3727,7 @@
     },
     {
       "id": 126145,
-      "name": "세미놀족",
+      "name": "Seminole",
       "name_default": "Seminole",
       "native": "Seminole",
       "type": "city",
@@ -3979,7 +3979,7 @@
     },
     {
       "id": 127195,
-      "name": "황",
+      "name": "Sulphur",
       "name_default": "Sulphur",
       "native": "Sulphur",
       "type": "city",
@@ -4231,7 +4231,7 @@
     },
     {
       "id": 128181,
-      "name": "녹청",
+      "name": "Verdigris",
       "name_default": "Verdigris",
       "native": "Verdigris",
       "type": "town",
@@ -4285,7 +4285,7 @@
     },
     {
       "id": 128329,
-      "name": "마부",
+      "name": "Wagoner",
       "name_default": "Wagoner",
       "native": "Wagoner",
       "type": "city",
@@ -4573,7 +4573,7 @@
     },
     {
       "id": 129654,
-      "name": "예일 대학",
+      "name": "Yale",
       "name_default": "Yale",
       "native": "Yale",
       "type": "city",

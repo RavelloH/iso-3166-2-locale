@@ -5,10 +5,10 @@
     "code": "MX",
     "iso3": "MEX",
     "numeric_code": "484",
-    "name": "Mexico",
+    "name": "Mec'hiko",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -350,7 +350,7 @@
     },
     {
       "id": 68343,
-      "name": "Arena 1ra. Rann",
+      "name": "Arena 1ra. Sección",
       "name_default": "Arena 1ra. Sección",
       "native": "Arena 1ra. Sección",
       "type": "locality",
@@ -494,7 +494,7 @@
     },
     {
       "id": 68512,
-      "name": "Banderas (Guatacalca 2da. Rann)",
+      "name": "Banderas (Guatacalca 2da. Sección)",
       "name_default": "Banderas (Guatacalca 2da. Sección)",
       "native": "Banderas (Guatacalca 2da. Sección)",
       "type": "locality",
@@ -638,7 +638,7 @@
     },
     {
       "id": 68618,
-      "name": "Blasillo 1ra. Rann (Nicolás Bravo)",
+      "name": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "name_default": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "native": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "type": "locality",
@@ -854,7 +854,7 @@
     },
     {
       "id": 68806,
-      "name": "Kabitan Felipe Castellanos Díaz (San Pedro)",
+      "name": "Capitán Felipe Castellanos Díaz (San Pedro)",
       "name_default": "Capitán Felipe Castellanos Díaz (San Pedro)",
       "native": "Capitán Felipe Castellanos Díaz (San Pedro)",
       "type": "locality",
@@ -1124,7 +1124,7 @@
     },
     {
       "id": 69493,
-      "name": "Corriente 1ra. Rann",
+      "name": "Corriente 1ra. Sección",
       "name_default": "Corriente 1ra. Sección",
       "native": "Corriente 1ra. Sección",
       "type": "locality",
@@ -1160,7 +1160,7 @@
     },
     {
       "id": 69663,
-      "name": "Cúlico 2da. Rann",
+      "name": "Cúlico 2da. Sección",
       "name_default": "Cúlico 2da. Sección",
       "native": "Cúlico 2da. Sección",
       "type": "locality",
@@ -1178,7 +1178,7 @@
     },
     {
       "id": 69637,
-      "name": "Cumuapa 1ra. Rann",
+      "name": "Cumuapa 1ra. Sección",
       "name_default": "Cumuapa 1ra. Sección",
       "native": "Cumuapa 1ra. Sección",
       "type": "locality",
@@ -1436,7 +1436,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 12,
+      "population": null,
       "latitude": "18.31413000",
       "longitude": "-93.28499000",
       "timezone": "America/Mexico_City",
@@ -1494,7 +1494,7 @@
       "latitude": "17.74058000",
       "longitude": "-91.76635000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q10758396",
+      "wikiDataId": "Q6330764",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -1790,7 +1790,7 @@
     },
     {
       "id": 70649,
-      "name": "Habanero 1ra. Rann (Venustiano Carranza)",
+      "name": "Habanero 1ra. Sección (Venustiano Carranza)",
       "name_default": "Habanero 1ra. Sección (Venustiano Carranza)",
       "native": "Habanero 1ra. Sección (Venustiano Carranza)",
       "type": "locality",
@@ -1908,7 +1908,7 @@
       "latitude": "17.83366000",
       "longitude": "-93.38926000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20146492",
+      "wikiDataId": "Q1962816",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -2098,7 +2098,7 @@
       "id": 70994,
       "name": "Jalupa",
       "name_default": "Jalupa",
-      "native": "Pie",
+      "native": "Jalupa",
       "type": "locality",
       "level": "3",
       "parent_id": "70977",
@@ -2160,7 +2160,7 @@
       "latitude": "18.08984000",
       "longitude": "-92.13807000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20149648",
+      "wikiDataId": "Q2669544",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -2708,7 +2708,7 @@
     },
     {
       "id": 72060,
-      "name": "Mecoacán 2da. Rann (San Lorenzo)",
+      "name": "Mecoacán 2da. Sección (San Lorenzo)",
       "name_default": "Mecoacán 2da. Sección (San Lorenzo)",
       "native": "Mecoacán 2da. Sección (San Lorenzo)",
       "type": "locality",
@@ -2780,7 +2780,7 @@
     },
     {
       "id": 72133,
-      "name": "Miguel Hidalgo 2da. Rann B (La Natividad)",
+      "name": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "name_default": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "native": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "type": "locality",
@@ -2798,7 +2798,7 @@
     },
     {
       "id": 72200,
-      "name": "Menez Meur",
+      "name": "Monte Grande",
       "name_default": "Monte Grande",
       "native": "Monte Grande",
       "type": "locality",
@@ -2834,7 +2834,7 @@
     },
     {
       "id": 72235,
-      "name": "Morelos Piedra 3ra. Rann",
+      "name": "Morelos Piedra 3ra. Sección",
       "name_default": "Morelos Piedra 3ra. Sección",
       "native": "Morelos Piedra 3ra. Sección",
       "type": "locality",
@@ -3122,7 +3122,7 @@
     },
     {
       "id": 72521,
-      "name": "Oriente 1ra. Rann",
+      "name": "Oriente 1ra. Sección",
       "name_default": "Oriente 1ra. Sección",
       "native": "Oriente 1ra. Sección",
       "type": "locality",
@@ -3158,7 +3158,7 @@
     },
     {
       "id": 72523,
-      "name": "Oriente 2da. Rann (Palma Huaca)",
+      "name": "Oriente 2da. Sección (Palma Huaca)",
       "name_default": "Oriente 2da. Sección (Palma Huaca)",
       "native": "Oriente 2da. Sección (Palma Huaca)",
       "type": "locality",
@@ -3176,7 +3176,7 @@
     },
     {
       "id": 72524,
-      "name": "Oriente 2da. Rann (San Cayetano)",
+      "name": "Oriente 2da. Sección (San Cayetano)",
       "name_default": "Oriente 2da. Sección (San Cayetano)",
       "native": "Oriente 2da. Sección (San Cayetano)",
       "type": "locality",
@@ -3301,24 +3301,6 @@
       "country_id": 142
     },
     {
-      "id": 72642,
-      "name": "Paraiso",
-      "name_default": "Paraiso",
-      "native": "Paraíso",
-      "type": "locality",
-      "level": "3",
-      "parent_id": "170136",
-      "population": 25555,
-      "latitude": "18.40116000",
-      "longitude": "-93.21406000",
-      "timezone": "America/Mexico_City",
-      "wikiDataId": "Q2072540",
-      "country_code": "MX",
-      "state_code": "TAB",
-      "state_id": 3454,
-      "country_id": 142
-    },
-    {
       "id": 170136,
       "name": "Paraíso",
       "name_default": "Paraíso",
@@ -3337,10 +3319,28 @@
       "country_id": 142
     },
     {
+      "id": 72642,
+      "name": "Paraiso",
+      "name_default": "Paraiso",
+      "native": "Paraíso",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "170136",
+      "population": 25555,
+      "latitude": "18.40116000",
+      "longitude": "-93.21406000",
+      "timezone": "America/Mexico_City",
+      "wikiDataId": "Q2072540",
+      "country_code": "MX",
+      "state_code": "TAB",
+      "state_id": 3454,
+      "country_id": 142
+    },
+    {
       "id": 72656,
       "name": "Parilla",
       "name_default": "Parilla",
-      "native": "En la pareja",
+      "native": "Parilla",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -3752,7 +3752,7 @@
     },
     {
       "id": 73183,
-      "name": "Río Seco 2da. Rann (Santiaguito)",
+      "name": "Río Seco 2da. Sección (Santiaguito)",
       "name_default": "Río Seco 2da. Sección (Santiaguito)",
       "native": "Río Seco 2da. Sección (Santiaguito)",
       "type": "locality",
@@ -3788,7 +3788,7 @@
     },
     {
       "id": 73221,
-      "name": "Saloya 2da. Rann",
+      "name": "Saloya 2da. Sección",
       "name_default": "Saloya 2da. Sección",
       "native": "Saloya 2da. Sección",
       "type": "locality",
@@ -3878,7 +3878,7 @@
     },
     {
       "id": 74864,
-      "name": "Santana 2da. Rann B (La Palma)",
+      "name": "Santana 2da. Sección B (La Palma)",
       "name_default": "Santana 2da. Sección B (La Palma)",
       "native": "Santana 2da. Sección B (La Palma)",
       "type": "locality",
@@ -4094,7 +4094,7 @@
     },
     {
       "id": 75278,
-      "name": "Tecoluta 2da. Rann",
+      "name": "Tecoluta 2da. Sección",
       "name_default": "Tecoluta 2da. Sección",
       "native": "Tecoluta 2da. Sección",
       "type": "locality",
@@ -4238,7 +4238,7 @@
     },
     {
       "id": 75770,
-      "name": "Tres Bocas 1ra. Rann",
+      "name": "Tres Bocas 1ra. Sección",
       "name_default": "Tres Bocas 1ra. Sección",
       "native": "Tres Bocas 1ra. Sección",
       "type": "locality",

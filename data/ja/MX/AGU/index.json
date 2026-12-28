@@ -8,7 +8,7 @@
     "name": "メキシコ",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -314,7 +314,7 @@
     },
     {
       "id": 68844,
-      "name": "カルタヘナ [Fraccionamiento]",
+      "name": "カルタヘナ",
       "name_default": "Cartagena [Fraccionamiento]",
       "native": "Cartagena [Fraccionamiento]",
       "type": "locality",
@@ -424,7 +424,7 @@
       "id": 69510,
       "name": "コトリナ",
       "name_default": "Cotorina",
-      "native": "Cotorino",
+      "native": "Cotorina",
       "type": "locality",
       "level": "3",
       "parent_id": "68127",
@@ -710,7 +710,7 @@
     },
     {
       "id": 70535,
-      "name": "イグナシオ・サラゴサ将軍",
+      "name": "General Ignacio Zaragoza",
       "name_default": "General Ignacio Zaragoza",
       "native": "General Ignacio Zaragoza",
       "type": "locality",
@@ -1916,7 +1916,7 @@
     },
     {
       "id": 75915,
-      "name": "Valle Huejúcar (フラッチョナミエント人気) [フラッチョナミエント]",
+      "name": "Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]",
       "name_default": "Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]",
       "native": "Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]",
       "type": "locality",

@@ -43,7 +43,7 @@
     "fips_code": "68",
     "name": "ウブリテンガ",
     "name_default": "Oubritenga",
-    "native": "Ouutanga",
+    "native": "Oubritenga",
     "type": "province",
     "level": "2",
     "parent_id": "3125",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q1142026",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9247,
+      "name": "ザンイアレ",
+      "name_default": "Ziniaré",
+      "native": "Ziniaré",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 33296,
+      "latitude": "12.58186000",
+      "longitude": "-1.29710000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q15647343",
+      "country_code": "BF",
+      "state_code": "OUB",
+      "state_id": 3141,
+      "country_id": 35
+    }
+  ]
 }

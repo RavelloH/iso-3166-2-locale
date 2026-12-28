@@ -8,7 +8,7 @@
     "name": "Meksika",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -188,7 +188,7 @@
     },
     {
       "id": 169381,
-      "name": "Ahuacatlán (belediye), Nayarit",
+      "name": "Ahuacatlán",
       "name_default": "Ahuacatlán",
       "native": "Ahuacatlán",
       "type": "municipality",
@@ -2222,7 +2222,7 @@
     },
     {
       "id": 169392,
-      "name": "Santa María del Oro (belediye), Nayarit",
+      "name": "Santa María del Oro",
       "name_default": "Santa María del Oro",
       "native": "Santa María del Oro",
       "type": "municipality",
@@ -2510,7 +2510,7 @@
     },
     {
       "id": 169396,
-      "name": "Tuxpan (belediye), Nayarit",
+      "name": "Tuxpan",
       "name_default": "Tuxpan",
       "native": "Tuxpan",
       "type": "municipality",

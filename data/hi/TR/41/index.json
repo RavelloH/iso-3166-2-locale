@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -41,7 +41,7 @@
     "iso2": "41",
     "iso3166_2": "TR-41",
     "fips_code": "41",
-    "name": "Kocaeli",
+    "name": "कोकाएली",
     "name_default": "Kocaeli",
     "native": "Kocaeli",
     "type": "province",
@@ -75,7 +75,7 @@
     },
     {
       "id": 108807,
-      "name": "इस्तांबुल",
+      "name": "चायुरोवा",
       "name_default": "Çayırova",
       "native": "Çayırova",
       "type": "adm2",
@@ -129,7 +129,7 @@
     },
     {
       "id": 107497,
-      "name": "इस्तांबुल",
+      "name": "दिलोवासी",
       "name_default": "Dilovası",
       "native": "Dilovası",
       "type": "city",
@@ -255,7 +255,7 @@
     },
     {
       "id": 108077,
-      "name": "Korfez",
+      "name": "कोर्फेज़",
       "name_default": "Körfez",
       "native": "Körfez",
       "type": "adm2",

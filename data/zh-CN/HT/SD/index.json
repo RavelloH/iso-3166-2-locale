@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "19.00000000",
@@ -43,7 +43,7 @@
     "fips_code": "12",
     "name": "南方",
     "name_default": "Sud",
-    "native": "Soudoir",
+    "native": "Sud",
     "type": "department",
     "level": "1",
     "parent_id": null,
@@ -165,7 +165,7 @@
     },
     {
       "id": 55099,
-      "name": "白葡萄酒之芳",
+      "name": "Fond des Blancs",
       "name_default": "Fond des Blancs",
       "native": "Fond des Blancs",
       "type": "city",
@@ -183,7 +183,7 @@
     },
     {
       "id": 55115,
-      "name": "江东",
+      "name": "Koto",
       "name_default": "Koto",
       "native": "Koto",
       "type": "city",
@@ -201,7 +201,7 @@
     },
     {
       "id": 55120,
-      "name": "英国人",
+      "name": "Les Anglais",
       "name_default": "Les Anglais",
       "native": "Les Anglais",
       "type": "city",

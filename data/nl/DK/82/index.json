@@ -43,7 +43,7 @@
     "fips_code": "18",
     "name": "Midden-Denemarken",
     "name_default": "Central Denmark",
-    "native": "Central Danmark",
+    "native": "Region Midtjylland",
     "type": "region",
     "level": "1",
     "parent_id": null,
@@ -76,7 +76,7 @@
     {
       "id": 30994,
       "name": "Aarhus Kommune",
-      "name_default": "Aarhus Kommune",
+      "name_default": "Aarhus Municipality",
       "native": "Aarhus Kommune",
       "type": "city",
       "level": null,
@@ -274,7 +274,7 @@
     {
       "id": 30639,
       "name": "Favrskov Kommune",
-      "name_default": "Favrskov Kommune",
+      "name_default": "Favrskov Municipality",
       "native": "Favrskov Kommune",
       "type": "city",
       "level": null,
@@ -454,7 +454,7 @@
     {
       "id": 30699,
       "name": "Hedensted Kommune",
-      "name_default": "Hedensted Kommune",
+      "name_default": "Hedensted Municipality",
       "native": "Hedensted Kommune",
       "type": "city",
       "level": null,
@@ -490,7 +490,7 @@
     {
       "id": 30706,
       "name": "Herning Kommune",
-      "name_default": "Herning Kommune",
+      "name_default": "Herning Municipality",
       "native": "Herning Kommune",
       "type": "city",
       "level": null,
@@ -562,7 +562,7 @@
     {
       "id": 30720,
       "name": "Holstebro Kommune",
-      "name_default": "Holstebro Kommune",
+      "name_default": "Holstebro Municipality",
       "native": "Holstebro Kommune",
       "type": "adm2",
       "level": null,
@@ -634,7 +634,7 @@
     {
       "id": 30726,
       "name": "Horsens Kommune",
-      "name_default": "Horsens Kommune",
+      "name_default": "Horsens Municipality",
       "native": "Horsens Kommune",
       "type": "city",
       "level": null,
@@ -706,7 +706,7 @@
     {
       "id": 30744,
       "name": "Ikast-Brande Kommune",
-      "name_default": "Ikast-Brande Kommune",
+      "name_default": "Ikast-Brande Municipality",
       "native": "Ikast-Brande Kommune",
       "type": "city",
       "level": null,
@@ -805,7 +805,7 @@
       "latitude": "56.10845000",
       "longitude": "10.06986000",
       "timezone": "Europe/Copenhagen",
-      "wikiDataId": "Q23746178",
+      "wikiDataId": "Q6427905",
       "country_code": "DK",
       "state_code": "82",
       "state_id": 1531,
@@ -850,7 +850,7 @@
     {
       "id": 30779,
       "name": "Lemvig Kommune",
-      "name_default": "Lemvig Kommune",
+      "name_default": "Lemvig Municipality",
       "native": "Lemvig Kommune",
       "type": "adm2",
       "level": null,
@@ -958,7 +958,7 @@
     {
       "id": 30813,
       "name": "Norddjurs Kommune",
-      "name_default": "Norddjurs Kommune",
+      "name_default": "Norddjurs Municipality",
       "native": "Norddjurs Kommune",
       "type": "city",
       "level": null,
@@ -994,7 +994,7 @@
     {
       "id": 30828,
       "name": "Odder Kommune",
-      "name_default": "Odder Kommune",
+      "name_default": "Odder Municipality",
       "native": "Odder Kommune",
       "type": "adm2",
       "level": null,
@@ -1030,7 +1030,7 @@
     {
       "id": 30839,
       "name": "Randers Kommune",
-      "name_default": "Randers Kommune",
+      "name_default": "Randers Municipality",
       "native": "Randers Kommune",
       "type": "city",
       "level": null,
@@ -1066,7 +1066,7 @@
     {
       "id": 30844,
       "name": "Ringkøbing-Skjern Kommune",
-      "name_default": "Ringkøbing-Skjern Kommune",
+      "name_default": "Ringkøbing-Skjern Municipality",
       "native": "Ringkøbing-Skjern Kommune",
       "type": "city",
       "level": null,
@@ -1156,7 +1156,7 @@
     {
       "id": 30865,
       "name": "Samsø Kommune",
-      "name_default": "Samsø Kommune",
+      "name_default": "Samsø Municipality",
       "native": "Samsø Kommune",
       "type": "city",
       "level": null,
@@ -1192,7 +1192,7 @@
     {
       "id": 30868,
       "name": "Silkeborg Kommune",
-      "name_default": "Silkeborg Kommune",
+      "name_default": "Silkeborg Municipality",
       "native": "Silkeborg Kommune",
       "type": "adm2",
       "level": null,
@@ -1228,7 +1228,7 @@
     {
       "id": 30873,
       "name": "Skanderborg Kommune",
-      "name_default": "Skanderborg Kommune",
+      "name_default": "Skanderborg Municipality",
       "native": "Skanderborg Kommune",
       "type": "city",
       "level": null,
@@ -1264,7 +1264,7 @@
     {
       "id": 30876,
       "name": "Skive Kommune",
-      "name_default": "Skive Kommune",
+      "name_default": "Skive Municipality",
       "native": "Skive Kommune",
       "type": "city",
       "level": null,
@@ -1462,7 +1462,7 @@
     {
       "id": 30910,
       "name": "Struer Kommune",
-      "name_default": "Struer Kommune",
+      "name_default": "Struer Municipality",
       "native": "Struer Kommune",
       "type": "adm2",
       "level": null,
@@ -1516,7 +1516,7 @@
     {
       "id": 30923,
       "name": "Syddjurs Kommune",
-      "name_default": "Syddjurs Kommune",
+      "name_default": "Syddjurs Municipality",
       "native": "Syddjurs Kommune",
       "type": "city",
       "level": null,
@@ -1678,7 +1678,7 @@
     {
       "id": 30973,
       "name": "Viborg Kommune",
-      "name_default": "Viborg Kommune",
+      "name_default": "Viborg Municipality",
       "native": "Viborg Kommune",
       "type": "city",
       "level": null,

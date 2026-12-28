@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "372",
-    "population": 54520,
+    "population": 133621,
     "latitude": "1.33502050",
     "longitude": "34.39763560",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1229921",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110909,
+      "name": "卡普乔瓦",
+      "name_default": "Kapchorwa",
+      "native": "Kapchorwa",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 51200,
+      "latitude": "1.40096000",
+      "longitude": "34.45038000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q2203142",
+      "country_code": "UG",
+      "state_code": "206",
+      "state_id": 432,
+      "country_id": 229
+    }
+  ]
 }

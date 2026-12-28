@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -216,13 +216,13 @@
     "iso2": "AST",
     "iso3166_2": "RU-AST",
     "fips_code": "07",
-    "name": "Astrakan",
+    "name": "Astrachan",
     "name_default": "Astrakhan",
     "native": "Астрахань",
     "type": "administrative region",
     "level": "1",
     "parent_id": null,
-    "population": 520339,
+    "population": 1021287,
     "latitude": "46.34983080",
     "longitude": "48.03262030",
     "timezone": "Europe/Astrakhan",
@@ -251,7 +251,7 @@
     {
       "id": 97531,
       "name": "Akhtubinskiy Rayon",
-      "name_default": "Akhtubinskiy Rayon",
+      "name_default": "Akhtubinsky District",
       "native": "Ахтубинский район",
       "type": "city",
       "level": null,
@@ -611,7 +611,7 @@
     {
       "id": 100849,
       "name": "Privolzhskiy Rayon",
-      "name_default": "Privolzhskiy Rayon",
+      "name_default": "Privolzhsky District",
       "native": "Приволжский район",
       "type": "city",
       "level": null,
@@ -756,7 +756,7 @@
       "id": 102156,
       "name": "Uvary",
       "name_default": "Uvary",
-      "native": "Увари",
+      "native": "Увары",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -882,7 +882,7 @@
       "id": 102706,
       "name": "Zenzeli",
       "name_default": "Zenzeli",
-      "native": "Зенцели",
+      "native": "Зензели",
       "type": "city",
       "level": null,
       "parent_id": null,

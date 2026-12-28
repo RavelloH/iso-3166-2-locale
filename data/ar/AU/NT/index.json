@@ -51,13 +51,6 @@
         "tzName": "Australian Central Standard Time"
       },
       {
-        "zoneName": "Australia/Currie",
-        "gmtOffset": 36000,
-        "gmtOffsetName": "UTC+10:00",
-        "abbreviation": "AEST",
-        "tzName": "Australian Eastern Standard Time"
-      },
-      {
         "zoneName": "Australia/Darwin",
         "gmtOffset": 34200,
         "gmtOffsetName": "UTC+09:30",
@@ -375,7 +368,7 @@
     },
     {
       "id": 4761,
-      "name": "بستان جوز الهند",
+      "name": "Coconut Grove",
       "name_default": "Coconut Grove",
       "native": "Coconut Grove",
       "type": "locality",
@@ -465,7 +458,7 @@
     },
     {
       "id": 5027,
-      "name": "سائق",
+      "name": "Driver",
       "name_default": "Driver",
       "native": "Driver",
       "type": "locality",
@@ -627,7 +620,7 @@
     },
     {
       "id": 5443,
-      "name": "رمادي",
+      "name": "Gray",
       "name_default": "Gray",
       "native": "Gray",
       "type": "locality",
@@ -933,7 +926,7 @@
     },
     {
       "id": 5995,
-      "name": "أنحف",
+      "name": "Leanyer",
       "name_default": "Leanyer",
       "native": "Leanyer",
       "type": "locality",
@@ -1195,7 +1188,7 @@
       "latitude": "-14.73081000",
       "longitude": "134.73102000",
       "timezone": "Australia/Darwin",
-      "wikiDataId": null,
+      "wikiDataId": "Q21074864",
       "country_code": "AU",
       "state_code": "NT",
       "state_id": 3910,
@@ -1401,7 +1394,7 @@
     },
     {
       "id": 7485,
-      "name": "الفجوة",
+      "name": "The Gap",
       "name_default": "The Gap",
       "native": "The Gap",
       "type": "locality",

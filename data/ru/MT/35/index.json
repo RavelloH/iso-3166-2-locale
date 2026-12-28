@@ -54,5 +54,24 @@
     "wikiDataId": "Q656837",
     "country_code": "MT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67776,
+      "name": "Имтарфа",
+      "name_default": "Imtarfa",
+      "native": "Imtarfa",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 2615,
+      "latitude": "35.89333000",
+      "longitude": "14.39889000",
+      "timezone": "Europe/Malta",
+      "wikiDataId": "Q656837",
+      "country_code": "MT",
+      "state_code": "35",
+      "state_id": 131,
+      "country_id": 135
+    }
+  ]
 }

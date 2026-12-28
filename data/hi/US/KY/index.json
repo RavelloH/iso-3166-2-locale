@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -246,7 +246,7 @@
     "population": 4588372,
     "latitude": "37.57260280",
     "longitude": "-85.15514110",
-    "timezone": "America/Kentucky/Louisville",
+    "timezone": "America/New_York",
     "wikiDataId": "Q1603",
     "country_code": "US"
   },
@@ -289,7 +289,7 @@
     },
     {
       "id": 111304,
-      "name": "लंगर गाह",
+      "name": "Anchorage",
       "name_default": "Anchorage",
       "native": "Anchorage",
       "type": "city",
@@ -1153,7 +1153,7 @@
     },
     {
       "id": 114391,
-      "name": "ठंडी धारा",
+      "name": "Coldstream",
       "name_default": "Coldstream",
       "native": "Coldstream",
       "type": "city",
@@ -1621,7 +1621,7 @@
     },
     {
       "id": 116099,
-      "name": "श्रेष्ठता",
+      "name": "Eminence",
       "name_default": "Eminence",
       "native": "Eminence",
       "type": "city",
@@ -2197,7 +2197,7 @@
     },
     {
       "id": 118200,
-      "name": "खतरा",
+      "name": "Hazard",
       "name_default": "Hazard",
       "native": "Hazard",
       "type": "city",
@@ -2431,7 +2431,7 @@
     },
     {
       "id": 118670,
-      "name": "घोड़ा गुफा",
+      "name": "Horse Cave",
       "name_default": "Horse Cave",
       "native": "Horse Cave",
       "type": "city",
@@ -2503,7 +2503,7 @@
     },
     {
       "id": 118890,
-      "name": "स्वतंत्रता",
+      "name": "Independence",
       "name_default": "Independence",
       "native": "Independence",
       "type": "city",
@@ -3907,7 +3907,7 @@
     },
     {
       "id": 124342,
-      "name": "समतल",
+      "name": "Plano",
       "name_default": "Plano",
       "native": "Plano",
       "type": "locality",
@@ -3979,7 +3979,7 @@
     },
     {
       "id": 124705,
-      "name": "संभावना",
+      "name": "Prospect",
       "name_default": "Prospect",
       "native": "Prospect",
       "type": "city",
@@ -3997,7 +3997,7 @@
     },
     {
       "id": 124715,
-      "name": "मितव्ययिती",
+      "name": "Providence",
       "name_default": "Providence",
       "native": "Providence",
       "type": "locality",
@@ -4339,7 +4339,7 @@
     },
     {
       "id": 126362,
-      "name": "न्यू यॉर्क",
+      "name": "Shively",
       "name_default": "Shively",
       "native": "Shively",
       "type": "city",
@@ -4411,7 +4411,7 @@
     },
     {
       "id": 126580,
-      "name": "उलट-फेर",
+      "name": "Somerset",
       "name_default": "Somerset",
       "native": "Somerset",
       "type": "city",
@@ -4609,7 +4609,7 @@
     },
     {
       "id": 127971,
-      "name": "मिलन",
+      "name": "Union",
       "name_default": "Union",
       "native": "Union",
       "type": "city",

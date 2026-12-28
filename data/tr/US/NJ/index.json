@@ -5,7 +5,7 @@
     "code": "US",
     "iso3": "USA",
     "numeric_code": "840",
-    "name": "Amerika",
+    "name": "Amerika Birleşik Devletleri",
     "name_default": "United States",
     "native": "United States",
     "capital": "Washington",
@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1883,7 +1883,7 @@
       "latitude": "40.85177000",
       "longitude": "-74.22903000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1052498",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -2081,7 +2081,7 @@
       "latitude": "40.64094000",
       "longitude": "-74.31070000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1086117",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -2153,7 +2153,7 @@
       "latitude": "40.82149000",
       "longitude": "-73.98764000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1087360",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -2747,7 +2747,7 @@
       "latitude": "40.94065000",
       "longitude": "-73.99681000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1087474",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -2819,7 +2819,7 @@
       "latitude": "40.42788000",
       "longitude": "-74.41598000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q34736322",
+      "wikiDataId": "Q1086351",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -2891,7 +2891,7 @@
       "latitude": "40.82010000",
       "longitude": "-74.36487000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1073947",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -3071,7 +3071,7 @@
       "latitude": "40.51872000",
       "longitude": "-74.41210000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q746801",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -5159,7 +5159,7 @@
       "latitude": "40.94399000",
       "longitude": "-74.67072000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q1083091",
+      "wikiDataId": "Q49353960",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -5897,7 +5897,7 @@
       "latitude": "39.86650000",
       "longitude": "-75.02823000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1083712",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -6779,7 +6779,7 @@
       "latitude": "40.73121000",
       "longitude": "-74.27348000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q32525",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -6959,7 +6959,7 @@
       "latitude": "39.86426900",
       "longitude": "-74.82466000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q3015360",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -7391,7 +7391,7 @@
       "latitude": "40.82593000",
       "longitude": "-74.20903000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q678437",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -8255,7 +8255,7 @@
       "latitude": "40.82232000",
       "longitude": "-74.15987000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1088133",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -9893,7 +9893,7 @@
       "latitude": "40.90732000",
       "longitude": "-74.07514000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1089545",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -10757,7 +10757,7 @@
       "latitude": "40.86480100",
       "longitude": "-74.04811500",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1013236",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -11747,7 +11747,7 @@
       "latitude": "40.82982000",
       "longitude": "-74.24015000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1087483",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -12431,7 +12431,7 @@
       "latitude": "40.79871000",
       "longitude": "-74.23904000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q932601",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -12575,7 +12575,7 @@
       "latitude": "40.89315000",
       "longitude": "-74.58183000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1088847",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,
@@ -12845,7 +12845,7 @@
       "latitude": "39.91734000",
       "longitude": "-75.09629000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q1089353",
       "country_code": "US",
       "state_code": "NJ",
       "state_id": 1417,

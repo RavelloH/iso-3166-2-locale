@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -1254,7 +1219,7 @@
     },
     {
       "id": 16602,
-      "name": "Живокость",
+      "name": "Larkspur",
       "name_default": "Larkspur",
       "native": "Larkspur",
       "type": "locality",
@@ -1470,7 +1435,7 @@
     },
     {
       "id": 16691,
-      "name": "Просо",
+      "name": "Millet",
       "name_default": "Millet",
       "native": "Millet",
       "type": "town",
@@ -1596,7 +1561,7 @@
     },
     {
       "id": 16820,
-      "name": "Картина Бьютт",
+      "name": "Picture Butte",
       "name_default": "Picture Butte",
       "native": "Picture Butte",
       "type": "city",
@@ -1740,7 +1705,7 @@
     },
     {
       "id": 16901,
-      "name": "Дом в Скалистых горах",
+      "name": "Rocky Mountain House",
       "name_default": "Rocky Mountain House",
       "native": "Rocky Mountain House",
       "type": "town",
@@ -1794,7 +1759,7 @@
     },
     {
       "id": 17044,
-      "name": "Серебряная ягода",
+      "name": "Silver Berry",
       "name_default": "Silver Berry",
       "native": "Silver Berry",
       "type": "locality",
@@ -1938,7 +1903,7 @@
     },
     {
       "id": 17082,
-      "name": "Каменистая равнина",
+      "name": "Stony Plain",
       "name_default": "Stony Plain",
       "native": "Stony Plain",
       "type": "town",
@@ -2064,7 +2029,7 @@
     },
     {
       "id": 17110,
-      "name": "Три Холма",
+      "name": "Three Hills",
       "name_default": "Three Hills",
       "native": "Three Hills",
       "type": "town",
@@ -2316,7 +2281,7 @@
     },
     {
       "id": 17205,
-      "name": "Дикая роза",
+      "name": "Wild Rose",
       "name_default": "Wild Rose",
       "native": "Wild Rose",
       "type": "locality",
@@ -2326,7 +2291,7 @@
       "latitude": "53.47080000",
       "longitude": "-113.38119000",
       "timezone": "America/Edmonton",
-      "wikiDataId": "Q2058",
+      "wikiDataId": "Q8000780",
       "country_code": "CA",
       "state_code": "AB",
       "state_id": 872,

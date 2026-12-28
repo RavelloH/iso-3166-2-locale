@@ -61,7 +61,7 @@
     "type": "province",
     "level": "2",
     "parent_id": "5331",
-    "population": 140797,
+    "population": 451197,
     "latitude": "41.61476050",
     "longitude": "0.62678420",
     "timezone": "Europe/Madrid",
@@ -485,7 +485,7 @@
     },
     {
       "id": 151743,
-      "name": "체포",
+      "name": "Arres",
       "name_default": "Arres",
       "native": "Arres",
       "type": "municipality",
@@ -2609,7 +2609,7 @@
     },
     {
       "id": 151802,
-      "name": "메일",
+      "name": "Maials",
       "name_default": "Maials",
       "native": "Maials",
       "type": "municipality",
@@ -3617,7 +3617,7 @@
     },
     {
       "id": 37304,
-      "name": "종류",
+      "name": "Sort",
       "name_default": "Sort",
       "native": "Sort",
       "type": "municipality",

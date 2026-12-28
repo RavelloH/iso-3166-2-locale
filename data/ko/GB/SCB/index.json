@@ -41,7 +41,7 @@
     "iso2": "SCB",
     "iso3166_2": "GB-SCB",
     "fips_code": "T9",
-    "name": "스코틀랜드 국경",
+    "name": "스코티시보더스",
     "name_default": "Scottish Borders",
     "native": "Scottish Borders",
     "type": "council area",
@@ -55,6 +55,24 @@
     "country_code": "GB"
   },
   "cities": [
+    {
+      "id": 48220,
+      "name": "앨런턴",
+      "name_default": "Allanton",
+      "native": "Allanton",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "55.78333000",
+      "longitude": "-2.21667000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "SCB",
+      "state_id": 2346,
+      "country_id": 232
+    },
     {
       "id": 48977,
       "name": "치른사이드",
@@ -129,7 +147,7 @@
     },
     {
       "id": 49510,
-      "name": "이스트 베르윅셔",
+      "name": "Eyemouth",
       "name_default": "Eyemouth",
       "native": "Eyemouth",
       "type": "town",

@@ -12,7 +12,7 @@
     "phonecode": "994",
     "currency": "AZN",
     "currency_name": "Azerbaijani manat",
-    "currency_symbol": "m",
+    "currency_symbol": "₼",
     "tld": ".az",
     "population": 10241722,
     "gdp": 78870,
@@ -47,12 +47,31 @@
     "type": "district",
     "level": "2",
     "parent_id": "562",
-    "population": 3127,
+    "population": null,
     "latitude": "39.43858170",
     "longitude": "45.60713330",
     "timezone": "Asia/Baku",
     "wikiDataId": "Q388081",
     "country_code": "AZ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 8211,
+      "name": "شاهبوز",
+      "name_default": "Shahbuz",
+      "native": "Şahbuz",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 3127,
+      "latitude": "39.40722000",
+      "longitude": "45.57389000",
+      "timezone": "Asia/Baku",
+      "wikiDataId": "Q2159352",
+      "country_code": "AZ",
+      "state_code": "SAH",
+      "state_id": 579,
+      "country_id": 16
+    }
+  ]
 }

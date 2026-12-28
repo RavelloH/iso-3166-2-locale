@@ -7,7 +7,7 @@
     "numeric_code": "144",
     "name": "Sri Lanka",
     "name_default": "Sri Lanka",
-    "native": "śrī laṃkāva",
+    "native": "ශ්‍රී ලංකාව",
     "capital": "Colombo",
     "phonecode": "94",
     "currency": "LKR",
@@ -55,6 +55,24 @@
     "country_code": "LK"
   },
   "cities": [
+    {
+      "id": 66501,
+      "name": "Kuliyapitiya",
+      "name_default": "Kuliyapitiya",
+      "native": "කුලියපිටිය",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 6877,
+      "latitude": "7.46880000",
+      "longitude": "80.04010000",
+      "timezone": "Asia/Colombo",
+      "wikiDataId": "Q6443054",
+      "country_code": "LK",
+      "state_code": "61",
+      "state_id": 5342,
+      "country_id": 208
+    },
     {
       "id": 66502,
       "name": "Curunégala",

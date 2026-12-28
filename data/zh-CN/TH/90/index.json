@@ -56,24 +56,6 @@
   },
   "cities": [
     {
-      "id": 105617,
-      "name": "娜莫姆县",
-      "name_default": "Amphoe Na Mom",
-      "native": "อำเภอนาหม่อม",
-      "type": "district",
-      "level": null,
-      "parent_id": null,
-      "population": null,
-      "latitude": "6.95990000",
-      "longitude": "100.57161000",
-      "timezone": "Asia/Bangkok",
-      "wikiDataId": "Q166990",
-      "country_code": "TH",
-      "state_code": "90",
-      "state_id": 3539,
-      "country_id": 219
-    },
-    {
       "id": 106398,
       "name": "班迈",
       "name_default": "Ban Mai",
@@ -147,7 +129,7 @@
     },
     {
       "id": 105406,
-      "name": "Khlong Hoi Khong 区",
+      "name": "孔会空",
       "name_default": "Khlong Hoi Khong",
       "native": "อำเภอคลองหอยโข่ง",
       "type": "district",
@@ -218,6 +200,24 @@
       "country_id": 219
     },
     {
+      "id": 105617,
+      "name": "娜莫姆县",
+      "name_default": "Na Mom District",
+      "native": "อำเภอนาหม่อม",
+      "type": "district",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "6.95990000",
+      "longitude": "100.57161000",
+      "timezone": "Asia/Bangkok",
+      "wikiDataId": "Q166990",
+      "country_code": "TH",
+      "state_code": "90",
+      "state_id": 3539,
+      "country_id": 219
+    },
+    {
       "id": 167094,
       "name": "Na Thawi",
       "name_default": "Na Thawi",
@@ -255,7 +255,7 @@
     },
     {
       "id": 105810,
-      "name": "Rattaphum区",
+      "name": "拉达蓬",
       "name_default": "Rattaphum",
       "native": "อำเภอรัตภูมิ",
       "type": "district",

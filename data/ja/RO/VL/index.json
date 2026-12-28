@@ -2277,7 +2277,7 @@
       "type": "town",
       "level": "2",
       "parent_id": null,
-      "population": 614,
+      "population": null,
       "latitude": "45.08904000",
       "longitude": "24.28162000",
       "timezone": "Europe/Bucharest",
@@ -2631,7 +2631,7 @@
     },
     {
       "id": 95744,
-      "name": "魚類",
+      "name": "Pesceana",
       "name_default": "Pesceana",
       "native": "Pesceana",
       "type": "village",

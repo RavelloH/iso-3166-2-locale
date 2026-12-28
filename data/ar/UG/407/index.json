@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "370",
-    "population": 7600,
+    "population": 237649,
     "latitude": "0.79083300",
     "longitude": "31.06333300",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q604966",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110912,
+      "name": "كيبالي",
+      "name_default": "Kibale",
+      "native": "Kibale",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 5200,
+      "latitude": "0.80000000",
+      "longitude": "31.06667000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "407",
+      "state_id": 436,
+      "country_id": 229
+    }
+  ]
 }

@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 31640,
+      "name": "कोसे",
+      "name_default": "Kose",
+      "native": "Kose",
+      "type": "section",
+      "level": null,
+      "parent_id": null,
+      "population": 2232,
+      "latitude": "59.46001000",
+      "longitude": "24.87824000",
+      "timezone": "Europe/Tallinn",
+      "wikiDataId": "Q1023612",
+      "country_code": "EE",
+      "state_code": "784",
+      "state_id": 5811,
+      "country_id": 69
+    },
+    {
       "id": 31716,
       "name": "ताल्लिन",
       "name_default": "Tallinn",

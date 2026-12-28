@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -336,7 +301,7 @@
     },
     {
       "id": 16204,
-      "name": "Beaumont",
+      "name": "बोमोंट",
       "name_default": "Beaumont",
       "native": "Beaumont",
       "type": "city",
@@ -1074,7 +1039,7 @@
     },
     {
       "id": 16503,
-      "name": "उच्च स्तर",
+      "name": "High Level",
       "name_default": "High Level",
       "native": "High Level",
       "type": "town",
@@ -1470,7 +1435,7 @@
     },
     {
       "id": 16691,
-      "name": "बाजरा",
+      "name": "Millet",
       "name_default": "Millet",
       "native": "Millet",
       "type": "town",
@@ -1542,7 +1507,7 @@
     },
     {
       "id": 16775,
-      "name": "के बच्चों",
+      "name": "Olds",
       "name_default": "Olds",
       "native": "Olds",
       "type": "town",
@@ -1650,7 +1615,7 @@
     },
     {
       "id": 16861,
-      "name": "जेलर",
+      "name": "Provost",
       "name_default": "Provost",
       "native": "Provost",
       "type": "town",
@@ -1938,7 +1903,7 @@
     },
     {
       "id": 17082,
-      "name": "पथरीला मैदान",
+      "name": "स्टोनी प्लेन",
       "name_default": "Stony Plain",
       "native": "Stony Plain",
       "type": "town",
@@ -2064,7 +2029,7 @@
     },
     {
       "id": 17110,
-      "name": "तीन पहाड़ियाँ",
+      "name": "थ्री हिल्स",
       "name_default": "Three Hills",
       "native": "Three Hills",
       "type": "town",
@@ -2100,7 +2065,7 @@
     },
     {
       "id": 17131,
-      "name": "दो पहाड़ियाँ",
+      "name": "टू हिल्स",
       "name_default": "Two Hills",
       "native": "Two Hills",
       "type": "city",
@@ -2154,7 +2119,7 @@
     },
     {
       "id": 17154,
-      "name": "सिंदूर",
+      "name": "Vermilion",
       "name_default": "Vermilion",
       "native": "Vermilion",
       "type": "town",
@@ -2316,7 +2281,7 @@
     },
     {
       "id": 17205,
-      "name": "जंगली गुलाब",
+      "name": "Wild Rose",
       "name_default": "Wild Rose",
       "native": "Wild Rose",
       "type": "locality",
@@ -2326,7 +2291,7 @@
       "latitude": "53.47080000",
       "longitude": "-113.38119000",
       "timezone": "America/Edmonton",
-      "wikiDataId": "Q2058",
+      "wikiDataId": "Q8000780",
       "country_code": "CA",
       "state_code": "AB",
       "state_id": 872,

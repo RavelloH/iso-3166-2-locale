@@ -333,7 +333,7 @@
       "type": "locality",
       "level": "5",
       "parent_id": "202805",
-      "population": 1308,
+      "population": null,
       "latitude": "45.30149000",
       "longitude": "3.76366000",
       "timezone": "Europe/Paris",
@@ -363,7 +363,7 @@
     },
     {
       "id": 42881,
-      "name": "دریای بی‌کران",
+      "name": "La Séauve-sur-Semène",
       "name_default": "La Séauve-sur-Semène",
       "native": "La Séauve-sur-Semène",
       "type": "municipality",
@@ -471,7 +471,7 @@
     },
     {
       "id": 43235,
-      "name": "صومعه سور گازیل",
+      "name": "Le Monastier-sur-Gazeille",
       "name_default": "Le Monastier-sur-Gazeille",
       "native": "Le Monastier-sur-Gazeille",
       "type": "municipality",
@@ -867,7 +867,7 @@
     },
     {
       "id": 46836,
-      "name": "ساگوها",
+      "name": "Saugues",
       "name_default": "Saugues",
       "native": "Saugues",
       "type": "municipality",

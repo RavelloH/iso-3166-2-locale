@@ -54,5 +54,24 @@
     "wikiDataId": "Q514173",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9177,
+      "name": "고롬고롬",
+      "name_default": "Gorom-Gorom",
+      "native": "Gorom-gorom",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 9752,
+      "latitude": "14.44290000",
+      "longitude": "-0.23468000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q741117",
+      "country_code": "BF",
+      "state_code": "OUD",
+      "state_id": 3144,
+      "country_id": 35
+    }
+  ]
 }

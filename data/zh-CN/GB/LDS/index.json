@@ -247,7 +247,7 @@
       "latitude": "53.78359000",
       "longitude": "-1.56791000",
       "timezone": "Europe/London",
-      "wikiDataId": null,
+      "wikiDataId": "Q2210392",
       "country_code": "GB",
       "state_code": "LDS",
       "state_id": 2503,
@@ -344,6 +344,24 @@
       "country_id": 232
     },
     {
+      "id": 50559,
+      "name": "梅斯利",
+      "name_default": "Methley",
+      "native": "Methley",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1200,
+      "latitude": "53.72887000",
+      "longitude": "-1.40318000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q6823666",
+      "country_code": "GB",
+      "state_code": "LDS",
+      "state_id": 2503,
+      "country_id": 232
+    },
+    {
       "id": 50631,
       "name": "莫利",
       "name_default": "Morley",
@@ -381,7 +399,7 @@
     },
     {
       "id": 50948,
-      "name": "水池",
+      "name": "普尔因瓦费戴尔",
       "name_default": "Pool",
       "native": "Pool",
       "type": "adm3",

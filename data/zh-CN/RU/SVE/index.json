@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -1006,7 +1006,7 @@
     },
     {
       "id": 99313,
-      "name": "红卫队",
+      "name": "Krasnogvardeyskiy",
       "name_default": "Krasnogvardeyskiy",
       "native": "Красногвардейский",
       "type": "village",
@@ -1124,7 +1124,7 @@
       "latitude": "57.61980000",
       "longitude": "63.07840000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q35715826",
+      "wikiDataId": "Q15267902",
       "country_code": "RU",
       "state_code": "SVE",
       "state_id": 1894,
@@ -1942,7 +1942,7 @@
     },
     {
       "id": 101520,
-      "name": "国营",
+      "name": "Sovkhoznyy",
       "name_default": "Sovkhoznyy",
       "native": "Совхозный",
       "type": "village",
@@ -2070,7 +2070,7 @@
       "id": 101726,
       "name": "西尔瓦",
       "name_default": "Sylva",
-      "native": "Сильва",
+      "native": "Сылва",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -2086,7 +2086,7 @@
     },
     {
       "id": 101733,
-      "name": "系统",
+      "name": "瑟谢尔季",
       "name_default": "Sysert’",
       "native": "Сысерть",
       "type": "city",
@@ -2105,7 +2105,7 @@
     {
       "id": 101732,
       "name": "瑟尔特斯基区",
-      "name_default": "Sysertskiy Rayon",
+      "name_default": "Sysertsky District",
       "native": "Сысертский район",
       "type": "city",
       "level": null,
@@ -2124,7 +2124,7 @@
       "id": 101738,
       "name": "塔博雷",
       "name_default": "Tabory",
-      "native": "Табори",
+      "native": "Таборы",
       "type": "adm2",
       "level": null,
       "parent_id": null,
@@ -2482,7 +2482,7 @@
     },
     {
       "id": 102272,
-      "name": "上系统",
+      "name": "Verkhnyaya Sysert’",
       "name_default": "Verkhnyaya Sysert’",
       "native": "Верхняя Сысерть",
       "type": "village",
@@ -2726,7 +2726,7 @@
       "latitude": "57.56130000",
       "longitude": "62.75681000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q15277116",
+      "wikiDataId": "Q12214268",
       "country_code": "RU",
       "state_code": "SVE",
       "state_id": 1894,

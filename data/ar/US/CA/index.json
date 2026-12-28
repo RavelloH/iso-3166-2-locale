@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -253,9 +253,9 @@
   "cities": [
     {
       "id": 110992,
-      "name": "سلسلة جبال أكالانيس",
+      "name": "Acalanes Ridge",
       "name_default": "Acalanes Ridge",
-      "native": "ACALANES RIDGE",
+      "native": "Acalanes Ridge",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -757,7 +757,7 @@
     },
     {
       "id": 111364,
-      "name": "الظباء",
+      "name": "Antelope",
       "name_default": "Antelope",
       "native": "Antelope",
       "type": "locality",
@@ -1117,7 +1117,7 @@
     },
     {
       "id": 111617,
-      "name": "التوت",
+      "name": "أوبري",
       "name_default": "Auberry",
       "native": "Auberry",
       "type": "locality",
@@ -1171,7 +1171,7 @@
     },
     {
       "id": 111644,
-      "name": "أغسطس",
+      "name": "August",
       "name_default": "August",
       "native": "August",
       "type": "locality",
@@ -1361,7 +1361,7 @@
       "latitude": "34.86971000",
       "longitude": "-117.05615000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q49345465",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -1855,7 +1855,7 @@
     },
     {
       "id": 112381,
-      "name": "النقطة السوداء - النقطة الخضراء",
+      "name": "Black Point-Green Point",
       "name_default": "Black Point-Green Point",
       "native": "Black Point-Green Point",
       "type": "locality",
@@ -2377,7 +2377,7 @@
     },
     {
       "id": 112893,
-      "name": "مسارات بروكتريلز",
+      "name": "Brooktrails",
       "name_default": "Brooktrails",
       "native": "Brooktrails",
       "type": "locality",
@@ -2395,7 +2395,7 @@
     },
     {
       "id": 112983,
-      "name": "قرن الباك",
+      "name": "Buckhorn",
       "name_default": "Buckhorn",
       "native": "Buckhorn",
       "type": "locality",
@@ -2701,7 +2701,7 @@
     },
     {
       "id": 113226,
-      "name": "التقويم",
+      "name": "Callender",
       "name_default": "Callender",
       "native": "Callender",
       "type": "locality",
@@ -3223,7 +3223,7 @@
     },
     {
       "id": 113683,
-      "name": "الوادي المركزي (تاريخي)",
+      "name": "Central Valley (historical)",
       "name_default": "Central Valley (historical)",
       "native": "Central Valley (historical)",
       "type": "abandoned",
@@ -3655,7 +3655,7 @@
     },
     {
       "id": 114169,
-      "name": "فخار",
+      "name": "Clay",
       "name_default": "Clay",
       "native": "Clay",
       "type": "locality",
@@ -3817,7 +3817,7 @@
     },
     {
       "id": 114340,
-      "name": "الذهب الخشن",
+      "name": "Coarsegold",
       "name_default": "Coarsegold",
       "native": "Coarsegold",
       "type": "locality",
@@ -4033,7 +4033,7 @@
     },
     {
       "id": 114596,
-      "name": "رائع",
+      "name": "Cool",
       "name_default": "Cool",
       "native": "Cool",
       "type": "city",
@@ -4249,7 +4249,7 @@
     },
     {
       "id": 114715,
-      "name": "نادي ريفي",
+      "name": "Country Club",
       "name_default": "Country Club",
       "native": "Country Club",
       "type": "locality",
@@ -4339,7 +4339,7 @@
     },
     {
       "id": 114805,
-      "name": "خط القمة",
+      "name": "Crestline",
       "name_default": "Crestline",
       "native": "Crestline",
       "type": "locality",
@@ -4789,7 +4789,7 @@
     },
     {
       "id": 115280,
-      "name": "حافة الصحراء",
+      "name": "Desert Edge",
       "name_default": "Desert Edge",
       "native": "Desert Edge",
       "type": "locality",
@@ -5797,7 +5797,7 @@
     },
     {
       "id": 116110,
-      "name": "الإمبراطورية",
+      "name": "Empire",
       "name_default": "Empire",
       "native": "Empire",
       "type": "locality",
@@ -6265,7 +6265,7 @@
     },
     {
       "id": 116632,
-      "name": "مزارع فوتهيل",
+      "name": "Foothill Farms",
       "name_default": "Foothill Farms",
       "native": "Foothill Farms",
       "type": "locality",
@@ -6283,7 +6283,7 @@
     },
     {
       "id": 116633,
-      "name": "مزرعة فوتهيل",
+      "name": "Foothill Ranch",
       "name_default": "Foothill Ranch",
       "native": "Foothill Ranch",
       "type": "section",
@@ -6535,7 +6535,7 @@
     },
     {
       "id": 116903,
-      "name": "حرية",
+      "name": "Freedom",
       "name_default": "Freedom",
       "native": "Freedom",
       "type": "locality",
@@ -6571,7 +6571,7 @@
     },
     {
       "id": 116929,
-      "name": "المعسكر الفرنسي",
+      "name": "French Camp",
       "name_default": "French Camp",
       "native": "French Camp",
       "type": "locality",
@@ -6607,7 +6607,7 @@
     },
     {
       "id": 116975,
-      "name": "جيب فروتريدج",
+      "name": "Fruitridge Pocket",
       "name_default": "Fruitridge Pocket",
       "native": "Fruitridge Pocket",
       "type": "locality",
@@ -6661,7 +6661,7 @@
     },
     {
       "id": 117053,
-      "name": "فدان الحديقة",
+      "name": "Garden Acres",
       "name_default": "Garden Acres",
       "native": "Garden Acres",
       "type": "locality",
@@ -6715,7 +6715,7 @@
     },
     {
       "id": 117094,
-      "name": "العقيق",
+      "name": "Garnet",
       "name_default": "Garnet",
       "native": "Garnet",
       "type": "locality",
@@ -6913,7 +6913,7 @@
     },
     {
       "id": 117378,
-      "name": "أمل جيد",
+      "name": "Good Hope",
       "name_default": "Good Hope",
       "native": "Good Hope",
       "type": "locality",
@@ -7039,7 +7039,7 @@
     },
     {
       "id": 117590,
-      "name": "المساحات الخضراء",
+      "name": "Green Acres",
       "name_default": "Green Acres",
       "native": "Green Acres",
       "type": "locality",
@@ -7291,7 +7291,7 @@
     },
     {
       "id": 117982,
-      "name": "معسكر سعيد",
+      "name": "Happy Camp",
       "name_default": "Happy Camp",
       "native": "Happy Camp",
       "type": "locality",
@@ -7633,7 +7633,7 @@
     },
     {
       "id": 118421,
-      "name": "منتزه هايلاندز-بايوود",
+      "name": "Highlands-Baywood Park",
       "name_default": "Highlands-Baywood Park",
       "native": "Highlands-Baywood Park",
       "type": "city",
@@ -8353,7 +8353,7 @@
     },
     {
       "id": 119484,
-      "name": "كينغستون",
+      "name": "Kensington",
       "name_default": "Kensington",
       "native": "Kensington",
       "type": "locality",
@@ -8857,7 +8857,7 @@
     },
     {
       "id": 119825,
-      "name": "مزرعة لاديرا",
+      "name": "Ladera Ranch",
       "name_default": "Ladera Ranch",
       "native": "Ladera Ranch",
       "type": "locality",
@@ -8983,7 +8983,7 @@
     },
     {
       "id": 119859,
-      "name": "تلال لاجونيتاس-فورست",
+      "name": "Lagunitas-Forest Knolls",
       "name_default": "Lagunitas-Forest Knolls",
       "native": "Lagunitas-Forest Knolls",
       "type": "locality",
@@ -9649,7 +9649,7 @@
     },
     {
       "id": 120566,
-      "name": "الزيزفون",
+      "name": "Linden",
       "name_default": "Linden",
       "native": "Linden",
       "type": "locality",
@@ -9703,7 +9703,7 @@
     },
     {
       "id": 120640,
-      "name": "البلوط الحي",
+      "name": "Live Oak",
       "name_default": "Live Oak",
       "native": "Live Oak",
       "type": "locality",
@@ -10891,7 +10891,7 @@
     },
     {
       "id": 121809,
-      "name": "أشجار الصنوبر الوسطى",
+      "name": "Midpines",
       "name_default": "Midpines",
       "native": "Midpines",
       "type": "locality",
@@ -11053,7 +11053,7 @@
     },
     {
       "id": 121985,
-      "name": "منطقة المهمة",
+      "name": "Mission District",
       "name_default": "Mission District",
       "native": "Mission District",
       "type": "section",
@@ -11557,7 +11557,7 @@
     },
     {
       "id": 122418,
-      "name": "بيت الجبل",
+      "name": "Mountain House",
       "name_default": "Mountain House",
       "native": "Mountain House",
       "type": "city",
@@ -11737,7 +11737,7 @@
     },
     {
       "id": 122591,
-      "name": "المدينة الوطنية",
+      "name": "ناشيونال سيتي",
       "name_default": "National City",
       "native": "National City",
       "type": "city",
@@ -12053,7 +12053,7 @@
       "latitude": "34.23639000",
       "longitude": "-118.48472000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7055628",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -12331,7 +12331,7 @@
     },
     {
       "id": 123313,
-      "name": "واحة",
+      "name": "Oasis",
       "name_default": "Oasis",
       "native": "Oasis",
       "type": "locality",
@@ -12549,7 +12549,7 @@
       "id": 123530,
       "name": "أورانجفيل",
       "name_default": "Orangevale",
-      "native": "OrangeVale",
+      "native": "Orangevale",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -13249,7 +13249,7 @@
     },
     {
       "id": 124222,
-      "name": "بستان الصنوبر",
+      "name": "Pine Grove",
       "name_default": "Pine Grove",
       "native": "Pine Grove",
       "type": "locality",
@@ -13285,7 +13285,7 @@
     },
     {
       "id": 124239,
-      "name": "نادي باين ماونتن",
+      "name": "Pine Mountain Club",
       "name_default": "Pine Mountain Club",
       "native": "Pine Mountain Club",
       "type": "locality",
@@ -13357,7 +13357,7 @@
     },
     {
       "id": 124274,
-      "name": "رائد",
+      "name": "Pioneer",
       "name_default": "Pioneer",
       "native": "Pioneer",
       "type": "locality",
@@ -13591,7 +13591,7 @@
     },
     {
       "id": 124486,
-      "name": "مركز الحور والقطن",
+      "name": "Poplar-Cotton Center",
       "name_default": "Poplar-Cotton Center",
       "native": "Poplar-Cotton Center",
       "type": "locality",
@@ -14005,7 +14005,7 @@
     },
     {
       "id": 124858,
-      "name": "محمية رانشو تيهاما",
+      "name": "Rancho Tehama Reserve",
       "name_default": "Rancho Tehama Reserve",
       "native": "Rancho Tehama Reserve",
       "type": "locality",
@@ -14041,7 +14041,7 @@
     },
     {
       "id": 124945,
-      "name": "الحظيرة الحمراء",
+      "name": "Red Corral",
       "name_default": "Red Corral",
       "native": "Red Corral",
       "type": "locality",
@@ -15013,7 +15013,7 @@
     },
     {
       "id": 125803,
-      "name": "عقارات سان دييغو الريفية",
+      "name": "San Diego Country Estates",
       "name_default": "San Diego Country Estates",
       "native": "San Diego Country Estates",
       "type": "locality",
@@ -15985,7 +15985,7 @@
     },
     {
       "id": 126176,
-      "name": "سبع أشجار",
+      "name": "Seven Trees",
       "name_default": "Seven Trees",
       "native": "Seven Trees",
       "type": "section",
@@ -16031,7 +16031,7 @@
       "latitude": "34.26195000",
       "longitude": "-118.35175000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7460524",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16229,7 +16229,7 @@
       "latitude": "34.08668000",
       "longitude": "-118.27023000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q1143552",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16463,7 +16463,7 @@
       "latitude": "32.89991000",
       "longitude": "-117.19451000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7563690",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16867,7 +16867,7 @@
     },
     {
       "id": 127133,
-      "name": "الفراولة",
+      "name": "Strawberry",
       "name_default": "Strawberry",
       "native": "Strawberry",
       "type": "locality",
@@ -17425,7 +17425,7 @@
     },
     {
       "id": 127570,
-      "name": "حراري",
+      "name": "Thermal",
       "name_default": "Thermal",
       "native": "Thermal",
       "type": "locality",
@@ -17497,7 +17497,7 @@
     },
     {
       "id": 127610,
-      "name": "ألف نخلة",
+      "name": "Thousand Palms",
       "name_default": "Thousand Palms",
       "native": "Thousand Palms",
       "type": "locality",
@@ -17515,7 +17515,7 @@
     },
     {
       "id": 127620,
-      "name": "ثلاثة أنهار",
+      "name": "Three Rivers",
       "name_default": "Three Rivers",
       "native": "Three Rivers",
       "type": "locality",
@@ -18271,7 +18271,7 @@
     },
     {
       "id": 128273,
-      "name": "كرم العنب",
+      "name": "Vineyard",
       "name_default": "Vineyard",
       "native": "Vineyard",
       "type": "locality",
@@ -18317,7 +18317,7 @@
       "latitude": "37.71715000",
       "longitude": "-122.40433000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7936299",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -18397,7 +18397,7 @@
     },
     {
       "id": 128419,
-      "name": "بستان الجوز",
+      "name": "Walnut Grove",
       "name_default": "Walnut Grove",
       "native": "Walnut Grove",
       "type": "locality",
@@ -18523,7 +18523,7 @@
     },
     {
       "id": 128752,
-      "name": "رقعة الأعشاب",
+      "name": "Weedpatch",
       "name_default": "Weedpatch",
       "native": "Weedpatch",
       "type": "locality",

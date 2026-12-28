@@ -48,21 +48,21 @@
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AMT",
-        "tzName": "Amazon Time (Brazil)[3"
+        "tzName": "Amazon Time (Brazil)"
       },
       {
         "zoneName": "America/Campo_Grande",
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AMT",
-        "tzName": "Amazon Time (Brazil)[3"
+        "tzName": "Amazon Time (Brazil)"
       },
       {
         "zoneName": "America/Cuiaba",
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
-        "abbreviation": "BRT",
-        "tzName": "Brasilia Time"
+        "abbreviation": "AMT",
+        "tzName": "Amazon Time (Brazil)"
       },
       {
         "zoneName": "America/Eirunepe",
@@ -104,7 +104,7 @@
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AMT",
-        "tzName": "Amazon Time (Brazil)[3"
+        "tzName": "Amazon Time (Brazil)"
       },
       {
         "zoneName": "America/Recife",
@@ -152,7 +152,7 @@
     "type": "state",
     "level": "1",
     "parent_id": null,
-    "population": 636707,
+    "population": 761012,
     "latitude": "2.13513800",
     "longitude": "-61.36319220",
     "timezone": "America/Boa_Vista",
@@ -169,8 +169,8 @@
       "level": "2",
       "parent_id": null,
       "population": 24135,
-      "latitude": "2.98862450",
-      "longitude": "-61.32004260",
+      "latitude": "2.98777800",
+      "longitude": "-61.30444400",
       "timezone": "America/Boa_Vista",
       "wikiDataId": "Q1763240",
       "country_code": "BR",
@@ -397,8 +397,8 @@
     {
       "id": 142980,
       "name": "San Luis",
-      "name_default": "São Luís",
-      "native": "São Luís",
+      "name_default": "São Luiz do Anauá",
+      "native": "São Luiz do Anauá",
       "type": "municipality",
       "level": "2",
       "parent_id": null,

@@ -128,24 +128,6 @@
       "country_id": 232
     },
     {
-      "id": 51111,
-      "name": "Rossendale",
-      "name_default": "Rossendale",
-      "native": "Rossendale",
-      "type": "locality",
-      "level": null,
-      "parent_id": null,
-      "population": 71169,
-      "latitude": "53.68456000",
-      "longitude": "-2.27690000",
-      "timezone": "Europe/London",
-      "wikiDataId": null,
-      "country_code": "GB",
-      "state_code": "BUR",
-      "state_id": 2459,
-      "country_id": 232
-    },
-    {
       "id": 51651,
       "name": "Tottington",
       "name_default": "Tottington",
@@ -157,7 +139,7 @@
       "latitude": "53.61326000",
       "longitude": "-2.34071000",
       "timezone": "Europe/London",
-      "wikiDataId": null,
+      "wikiDataId": "Q6976593",
       "country_code": "GB",
       "state_code": "BUR",
       "state_id": 2459,

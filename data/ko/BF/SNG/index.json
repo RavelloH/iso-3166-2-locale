@@ -43,7 +43,7 @@
     "fips_code": "36",
     "name": "상귀에",
     "name_default": "Sanguié",
-    "native": "Sangué",
+    "native": "Sanguié",
     "type": "province",
     "level": "2",
     "parent_id": "3115",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q1142014",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9238,
+      "name": "레오",
+      "name_default": "Réo",
+      "native": "Réo",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 33893,
+      "latitude": "12.31963000",
+      "longitude": "-2.47094000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q1817933",
+      "country_code": "BF",
+      "state_code": "SNG",
+      "state_id": 3154,
+      "country_id": 35
+    }
+  ]
 }

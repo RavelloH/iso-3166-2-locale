@@ -5,7 +5,7 @@
     "code": "US",
     "iso3": "USA",
     "numeric_code": "840",
-    "name": "Stati Uniti D'America",
+    "name": "Stati Uniti d'America",
     "name_default": "United States",
     "native": "United States",
     "capital": "Washington",
@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -255,7 +255,7 @@
       "id": 110992,
       "name": "Acalanes Ridge",
       "name_default": "Acalanes Ridge",
-      "native": "ACALANES RIDGE",
+      "native": "Acalanes Ridge",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -1361,7 +1361,7 @@
       "latitude": "34.86971000",
       "longitude": "-117.05615000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q49345465",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -12053,7 +12053,7 @@
       "latitude": "34.23639000",
       "longitude": "-118.48472000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7055628",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -12549,7 +12549,7 @@
       "id": 123530,
       "name": "Orangevale",
       "name_default": "Orangevale",
-      "native": "OrangeVale",
+      "native": "Orangevale",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -16031,7 +16031,7 @@
       "latitude": "34.26195000",
       "longitude": "-118.35175000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7460524",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16229,7 +16229,7 @@
       "latitude": "34.08668000",
       "longitude": "-118.27023000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q1143552",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16463,7 +16463,7 @@
       "latitude": "32.89991000",
       "longitude": "-117.19451000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7563690",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -18317,7 +18317,7 @@
       "latitude": "37.71715000",
       "longitude": "-122.40433000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7936299",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,

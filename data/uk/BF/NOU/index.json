@@ -54,5 +54,24 @@
     "wikiDataId": "Q646647",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9160,
+      "name": "Батьє",
+      "name_default": "Batié",
+      "native": "Batié",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 17997,
+      "latitude": "9.88333000",
+      "longitude": "-2.91667000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q2278360",
+      "country_code": "BF",
+      "state_code": "NOU",
+      "state_id": 3156,
+      "country_id": 35
+    }
+  ]
 }

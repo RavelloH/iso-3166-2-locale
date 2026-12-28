@@ -8,7 +8,7 @@
     "name": "멕시코",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -404,7 +404,7 @@
     },
     {
       "id": 69691,
-      "name": "알베르토 오비에도 모타 박사",
+      "name": "Doctor Alberto Oviedo Mota",
       "name_default": "Doctor Alberto Oviedo Mota",
       "native": "Doctor Alberto Oviedo Mota",
       "type": "city",
@@ -458,7 +458,7 @@
     },
     {
       "id": 69765,
-      "name": "에히도 장군 레안드로 발레",
+      "name": "Ejido General Leandro Valle",
       "name_default": "Ejido General Leandro Valle",
       "native": "Ejido General Leandro Valle",
       "type": "locality",
@@ -864,7 +864,7 @@
       "latitude": "31.80894400",
       "longitude": "-116.59513400",
       "timezone": "America/Tijuana",
-      "wikiDataId": null,
+      "wikiDataId": "Q656189",
       "country_code": "MX",
       "state_code": "BCN",
       "state_id": 3457,
@@ -1016,7 +1016,7 @@
     },
     {
       "id": 71277,
-      "name": "라 에스페란자 [Granjas Familiares]",
+      "name": "라 에스페란자",
       "name_default": "La Esperanza [Granjas Familiares]",
       "native": "La Esperanza [Granjas Familiares]",
       "type": "city",
@@ -1340,7 +1340,7 @@
     },
     {
       "id": 72824,
-      "name": "Poblado Chulavista(엘 초리조)",
+      "name": "Poblado Chulavista (El Chorizo)",
       "name_default": "Poblado Chulavista (El Chorizo)",
       "native": "Poblado Chulavista (El Chorizo)",
       "type": "locality",
@@ -1756,7 +1756,7 @@
       "id": 75276,
       "name": "테콜롯",
       "name_default": "Tecolotes",
-      "native": "Tecolots",
+      "native": "Tecolotes",
       "type": "locality",
       "level": "3",
       "parent_id": "72099",

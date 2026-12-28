@@ -47,12 +47,31 @@
     "type": "district municipality",
     "level": "2",
     "parent_id": "1574",
-    "population": 7794,
+    "population": 19233,
     "latitude": "54.21217640",
     "longitude": "24.56737240",
     "timezone": "Europe/Vilnius",
     "wikiDataId": "Q1351747",
     "country_code": "LT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66694,
+      "name": "Варена",
+      "name_default": "Varėna",
+      "native": "Varėna",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 8042,
+      "latitude": "54.21667000",
+      "longitude": "24.56667000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": null,
+      "country_code": "LT",
+      "state_code": "55",
+      "state_id": 1602,
+      "country_id": 126
+    }
+  ]
 }

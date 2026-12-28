@@ -43,7 +43,7 @@
     "fips_code": "02",
     "name": "博法",
     "name_default": "Boffa",
-    "native": "Lampe",
+    "native": "Boffa",
     "type": "prefecture",
     "level": "2",
     "parent_id": "2676",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q890340",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52323,
+      "name": "博法",
+      "name_default": "Boffa",
+      "native": "Boffa",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 27047,
+      "latitude": "10.18416667",
+      "longitude": "-14.04388889",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q2908600",
+      "country_code": "GN",
+      "state_code": "BF",
+      "state_id": 2699,
+      "country_id": 92
+    }
+  ]
 }

@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "19.00000000",
@@ -131,7 +131,7 @@
       "id": 55111,
       "name": "杰里米",
       "name_default": "Jeremi",
-      "native": "Pédémie",
+      "native": "Jeremi",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -165,7 +165,7 @@
     },
     {
       "id": 55119,
-      "name": "杏子",
+      "name": "Les Abricots",
       "name_default": "Les Abricots",
       "native": "Les Abricots",
       "type": "city",
@@ -212,24 +212,6 @@
       "longitude": "-74.25777000",
       "timezone": "America/Port-au-Prince",
       "wikiDataId": "Q2432649",
-      "country_code": "HT",
-      "state_code": "GA",
-      "state_id": 4119,
-      "country_id": 95
-    },
-    {
-      "id": 55139,
-      "name": "尼普斯小河",
-      "name_default": "Petite Rivière de Nippes",
-      "native": "Petite Rivière de Nippes",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 1794,
-      "latitude": "18.47611000",
-      "longitude": "-73.23495000",
-      "timezone": "America/Port-au-Prince",
-      "wikiDataId": null,
       "country_code": "HT",
       "state_code": "GA",
       "state_id": 4119,

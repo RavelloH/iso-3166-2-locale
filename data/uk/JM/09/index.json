@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -93,7 +93,7 @@
     },
     {
       "id": 62410,
-      "name": "Замок Какон",
+      "name": "Cacoon Castle",
       "name_default": "Cacoon Castle",
       "native": "Cacoon Castle",
       "type": "locality",
@@ -165,7 +165,7 @@
     },
     {
       "id": 62443,
-      "name": "Ручка Чемберса",
+      "name": "Chambers Pen",
       "name_default": "Chambers Pen",
       "native": "Chambers Pen",
       "type": "locality",
@@ -183,7 +183,7 @@
     },
     {
       "id": 62452,
-      "name": "Честерський замок",
+      "name": "Chester Castle",
       "name_default": "Chester Castle",
       "native": "Chester Castle",
       "type": "locality",
@@ -201,7 +201,7 @@
     },
     {
       "id": 62479,
-      "name": "Перелісок",
+      "name": "Copse",
       "name_default": "Copse",
       "native": "Copse",
       "type": "locality",
@@ -567,7 +567,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 4520,
+      "population": null,
       "latitude": "18.40222000",
       "longitude": "-78.07344000",
       "timezone": "America/Jamaica",
@@ -579,7 +579,7 @@
     },
     {
       "id": 62913,
-      "name": "Блукати",
+      "name": "Ramble",
       "name_default": "Ramble",
       "native": "Ramble",
       "type": "locality",
@@ -625,7 +625,7 @@
       "latitude": "18.43750000",
       "longitude": "-78.08383000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7417150",
       "country_code": "JM",
       "state_code": "09",
       "state_id": 3749,
@@ -651,7 +651,7 @@
     },
     {
       "id": 63038,
-      "name": "Успіх",
+      "name": "Success",
       "name_default": "Success",
       "native": "Success",
       "type": "locality",
@@ -669,7 +669,7 @@
     },
     {
       "id": 63120,
-      "name": "Ліси",
+      "name": "Woodlands",
       "name_default": "Woodlands",
       "native": "Woodlands",
       "type": "locality",

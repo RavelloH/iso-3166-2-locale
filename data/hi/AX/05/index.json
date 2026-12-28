@@ -5,7 +5,7 @@
     "code": "AX",
     "iso3": "ALA",
     "numeric_code": "248",
-    "name": "अलैंड आइलैंड्स",
+    "name": "एलैंड द्वीपसमूह",
     "name_default": "Aland Islands",
     "native": "Åland",
     "capital": "Mariehamn",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q176196",
     "country_code": "AX"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 160434,
+      "name": "Saltvik",
+      "name_default": "Saltvik",
+      "native": null,
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1691,
+      "latitude": "60.28333000",
+      "longitude": "20.05000000",
+      "timezone": "Europe/Mariehamn",
+      "wikiDataId": null,
+      "country_code": "AX",
+      "state_code": "05",
+      "state_id": 5291,
+      "country_id": 2
+    }
+  ]
 }

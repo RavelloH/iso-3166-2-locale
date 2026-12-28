@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -445,7 +445,7 @@
       "latitude": "18.34278000",
       "longitude": "-77.00211000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q5528779",
       "country_code": "JM",
       "state_code": "05",
       "state_id": 3747,
@@ -517,7 +517,7 @@
       "latitude": "18.32160000",
       "longitude": "-76.84102000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q6084322",
       "country_code": "JM",
       "state_code": "05",
       "state_id": 3747,
@@ -561,7 +561,7 @@
     },
     {
       "id": 62698,
-      "name": "迷宫",
+      "name": "Labyrinth",
       "name_default": "Labyrinth",
       "native": "Labyrinth",
       "type": "locality",
@@ -579,7 +579,7 @@
     },
     {
       "id": 62725,
-      "name": "漫漫长路",
+      "name": "Long Road",
       "name_default": "Long Road",
       "native": "Long Road",
       "type": "locality",
@@ -723,7 +723,7 @@
     },
     {
       "id": 62906,
-      "name": "前景",
+      "name": "Prospect",
       "name_default": "Prospect",
       "native": "Prospect",
       "type": "locality",
@@ -741,13 +741,13 @@
     },
     {
       "id": 62924,
-      "name": "撤退",
+      "name": "Retreat",
       "name_default": "Retreat",
       "native": "Retreat",
       "type": "town",
       "level": "2",
       "parent_id": null,
-      "population": 774,
+      "population": null,
       "latitude": "18.37865000",
       "longitude": "-77.01590000",
       "timezone": "America/Jamaica",
@@ -795,7 +795,7 @@
     },
     {
       "id": 62967,
-      "name": "沙边",
+      "name": "Sandside",
       "name_default": "Sandside",
       "native": "Sandside",
       "type": "locality",

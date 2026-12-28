@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1279,7 +1279,7 @@
     },
     {
       "id": 113174,
-      "name": "ひょうたん",
+      "name": "Calabash",
       "name_default": "Calabash",
       "native": "Calabash",
       "type": "town",
@@ -1441,7 +1441,7 @@
     },
     {
       "id": 113544,
-      "name": "ヘイン城",
+      "name": "Castle Hayne",
       "name_default": "Castle Hayne",
       "native": "Castle Hayne",
       "type": "locality",
@@ -3025,7 +3025,7 @@
     },
     {
       "id": 117500,
-      "name": "花崗岩採石場",
+      "name": "Granite Quarry",
       "name_default": "Granite Quarry",
       "native": "Granite Quarry",
       "type": "town",
@@ -3313,7 +3313,7 @@
     },
     {
       "id": 118263,
-      "name": "ヘンビー橋",
+      "name": "Hemby Bridge",
       "name_default": "Hemby Bridge",
       "native": "Hemby Bridge",
       "type": "town",
@@ -3341,7 +3341,7 @@
       "latitude": "36.32959000",
       "longitude": "-78.39916000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q13218986",
+      "wikiDataId": "Q12891494",
       "country_code": "US",
       "state_code": "NC",
       "state_id": 1447,
@@ -3817,7 +3817,7 @@
     },
     {
       "id": 119576,
-      "name": "王",
+      "name": "King",
       "name_default": "King",
       "native": "King",
       "type": "city",
@@ -4249,7 +4249,7 @@
     },
     {
       "id": 120684,
-      "name": "イナゴ",
+      "name": "Locust",
       "name_default": "Locust",
       "native": "Locust",
       "type": "city",
@@ -4277,7 +4277,7 @@
       "latitude": "33.91045000",
       "longitude": "-78.11777000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6672259",
       "country_code": "US",
       "state_code": "NC",
       "state_id": 1447,
@@ -5095,7 +5095,7 @@
     },
     {
       "id": 122454,
-      "name": "桑",
+      "name": "Mulberry",
       "name_default": "Mulberry",
       "native": "Mulberry",
       "type": "locality",
@@ -5241,7 +5241,7 @@
       "id": 122647,
       "name": "ノイスフォレスト",
       "name_default": "Neuse Forest",
-      "native": "NEUSE FOREST",
+      "native": "Neuse Forest",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -6121,7 +6121,7 @@
     },
     {
       "id": 125298,
-      "name": "メバル",
+      "name": "Rockfish",
       "name_default": "Rockfish",
       "native": "Rockfish",
       "type": "locality",
@@ -6481,7 +6481,7 @@
     },
     {
       "id": 125981,
-      "name": "製材所",
+      "name": "Sawmills",
       "name_default": "Sawmills",
       "native": "Sawmills",
       "type": "town",
@@ -7579,7 +7579,7 @@
     },
     {
       "id": 127948,
-      "name": "初心者",
+      "name": "Tyro",
       "name_default": "Tyro",
       "native": "Tyro",
       "type": "locality",

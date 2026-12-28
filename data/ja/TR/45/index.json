@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -309,7 +309,7 @@
     },
     {
       "id": 108485,
-      "name": "相馬",
+      "name": "Soma",
       "name_default": "Soma",
       "native": "Soma",
       "type": "municipality",

@@ -12,7 +12,7 @@
     "phonecode": "7",
     "currency": "KZT",
     "currency_name": "Kazakhstani tenge",
-    "currency_symbol": "лв",
+    "currency_symbol": "₸",
     "tld": ".kz",
     "population": 20407844,
     "gdp": 300538,
@@ -33,15 +33,15 @@
         "zoneName": "Asia/Aqtau",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Aqtobe",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Atyrau",
@@ -54,8 +54,8 @@
         "zoneName": "Asia/Oral",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "ORAT",
-        "tzName": "Oral Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Qostanay",
@@ -89,10 +89,10 @@
     "type": "region",
     "level": "1",
     "parent_id": null,
-    "population": 214916,
+    "population": 817928,
     "latitude": "52.06156260",
     "longitude": "62.93726890",
-    "timezone": "Asia/Almaty",
+    "timezone": "Asia/Qostanay",
     "wikiDataId": "Q485605",
     "country_code": "KZ"
   },
@@ -199,7 +199,7 @@
       "latitude": "53.63809000",
       "longitude": "62.69653000",
       "timezone": "Asia/Qostanay",
-      "wikiDataId": null,
+      "wikiDataId": "Q1752299",
       "country_code": "KZ",
       "state_code": "39",
       "state_id": 157,
@@ -217,7 +217,7 @@
       "latitude": "52.65995000",
       "longitude": "65.48421000",
       "timezone": "Asia/Qostanay",
-      "wikiDataId": null,
+      "wikiDataId": "Q1956509",
       "country_code": "KZ",
       "state_code": "39",
       "state_id": 157,
@@ -307,7 +307,7 @@
       "latitude": "53.36799000",
       "longitude": "62.86839000",
       "timezone": "Asia/Qostanay",
-      "wikiDataId": "Q27352596",
+      "wikiDataId": "Q963258",
       "country_code": "KZ",
       "state_code": "39",
       "state_id": 157,
@@ -407,7 +407,7 @@
       "id": 65671,
       "name": "杰特加拉",
       "name_default": "Zhitikara",
-      "native": "Жетіғара",
+      "native": "Жітіқара",
       "type": "city",
       "level": "3",
       "parent_id": null,

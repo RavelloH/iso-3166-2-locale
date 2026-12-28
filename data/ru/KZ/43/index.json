@@ -12,7 +12,7 @@
     "phonecode": "7",
     "currency": "KZT",
     "currency_name": "Kazakhstani tenge",
-    "currency_symbol": "лв",
+    "currency_symbol": "₸",
     "tld": ".kz",
     "population": 20407844,
     "gdp": 300538,
@@ -33,15 +33,15 @@
         "zoneName": "Asia/Aqtau",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Aqtobe",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Atyrau",
@@ -54,8 +54,8 @@
         "zoneName": "Asia/Oral",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "ORAT",
-        "tzName": "Oral Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Qostanay",
@@ -89,10 +89,10 @@
     "type": "region",
     "level": "1",
     "parent_id": null,
-    "population": 354800,
+    "population": 844199,
     "latitude": "45.20588530",
     "longitude": "63.91552020",
-    "timezone": "Asia/Almaty",
+    "timezone": "Asia/Qyzylorda",
     "wikiDataId": "Q485322",
     "country_code": "KZ"
   },
@@ -227,7 +227,7 @@
       "id": 65773,
       "name": "Сексеуил",
       "name_default": "Sekseūil",
-      "native": "Сексуіл",
+      "native": "Сексеуіл",
       "type": "town",
       "level": "4",
       "parent_id": null,

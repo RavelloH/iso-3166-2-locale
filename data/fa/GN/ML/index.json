@@ -54,5 +54,24 @@
     "wikiDataId": "Q1781017",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52352,
+      "name": "مالی",
+      "name_default": "Mali",
+      "native": "Mali",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 6293,
+      "latitude": "12.07900000",
+      "longitude": "-12.29820000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q1019078",
+      "country_code": "GN",
+      "state_code": "ML",
+      "state_id": 2700,
+      "country_id": 92
+    }
+  ]
 }

@@ -2277,7 +2277,7 @@
       "type": "town",
       "level": "2",
       "parent_id": null,
-      "population": 614,
+      "population": null,
       "latitude": "45.08904000",
       "longitude": "24.28162000",
       "timezone": "Europe/Bucharest",
@@ -2361,7 +2361,7 @@
     },
     {
       "id": 95482,
-      "name": "Oraș Băile Govora",
+      "name": "Бэиле-Говора",
       "name_default": "Oraș Băile Govora",
       "native": "Oraș Băile Govora",
       "type": "town",
@@ -2379,7 +2379,7 @@
     },
     {
       "id": 95484,
-      "name": "Oraș Băile Olănești",
+      "name": "Бэиле-Олэнешти",
       "name_default": "Oraș Băile Olănești",
       "native": "Oraș Băile Olănești",
       "type": "town",
@@ -2937,7 +2937,7 @@
     },
     {
       "id": 96114,
-      "name": "цыганский",
+      "name": "Români",
       "name_default": "Români",
       "native": "Români",
       "type": "village",

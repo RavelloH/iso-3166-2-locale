@@ -8,7 +8,7 @@
     "name": "멕시코",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -170,7 +170,7 @@
     },
     {
       "id": 68336,
-      "name": "아르볼레다스 파소 블랑코 [Fraccionamiento]",
+      "name": "아르볼레다스 파소 블랑코",
       "name_default": "Arboledas Paso Blanco [Fraccionamiento]",
       "native": "Arboledas Paso Blanco [Fraccionamiento]",
       "type": "locality",
@@ -314,7 +314,7 @@
     },
     {
       "id": 68844,
-      "name": "카르타헤나 [Fraccionamiento]",
+      "name": "카르타헤나",
       "name_default": "Cartagena [Fraccionamiento]",
       "native": "Cartagena [Fraccionamiento]",
       "type": "locality",
@@ -424,7 +424,7 @@
       "id": 69510,
       "name": "코토리나",
       "name_default": "Cotorina",
-      "native": "Cotorino",
+      "native": "Cotorina",
       "type": "locality",
       "level": "3",
       "parent_id": "68127",
@@ -476,7 +476,7 @@
     },
     {
       "id": 69813,
-      "name": "Ejido la Guayana (란초 세코)",
+      "name": "Ejido la Guayana (Rancho Seco)",
       "name_default": "Ejido la Guayana (Rancho Seco)",
       "native": "Ejido la Guayana (Rancho Seco)",
       "type": "locality",
@@ -674,7 +674,7 @@
     },
     {
       "id": 70315,
-      "name": "계단",
+      "name": "Escaleras",
       "name_default": "Escaleras",
       "native": "Escaleras",
       "type": "city",
@@ -710,7 +710,7 @@
     },
     {
       "id": 70535,
-      "name": "이그나시오 사라고사 장군",
+      "name": "General Ignacio Zaragoza",
       "name_default": "General Ignacio Zaragoza",
       "native": "General Ignacio Zaragoza",
       "type": "locality",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": 72671,
-      "name": "파세오스 데 라 프로비덴시아 [Fraccionamiento]",
+      "name": "파세오스 데 라 프로비덴시아",
       "name_default": "Paseos de la Providencia [Fraccionamiento]",
       "native": "Paseos de la Providencia [Fraccionamiento]",
       "type": "locality",
@@ -1736,7 +1736,7 @@
     },
     {
       "id": 74475,
-      "name": "산 세바스티안 [Fraccionamiento]",
+      "name": "산 세바스티안",
       "name_default": "San Sebastián [Fraccionamiento]",
       "native": "San Sebastián [Fraccionamiento]",
       "type": "city",
@@ -1772,7 +1772,7 @@
     },
     {
       "id": 74680,
-      "name": "산타 이사벨 [Fraccionamiento]",
+      "name": "산타 이사벨",
       "name_default": "Santa Isabel [Fraccionamiento]",
       "native": "Santa Isabel [Fraccionamiento]",
       "type": "locality",
@@ -1916,7 +1916,7 @@
     },
     {
       "id": 75915,
-      "name": "Valle Huejúcar (Fraccionamiento 인기) [Fraccionamiento]",
+      "name": "Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]",
       "name_default": "Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]",
       "native": "Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]",
       "type": "locality",

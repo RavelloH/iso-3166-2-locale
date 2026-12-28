@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "370",
-    "population": 17561,
+    "population": 433662,
     "latitude": "-1.19896120",
     "longitude": "29.67169750",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q580538",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110919,
+      "name": "Кісоро",
+      "name_default": "Kisoro",
+      "native": "Kisoro",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 17700,
+      "latitude": "-1.28538000",
+      "longitude": "29.68497000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q525954",
+      "country_code": "UG",
+      "state_code": "408",
+      "state_id": 409,
+      "country_id": 229
+    }
+  ]
 }

@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,7 +57,7 @@
     "population": null,
     "latitude": "50.76965180",
     "longitude": "34.32893050",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q170446",
     "country_code": "UA"
   },
@@ -602,7 +588,7 @@
       "id": 110799,
       "name": "Есман",
       "name_default": "Yesman’",
-      "native": "Єсман",
+      "native": "Есмань",
       "type": "city",
       "level": null,
       "parent_id": null,

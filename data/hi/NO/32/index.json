@@ -12,7 +12,7 @@
     "phonecode": "47",
     "currency": "NOK",
     "currency_name": "Norwegian krone",
-    "currency_symbol": "ko",
+    "currency_symbol": "kr",
     "tld": ".no",
     "population": 5606944,
     "gdp": 504276,
@@ -136,7 +136,7 @@
     },
     {
       "id": 79044,
-      "name": "पूछना",
+      "name": "Ask",
       "name_default": "Ask",
       "native": "Ask",
       "type": "adm2",
@@ -154,7 +154,7 @@
     },
     {
       "id": 79045,
-      "name": "प्रश्नकर्ता",
+      "name": "Asker",
       "name_default": "Asker",
       "native": "Asker",
       "type": "adm2",
@@ -262,7 +262,7 @@
     },
     {
       "id": 79078,
-      "name": "Bjorkelangen",
+      "name": "बयोरकेलांगेन",
       "name_default": "Bjørkelangen",
       "native": "Bjørkelangen",
       "type": "locality",
@@ -550,7 +550,7 @@
     },
     {
       "id": 79256,
-      "name": "Jessheim",
+      "name": "येसहाइम",
       "name_default": "Jessheim",
       "native": "Jessheim",
       "type": "town",

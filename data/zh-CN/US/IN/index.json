@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -919,7 +919,7 @@
     },
     {
       "id": 111690,
-      "name": "雅芳",
+      "name": "埃文",
       "name_default": "Avon",
       "native": "Avon",
       "type": "town",
@@ -1243,7 +1243,7 @@
     },
     {
       "id": 112037,
-      "name": "印第安纳州",
+      "name": "Beech Grove",
       "name_default": "Beech Grove",
       "native": "Beech Grove",
       "type": "city",
@@ -4573,7 +4573,7 @@
     },
     {
       "id": 114723,
-      "name": "国家乡绅湖",
+      "name": "Country Squire Lakes",
       "name_default": "Country Squire Lakes",
       "native": "Country Squire Lakes",
       "type": "locality",
@@ -5771,7 +5771,7 @@
       "latitude": "39.82861000",
       "longitude": "-86.38224000",
       "timezone": "America/Indiana/Indianapolis",
-      "wikiDataId": null,
+      "wikiDataId": "Q33435799",
       "country_code": "US",
       "state_code": "IN",
       "state_id": 1440,
@@ -7543,7 +7543,7 @@
     },
     {
       "id": 117669,
-      "name": "印第安纳州",
+      "name": "Greensburg",
       "name_default": "Greensburg",
       "native": "Greensburg",
       "type": "city",
@@ -21916,7 +21916,7 @@
       "population": 16378,
       "latitude": "38.67727000",
       "longitude": "-87.52863000",
-      "timezone": "America/Chicago",
+      "timezone": "America/Indiana/Vincennes",
       "wikiDataId": "Q585857",
       "country_code": "US",
       "state_code": "IN",

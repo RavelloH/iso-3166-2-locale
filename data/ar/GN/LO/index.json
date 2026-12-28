@@ -54,5 +54,24 @@
     "wikiDataId": "Q623145",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52349,
+      "name": "لولا",
+      "name_default": "Lola",
+      "native": "Lola",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 32555,
+      "latitude": "7.80000000",
+      "longitude": "-8.53333000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q1099959",
+      "country_code": "GN",
+      "state_code": "LO",
+      "state_id": 2708,
+      "country_id": 92
+    }
+  ]
 }

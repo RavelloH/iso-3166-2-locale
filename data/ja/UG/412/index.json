@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "370",
-    "population": 43529,
+    "population": 376110,
     "latitude": "-0.69740300",
     "longitude": "29.89173640",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q289419",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110956,
+      "name": "ルクンギリ",
+      "name_default": "Rukungiri",
+      "native": "Rukungiri",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 37200,
+      "latitude": "-0.84111000",
+      "longitude": "29.94194000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q6700211",
+      "country_code": "UG",
+      "state_code": "412",
+      "state_id": 324,
+      "country_id": 229
+    }
+  ]
 }

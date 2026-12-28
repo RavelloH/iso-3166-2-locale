@@ -362,6 +362,24 @@
       "country_id": 232
     },
     {
+      "id": 49126,
+      "name": "Ковен",
+      "name_default": "Coven",
+      "native": "Coven",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 2694,
+      "latitude": "52.65587000",
+      "longitude": "-2.13530000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q5178959",
+      "country_code": "GB",
+      "state_code": "STS",
+      "state_id": 2447,
+      "country_id": 232
+    },
+    {
       "id": 49433,
       "name": "Екклсголл",
       "name_default": "Eccleshall",
@@ -542,8 +560,26 @@
       "country_id": 232
     },
     {
+      "id": 50190,
+      "name": "Кінвер",
+      "name_default": "Kinvere",
+      "native": "Kinvere",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 4723,
+      "latitude": "52.45000000",
+      "longitude": "-2.23333000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "STS",
+      "state_id": 2447,
+      "country_id": 232
+    },
+    {
       "id": 50271,
-      "name": "Цибуля-порей",
+      "name": "Leek",
       "name_default": "Leek",
       "native": "Leek",
       "type": "town",
@@ -759,7 +795,7 @@
     },
     {
       "id": 51472,
-      "name": "Камінь",
+      "name": "Stone",
       "name_default": "Stone",
       "native": "Stone",
       "type": "town",

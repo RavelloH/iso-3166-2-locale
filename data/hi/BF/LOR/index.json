@@ -54,5 +54,24 @@
     "wikiDataId": "Q1142054",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9243,
+      "name": "टिटाओ",
+      "name_default": "Titao",
+      "native": "Titao",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 48242,
+      "latitude": "13.76667000",
+      "longitude": "-2.06667000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q1861898",
+      "country_code": "BF",
+      "state_code": "LOR",
+      "state_id": 3151,
+      "country_id": 35
+    }
+  ]
 }

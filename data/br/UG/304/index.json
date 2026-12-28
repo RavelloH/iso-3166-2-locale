@@ -43,16 +43,35 @@
     "fips_code": "30",
     "name": "Gulu",
     "name_default": "Gulu",
-    "native": "Cavalry",
+    "native": "Gulu",
     "type": "district",
     "level": "1",
     "parent_id": "332",
-    "population": 233271,
-    "latitude": "2.77023900",
-    "longitude": "32.30442730",
+    "population": 135373,
+    "latitude": "2.85604000",
+    "longitude": "32.43001000",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1028215",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110894,
+      "name": "Gulu",
+      "name_default": "Gulu",
+      "native": "Gulu",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 177400,
+      "latitude": "2.77457000",
+      "longitude": "32.29899000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q581379",
+      "country_code": "UG",
+      "state_code": "304",
+      "state_id": 413,
+      "country_id": 229
+    }
+  ]
 }

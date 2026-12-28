@@ -41,7 +41,7 @@
     "iso2": "W",
     "iso3166_2": "FJ-W",
     "fips_code": "05",
-    "name": "서부 사람",
+    "name": "서부구",
     "name_default": "Western",
     "native": "Western",
     "type": "division",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 39134,
-      "name": "바성",
+      "name": "바주",
       "name_default": "Ba Province",
       "native": "Ba Province",
       "type": "province",
@@ -75,9 +75,9 @@
     },
     {
       "id": 39147,
-      "name": "난드롱가와 나보사",
-      "name_default": "Nandronga and Navosa",
-      "native": "Burned and Navosa Province",
+      "name": "난드로가나보사주",
+      "name_default": "Nadroga-Navosa",
+      "native": "Nadroga-Navosa",
       "type": "province",
       "level": null,
       "parent_id": null,

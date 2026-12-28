@@ -85,7 +85,7 @@
       "latitude": "51.67468000",
       "longitude": "-0.60742000",
       "timezone": "Europe/London",
-      "wikiDataId": "Q470188",
+      "wikiDataId": "Q24662598",
       "country_code": "GB",
       "state_code": "BKM",
       "state_id": 2405,
@@ -506,6 +506,24 @@
       "country_id": 232
     },
     {
+      "id": 50088,
+      "name": "Айвер-Хіт",
+      "name_default": "Iver Heath",
+      "native": "Iver Heath",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 8065,
+      "latitude": "51.53642000",
+      "longitude": "-0.51790000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "BKM",
+      "state_id": 2405,
+      "country_id": 232
+    },
+    {
       "id": 50089,
       "name": "Айвінгоу",
       "name_default": "Ivinghoe",
@@ -741,7 +759,7 @@
     },
     {
       "id": 51231,
-      "name": "Провидець Грін",
+      "name": "Seer Green",
       "name_default": "Seer Green",
       "native": "Seer Green",
       "type": "village",
@@ -939,7 +957,7 @@
     },
     {
       "id": 51928,
-      "name": "Крило",
+      "name": "Wing",
       "name_default": "Wing",
       "native": "Wing",
       "type": "village",

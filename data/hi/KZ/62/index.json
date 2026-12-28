@@ -12,7 +12,7 @@
     "phonecode": "7",
     "currency": "KZT",
     "currency_name": "Kazakhstani tenge",
-    "currency_symbol": "лв",
+    "currency_symbol": "₸",
     "tld": ".kz",
     "population": 20407844,
     "gdp": 300538,
@@ -33,15 +33,15 @@
         "zoneName": "Asia/Aqtau",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Aqtobe",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Atyrau",
@@ -54,8 +54,8 @@
         "zoneName": "Asia/Oral",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "ORAT",
-        "tzName": "Oral Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Qostanay",
@@ -98,6 +98,24 @@
   },
   "cities": [
     {
+      "id": 65752,
+      "name": "क़राज़हल",
+      "name_default": "Qarazhal",
+      "native": "Қаражал",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "48.00627000",
+      "longitude": "70.79607000",
+      "timezone": "Asia/Almaty",
+      "wikiDataId": "Q1010149",
+      "country_code": "KZ",
+      "state_code": "62",
+      "state_id": 5457,
+      "country_id": 112
+    },
+    {
       "id": 165149,
       "name": "Satpayev",
       "name_default": "Satpayev",
@@ -110,6 +128,24 @@
       "longitude": "67.54112000",
       "timezone": "Asia/Almaty",
       "wikiDataId": "Q1020484",
+      "country_code": "KZ",
+      "state_code": "62",
+      "state_id": 5457,
+      "country_id": 112
+    },
+    {
+      "id": 65846,
+      "name": "ज़ेज़्काज़्घन",
+      "name_default": "Zhezqazghan",
+      "native": "Жезқазған",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "47.78333000",
+      "longitude": "67.76667000",
+      "timezone": "Asia/Almaty",
+      "wikiDataId": "Q740832",
       "country_code": "KZ",
       "state_code": "62",
       "state_id": 5457,

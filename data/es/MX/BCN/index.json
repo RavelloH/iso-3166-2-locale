@@ -8,7 +8,7 @@
     "name": "México",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -864,7 +864,7 @@
       "latitude": "31.80894400",
       "longitude": "-116.59513400",
       "timezone": "America/Tijuana",
-      "wikiDataId": null,
+      "wikiDataId": "Q656189",
       "country_code": "MX",
       "state_code": "BCN",
       "state_id": 3457,
@@ -1756,7 +1756,7 @@
       "id": 75276,
       "name": "Tecolotes",
       "name_default": "Tecolotes",
-      "native": "Tecolots",
+      "native": "Tecolotes",
       "type": "locality",
       "level": "3",
       "parent_id": "72099",

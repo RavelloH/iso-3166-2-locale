@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,15 +57,15 @@
     "population": 1141784,
     "latitude": "50.59736670",
     "longitude": "26.26467460",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q174187",
     "country_code": "UA"
   },
   "cities": [
     {
       "id": 109535,
-      "name": "デミディヴスキー・レーヨン",
-      "name_default": "Demydivs’kyy Rayon",
+      "name": "デミディヴスキー地区",
+      "name_default": "Demydivka Raion",
       "native": "Демидівський район",
       "type": "city",
       "level": null,
@@ -295,7 +281,7 @@
     {
       "id": 110044,
       "name": "ムリニフスキー・ラヨン",
-      "name_default": "Mlynivs’kyy Rayon",
+      "name_default": "Mlyniv Raion",
       "native": "Млинівський район",
       "type": "city",
       "level": null,
@@ -412,7 +398,7 @@
       "latitude": "50.61300000",
       "longitude": "26.24588000",
       "timezone": "Europe/Kyiv",
-      "wikiDataId": "Q2347421",
+      "wikiDataId": "Q7212925",
       "country_code": "UA",
       "state_code": "56",
       "state_id": 4683,
@@ -494,7 +480,7 @@
       "id": 110642,
       "name": "タイン",
       "name_default": "Tynne",
-      "native": "Тінн",
+      "native": "Тинне",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -502,7 +488,7 @@
       "latitude": "50.60145000",
       "longitude": "26.18486000",
       "timezone": "Europe/Kyiv",
-      "wikiDataId": "Q6690853",
+      "wikiDataId": "Q136647516",
       "country_code": "UA",
       "state_code": "56",
       "state_id": 4683,

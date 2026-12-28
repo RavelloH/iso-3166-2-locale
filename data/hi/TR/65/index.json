@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -111,7 +111,7 @@
     },
     {
       "id": 108787,
-      "name": "Catak",
+      "name": "चातक",
       "name_default": "Çatak",
       "native": "Çatak",
       "type": "adm2",

@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -99,7 +99,7 @@
       "type": "capital",
       "level": null,
       "parent_id": null,
-      "population": 937700,
+      "population": null,
       "latitude": "17.99150000",
       "longitude": "-76.79829000",
       "timezone": "America/Jamaica",
@@ -435,7 +435,7 @@
     },
     {
       "id": 62493,
-      "name": "جاده‌های متقاطع",
+      "name": "Cross Roads",
       "name_default": "Cross Roads",
       "native": "Cross Roads",
       "type": "locality",
@@ -489,7 +489,7 @@
     },
     {
       "id": 62507,
-      "name": "قلم دلاکری",
+      "name": "Delacree Pen",
       "name_default": "Delacree Pen",
       "native": "Delacree Pen",
       "type": "locality",
@@ -579,7 +579,7 @@
     },
     {
       "id": 62537,
-      "name": "آپارتمان‌های الستون/ مونا کامنز",
+      "name": "Elleston Flats/ Mona Commons",
       "name_default": "Elleston Flats/ Mona Commons",
       "native": "Elleston Flats/ Mona Commons",
       "type": "city",
@@ -687,13 +687,13 @@
     },
     {
       "id": 62603,
-      "name": "قلم گرنتس",
+      "name": "Grants Pen",
       "name_default": "Grants Pen",
       "native": "Grants Pen",
       "type": "capital",
       "level": null,
       "parent_id": null,
-      "population": 937700,
+      "population": null,
       "latitude": "18.03258000",
       "longitude": "-76.78887000",
       "timezone": "America/Jamaica",
@@ -723,7 +723,7 @@
     },
     {
       "id": 62623,
-      "name": "درخت نیمه راه",
+      "name": "Half Way Tree",
       "name_default": "Half Way Tree",
       "native": "Half Way Tree",
       "type": "town",
@@ -741,7 +741,7 @@
     },
     {
       "id": 62630,
-      "name": "نمای بندر",
+      "name": "Harbour View",
       "name_default": "Harbour View",
       "native": "Harbour View",
       "type": "city",
@@ -813,7 +813,7 @@
     },
     {
       "id": 62654,
-      "name": "میخانه هوپ",
+      "name": "Hope Tavern",
       "name_default": "Hope Tavern",
       "native": "Hope Tavern",
       "type": "city",
@@ -849,7 +849,7 @@
     },
     {
       "id": 62663,
-      "name": "شهر ایرلندی",
+      "name": "Irish Town",
       "name_default": "Irish Town",
       "native": "Irish Town",
       "type": "locality",
@@ -891,7 +891,7 @@
       "type": "capital",
       "level": null,
       "parent_id": null,
-      "population": 937700,
+      "population": null,
       "latitude": "17.98422000",
       "longitude": "-76.79691000",
       "timezone": "America/Jamaica",
@@ -909,7 +909,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 11905,
+      "population": null,
       "latitude": "18.00041000",
       "longitude": "-76.79835000",
       "timezone": "America/Jamaica",
@@ -939,7 +939,7 @@
     },
     {
       "id": 62703,
-      "name": "میخانه لارنس",
+      "name": "Lawrence Tavern",
       "name_default": "Lawrence Tavern",
       "native": "Lawrence Tavern",
       "type": "locality",
@@ -1065,7 +1065,7 @@
     },
     {
       "id": 62761,
-      "name": "بانک ماویس",
+      "name": "Mavis Bank",
       "name_default": "Mavis Bank",
       "native": "Mavis Bank",
       "type": "locality",
@@ -1137,7 +1137,7 @@
     },
     {
       "id": 62780,
-      "name": "جاده‌های چهارگانه مولینز",
+      "name": "Molynes Four Roads",
       "name_default": "Molynes Four Roads",
       "native": "Molynes Four Roads",
       "type": "city",
@@ -1305,7 +1305,7 @@
       "type": "capital",
       "level": null,
       "parent_id": null,
-      "population": 937700,
+      "population": null,
       "latitude": "18.03558000",
       "longitude": "-76.79563000",
       "timezone": "America/Jamaica",
@@ -1335,7 +1335,7 @@
     },
     {
       "id": 62853,
-      "name": "جاده پارکس",
+      "name": "Parks Road",
       "name_default": "Parks Road",
       "native": "Parks Road",
       "type": "locality",
@@ -1533,7 +1533,7 @@
     },
     {
       "id": 62955,
-      "name": "شهر رز",
+      "name": "Rose Town",
       "name_default": "Rose Town",
       "native": "Rose Town",
       "type": "capital",
@@ -1569,7 +1569,7 @@
     },
     {
       "id": 62983,
-      "name": "قلم سیوارد",
+      "name": "Seaward Pen",
       "name_default": "Seaward Pen",
       "native": "Seaward Pen",
       "type": "city",
@@ -1605,7 +1605,7 @@
     },
     {
       "id": 63026,
-      "name": "کلیسای سنت پیتر",
+      "name": "St. Peter's",
       "name_default": "St. Peter's",
       "native": "St. Peter's",
       "type": "locality",
@@ -1677,7 +1677,7 @@
     },
     {
       "id": 63047,
-      "name": "تالار معبد",
+      "name": "Temple Hall",
       "name_default": "Temple Hall",
       "native": "Temple Hall",
       "type": "locality",
@@ -1713,7 +1713,7 @@
     },
     {
       "id": 63056,
-      "name": "برج هیل",
+      "name": "Tower Hill",
       "name_default": "Tower Hill",
       "native": "Tower Hill",
       "type": "locality",
@@ -1749,7 +1749,7 @@
     },
     {
       "id": 63063,
-      "name": "شهر سنگر",
+      "name": "Trench Town",
       "name_default": "Trench Town",
       "native": "Trench Town",
       "type": "locality",
@@ -1767,7 +1767,7 @@
     },
     {
       "id": 63074,
-      "name": "دانشگاه",
+      "name": "University",
       "name_default": "University",
       "native": "University",
       "type": "section",
@@ -1785,7 +1785,7 @@
     },
     {
       "id": 63077,
-      "name": "تاکستان",
+      "name": "Vineyard Town",
       "name_default": "Vineyard Town",
       "native": "Vineyard Town",
       "type": "locality",

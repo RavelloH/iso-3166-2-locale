@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -75,7 +75,7 @@
     },
     {
       "id": 62302,
-      "name": "زقاق",
+      "name": "Alley",
       "name_default": "Alley",
       "native": "Alley",
       "type": "locality",
@@ -129,7 +129,7 @@
     },
     {
       "id": 62331,
-      "name": "البنوك",
+      "name": "Banks",
       "name_default": "Banks",
       "native": "Banks",
       "type": "city",
@@ -219,7 +219,7 @@
     },
     {
       "id": 62398,
-      "name": "غزلان شائعة",
+      "name": "Bucks Common",
       "name_default": "Bucks Common",
       "native": "Bucks Common",
       "type": "city",
@@ -291,7 +291,7 @@
     },
     {
       "id": 62462,
-      "name": "مقصورة الطيار",
+      "name": "Cockpit",
       "name_default": "Cockpit",
       "native": "Cockpit",
       "type": "locality",
@@ -309,7 +309,7 @@
     },
     {
       "id": 62463,
-      "name": "قطعة قهوة",
+      "name": "Coffee Piece",
       "name_default": "Coffee Piece",
       "native": "Coffee Piece",
       "type": "locality",
@@ -345,7 +345,7 @@
     },
     {
       "id": 62485,
-      "name": "ربان السفينة",
+      "name": "Coxswain",
       "name_default": "Coxswain",
       "native": "Coxswain",
       "type": "locality",
@@ -423,7 +423,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 44755,
+      "population": null,
       "latitude": "17.93982000",
       "longitude": "-77.24836000",
       "timezone": "America/Jamaica",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62565,
-      "name": "أربعة مسارات",
+      "name": "Four Paths",
       "name_default": "Four Paths",
       "native": "Four Paths",
       "type": "locality",
@@ -525,7 +525,7 @@
     },
     {
       "id": 62585,
-      "name": "أعطني قطعة",
+      "name": "Gimme-me-bit",
       "name_default": "Gimme-me-bit",
       "native": "Gimme-me-bit",
       "type": "locality",
@@ -615,7 +615,7 @@
     },
     {
       "id": 62640,
-      "name": "خطر",
+      "name": "Hazard",
       "name_default": "Hazard",
       "native": "Hazard",
       "type": "locality",
@@ -705,7 +705,7 @@
     },
     {
       "id": 62712,
-      "name": "حد",
+      "name": "Limit",
       "name_default": "Limit",
       "native": "Limit",
       "type": "city",
@@ -795,7 +795,7 @@
     },
     {
       "id": 62765,
-      "name": "قد يكون القلم مناسبًا",
+      "name": "May Pen Proper",
       "name_default": "May Pen Proper",
       "native": "May Pen Proper",
       "type": "adm1",
@@ -837,7 +837,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 9701,
+      "population": null,
       "latitude": "17.94183000",
       "longitude": "-77.23276000",
       "timezone": "America/Jamaica",
@@ -1011,7 +1011,7 @@
     },
     {
       "id": 62847,
-      "name": "متجر أوزبورن",
+      "name": "Osbourne Store",
       "name_default": "Osbourne Store",
       "native": "Osbourne Store",
       "type": "locality",
@@ -1065,7 +1065,7 @@
     },
     {
       "id": 62858,
-      "name": "جزء من أرض الموز",
+      "name": "Part of Banana Ground",
       "name_default": "Part of Banana Ground",
       "native": "Part of Banana Ground",
       "type": "city",
@@ -1083,7 +1083,7 @@
     },
     {
       "id": 62859,
-      "name": "جزء من قلعة دوغلاس",
+      "name": "Part of Douglas Castle",
       "name_default": "Part of Douglas Castle",
       "native": "Part of Douglas Castle",
       "type": "city",
@@ -1101,7 +1101,7 @@
     },
     {
       "id": 62861,
-      "name": "جزء من كيليتس",
+      "name": "Part of Kellits",
       "name_default": "Part of Kellits",
       "native": "Part of Kellits",
       "type": "city",
@@ -1137,7 +1137,7 @@
     },
     {
       "id": 62875,
-      "name": "الرايات",
+      "name": "Pennants",
       "name_default": "Pennants",
       "native": "Pennants",
       "type": "locality",
@@ -1191,7 +1191,7 @@
     },
     {
       "id": 62910,
-      "name": "مسار السباق",
+      "name": "Race Course",
       "name_default": "Race Course",
       "native": "Race Course",
       "type": "locality",
@@ -1245,7 +1245,7 @@
     },
     {
       "id": 62942,
-      "name": "صخر",
+      "name": "Rock",
       "name_default": "Rock",
       "native": "Rock",
       "type": "locality",
@@ -1291,7 +1291,7 @@
       "latitude": "17.77695000",
       "longitude": "-77.24816000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7355961",
       "country_code": "JM",
       "state_code": "13",
       "state_id": 3753,
@@ -1353,7 +1353,7 @@
     },
     {
       "id": 62984,
-      "name": "بركة القصب",
+      "name": "Sedgepond",
       "name_default": "Sedgepond",
       "native": "Sedgepond",
       "type": "city",
@@ -1461,7 +1461,7 @@
     },
     {
       "id": 63053,
-      "name": "بوابة الرسوم",
+      "name": "Tollgate",
       "name_default": "Tollgate",
       "native": "Tollgate",
       "type": "locality",
@@ -1479,7 +1479,7 @@
     },
     {
       "id": 63061,
-      "name": "ضوء السير",
+      "name": "Treadlight",
       "name_default": "Treadlight",
       "native": "Treadlight",
       "type": "locality",
@@ -1497,7 +1497,7 @@
     },
     {
       "id": 63067,
-      "name": "قاعة تراوت",
+      "name": "Trout Hall",
       "name_default": "Trout Hall",
       "native": "Trout Hall",
       "type": "locality",
@@ -1533,7 +1533,7 @@
     },
     {
       "id": 63087,
-      "name": "ممر مائي",
+      "name": "Water Lane",
       "name_default": "Water Lane",
       "native": "Water Lane",
       "type": "locality",

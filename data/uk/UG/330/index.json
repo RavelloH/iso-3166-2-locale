@@ -43,7 +43,7 @@
     "fips_code": "82",
     "name": "Зомбо",
     "name_default": "Zombo",
-    "native": "Vertical",
+    "native": "Zombo",
     "type": "district",
     "level": "1",
     "parent_id": "332",
@@ -55,6 +55,24 @@
     "country_code": "UG"
   },
   "cities": [
+    {
+      "id": 110954,
+      "name": "Пайдха",
+      "name_default": "Paidha",
+      "native": "Paidha",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 37500,
+      "latitude": "2.41669000",
+      "longitude": "30.98551000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q7124680",
+      "country_code": "UG",
+      "state_code": "330",
+      "state_id": 379,
+      "country_id": 229
+    },
     {
       "id": 165678,
       "name": "Zombo",

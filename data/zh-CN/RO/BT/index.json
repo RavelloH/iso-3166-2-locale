@@ -1107,7 +1107,7 @@
       "type": "municipality",
       "level": "2",
       "parent_id": null,
-      "population": 508,
+      "population": null,
       "latitude": "47.83289000",
       "longitude": "27.07611000",
       "timezone": "Europe/Bucharest",
@@ -3207,7 +3207,7 @@
     },
     {
       "id": 106168,
-      "name": "都铎王朝",
+      "name": "Tudora",
       "name_default": "Tudora",
       "native": "Tudora",
       "type": "village",

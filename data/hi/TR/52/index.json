@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -43,7 +43,7 @@
     "fips_code": "52",
     "name": "ऑर्दु",
     "name_default": "Ordu",
-    "native": "Saat",
+    "native": "Ordu",
     "type": "province",
     "level": "1",
     "parent_id": null,
@@ -147,7 +147,7 @@
     },
     {
       "id": 108797,
-      "name": "Çaybaşı",
+      "name": "चायबाशी",
       "name_default": "Çaybaşı",
       "native": "Çaybaşı",
       "type": "adm2",
@@ -273,7 +273,7 @@
     },
     {
       "id": 107858,
-      "name": "Kabatas",
+      "name": "काबाताश",
       "name_default": "Kabataş",
       "native": "Kabataş",
       "type": "adm2",
@@ -381,7 +381,7 @@
     },
     {
       "id": 108872,
-      "name": "Ünye",
+      "name": "यून्ये",
       "name_default": "Ünye",
       "native": "Ünye",
       "type": "adm2",

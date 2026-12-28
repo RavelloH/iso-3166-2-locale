@@ -12,7 +12,7 @@
     "phonecode": "994",
     "currency": "AZN",
     "currency_name": "Azerbaijani manat",
-    "currency_symbol": "m",
+    "currency_symbol": "₼",
     "tld": ".az",
     "population": 10241722,
     "gdp": 78870,
@@ -43,7 +43,7 @@
     "fips_code": "23",
     "name": "جولفا",
     "name_default": "Julfa",
-    "native": "Ciyərli",
+    "native": "Culfa",
     "type": "district",
     "level": "2",
     "parent_id": "562",
@@ -54,5 +54,42 @@
     "wikiDataId": "Q644035",
     "country_code": "AZ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 8071,
+      "name": "كولفا",
+      "name_default": "Julfa",
+      "native": "Culfa",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 12500,
+      "latitude": "38.95397000",
+      "longitude": "45.62961000",
+      "timezone": "Asia/Baku",
+      "wikiDataId": "Q1013454",
+      "country_code": "AZ",
+      "state_code": "CUL",
+      "state_id": 572,
+      "country_id": 16
+    },
+    {
+      "id": 8195,
+      "name": "يايجي",
+      "name_default": "Yaycı",
+      "native": "Yaycı",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 8500,
+      "latitude": "38.94052000",
+      "longitude": "45.73244000",
+      "timezone": "Asia/Baku",
+      "wikiDataId": "Q4725222",
+      "country_code": "AZ",
+      "state_code": "CUL",
+      "state_id": 572,
+      "country_id": 16
+    }
+  ]
 }

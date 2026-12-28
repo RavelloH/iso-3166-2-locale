@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -299,7 +299,7 @@
       "latitude": "33.49838000",
       "longitude": "-112.13432000",
       "timezone": "America/Phoenix",
-      "wikiDataId": null,
+      "wikiDataId": "Q2836049",
       "country_code": "US",
       "state_code": "AZ",
       "state_id": 1434,
@@ -307,7 +307,7 @@
     },
     {
       "id": 111367,
-      "name": "गान",
+      "name": "Anthem",
       "name_default": "Anthem",
       "native": "Anthem",
       "type": "locality",
@@ -631,7 +631,7 @@
     },
     {
       "id": 113357,
-      "name": "घाटी दिवस",
+      "name": "Canyon Day",
       "name_default": "Canyon Day",
       "native": "Canyon Day",
       "type": "locality",
@@ -649,7 +649,7 @@
     },
     {
       "id": 113392,
-      "name": "लापरवाह",
+      "name": "Carefree",
       "name_default": "Carefree",
       "native": "Carefree",
       "type": "town",
@@ -1135,7 +1135,7 @@
     },
     {
       "id": 115281,
-      "name": "रेगिस्तानी पहाड़ियाँ",
+      "name": "Desert Hills",
       "name_default": "Desert Hills",
       "native": "Desert Hills",
       "type": "locality",
@@ -1423,7 +1423,7 @@
     },
     {
       "id": 116603,
-      "name": "बहते कुएँ",
+      "name": "Flowing Wells",
       "name_default": "Flowing Wells",
       "native": "Flowing Wells",
       "type": "locality",
@@ -1487,7 +1487,7 @@
       "latitude": "33.61171000",
       "longitude": "-111.71736000",
       "timezone": "America/Phoenix",
-      "wikiDataId": "Q828717",
+      "wikiDataId": "Q31820343",
       "country_code": "US",
       "state_code": "AZ",
       "state_id": 1434,
@@ -2071,7 +2071,7 @@
     },
     {
       "id": 121076,
-      "name": "विशाल",
+      "name": "Mammoth",
       "name_default": "Mammoth",
       "native": "Mammoth",
       "type": "town",
@@ -2089,7 +2089,7 @@
     },
     {
       "id": 121164,
-      "name": "कई खेत",
+      "name": "Many Farms",
       "name_default": "Many Farms",
       "native": "Many Farms",
       "type": "locality",
@@ -2287,7 +2287,7 @@
     },
     {
       "id": 122436,
-      "name": "पर्वतारोही",
+      "name": "Mountainaire",
       "name_default": "Mountainaire",
       "native": "Mountainaire",
       "type": "locality",
@@ -2307,7 +2307,7 @@
       "id": 122531,
       "name": "नाको",
       "name_default": "Naco",
-      "native": "NACO",
+      "native": "Naco",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -2431,7 +2431,7 @@
     },
     {
       "id": 123717,
-      "name": "पृष्ठ",
+      "name": "Page",
       "name_default": "Page",
       "native": "Page",
       "type": "city",
@@ -2647,7 +2647,7 @@
     },
     {
       "id": 124212,
-      "name": "चीड़",
+      "name": "Pine",
       "name_default": "Pine",
       "native": "Pine",
       "type": "locality",
@@ -3025,7 +3025,7 @@
     },
     {
       "id": 125999,
-      "name": "सुंदर",
+      "name": "Scenic",
       "name_default": "Scenic",
       "native": "Scenic",
       "type": "locality",
@@ -3097,7 +3097,7 @@
     },
     {
       "id": 126381,
-      "name": "कम दिखाएँ",
+      "name": "Show Low",
       "name_default": "Show Low",
       "native": "Show Low",
       "type": "city",
@@ -3277,7 +3277,7 @@
     },
     {
       "id": 127214,
-      "name": "बैठक",
+      "name": "Summit",
       "name_default": "Summit",
       "native": "Summit",
       "type": "locality",
@@ -3367,7 +3367,7 @@
     },
     {
       "id": 127280,
-      "name": "बेहतर",
+      "name": "Superior",
       "name_default": "Superior",
       "native": "Superior",
       "type": "town",
@@ -3485,7 +3485,7 @@
       "latitude": "33.41421000",
       "longitude": "-111.94348000",
       "timezone": "America/Phoenix",
-      "wikiDataId": "Q51685",
+      "wikiDataId": "Q49368928",
       "country_code": "US",
       "state_code": "AZ",
       "state_id": 1434,
@@ -3511,7 +3511,7 @@
     },
     {
       "id": 127616,
-      "name": "तीन अंक",
+      "name": "Three Points",
       "name_default": "Three Points",
       "native": "Three Points",
       "type": "locality",
@@ -3691,7 +3691,7 @@
     },
     {
       "id": 128075,
-      "name": "झुकाना",
+      "name": "Vail",
       "name_default": "Vail",
       "native": "Vail",
       "type": "locality",
@@ -3763,7 +3763,7 @@
     },
     {
       "id": 112327,
-      "name": "बड़ा पार्क",
+      "name": "Village of Oak Creek (Big Park)",
       "name_default": "Village of Oak Creek (Big Park)",
       "native": "Village of Oak Creek (Big Park)",
       "type": "locality",
@@ -3824,8 +3824,8 @@
       "level": null,
       "parent_id": null,
       "population": null,
-      "latitude": "31.95731000",
-      "longitude": "-110.34202000",
+      "latitude": "31.70390000",
+      "longitude": "-110.34800000",
       "timezone": "America/Phoenix",
       "wikiDataId": "Q2097306",
       "country_code": "US",

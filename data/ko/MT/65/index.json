@@ -43,7 +43,7 @@
     "fips_code": "28",
     "name": "제부게 고조",
     "name_default": "Żebbuġ Gozo",
-    "native": "Żebbuġ Gozo",
+    "native": "Iż-Żebbuġ",
     "type": "local council",
     "level": "2",
     "parent_id": "5847",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q179243",
     "country_code": "MT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67823,
+      "name": "제부치",
+      "name_default": "Żebbuġ",
+      "native": "Żebbuġ",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 1770,
+      "latitude": "36.07222000",
+      "longitude": "14.23583000",
+      "timezone": "Europe/Malta",
+      "wikiDataId": "Q179243",
+      "country_code": "MT",
+      "state_code": "65",
+      "state_id": 85,
+      "country_id": 135
+    }
+  ]
 }

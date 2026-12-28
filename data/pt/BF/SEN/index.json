@@ -43,7 +43,7 @@
     "fips_code": "71",
     "name": "Séno",
     "name_default": "Séno",
-    "native": "Keno",
+    "native": "Séno",
     "type": "province",
     "level": "2",
     "parent_id": "3114",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q1061214",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9171,
+      "name": "Dori",
+      "name_default": "Dori",
+      "native": "Dori",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 46521,
+      "latitude": "14.03540000",
+      "longitude": "-0.03450000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q999493",
+      "country_code": "BF",
+      "state_code": "SEN",
+      "state_id": 3139,
+      "country_id": 35
+    }
+  ]
 }

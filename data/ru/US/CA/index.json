@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -255,7 +255,7 @@
       "id": 110992,
       "name": "Хребет Акалан",
       "name_default": "Acalanes Ridge",
-      "native": "ACALANES RIDGE",
+      "native": "Acalanes Ridge",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -505,7 +505,7 @@
     },
     {
       "id": 111215,
-      "name": "Парк Алондра",
+      "name": "Alondra Park",
       "name_default": "Alondra Park",
       "native": "Alondra Park",
       "type": "locality",
@@ -1361,7 +1361,7 @@
       "latitude": "34.86971000",
       "longitude": "-117.05615000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q49345465",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -1765,7 +1765,7 @@
     },
     {
       "id": 112328,
-      "name": "Большая сосна",
+      "name": "Big Pine",
       "name_default": "Big Pine",
       "native": "Big Pine",
       "type": "locality",
@@ -2089,7 +2089,7 @@
     },
     {
       "id": 112578,
-      "name": "Бор",
+      "name": "Boron",
       "name_default": "Boron",
       "native": "Boron",
       "type": "locality",
@@ -2755,7 +2755,7 @@
     },
     {
       "id": 113249,
-      "name": "Кембрийский парк",
+      "name": "Cambrian Park",
       "name_default": "Cambrian Park",
       "native": "Cambrian Park",
       "type": "locality",
@@ -3331,7 +3331,7 @@
     },
     {
       "id": 113790,
-      "name": "Дуб Чартер",
+      "name": "Charter Oak",
       "name_default": "Charter Oak",
       "native": "Charter Oak",
       "type": "locality",
@@ -3565,7 +3565,7 @@
     },
     {
       "id": 114034,
-      "name": "Цитрусовые",
+      "name": "Citrus",
       "name_default": "Citrus",
       "native": "Citrus",
       "type": "locality",
@@ -3817,7 +3817,7 @@
     },
     {
       "id": 114340,
-      "name": "Крупное золото",
+      "name": "Coarsegold",
       "name_default": "Coarsegold",
       "native": "Coarsegold",
       "type": "locality",
@@ -4033,7 +4033,7 @@
     },
     {
       "id": 114596,
-      "name": "Прохладный",
+      "name": "Cool",
       "name_default": "Cool",
       "native": "Cool",
       "type": "city",
@@ -4249,7 +4249,7 @@
     },
     {
       "id": 114715,
-      "name": "Загородный клуб",
+      "name": "Country Club",
       "name_default": "Country Club",
       "native": "Country Club",
       "type": "locality",
@@ -4573,7 +4573,7 @@
     },
     {
       "id": 115178,
-      "name": "Олений парк",
+      "name": "Deer Park",
       "name_default": "Deer Park",
       "native": "Deer Park",
       "type": "locality",
@@ -4789,7 +4789,7 @@
     },
     {
       "id": 115280,
-      "name": "Край пустыни",
+      "name": "Desert Edge",
       "name_default": "Desert Edge",
       "native": "Desert Edge",
       "type": "locality",
@@ -6265,7 +6265,7 @@
     },
     {
       "id": 116632,
-      "name": "Предгорные фермы",
+      "name": "Foothill Farms",
       "name_default": "Foothill Farms",
       "native": "Foothill Farms",
       "type": "locality",
@@ -6319,7 +6319,7 @@
     },
     {
       "id": 116662,
-      "name": "Лесные луга",
+      "name": "Forest Meadows",
       "name_default": "Forest Meadows",
       "native": "Forest Meadows",
       "type": "locality",
@@ -6535,7 +6535,7 @@
     },
     {
       "id": 116903,
-      "name": "Свобода",
+      "name": "Freedom",
       "name_default": "Freedom",
       "native": "Freedom",
       "type": "locality",
@@ -6661,7 +6661,7 @@
     },
     {
       "id": 117053,
-      "name": "Садовые акры",
+      "name": "Garden Acres",
       "name_default": "Garden Acres",
       "native": "Garden Acres",
       "type": "locality",
@@ -6913,7 +6913,7 @@
     },
     {
       "id": 117378,
-      "name": "Добрая Надежда",
+      "name": "Good Hope",
       "name_default": "Good Hope",
       "native": "Good Hope",
       "type": "locality",
@@ -7291,7 +7291,7 @@
     },
     {
       "id": 117982,
-      "name": "Счастливый лагерь",
+      "name": "Happy Camp",
       "name_default": "Happy Camp",
       "native": "Happy Camp",
       "type": "locality",
@@ -7471,7 +7471,7 @@
     },
     {
       "id": 118311,
-      "name": "Вестник",
+      "name": "Herald",
       "name_default": "Herald",
       "native": "Herald",
       "type": "locality",
@@ -7561,7 +7561,7 @@
     },
     {
       "id": 118377,
-      "name": "Скрытые луга",
+      "name": "Hidden Meadows",
       "name_default": "Hidden Meadows",
       "native": "Hidden Meadows",
       "type": "locality",
@@ -7777,7 +7777,7 @@
     },
     {
       "id": 118590,
-      "name": "Родина",
+      "name": "Homeland",
       "name_default": "Homeland",
       "native": "Homeland",
       "type": "locality",
@@ -7903,7 +7903,7 @@
     },
     {
       "id": 118874,
-      "name": "Идиллия",
+      "name": "Idyllwild",
       "name_default": "Idyllwild",
       "native": "Idyllwild",
       "type": "locality",
@@ -8857,7 +8857,7 @@
     },
     {
       "id": 119825,
-      "name": "Ранчо Ладера",
+      "name": "Ladera Ranch",
       "name_default": "Ladera Ranch",
       "native": "Ladera Ranch",
       "type": "locality",
@@ -9703,7 +9703,7 @@
     },
     {
       "id": 120640,
-      "name": "Дуб живой",
+      "name": "Live Oak",
       "name_default": "Live Oak",
       "native": "Live Oak",
       "type": "locality",
@@ -10747,7 +10747,7 @@
     },
     {
       "id": 121619,
-      "name": "Дубы Мейнерса",
+      "name": "Meiners Oaks",
       "name_default": "Meiners Oaks",
       "native": "Meiners Oaks",
       "type": "locality",
@@ -11575,7 +11575,7 @@
     },
     {
       "id": 122425,
-      "name": "Горное Ранчо",
+      "name": "Mountain Ranch",
       "name_default": "Mountain Ranch",
       "native": "Mountain Ranch",
       "type": "locality",
@@ -11863,7 +11863,7 @@
     },
     {
       "id": 122885,
-      "name": "Хороший",
+      "name": "Nice",
       "name_default": "Nice",
       "native": "Nice",
       "type": "locality",
@@ -12053,7 +12053,7 @@
       "latitude": "34.23639000",
       "longitude": "-118.48472000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7055628",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -12223,7 +12223,7 @@
     },
     {
       "id": 123257,
-      "name": "Дубовый парк",
+      "name": "Oak Park",
       "name_default": "Oak Park",
       "native": "Oak Park",
       "type": "locality",
@@ -12241,7 +12241,7 @@
     },
     {
       "id": 123266,
-      "name": "Дубовый вид",
+      "name": "Oak View",
       "name_default": "Oak View",
       "native": "Oak View",
       "type": "locality",
@@ -12349,7 +12349,7 @@
     },
     {
       "id": 123321,
-      "name": "Западный",
+      "name": "Occidental",
       "name_default": "Occidental",
       "native": "Occidental",
       "type": "locality",
@@ -12493,7 +12493,7 @@
     },
     {
       "id": 123495,
-      "name": "Опаловые скалы",
+      "name": "Opal Cliffs",
       "name_default": "Opal Cliffs",
       "native": "Opal Cliffs",
       "type": "locality",
@@ -12549,7 +12549,7 @@
       "id": 123530,
       "name": "Оранджвейл",
       "name_default": "Orangevale",
-      "native": "OrangeVale",
+      "native": "Orangevale",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -13249,7 +13249,7 @@
     },
     {
       "id": 124222,
-      "name": "Сосновая роща",
+      "name": "Pine Grove",
       "name_default": "Pine Grove",
       "native": "Pine Grove",
       "type": "locality",
@@ -13555,7 +13555,7 @@
     },
     {
       "id": 124453,
-      "name": "Сосны Поллок",
+      "name": "Pollock Pines",
       "name_default": "Pollock Pines",
       "native": "Pollock Pines",
       "type": "locality",
@@ -13591,7 +13591,7 @@
     },
     {
       "id": 124486,
-      "name": "Центр Тополь-Коттон",
+      "name": "Poplar-Cotton Center",
       "name_default": "Poplar-Cotton Center",
       "native": "Poplar-Cotton Center",
       "type": "locality",
@@ -14005,7 +14005,7 @@
     },
     {
       "id": 124858,
-      "name": "Резерв Ранчо Техама",
+      "name": "Rancho Tehama Reserve",
       "name_default": "Rancho Tehama Reserve",
       "native": "Rancho Tehama Reserve",
       "type": "locality",
@@ -15985,7 +15985,7 @@
     },
     {
       "id": 126176,
-      "name": "Семь деревьев",
+      "name": "Seven Trees",
       "name_default": "Seven Trees",
       "native": "Seven Trees",
       "type": "section",
@@ -16031,7 +16031,7 @@
       "latitude": "34.26195000",
       "longitude": "-118.35175000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7460524",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16229,7 +16229,7 @@
       "latitude": "34.08668000",
       "longitude": "-118.27023000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q1143552",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16463,7 +16463,7 @@
       "latitude": "32.89991000",
       "longitude": "-117.19451000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7563690",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16867,7 +16867,7 @@
     },
     {
       "id": 127133,
-      "name": "Клубника",
+      "name": "Strawberry",
       "name_default": "Strawberry",
       "native": "Strawberry",
       "type": "locality",
@@ -16921,7 +16921,7 @@
     },
     {
       "id": 127204,
-      "name": "Летняя страна",
+      "name": "Summerland",
       "name_default": "Summerland",
       "native": "Summerland",
       "type": "locality",
@@ -17425,7 +17425,7 @@
     },
     {
       "id": 127570,
-      "name": "Термальный",
+      "name": "Thermal",
       "name_default": "Thermal",
       "native": "Thermal",
       "type": "locality",
@@ -18271,7 +18271,7 @@
     },
     {
       "id": 128273,
-      "name": "Виноградник",
+      "name": "Vineyard",
       "name_default": "Vineyard",
       "native": "Vineyard",
       "type": "locality",
@@ -18317,7 +18317,7 @@
       "latitude": "37.71715000",
       "longitude": "-122.40433000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7936299",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -18523,7 +18523,7 @@
     },
     {
       "id": 128752,
-      "name": "Участок с сорняками",
+      "name": "Weedpatch",
       "name_default": "Weedpatch",
       "native": "Weedpatch",
       "type": "locality",

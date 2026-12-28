@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -75,7 +75,7 @@
     },
     {
       "id": 62302,
-      "name": "골목",
+      "name": "Alley",
       "name_default": "Alley",
       "native": "Alley",
       "type": "locality",
@@ -129,7 +129,7 @@
     },
     {
       "id": 62331,
-      "name": "은행",
+      "name": "Banks",
       "name_default": "Banks",
       "native": "Banks",
       "type": "city",
@@ -291,7 +291,7 @@
     },
     {
       "id": 62462,
-      "name": "조종석",
+      "name": "Cockpit",
       "name_default": "Cockpit",
       "native": "Cockpit",
       "type": "locality",
@@ -345,7 +345,7 @@
     },
     {
       "id": 62485,
-      "name": "키잡이",
+      "name": "Coxswain",
       "name_default": "Coxswain",
       "native": "Coxswain",
       "type": "locality",
@@ -423,7 +423,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 44755,
+      "population": null,
       "latitude": "17.93982000",
       "longitude": "-77.24836000",
       "timezone": "America/Jamaica",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62565,
-      "name": "네 가지 길",
+      "name": "Four Paths",
       "name_default": "Four Paths",
       "native": "Four Paths",
       "type": "locality",
@@ -525,7 +525,7 @@
     },
     {
       "id": 62585,
-      "name": "줘봐",
+      "name": "Gimme-me-bit",
       "name_default": "Gimme-me-bit",
       "native": "Gimme-me-bit",
       "type": "locality",
@@ -615,7 +615,7 @@
     },
     {
       "id": 62640,
-      "name": "위험",
+      "name": "Hazard",
       "name_default": "Hazard",
       "native": "Hazard",
       "type": "locality",
@@ -705,7 +705,7 @@
     },
     {
       "id": 62712,
-      "name": "한계",
+      "name": "Limit",
       "name_default": "Limit",
       "native": "Limit",
       "type": "city",
@@ -795,7 +795,7 @@
     },
     {
       "id": 62765,
-      "name": "펜을 제대로 쓸 수 있음",
+      "name": "May Pen Proper",
       "name_default": "May Pen Proper",
       "native": "May Pen Proper",
       "type": "adm1",
@@ -837,7 +837,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 9701,
+      "population": null,
       "latitude": "17.94183000",
       "longitude": "-77.23276000",
       "timezone": "America/Jamaica",
@@ -1191,7 +1191,7 @@
     },
     {
       "id": 62910,
-      "name": "경마장",
+      "name": "Race Course",
       "name_default": "Race Course",
       "native": "Race Course",
       "type": "locality",
@@ -1245,7 +1245,7 @@
     },
     {
       "id": 62942,
-      "name": "바위",
+      "name": "Rock",
       "name_default": "Rock",
       "native": "Rock",
       "type": "locality",
@@ -1291,7 +1291,7 @@
       "latitude": "17.77695000",
       "longitude": "-77.24816000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7355961",
       "country_code": "JM",
       "state_code": "13",
       "state_id": 3753,
@@ -1353,7 +1353,7 @@
     },
     {
       "id": 62984,
-      "name": "사지연못",
+      "name": "Sedgepond",
       "name_default": "Sedgepond",
       "native": "Sedgepond",
       "type": "city",

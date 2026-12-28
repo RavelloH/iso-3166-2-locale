@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -423,7 +423,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 44755,
+      "population": null,
       "latitude": "17.93982000",
       "longitude": "-77.24836000",
       "timezone": "America/Jamaica",
@@ -837,7 +837,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 9701,
+      "population": null,
       "latitude": "17.94183000",
       "longitude": "-77.23276000",
       "timezone": "America/Jamaica",
@@ -1291,7 +1291,7 @@
       "latitude": "17.77695000",
       "longitude": "-77.24816000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7355961",
       "country_code": "JM",
       "state_code": "13",
       "state_id": 3753,

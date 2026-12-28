@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "372",
-    "population": 41108,
+    "population": 334697,
     "latitude": "1.22007240",
     "longitude": "33.69148700",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1375843",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110955,
+      "name": "باليسا",
+      "name_default": "Pallisa",
+      "native": "Pallisa",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 42300,
+      "latitude": "1.14500000",
+      "longitude": "33.70944000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q2297538",
+      "country_code": "UG",
+      "state_code": "210",
+      "state_id": 412,
+      "country_id": 229
+    }
+  ]
 }

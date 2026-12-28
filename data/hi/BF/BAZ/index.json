@@ -54,5 +54,24 @@
     "wikiDataId": "Q619764",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9184,
+      "name": "कोम्बिसिरी",
+      "name_default": "Kombissiri",
+      "native": "Kombissiri",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 28617,
+      "latitude": "12.06884000",
+      "longitude": "-1.33644000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q1642022",
+      "country_code": "BF",
+      "state_code": "BAZ",
+      "state_id": 3152,
+      "country_id": 35
+    }
+  ]
 }

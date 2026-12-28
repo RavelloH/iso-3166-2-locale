@@ -43,7 +43,7 @@
     "fips_code": "08",
     "name": "डबरेका",
     "name_default": "Dubréka",
-    "native": "Surnommer",
+    "native": "Dubréka",
     "type": "prefecture",
     "level": "2",
     "parent_id": "2701",
@@ -54,5 +54,42 @@
     "wikiDataId": "Q1263263",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52330,
+      "name": "दुब्रेका",
+      "name_default": "Dubréka",
+      "native": "Dubréka",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 182296,
+      "latitude": "9.79111000",
+      "longitude": "-13.52333000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q985362",
+      "country_code": "GN",
+      "state_code": "DU",
+      "state_id": 2681,
+      "country_id": 92
+    },
+    {
+      "id": 52369,
+      "name": "टंडन",
+      "name_default": "Tondon",
+      "native": "Tondon",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 12235,
+      "latitude": "10.36667000",
+      "longitude": "-13.35000000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q7820819",
+      "country_code": "GN",
+      "state_code": "DU",
+      "state_id": 2681,
+      "country_id": 92
+    }
+  ]
 }

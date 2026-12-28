@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -277,7 +277,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 2358,
+      "population": null,
       "latitude": "34.22257000",
       "longitude": "-82.45871000",
       "timezone": "America/New_York",
@@ -1531,7 +1531,7 @@
     },
     {
       "id": 116324,
-      "name": "الغابة العادلة",
+      "name": "Fairforest",
       "name_default": "Fairforest",
       "native": "Fairforest",
       "type": "locality",
@@ -2293,7 +2293,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 6884,
+      "population": null,
       "latitude": "32.42195000",
       "longitude": "-81.02327000",
       "timezone": "America/New_York",
@@ -2581,7 +2581,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 246,
+      "population": null,
       "latitude": "34.68670000",
       "longitude": "-80.70543000",
       "timezone": "America/New_York",
@@ -2593,7 +2593,7 @@
     },
     {
       "id": 120094,
-      "name": "مطحنة لانكستر",
+      "name": "Lancaster Mill",
       "name_default": "Lancaster Mill",
       "native": "Lancaster Mill",
       "type": "locality",
@@ -2779,7 +2779,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 10348,
+      "population": null,
       "latitude": "33.90233000",
       "longitude": "-81.27219000",
       "timezone": "America/New_York",
@@ -2827,7 +2827,7 @@
     },
     {
       "id": 120623,
-      "name": "النهر الصغير",
+      "name": "Little River",
       "name_default": "Little River",
       "native": "Little River",
       "type": "locality",
@@ -3025,7 +3025,7 @@
     },
     {
       "id": 122034,
-      "name": "مطحنة الملك",
+      "name": "Monarch Mill",
       "name_default": "Monarch Mill",
       "native": "Monarch Mill",
       "type": "locality",
@@ -3565,7 +3565,7 @@
     },
     {
       "id": 124712,
-      "name": "ازدهار",
+      "name": "Prosperity",
       "name_default": "Prosperity",
       "native": "Prosperity",
       "type": "town",
@@ -3817,7 +3817,7 @@
     },
     {
       "id": 125897,
-      "name": "بدون سوسي",
+      "name": "Sans Souci",
       "name_default": "Sans Souci",
       "native": "Sans Souci",
       "type": "locality",
@@ -4015,7 +4015,7 @@
     },
     {
       "id": 126769,
-      "name": "المتاجر الجنوبية",
+      "name": "Southern Shops",
       "name_default": "Southern Shops",
       "native": "Southern Shops",
       "type": "locality",

@@ -51,13 +51,6 @@
         "tzName": "Australian Central Standard Time"
       },
       {
-        "zoneName": "Australia/Currie",
-        "gmtOffset": 36000,
-        "gmtOffsetName": "UTC+10:00",
-        "abbreviation": "AEST",
-        "tzName": "Australian Eastern Standard Time"
-      },
-      {
         "zoneName": "Australia/Darwin",
         "gmtOffset": 34200,
         "gmtOffsetName": "UTC+09:30",
@@ -213,7 +206,7 @@
     },
     {
       "id": 4160,
-      "name": "Beaconsfield",
+      "name": "बीकन्सफ़ील्ड",
       "name_default": "Beaconsfield",
       "native": "Beaconsfield",
       "type": "locality",
@@ -357,7 +350,7 @@
     },
     {
       "id": 4399,
-      "name": "Bridport",
+      "name": "ब्रिडपोर्ट",
       "name_default": "Bridport",
       "native": "Bridport",
       "type": "locality",
@@ -501,7 +494,7 @@
     },
     {
       "id": 4707,
-      "name": "वृत्ताकार शीर्ष",
+      "name": "Circular Head",
       "name_default": "Circular Head",
       "native": "Circular Head",
       "type": "municipality",
@@ -789,7 +782,7 @@
     },
     {
       "id": 5250,
-      "name": "टुकड़े",
+      "name": "Flinders",
       "name_default": "Flinders",
       "native": "Flinders",
       "type": "municipality",
@@ -951,7 +944,7 @@
     },
     {
       "id": 5409,
-      "name": "अच्छा फर्निचर",
+      "name": "Goodwood",
       "name_default": "Goodwood",
       "native": "Goodwood",
       "type": "locality",
@@ -1149,7 +1142,7 @@
     },
     {
       "id": 5835,
-      "name": "केंट का",
+      "name": "Kentish",
       "name_default": "Kentish",
       "native": "Kentish",
       "type": "municipality",
@@ -1221,7 +1214,7 @@
     },
     {
       "id": 5882,
-      "name": "किन्टाल",
+      "name": "किंग्स्टन",
       "name_default": "Kingston",
       "native": "Kingston",
       "type": "locality",
@@ -2121,7 +2114,7 @@
     },
     {
       "id": 7156,
-      "name": "Scottsdale",
+      "name": "स्कॉट्सडेल",
       "name_default": "Scottsdale",
       "native": "Scottsdale",
       "type": "locality",
@@ -2229,7 +2222,7 @@
     },
     {
       "id": 7234,
-      "name": "गरम",
+      "name": "स्नग",
       "name_default": "Snug",
       "native": "Snug",
       "type": "locality",
@@ -2247,7 +2240,7 @@
     },
     {
       "id": 7242,
-      "name": "उलट-फेर",
+      "name": "सॉमरसेट",
       "name_default": "Somerset",
       "native": "Somerset",
       "type": "locality",
@@ -2272,8 +2265,8 @@
       "level": "2",
       "parent_id": null,
       "population": 16734,
-      "latitude": "-42.78908000",
-      "longitude": "147.69488000",
+      "latitude": "-42.78472200",
+      "longitude": "147.56194400",
       "timezone": "Australia/Hobart",
       "wikiDataId": "Q1848526",
       "country_code": "AU",

@@ -47,12 +47,31 @@
     "type": "district municipality",
     "level": "2",
     "parent_id": "1600",
-    "population": 5508,
+    "population": 14686,
     "latitude": "56.27021690",
     "longitude": "21.52143310",
     "timezone": "Europe/Vilnius",
     "wikiDataId": "Q219115",
     "country_code": "LT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66681,
+      "name": "Скуодас",
+      "name_default": "Skuodas",
+      "native": "Skuodas",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 5346,
+      "latitude": "56.26667000",
+      "longitude": "21.53333000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": "Q1004290",
+      "country_code": "LT",
+      "state_code": "48",
+      "state_id": 1617,
+      "country_id": 126
+    }
+  ]
 }

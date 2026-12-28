@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -41,7 +41,7 @@
     "iso2": "37",
     "iso3166_2": "TR-37",
     "fips_code": "37",
-    "name": "Kastamonu",
+    "name": "कस्तामोनु",
     "name_default": "Kastamonu",
     "native": "Kastamonu",
     "type": "province",
@@ -165,7 +165,7 @@
     },
     {
       "id": 107430,
-      "name": "Cide",
+      "name": "जिदे",
       "name_default": "Cide",
       "native": "Cide",
       "type": "city",
@@ -255,7 +255,7 @@
     },
     {
       "id": 108881,
-      "name": "İhsangazi",
+      "name": "इहसानगाज़ी",
       "name_default": "İhsangazi",
       "native": "İhsangazi",
       "type": "adm2",

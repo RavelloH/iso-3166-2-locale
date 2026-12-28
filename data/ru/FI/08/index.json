@@ -43,7 +43,7 @@
     "fips_code": "13",
     "name": "Центральная Финляндия",
     "name_default": "Central Finland",
-    "native": "Suomen keskus",
+    "native": "Keski-Suomi",
     "type": "region",
     "level": "1",
     "parent_id": null,
@@ -290,24 +290,6 @@
       "country_id": 74
     },
     {
-      "id": 38878,
-      "name": "Кухмойнен",
-      "name_default": "Kuhmoinen",
-      "native": "Kuhmoinen",
-      "type": "adm3",
-      "level": null,
-      "parent_id": null,
-      "population": 2092,
-      "latitude": "61.56667000",
-      "longitude": "25.18333000",
-      "timezone": "Europe/Helsinki",
-      "wikiDataId": "Q585888",
-      "country_code": "FI",
-      "state_code": "08",
-      "state_id": 1511,
-      "country_id": 74
-    },
-    {
       "id": 38887,
       "name": "Кюуярви",
       "name_default": "Kyyjärvi",
@@ -417,7 +399,7 @@
     },
     {
       "id": 38982,
-      "name": "Petäjävesi",
+      "name": "Петяйявеси",
       "name_default": "Petäjävesi",
       "native": "Petäjävesi",
       "type": "municipality",

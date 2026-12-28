@@ -110,24 +110,6 @@
       "country_id": 74
     },
     {
-      "id": 38784,
-      "name": "이티",
-      "name_default": "Iitti",
-      "native": "Iitti",
-      "type": "adm3",
-      "level": null,
-      "parent_id": null,
-      "population": 6444,
-      "latitude": "60.89488000",
-      "longitude": "26.33869000",
-      "timezone": "Europe/Helsinki",
-      "wikiDataId": null,
-      "country_code": "FI",
-      "state_code": "09",
-      "state_id": 1512,
-      "country_id": 74
-    },
-    {
       "id": 38794,
       "name": "자알라",
       "name_default": "Jaala",
@@ -239,7 +221,7 @@
       "id": 39112,
       "name": "비로조키",
       "name_default": "Virojoki",
-      "native": "Virjoki",
+      "native": "Virojoki",
       "type": "locality",
       "level": "3",
       "parent_id": null,

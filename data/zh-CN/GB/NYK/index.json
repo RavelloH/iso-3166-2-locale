@@ -92,6 +92,24 @@
       "country_id": 232
     },
     {
+      "id": 48510,
+      "name": "比尔斯代尔",
+      "name_default": "Bilsdale",
+      "native": "Bilsdale",
+      "type": "locality",
+      "level": null,
+      "parent_id": null,
+      "population": 1841,
+      "latitude": "54.37356000",
+      "longitude": "-1.11923000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "NYK",
+      "state_id": 2522,
+      "country_id": 232
+    },
+    {
       "id": 48611,
       "name": "博洛布利兹",
       "name_default": "Boroughbridge",
@@ -255,7 +273,7 @@
     },
     {
       "id": 48994,
-      "name": "芬顿教堂",
+      "name": "Church Fenton",
       "name_default": "Church Fenton",
       "native": "Church Fenton",
       "type": "village",
@@ -668,6 +686,24 @@
       "country_id": 232
     },
     {
+      "id": 50314,
+      "name": "乌斯河畔林顿",
+      "name_default": "Linton upon Ouse",
+      "native": "Linton upon Ouse",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1008,
+      "latitude": "54.04639000",
+      "longitude": "-1.24920000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q2953094",
+      "country_code": "GB",
+      "state_code": "NYK",
+      "state_id": 2522,
+      "country_id": 232
+    },
+    {
       "id": 50421,
       "name": "洛·布拉德利",
       "name_default": "Low Bradley",
@@ -1011,7 +1047,7 @@
     },
     {
       "id": 51270,
-      "name": "赫顿警长",
+      "name": "Sheriff Hutton",
       "name_default": "Sheriff Hutton",
       "native": "Sheriff Hutton",
       "type": "village",
@@ -1047,7 +1083,7 @@
     },
     {
       "id": 51330,
-      "name": "诡计",
+      "name": "Sleights",
       "name_default": "Sleights",
       "native": "Sleights",
       "type": "village",

@@ -8,7 +8,7 @@
     "name": "Mongolie",
     "name_default": "Mongolia",
     "native": "Монгол улс",
-    "capital": "Ulan Bator",
+    "capital": "Ulaanbaatar",
     "phonecode": "976",
     "currency": "MNT",
     "currency_name": "Mongolian tögrög",
@@ -22,13 +22,6 @@
     "subregion_id": 12,
     "nationality": "Mongolian",
     "timezones": [
-      {
-        "zoneName": "Asia/Choibalsan",
-        "gmtOffset": 28800,
-        "gmtOffsetName": "UTC+08:00",
-        "abbreviation": "CHOT",
-        "tzName": "Choibalsan Standard Time"
-      },
       {
         "zoneName": "Asia/Hovd",
         "gmtOffset": 25200,
@@ -64,7 +57,7 @@
     "population": null,
     "latitude": "43.28236300",
     "longitude": "104.11338640",
-    "timezone": "Asia/Choibalsan",
+    "timezone": "Asia/Ulaanbaatar",
     "wikiDataId": "Q235579",
     "country_code": "MN"
   },
@@ -73,7 +66,7 @@
       "id": 67713,
       "name": "Dalandzadgad",
       "name_default": "Dalandzadgad",
-      "native": "Даландзадгад",
+      "native": "Даланзадгад",
       "type": "adm1",
       "level": null,
       "parent_id": null,

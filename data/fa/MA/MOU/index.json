@@ -54,12 +54,31 @@
     "type": "province",
     "level": "2",
     "parent_id": "3313",
-    "population": 4612,
+    "population": 216954,
     "latitude": "34.08744790",
     "longitude": "-5.17840190",
     "timezone": "Africa/Casablanca",
     "wikiDataId": "Q1950226",
     "country_code": "MA"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67172,
+      "name": "مولای-یعقوب",
+      "name_default": "Moulay-Yacoub",
+      "native": "مولاي يعقوب",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "34.08746800",
+      "longitude": "-5.17943500",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": "Q1950230",
+      "country_code": "MA",
+      "state_code": "MOU",
+      "state_id": 3315,
+      "country_id": 149
+    }
+  ]
 }

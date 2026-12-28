@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -41,7 +41,7 @@
     "iso2": "17",
     "iso3166_2": "TR-17",
     "fips_code": "17",
-    "name": "Canakkale",
+    "name": "कनक्केल",
     "name_default": "Çanakkale",
     "native": "Çanakkale",
     "type": "province",
@@ -75,7 +75,7 @@
     },
     {
       "id": 107301,
-      "name": "Bayramic",
+      "name": "बायरामिच",
       "name_default": "Bayramiç",
       "native": "Bayramiç",
       "type": "adm2",
@@ -129,7 +129,7 @@
     },
     {
       "id": 108773,
-      "name": "कर सकना",
+      "name": "चान",
       "name_default": "Çan",
       "native": "Çan",
       "type": "municipality",

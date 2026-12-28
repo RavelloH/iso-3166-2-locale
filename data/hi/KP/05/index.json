@@ -7,7 +7,7 @@
     "numeric_code": "408",
     "name": "उत्तर कोरिया",
     "name_default": "North Korea",
-    "native": "북한",
+    "native": "조선",
     "capital": "Pyongyang",
     "phonecode": "850",
     "currency": "KPW",
@@ -75,7 +75,7 @@
     },
     {
       "id": 65185,
-      "name": "Chaeryŏng-अप",
+      "name": "Chaeryŏng-ŭp",
       "name_default": "Chaeryŏng-ŭp",
       "native": "채령읍",
       "type": "adm2",
@@ -128,24 +128,6 @@
       "country_id": 115
     },
     {
-      "id": 65206,
-      "name": "कएसोंग",
-      "name_default": "Kaesŏng",
-      "native": "개성",
-      "type": "adm1",
-      "level": null,
-      "parent_id": null,
-      "population": 308440,
-      "latitude": "37.97083000",
-      "longitude": "126.55444000",
-      "timezone": "Asia/Pyongyang",
-      "wikiDataId": null,
-      "country_code": "KP",
-      "state_code": "05",
-      "state_id": 4003,
-      "country_id": 115
-    },
-    {
       "id": 65226,
       "name": "ओंगजिन",
       "name_default": "Ongjin",
@@ -165,7 +147,7 @@
     },
     {
       "id": 65232,
-      "name": "Pyŏksŏng-अप",
+      "name": "Pyŏksŏng-ŭp",
       "name_default": "Pyŏksŏng-ŭp",
       "native": "벽성읍",
       "type": "city",
@@ -183,7 +165,7 @@
     },
     {
       "id": 65256,
-      "name": "घर पोर्टेबल-अप",
+      "name": "Yŏnan-ŭp",
       "name_default": "Yŏnan-ŭp",
       "native": "연안읍",
       "type": "city",

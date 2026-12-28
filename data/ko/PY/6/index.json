@@ -26,8 +26,8 @@
         "zoneName": "America/Asuncion",
         "gmtOffset": -10800,
         "gmtOffsetName": "UTC-03:00",
-        "abbreviation": "PYST",
-        "tzName": "Paraguay Summer Time"
+        "abbreviation": "PYT",
+        "tzName": "Paraguay Time"
       }
     ],
     "latitude": "-23.00000000",
@@ -47,7 +47,7 @@
     "type": "department",
     "level": "1",
     "parent_id": null,
-    "population": 23996,
+    "population": null,
     "latitude": "-26.19733020",
     "longitude": "-56.36664220",
     "timezone": "America/Asuncion",
@@ -85,7 +85,7 @@
       "latitude": "-26.18387000",
       "longitude": "-56.08171000",
       "timezone": "America/Asuncion",
-      "wikiDataId": "Q34783829",
+      "wikiDataId": "Q2475384",
       "country_code": "PY",
       "state_code": "6",
       "state_id": 2775,
@@ -111,7 +111,7 @@
     },
     {
       "id": 89772,
-      "name": "히기니오 모리니고 장군",
+      "name": "General Higinio Morínigo",
       "name_default": "General Higinio Morínigo",
       "native": "General Higinio Morínigo",
       "type": "city",

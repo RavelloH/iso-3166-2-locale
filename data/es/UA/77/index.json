@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,7 +57,7 @@
     "population": 890457,
     "latitude": "48.28000000",
     "longitude": "26.01000000",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q168856",
     "country_code": "UA"
   },
@@ -142,7 +128,7 @@
       "latitude": "48.29149000",
       "longitude": "25.94034000",
       "timezone": "Europe/Kyiv",
-      "wikiDataId": "Q1999900",
+      "wikiDataId": "Q157725",
       "country_code": "UA",
       "state_code": "77",
       "state_id": 4678,

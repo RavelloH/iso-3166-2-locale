@@ -54,5 +54,24 @@
     "wikiDataId": "Q736507",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52360,
+      "name": "Pita",
+      "name_default": "Pita",
+      "native": "Pita",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "11.05880000",
+      "longitude": "-12.39950000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q1152701",
+      "country_code": "GN",
+      "state_code": "PI",
+      "state_id": 2694,
+      "country_id": 92
+    }
+  ]
 }

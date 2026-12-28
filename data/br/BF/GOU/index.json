@@ -54,5 +54,24 @@
     "wikiDataId": "Q432317",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9173,
+      "name": "Fada N'gourma",
+      "name_default": "Fada N'gourma",
+      "native": "Fada n'gourma",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 73200,
+      "latitude": "12.06157000",
+      "longitude": "0.35843000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q990122",
+      "country_code": "BF",
+      "state_code": "GOU",
+      "state_id": 3143,
+      "country_id": 35
+    }
+  ]
 }

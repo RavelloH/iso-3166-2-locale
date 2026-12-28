@@ -92,6 +92,24 @@
       "country_id": 232
     },
     {
+      "id": 48650,
+      "name": "ब्रैडली क्रॉस",
+      "name_default": "Bradley Cross",
+      "native": "Bradley Cross",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "51.27488000",
+      "longitude": "-2.76256000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q24661117",
+      "country_code": "GB",
+      "state_code": "SOM",
+      "state_id": 2386,
+      "country_id": 232
+    },
+    {
       "id": 48675,
       "name": "ब्रेंट नॉल",
       "name_default": "Brent Knoll",
@@ -506,6 +524,24 @@
       "country_id": 232
     },
     {
+      "id": 50546,
+      "name": "मेंडिप",
+      "name_default": "Mendip",
+      "native": "Mendip",
+      "type": "section",
+      "level": null,
+      "parent_id": null,
+      "population": 114881,
+      "latitude": "51.23720000",
+      "longitude": "-2.62660000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "SOM",
+      "state_id": 2386,
+      "country_id": 232
+    },
+    {
       "id": 50553,
       "name": "मेरियट",
       "name_default": "Merriott",
@@ -741,7 +777,7 @@
     },
     {
       "id": 51496,
-      "name": "गली",
+      "name": "स्ट्रीट",
       "name_default": "Street",
       "native": "Street",
       "type": "village",
@@ -795,7 +831,7 @@
     },
     {
       "id": 51765,
-      "name": "Watchet",
+      "name": "वॉचेट",
       "name_default": "Watchet",
       "native": "Watchet",
       "type": "town",

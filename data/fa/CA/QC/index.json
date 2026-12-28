@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -1740,7 +1705,7 @@
     },
     {
       "id": 16448,
-      "name": "Gaspésie-Îles-de-la-Madeleine",
+      "name": "گاسپزی-ایل-دو-لا-مادلن",
       "name_default": "Gaspésie-Îles-de-la-Madeleine",
       "native": "Gaspésie-îles-de-la-Madeleine",
       "type": "city",
@@ -2028,7 +1993,7 @@
     },
     {
       "id": 16558,
-      "name": "معراج نوتر سنیور",
+      "name": "لسانسیون-دو-نوتر-سینور",
       "name_default": "L'Ascension-de-Notre-Seigneur",
       "native": "L'Ascension-de-Notre-Seigneur",
       "type": "municipality",
@@ -3187,10 +3152,10 @@
       "level": "3",
       "parent_id": null,
       "population": 1800055,
-      "latitude": "45.50008000",
-      "longitude": "-73.68248000",
+      "latitude": "45.50884000",
+      "longitude": "-73.58781000",
       "timezone": "America/Toronto",
-      "wikiDataId": "Q2826806",
+      "wikiDataId": "Q340",
       "country_code": "CA",
       "state_code": "QC",
       "state_id": 873,
@@ -3708,7 +3673,7 @@
       "type": "locality",
       "level": "4",
       "parent_id": "16947",
-      "population": 7104,
+      "population": null,
       "latitude": "48.50009000",
       "longitude": "-71.78241000",
       "timezone": "America/Toronto",
@@ -6042,7 +6007,7 @@
     },
     {
       "id": 17103,
-      "name": "تراس-دس-پین‌ها",
+      "name": "Terrasse-des-Pins",
       "name_default": "Terrasse-des-Pins",
       "native": "Terrasse-des-Pins",
       "type": "locality",
@@ -6078,7 +6043,7 @@
     },
     {
       "id": 17107,
-      "name": "معادن تتفورد",
+      "name": "تدفورد مین",
       "name_default": "Thetford-Mines",
       "native": "Thetford-Mines",
       "type": "city",
@@ -6456,7 +6421,7 @@
     },
     {
       "id": 17182,
-      "name": "مرکز ویدون",
+      "name": "Weedon Centre",
       "name_default": "Weedon Centre",
       "native": "Weedon Centre",
       "type": "city",

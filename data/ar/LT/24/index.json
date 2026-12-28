@@ -47,7 +47,7 @@
     "type": "district municipality",
     "level": "2",
     "parent_id": "1574",
-    "population": 4110,
+    "population": 16578,
     "latitude": "54.23432670",
     "longitude": "23.51565050",
     "timezone": "Europe/Vilnius",
@@ -55,6 +55,24 @@
     "country_code": "LT"
   },
   "cities": [
+    {
+      "id": 66630,
+      "name": "لازديجاي",
+      "name_default": "Lazdijai",
+      "native": "Lazdijai",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 3895,
+      "latitude": "54.23333000",
+      "longitude": "23.51667000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": null,
+      "country_code": "LT",
+      "state_code": "24",
+      "state_id": 1611,
+      "country_id": 126
+    },
     {
       "id": 66695,
       "name": "فيسيجاي",

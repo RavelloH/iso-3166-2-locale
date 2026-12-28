@@ -54,5 +54,24 @@
     "wikiDataId": "Q2015893",
     "country_code": "LT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66588,
+      "name": "बिर्श्टोनास",
+      "name_default": "Birštonas",
+      "native": "Birštonas",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 2331,
+      "latitude": "54.61667000",
+      "longitude": "24.03333000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": "Q185555",
+      "country_code": "LT",
+      "state_code": "05",
+      "state_id": 1603,
+      "country_id": 126
+    }
+  ]
 }

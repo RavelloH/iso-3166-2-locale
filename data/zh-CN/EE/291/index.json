@@ -51,8 +51,27 @@
     "latitude": "58.31670000",
     "longitude": "26.78330000",
     "timezone": "Europe/Tallinn",
-    "wikiDataId": "Q2627732",
+    "wikiDataId": "Q31271803",
     "country_code": "EE"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 31642,
+      "name": "库雷帕鲁",
+      "name_default": "Kurepalu",
+      "native": "Kurepalu",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "58.31777778",
+      "longitude": "26.83083333",
+      "timezone": "Europe/Tallinn",
+      "wikiDataId": "Q165937",
+      "country_code": "EE",
+      "state_code": "291",
+      "state_id": 5751,
+      "country_id": 69
+    }
+  ]
 }

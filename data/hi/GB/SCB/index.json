@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 48220,
+      "name": "एलनटन",
+      "name_default": "Allanton",
+      "native": "Allanton",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "55.78333000",
+      "longitude": "-2.21667000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "SCB",
+      "state_id": 2346,
+      "country_id": 232
+    },
+    {
       "id": 48977,
       "name": "चिर्नसाइड",
       "name_default": "Chirnside",
@@ -75,7 +93,7 @@
     },
     {
       "id": 49065,
-      "name": "ठंडी धारा",
+      "name": "कोल्डस्ट्रीम",
       "name_default": "Coldstream",
       "native": "Coldstream",
       "type": "village",
@@ -129,7 +147,7 @@
     },
     {
       "id": 49510,
-      "name": "आँख का मुँह",
+      "name": "आइमथ",
       "name_default": "Eyemouth",
       "native": "Eyemouth",
       "type": "town",

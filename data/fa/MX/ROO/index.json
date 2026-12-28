@@ -8,7 +8,7 @@
     "name": "مکزیک",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -872,7 +872,7 @@
     },
     {
       "id": 71797,
-      "name": "طلاق‌ها",
+      "name": "Los Divorciados",
       "name_default": "Los Divorciados",
       "native": "Los Divorciados",
       "type": "locality",
@@ -1178,7 +1178,7 @@
     },
     {
       "id": 75067,
-      "name": "ارشد",
+      "name": "Señor",
       "name_default": "Señor",
       "native": "Señor",
       "type": "locality",
@@ -1360,7 +1360,7 @@
       "id": 76108,
       "name": "ایکس-پیچیل",
       "name_default": "X-pichil",
-      "native": "X-Pix",
+      "native": "X-pichil",
       "type": "locality",
       "level": "3",
       "parent_id": "170003",

@@ -43,7 +43,7 @@
     "fips_code": "15",
     "name": "Kérouané",
     "name_default": "Kérouané",
-    "native": "Bronzé",
+    "native": "Kérouané",
     "type": "prefecture",
     "level": "2",
     "parent_id": "2697",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q962654",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52345,
+      "name": "Kérouané",
+      "name_default": "Kérouané",
+      "native": "Kérouané",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 26990,
+      "latitude": "9.26667000",
+      "longitude": "-9.01667000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q1152900",
+      "country_code": "GN",
+      "state_code": "KE",
+      "state_id": 2710,
+      "country_id": 92
+    }
+  ]
 }

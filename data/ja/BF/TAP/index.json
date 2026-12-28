@@ -54,5 +54,24 @@
     "wikiDataId": "Q621983",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9168,
+      "name": "ディアパガ",
+      "name_default": "Diapaga",
+      "native": "Diapaga",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 15515,
+      "latitude": "12.07305000",
+      "longitude": "1.78838000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q254514",
+      "country_code": "BF",
+      "state_code": "TAP",
+      "state_id": 3128,
+      "country_id": 35
+    }
+  ]
 }

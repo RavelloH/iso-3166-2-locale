@@ -50,7 +50,7 @@
     "fips_code": "09",
     "name": "塔塔",
     "name_default": "Tata",
-    "native": "تاتا",
+    "native": "طاطا",
     "type": "province",
     "level": "2",
     "parent_id": "3295",
@@ -61,5 +61,24 @@
     "wikiDataId": "Q546437",
     "country_code": "MA"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67244,
+      "name": "塔塔",
+      "name_default": "Tata",
+      "native": "تاتا",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 19544,
+      "latitude": "29.74277800",
+      "longitude": "-7.97250000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": "Q1780997",
+      "country_code": "MA",
+      "state_code": "TAT",
+      "state_id": 3312,
+      "country_id": 149
+    }
+  ]
 }

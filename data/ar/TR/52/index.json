@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -43,7 +43,7 @@
     "fips_code": "52",
     "name": "أوردو",
     "name_default": "Ordu",
-    "native": "Saat",
+    "native": "Ordu",
     "type": "province",
     "level": "1",
     "parent_id": null,
@@ -111,7 +111,7 @@
     },
     {
       "id": 108765,
-      "name": "Çamaş",
+      "name": "جاماش",
       "name_default": "Çamaş",
       "native": "Çamaş",
       "type": "municipality",

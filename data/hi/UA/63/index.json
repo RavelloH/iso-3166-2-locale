@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,7 +57,7 @@
     "population": null,
     "latitude": "49.82995820",
     "longitude": "36.37889570",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q170666",
     "country_code": "UA"
   },
@@ -1104,7 +1090,7 @@
     },
     {
       "id": 110680,
-      "name": "ख़ारकिव",
+      "name": "Vasyshcheve",
       "name_default": "Vasyshcheve",
       "native": "Васищеве",
       "type": "town",
@@ -1147,8 +1133,8 @@
       "level": null,
       "parent_id": null,
       "population": 3515,
-      "latitude": "49.41667000",
-      "longitude": "35.53333000",
+      "latitude": "49.48826140",
+      "longitude": "36.82966400",
       "timezone": "Europe/Kyiv",
       "wikiDataId": "Q4107475",
       "country_code": "UA",

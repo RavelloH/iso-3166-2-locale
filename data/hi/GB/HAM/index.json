@@ -165,7 +165,7 @@
     },
     {
       "id": 48421,
-      "name": "Basingstoke",
+      "name": "बेसिंगस्टोक",
       "name_default": "Basingstoke",
       "native": "Basingstoke",
       "type": "town",
@@ -291,7 +291,7 @@
     },
     {
       "id": 48716,
-      "name": "Brockenhurst",
+      "name": "ब्रॉकेनहर्स्ट",
       "name_default": "Brockenhurst",
       "native": "Brockenhurst",
       "type": "village",
@@ -453,7 +453,7 @@
     },
     {
       "id": 49168,
-      "name": "Crondall",
+      "name": "क्रोंडल",
       "name_default": "Crondall",
       "native": "Crondall",
       "type": "village",
@@ -615,7 +615,7 @@
     },
     {
       "id": 49569,
-      "name": "बेड़ा",
+      "name": "फ्लीट",
       "name_default": "Fleet",
       "native": "Fleet",
       "type": "town",
@@ -651,7 +651,7 @@
     },
     {
       "id": 49598,
-      "name": "चार निशान",
+      "name": "फ़ोर मार्क्स",
       "name_default": "Four Marks",
       "native": "Four Marks",
       "type": "village",
@@ -669,7 +669,7 @@
     },
     {
       "id": 49688,
-      "name": "खेल के लिए जाओ",
+      "name": "गोसपोर्ट",
       "name_default": "Gosport",
       "native": "Gosport",
       "type": "section",
@@ -1155,7 +1155,7 @@
     },
     {
       "id": 50904,
-      "name": "Petersfield",
+      "name": "पीटर्सफ़ील्ड",
       "name_default": "Petersfield",
       "native": "Petersfield",
       "type": "town",
@@ -1226,6 +1226,24 @@
       "country_id": 232
     },
     {
+      "id": 51355,
+      "name": "साउथ हेलिंग",
+      "name_default": "South Hayling",
+      "native": "South Hayling",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 15305,
+      "latitude": "50.78773000",
+      "longitude": "-0.97697000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "HAM",
+      "state_id": 2435,
+      "country_id": 232
+    },
+    {
       "id": 51530,
       "name": "स्वानमोर",
       "name_default": "Swanmore",
@@ -1245,7 +1263,7 @@
     },
     {
       "id": 51535,
-      "name": "बोलबाला",
+      "name": "Sway",
       "name_default": "Sway",
       "native": "Sway",
       "type": "village",
@@ -1352,8 +1370,26 @@
       "country_id": 232
     },
     {
+      "id": 51834,
+      "name": "वेस्ट वेलो",
+      "name_default": "West Wellow",
+      "native": "West Wellow",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 2929,
+      "latitude": "50.97273000",
+      "longitude": "-1.58293000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q24636697",
+      "country_code": "GB",
+      "state_code": "HAM",
+      "state_id": 2435,
+      "country_id": 232
+    },
+    {
       "id": 51892,
-      "name": "Wickham",
+      "name": "विकहम",
       "name_default": "Wickham",
       "native": "Wickham",
       "type": "village",

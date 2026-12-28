@@ -12,7 +12,7 @@
     "phonecode": "7",
     "currency": "KZT",
     "currency_name": "Kazakhstani tenge",
-    "currency_symbol": "лв",
+    "currency_symbol": "₸",
     "tld": ".kz",
     "population": 20407844,
     "gdp": 300538,
@@ -33,15 +33,15 @@
         "zoneName": "Asia/Aqtau",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Aqtobe",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Atyrau",
@@ -54,8 +54,8 @@
         "zoneName": "Asia/Oral",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "ORAT",
-        "tzName": "Oral Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Qostanay",
@@ -227,7 +227,7 @@
       "id": 65664,
       "name": "Čulakkurgan",
       "name_default": "Chulakkurgan",
-      "native": "Шұлаққорған",
+      "native": "Шолаққорған",
       "type": "village",
       "level": "4",
       "parent_id": null,
@@ -245,7 +245,7 @@
       "id": 65688,
       "name": "Kantagi",
       "name_default": "Kantagi",
-      "native": "Қантағы",
+      "native": "Хантағы",
       "type": "village",
       "level": "3",
       "parent_id": "65695",
@@ -289,7 +289,7 @@
       "latitude": "42.49442000",
       "longitude": "70.25478000",
       "timezone": "Asia/Almaty",
-      "wikiDataId": "Q12551053",
+      "wikiDataId": "Q16664647",
       "country_code": "KZ",
       "state_code": "61",
       "state_id": 149,
@@ -425,7 +425,7 @@
       "id": 65809,
       "name": "Temirlanovka",
       "name_default": "Temirlanovka",
-      "native": "Темірлановка",
+      "native": "Темірлан",
       "type": "village",
       "level": "4",
       "parent_id": null,

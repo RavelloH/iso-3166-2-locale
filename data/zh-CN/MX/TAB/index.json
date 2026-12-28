@@ -8,7 +8,7 @@
     "name": "墨西哥",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -134,7 +134,7 @@
   "cities": [
     {
       "id": 68022,
-      "name": "Acachapan 和 Colmena 3ra。部分",
+      "name": "Acachapan y Colmena 3ra. Sección",
       "name_default": "Acachapan y Colmena 3ra. Sección",
       "native": "Acachapan y Colmena 3ra. Sección",
       "type": "locality",
@@ -170,7 +170,7 @@
     },
     {
       "id": 76403,
-      "name": "阿尔瓦罗·奥布雷贡 2da。 Sección (El Lechugal)",
+      "name": "Álvaro Obregón 2da. Sección (El Lechugal)",
       "name_default": "Álvaro Obregón 2da. Sección (El Lechugal)",
       "native": "Álvaro Obregón 2da. Sección (El Lechugal)",
       "type": "locality",
@@ -206,7 +206,7 @@
     },
     {
       "id": 68265,
-      "name": "阿纳克莱托·卡纳巴尔 2da。部分",
+      "name": "阿纳克莱托·卡纳瓦尔第二区",
       "name_default": "Anacleto Canabal 2da. Sección",
       "native": "Anacleto Canabal 2DA. Sección",
       "type": "locality",
@@ -224,7 +224,7 @@
     },
     {
       "id": 68266,
-      "name": "阿纳克莱托卡纳巴尔 3ra。部分",
+      "name": "阿纳克莱托·卡纳瓦尔第三区",
       "name_default": "Anacleto Canabal 3ra. Sección",
       "native": "Anacleto Canabal 3ra. Sección",
       "type": "locality",
@@ -368,7 +368,7 @@
     },
     {
       "id": 68344,
-      "name": "竞技场6ta。 Sección (La Bolsa)",
+      "name": "Arena 6ta. Sección (La Bolsa)",
       "name_default": "Arena 6ta. Sección (La Bolsa)",
       "native": "Arena 6ta. Sección (La Bolsa)",
       "type": "locality",
@@ -386,7 +386,7 @@
     },
     {
       "id": 68345,
-      "name": "伊达尔戈竞技场",
+      "name": "Arena de Hidalgo",
       "name_default": "Arena de Hidalgo",
       "native": "Arena de Hidalgo",
       "type": "locality",
@@ -512,7 +512,7 @@
     },
     {
       "id": 68521,
-      "name": "巴兰卡斯和阿马特 3ra。部分",
+      "name": "巴兰卡斯和阿马特第三区",
       "name_default": "Barrancas y Amate 3ra. Sección",
       "native": "Barrancas y Amate 3ra. Sección",
       "type": "locality",
@@ -638,7 +638,7 @@
     },
     {
       "id": 68618,
-      "name": "布拉西略 1ra。 Sección（尼古拉斯·布拉沃）",
+      "name": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "name_default": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "native": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "type": "locality",
@@ -728,7 +728,7 @@
     },
     {
       "id": 68664,
-      "name": "Buena Vista（普克斯卡坦）",
+      "name": "Buena Vista (Puxcatán)",
       "name_default": "Buena Vista (Puxcatán)",
       "native": "Buena Vista (Puxcatán)",
       "type": "locality",
@@ -818,7 +818,7 @@
     },
     {
       "id": 68802,
-      "name": "曹巴纳尔 1ra。 Sección（梅斯卡拉帕）",
+      "name": "Caobanal 1ra. Sección (Mezcalapa)",
       "name_default": "Caobanal 1ra. Sección (Mezcalapa)",
       "native": "Caobanal 1ra. Sección (Mezcalapa)",
       "type": "locality",
@@ -854,7 +854,7 @@
     },
     {
       "id": 68806,
-      "name": "Capitán Felipe Castellanos Díaz（圣佩德罗）",
+      "name": "Capitán Felipe Castellanos Díaz (San Pedro)",
       "name_default": "Capitán Felipe Castellanos Díaz (San Pedro)",
       "native": "Capitán Felipe Castellanos Díaz (San Pedro)",
       "type": "locality",
@@ -908,7 +908,7 @@
     },
     {
       "id": 68889,
-      "name": "木棉1ra。部分（Jahuaactal）",
+      "name": "Ceiba 1ra. Sección (Jahuactal)",
       "name_default": "Ceiba 1ra. Sección (Jahuactal)",
       "native": "Ceiba 1ra. Sección (Jahuactal)",
       "type": "locality",
@@ -1106,7 +1106,7 @@
     },
     {
       "id": 69464,
-      "name": "宪法",
+      "name": "Constitución",
       "name_default": "Constitución",
       "native": "Constitución",
       "type": "locality",
@@ -1250,7 +1250,7 @@
     },
     {
       "id": 69718,
-      "name": "两棵木棉树",
+      "name": "Dos Ceibas",
       "name_default": "Dos Ceibas",
       "native": "Dos Ceibas",
       "type": "locality",
@@ -1304,7 +1304,7 @@
     },
     {
       "id": 69844,
-      "name": "El Bellote（米格尔·德拉·马德里）",
+      "name": "El Bellote (Miguel de la Madrid)",
       "name_default": "El Bellote (Miguel de la Madrid)",
       "native": "El Bellote (Miguel de la Madrid)",
       "type": "locality",
@@ -1436,7 +1436,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 12,
+      "population": null,
       "latitude": "18.31413000",
       "longitude": "-93.28499000",
       "timezone": "America/Mexico_City",
@@ -1494,7 +1494,7 @@
       "latitude": "17.74058000",
       "longitude": "-91.76635000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q10758396",
+      "wikiDataId": "Q6330764",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -1520,7 +1520,7 @@
     },
     {
       "id": 70302,
-      "name": "Encrucijada 3ra。拉斯卡尔萨达斯 (Las Calzadas)",
+      "name": "Encrucijada 3ra. Sección (Las Calzadas)",
       "name_default": "Encrucijada 3ra. Sección (Las Calzadas)",
       "native": "Encrucijada 3ra. Sección (Las Calzadas)",
       "type": "locality",
@@ -1700,7 +1700,7 @@
     },
     {
       "id": 70552,
-      "name": "州长们",
+      "name": "Gobernadores",
       "name_default": "Gobernadores",
       "native": "Gobernadores",
       "type": "locality",
@@ -1790,7 +1790,7 @@
     },
     {
       "id": 70649,
-      "name": "哈瓦那 1ra。 Sección（贝努斯蒂亚诺·卡兰萨）",
+      "name": "Habanero 1ra. Sección (Venustiano Carranza)",
       "name_default": "Habanero 1ra. Sección (Venustiano Carranza)",
       "native": "Habanero 1ra. Sección (Venustiano Carranza)",
       "type": "locality",
@@ -1808,7 +1808,7 @@
     },
     {
       "id": 70670,
-      "name": "Hermenegildo Galeana 2da。部分",
+      "name": "Hermenegildo Galeana 2da. Sección",
       "name_default": "Hermenegildo Galeana 2da. Sección",
       "native": "Hermenegildo Galeana 2da. Sección",
       "type": "locality",
@@ -1844,7 +1844,7 @@
     },
     {
       "id": 70735,
-      "name": "瓦帕卡尔 1ra. Sección",
+      "name": "Huapacal 1ra. Sección",
       "name_default": "Huapacal 1ra. Sección",
       "native": "Huapacal 1ra. Sección",
       "type": "locality",
@@ -1862,7 +1862,7 @@
     },
     {
       "id": 70736,
-      "name": "瓦帕卡尔 2da。 Sección（蓬塔布拉瓦）",
+      "name": "Huapacal 2da. Sección (Punta Brava)",
       "name_default": "Huapacal 2da. Sección (Punta Brava)",
       "native": "Huapacal 2da. Sección (Punta Brava)",
       "type": "locality",
@@ -1908,7 +1908,7 @@
       "latitude": "17.83366000",
       "longitude": "-93.38926000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20146492",
+      "wikiDataId": "Q1962816",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -1970,7 +1970,7 @@
     },
     {
       "id": 70859,
-      "name": "伊格纳西奥萨拉戈萨 1ra。部分",
+      "name": "伊格纳西奥·萨拉戈萨第一区",
       "name_default": "Ignacio Zaragoza 1ra. Sección",
       "native": "Ignacio Zaragoza 1ra. Sección",
       "type": "locality",
@@ -2098,7 +2098,7 @@
       "id": 70994,
       "name": "哈卢帕",
       "name_default": "Jalupa",
-      "native": "Pie",
+      "native": "Jalupa",
       "type": "locality",
       "level": "3",
       "parent_id": "70977",
@@ -2160,7 +2160,7 @@
       "latitude": "18.08984000",
       "longitude": "-92.13807000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20149648",
+      "wikiDataId": "Q2669544",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -2312,7 +2312,7 @@
     },
     {
       "id": 71388,
-      "name": "拉曼加2da。部分 (El Jobal)",
+      "name": "拉曼加第二区·埃尔霍瓦尔",
       "name_default": "La Manga 2da. Sección (El Jobal)",
       "native": "La Manga 2da. Sección (El Jobal)",
       "type": "locality",
@@ -2708,7 +2708,7 @@
     },
     {
       "id": 72060,
-      "name": "梅科阿肯 2da。 Sección（圣洛伦索）",
+      "name": "Mecoacán 2da. Sección (San Lorenzo)",
       "name_default": "Mecoacán 2da. Sección (San Lorenzo)",
       "native": "Mecoacán 2da. Sección (San Lorenzo)",
       "type": "locality",
@@ -2780,7 +2780,7 @@
     },
     {
       "id": 72133,
-      "name": "米格尔·伊达尔戈 2da。 B 部分（La Natividad）",
+      "name": "米格尔·伊达尔戈第二区乙·拉纳蒂维达德",
       "name_default": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "native": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "type": "locality",
@@ -2834,7 +2834,7 @@
     },
     {
       "id": 72235,
-      "name": "莫雷洛斯彼德拉 3ra. Sección",
+      "name": "Morelos Piedra 3ra. Sección",
       "name_default": "Morelos Piedra 3ra. Sección",
       "native": "Morelos Piedra 3ra. Sección",
       "type": "locality",
@@ -2978,7 +2978,7 @@
     },
     {
       "id": 72326,
-      "name": "尼古拉斯·布拉沃 5ta。 Sección（蓬塔布拉瓦）",
+      "name": "Nicolás Bravo 5ta. Sección (Punta Brava)",
       "name_default": "Nicolás Bravo 5ta. Sección (Punta Brava)",
       "native": "Nicolás Bravo 5ta. Sección (Punta Brava)",
       "type": "locality",
@@ -2996,7 +2996,7 @@
     },
     {
       "id": 72356,
-      "name": "北1ra。 Sección（圣朱利安）",
+      "name": "Norte 1ra. Sección (San Julián)",
       "name_default": "Norte 1ra. Sección (San Julián)",
       "native": "Norte 1ra. Sección (San Julián)",
       "type": "locality",
@@ -3050,7 +3050,7 @@
     },
     {
       "id": 72443,
-      "name": "Occidente（旧金山）",
+      "name": "Occidente (San Francisco)",
       "name_default": "Occidente (San Francisco)",
       "native": "Occidente (San Francisco)",
       "type": "locality",
@@ -3140,7 +3140,7 @@
     },
     {
       "id": 72522,
-      "name": "东方1ra。 Sección (圣多明各)",
+      "name": "Oriente 1ra. Sección (Santo Domingo)",
       "name_default": "Oriente 1ra. Sección (Santo Domingo)",
       "native": "Oriente 1ra. Sección (Santo Domingo)",
       "type": "locality",
@@ -3158,7 +3158,7 @@
     },
     {
       "id": 72523,
-      "name": "东方2da。帕尔马·瓦卡 (Palma Huaca) 部分",
+      "name": "奥里恩特第二区·帕尔马瓦卡",
       "name_default": "Oriente 2da. Sección (Palma Huaca)",
       "native": "Oriente 2da. Sección (Palma Huaca)",
       "type": "locality",
@@ -3176,7 +3176,7 @@
     },
     {
       "id": 72524,
-      "name": "东方2da。 Sección（圣卡耶塔诺）",
+      "name": "Oriente 2da. Sección (San Cayetano)",
       "name_default": "Oriente 2da. Sección (San Cayetano)",
       "native": "Oriente 2da. Sección (San Cayetano)",
       "type": "locality",
@@ -3194,7 +3194,7 @@
     },
     {
       "id": 72525,
-      "name": "东方6ta。洛斯穆拉托斯 (Los Mulatos)",
+      "name": "Oriente 6ta. Sección (Los Mulatos)",
       "name_default": "Oriente 6ta. Sección (Los Mulatos)",
       "native": "Oriente 6ta. Sección (Los Mulatos)",
       "type": "locality",
@@ -3301,24 +3301,6 @@
       "country_id": 142
     },
     {
-      "id": 72642,
-      "name": "帕拉伊索",
-      "name_default": "Paraiso",
-      "native": "Paraíso",
-      "type": "locality",
-      "level": "3",
-      "parent_id": "170136",
-      "population": 25555,
-      "latitude": "18.40116000",
-      "longitude": "-93.21406000",
-      "timezone": "America/Mexico_City",
-      "wikiDataId": "Q2072540",
-      "country_code": "MX",
-      "state_code": "TAB",
-      "state_id": 3454,
-      "country_id": 142
-    },
-    {
       "id": 170136,
       "name": "Paraíso",
       "name_default": "Paraíso",
@@ -3337,10 +3319,28 @@
       "country_id": 142
     },
     {
+      "id": 72642,
+      "name": "帕拉伊索",
+      "name_default": "Paraiso",
+      "native": "Paraíso",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "170136",
+      "population": 25555,
+      "latitude": "18.40116000",
+      "longitude": "-93.21406000",
+      "timezone": "America/Mexico_City",
+      "wikiDataId": "Q2072540",
+      "country_code": "MX",
+      "state_code": "TAB",
+      "state_id": 3454,
+      "country_id": 142
+    },
+    {
       "id": 72656,
       "name": "帕里拉",
       "name_default": "Parilla",
-      "native": "En la pareja",
+      "native": "Parilla",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -3356,7 +3356,7 @@
     },
     {
       "id": 72662,
-      "name": "帕里利亚二世",
+      "name": "Parrilla II",
       "name_default": "Parrilla II",
       "native": "Parrilla II",
       "type": "locality",
@@ -3374,7 +3374,7 @@
     },
     {
       "id": 72694,
-      "name": "帕索德拉米纳 2da。 Sección（巴里尔）",
+      "name": "Paso de la Mina 2da. Sección (Barrial)",
       "name_default": "Paso de la Mina 2da. Sección (Barrial)",
       "native": "Paso de la Mina 2da. Sección (Barrial)",
       "type": "locality",
@@ -3428,7 +3428,7 @@
     },
     {
       "id": 72719,
-      "name": "佩丘卡尔科 2da。拉斯克鲁塞斯 (Las Cruces)",
+      "name": "佩丘卡尔科第二区·拉斯克鲁塞斯",
       "name_default": "Pechucalco 2da. Sección (Las Cruces)",
       "native": "Pechucalco 2da. Sección (Las Cruces)",
       "type": "locality",
@@ -3446,7 +3446,7 @@
     },
     {
       "id": 72726,
-      "name": "佩杰拉加特罗 1ra。部分（平台）",
+      "name": "佩赫拉加尔特罗第一区·普拉塔福尔马",
       "name_default": "Pejelagartero 1ra. Sección (Plataforma)",
       "native": "Pejelagartero 1ra. Sección (Plataforma)",
       "type": "locality",
@@ -3518,7 +3518,7 @@
     },
     {
       "id": 72822,
-      "name": "Poblado C-21 执照师 Benito Juárez García",
+      "name": "Poblado C-21 Licenciado Benito Juárez García",
       "name_default": "Poblado C-21 Licenciado Benito Juárez García",
       "native": "Poblado C-21 Licenciado Benito Juárez García",
       "type": "locality",
@@ -3716,7 +3716,7 @@
     },
     {
       "id": 73093,
-      "name": "改革大道",
+      "name": "Reforma",
       "name_default": "Reforma",
       "native": "Reforma",
       "type": "locality",
@@ -3752,7 +3752,7 @@
     },
     {
       "id": 73183,
-      "name": "里奥塞科 2da。 Sección（圣地亚哥吉托）",
+      "name": "Río Seco 2da. Sección (Santiaguito)",
       "name_default": "Río Seco 2da. Sección (Santiaguito)",
       "native": "Río Seco 2da. Sección (Santiaguito)",
       "type": "locality",
@@ -3878,7 +3878,7 @@
     },
     {
       "id": 74864,
-      "name": "桑塔纳2da。 B 段（拉帕尔马岛）",
+      "name": "桑塔纳第二区乙·拉帕尔马",
       "name_default": "Santana 2da. Sección B (La Palma)",
       "native": "Santana 2da. Sección B (La Palma)",
       "type": "locality",
@@ -3896,7 +3896,7 @@
     },
     {
       "id": 75041,
-      "name": "萨金托·洛佩斯 2da。 Sección (El Chuzo)",
+      "name": "Sargento López 2da. Sección (El Chuzo)",
       "name_default": "Sargento López 2da. Sección (El Chuzo)",
       "native": "Sargento López 2da. Sección (El Chuzo)",
       "type": "locality",
@@ -4202,7 +4202,7 @@
     },
     {
       "id": 75460,
-      "name": "龙舌兰酒 1ra。奥罗拉节 (La Aurora)",
+      "name": "Tequila 1ra. Sección (La Aurora)",
       "name_default": "Tequila 1ra. Sección (La Aurora)",
       "native": "Tequila 1ra. Sección (La Aurora)",
       "type": "locality",
@@ -4274,7 +4274,7 @@
     },
     {
       "id": 75944,
-      "name": "十一月的夜晚",
+      "name": "Veinte de Noviembre",
       "name_default": "Veinte de Noviembre",
       "native": "Veinte de Noviembre",
       "type": "locality",
@@ -4310,7 +4310,7 @@
     },
     {
       "id": 75990,
-      "name": "阿尔达玛别墅",
+      "name": "阿尔达玛镇",
       "name_default": "Villa Aldama",
       "native": "Villa Aldama",
       "type": "city",
@@ -4328,7 +4328,7 @@
     },
     {
       "id": 76054,
-      "name": "维森特·格雷罗别墅",
+      "name": "维森特·格雷罗镇",
       "name_default": "Villa Vicente Guerrero",
       "native": "Villa Vicente Guerrero",
       "type": "city",

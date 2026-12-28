@@ -27,7 +27,7 @@
         "gmtOffset": 39600,
         "gmtOffsetName": "UTC+11:00",
         "abbreviation": "BST",
-        "tzName": "Bougainville Standard Time[6"
+        "tzName": "Bougainville Standard Time"
       },
       {
         "zoneName": "Pacific/Port_Moresby",
@@ -50,7 +50,7 @@
     "fips_code": "18",
     "name": "산다운",
     "name_default": "Sandaun",
-    "native": "Sandadaun",
+    "native": "Sandaun",
     "type": "province",
     "level": "1",
     "parent_id": null,
@@ -120,7 +120,7 @@
       "id": 81116,
       "name": "텔레포민",
       "name_default": "Telefomin",
-      "native": "Telephomine",
+      "native": "Telefomin",
       "type": "city",
       "level": null,
       "parent_id": null,

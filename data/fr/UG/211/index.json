@@ -5,7 +5,7 @@
     "code": "UG",
     "iso3": "UGA",
     "numeric_code": "800",
-    "name": "Uganda",
+    "name": "Ouganda",
     "name_default": "Uganda",
     "native": "Uganda",
     "capital": "Kampala",
@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "372",
-    "population": 134199,
+    "population": 266189,
     "latitude": "1.78790590",
     "longitude": "33.50073140",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1091337",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110959,
+      "name": "Soroti",
+      "name_default": "Soroti",
+      "native": "Soroti",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 60900,
+      "latitude": "1.71464000",
+      "longitude": "33.61113000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q2141024",
+      "country_code": "UG",
+      "state_code": "211",
+      "state_id": 444,
+      "country_id": 229
+    }
+  ]
 }

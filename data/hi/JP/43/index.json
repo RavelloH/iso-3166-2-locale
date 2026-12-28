@@ -47,7 +47,7 @@
     "type": "prefecture",
     "level": "1",
     "parent_id": null,
-    "population": 737543,
+    "population": 1677302,
     "latitude": "32.80339090",
     "longitude": "130.70827370",
     "timezone": "Asia/Tokyo",
@@ -76,7 +76,7 @@
     {
       "id": 63240,
       "name": "अमाकुसा गन",
-      "name_default": "Amakusa Gun",
+      "name_default": "Amakusa District",
       "native": "天草郡",
       "type": "county",
       "level": null,
@@ -201,7 +201,7 @@
     },
     {
       "id": 63522,
-      "name": "Hondomachi-होंडो",
+      "name": "Hondomachi-hondo",
       "name_default": "Hondomachi-hondo",
       "native": "本渡町本渡",
       "type": "section",

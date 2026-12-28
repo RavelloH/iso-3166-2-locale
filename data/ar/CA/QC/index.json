@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -2028,7 +1993,7 @@
     },
     {
       "id": 16558,
-      "name": "صعود نوتردام",
+      "name": "لاسونسيون دو نوتر سينيور",
       "name_default": "L'Ascension-de-Notre-Seigneur",
       "native": "L'Ascension-de-Notre-Seigneur",
       "type": "municipality",
@@ -2064,7 +2029,7 @@
     },
     {
       "id": 16561,
-      "name": "عيد الغطاس",
+      "name": "L'Épiphanie",
       "name_default": "L'Épiphanie",
       "native": "L'Épiphanie",
       "type": "city",
@@ -2478,7 +2443,7 @@
     },
     {
       "id": 17224,
-      "name": "الهضبة",
+      "name": "le Plateau",
       "name_default": "le Plateau",
       "native": "le Plateau",
       "type": "locality",
@@ -3187,10 +3152,10 @@
       "level": "3",
       "parent_id": null,
       "population": 1800055,
-      "latitude": "45.50008000",
-      "longitude": "-73.68248000",
+      "latitude": "45.50884000",
+      "longitude": "-73.58781000",
       "timezone": "America/Toronto",
-      "wikiDataId": "Q2826806",
+      "wikiDataId": "Q340",
       "country_code": "CA",
       "state_code": "QC",
       "state_id": 873,
@@ -3708,7 +3673,7 @@
       "type": "locality",
       "level": "4",
       "parent_id": "16947",
-      "population": 7104,
+      "population": null,
       "latitude": "48.50009000",
       "longitude": "-71.78241000",
       "timezone": "America/Toronto",
@@ -4062,7 +4027,7 @@
     },
     {
       "id": 16911,
-      "name": "كنيسة القلب المقدس",
+      "name": "Sacré-Coeur",
       "name_default": "Sacré-Coeur",
       "native": "Sacré-Coeur",
       "type": "municipality",
@@ -4872,7 +4837,7 @@
     },
     {
       "id": 16956,
-      "name": "القديس يوسف",
+      "name": "Saint-Joseph",
       "name_default": "Saint-Joseph",
       "native": "Saint-Joseph",
       "type": "city",
@@ -5448,7 +5413,7 @@
     },
     {
       "id": 16990,
-      "name": "القديس فيكتور",
+      "name": "Saint-Victor",
       "name_default": "Saint-Victor",
       "native": "Saint-Victor",
       "type": "city",

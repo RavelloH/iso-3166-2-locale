@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -685,7 +685,7 @@
     },
     {
       "id": 112620,
-      "name": "مستنقع القوس",
+      "name": "Bow Bog",
       "name_default": "Bow Bog",
       "native": "Bow Bog",
       "type": "locality",
@@ -1682,8 +1682,8 @@
       "level": "3",
       "parent_id": null,
       "population": 1083,
-      "latitude": "44.17704500",
-      "longitude": "-71.61873300",
+      "latitude": "44.22722222",
+      "longitude": "-71.74833333",
       "timezone": "America/New_York",
       "wikiDataId": "Q2323254",
       "country_code": "US",
@@ -3590,8 +3590,8 @@
       "level": "3",
       "parent_id": null,
       "population": 800,
-      "latitude": "45.14532600",
-      "longitude": "-71.25487700",
+      "latitude": "45.05111111",
+      "longitude": "-71.39138889",
       "timezone": "America/New_York",
       "wikiDataId": "Q2323309",
       "country_code": "US",
@@ -3943,7 +3943,7 @@
     },
     {
       "id": 125878,
-      "name": "شطيرة",
+      "name": "Sandwich",
       "name_default": "Sandwich",
       "native": "Sandwich",
       "type": "town",
@@ -4187,7 +4187,7 @@
       "latitude": "43.01499300",
       "longitude": "-70.90260200",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q2417239",
       "country_code": "US",
       "state_code": "NH",
       "state_id": 1404,
@@ -4357,7 +4357,7 @@
     },
     {
       "id": 127499,
-      "name": "معبد",
+      "name": "Temple",
       "name_default": "Temple",
       "native": "Temple",
       "type": "town",
@@ -4465,7 +4465,7 @@
     },
     {
       "id": 128021,
-      "name": "الوحدة",
+      "name": "Unity",
       "name_default": "Unity",
       "native": "Unity",
       "type": "town",

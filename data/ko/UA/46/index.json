@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,7 +57,7 @@
     "population": 2478133,
     "latitude": "49.65122340",
     "longitude": "23.82669480",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q164193",
     "country_code": "UA"
   },
@@ -260,7 +246,7 @@
       "id": 109594,
       "name": "즈비노그루드",
       "name_default": "Dzvinogrud",
-      "native": "Дзвиногруд",
+      "native": "Звенигород",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -1430,7 +1416,7 @@
       "id": 110705,
       "name": "베르크니 시네비드네",
       "name_default": "Verkhnie Synevydne",
-      "native": "Верхнє Синевидне",
+      "native": "Верхнє Синьовидне",
       "type": "town",
       "level": "4",
       "parent_id": null,

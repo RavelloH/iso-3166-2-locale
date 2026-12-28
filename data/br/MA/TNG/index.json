@@ -5,7 +5,7 @@
     "code": "MA",
     "iso3": "MAR",
     "numeric_code": "504",
-    "name": "Morocco",
+    "name": "Maroko",
     "name_default": "Morocco",
     "native": "المغرب",
     "capital": "Rabat",
@@ -62,6 +62,24 @@
     "country_code": "MA"
   },
   "cities": [
+    {
+      "id": 67069,
+      "name": "Asilah",
+      "name_default": "Asilah",
+      "native": "أصيلة",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 36039,
+      "latitude": "35.46522000",
+      "longitude": "-6.03415000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": "Q730328",
+      "country_code": "MA",
+      "state_code": "TNG",
+      "state_id": 4950,
+      "country_id": 149
+    },
     {
       "id": 67235,
       "name": "Tangier",

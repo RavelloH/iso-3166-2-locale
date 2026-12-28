@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -93,7 +93,7 @@
     },
     {
       "id": 62410,
-      "name": "卡库恩城堡",
+      "name": "卡库恩卡斯尔",
       "name_default": "Cacoon Castle",
       "native": "Cacoon Castle",
       "type": "locality",
@@ -111,7 +111,7 @@
     },
     {
       "id": 62422,
-      "name": "级联",
+      "name": "Cascade",
       "name_default": "Cascade",
       "native": "Cascade",
       "type": "locality",
@@ -129,7 +129,7 @@
     },
     {
       "id": 62425,
-      "name": "现金山",
+      "name": "Cash Hill",
       "name_default": "Cash Hill",
       "native": "Cash Hill",
       "type": "locality",
@@ -183,7 +183,7 @@
     },
     {
       "id": 62452,
-      "name": "切斯特城堡",
+      "name": "切斯特卡斯尔",
       "name_default": "Chester Castle",
       "native": "Chester Castle",
       "type": "locality",
@@ -201,7 +201,7 @@
     },
     {
       "id": 62479,
-      "name": "矮林",
+      "name": "Copse",
       "name_default": "Copse",
       "native": "Copse",
       "type": "locality",
@@ -399,7 +399,7 @@
     },
     {
       "id": 62723,
-      "name": "苏木",
+      "name": "Logwood",
       "name_default": "Logwood",
       "native": "Logwood",
       "type": "locality",
@@ -561,13 +561,13 @@
     },
     {
       "id": 62890,
-      "name": "池塘边",
+      "name": "Pondside",
       "name_default": "Pondside",
       "native": "Pondside",
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 4520,
+      "population": null,
       "latitude": "18.40222000",
       "longitude": "-78.07344000",
       "timezone": "America/Jamaica",
@@ -579,7 +579,7 @@
     },
     {
       "id": 62913,
-      "name": "漫谈",
+      "name": "Ramble",
       "name_default": "Ramble",
       "native": "Ramble",
       "type": "locality",
@@ -625,7 +625,7 @@
       "latitude": "18.43750000",
       "longitude": "-78.08383000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7417150",
       "country_code": "JM",
       "state_code": "09",
       "state_id": 3749,
@@ -651,7 +651,7 @@
     },
     {
       "id": 63038,
-      "name": "成功",
+      "name": "Success",
       "name_default": "Success",
       "native": "Success",
       "type": "locality",
@@ -669,7 +669,7 @@
     },
     {
       "id": 63120,
-      "name": "兀兰",
+      "name": "Woodlands",
       "name_default": "Woodlands",
       "native": "Woodlands",
       "type": "locality",

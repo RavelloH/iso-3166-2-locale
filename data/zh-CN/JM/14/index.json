@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 62292,
-      "name": "岩石之上",
+      "name": "Above Rocks",
       "name_default": "Above Rocks",
       "native": "Above Rocks",
       "type": "locality",
@@ -67,7 +67,7 @@
       "latitude": "18.11432000",
       "longitude": "-76.87590000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q323163",
       "country_code": "JM",
       "state_code": "14",
       "state_id": 3746,
@@ -99,7 +99,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 3163,
+      "population": null,
       "latitude": "18.04715000",
       "longitude": "-77.14906000",
       "timezone": "America/Jamaica",
@@ -111,7 +111,7 @@
     },
     {
       "id": 62369,
-      "name": "沼泽步道",
+      "name": "Bog Walk",
       "name_default": "Bog Walk",
       "native": "Bog Walk",
       "type": "town",
@@ -135,7 +135,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 102861,
+      "population": null,
       "latitude": "17.94174000",
       "longitude": "-76.88635000",
       "timezone": "America/Jamaica",
@@ -219,7 +219,7 @@
     },
     {
       "id": 62488,
-      "name": "新月",
+      "name": "Crescent",
       "name_default": "Crescent",
       "native": "Crescent",
       "type": "city",
@@ -261,7 +261,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 102861,
+      "population": null,
       "latitude": "17.97650000",
       "longitude": "-76.88208000",
       "timezone": "America/Jamaica",
@@ -363,7 +363,7 @@
     },
     {
       "id": 62591,
-      "name": "黄金英亩",
+      "name": "Golden Acres",
       "name_default": "Golden Acres",
       "native": "Golden Acres",
       "type": "locality",
@@ -423,7 +423,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 102861,
+      "population": null,
       "latitude": "17.99490000",
       "longitude": "-76.88302000",
       "timezone": "America/Jamaica",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62632,
-      "name": "哈克斯大厅",
+      "name": "Harkers Hall",
       "name_default": "Harkers Hall",
       "native": "Harkers Hall",
       "type": "locality",
@@ -489,7 +489,7 @@
     },
     {
       "id": 62643,
-      "name": "地狱郡",
+      "name": "Hellshire",
       "name_default": "Hellshire",
       "native": "Hellshire",
       "type": "city",
@@ -603,7 +603,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 102861,
+      "population": null,
       "latitude": "17.96415000",
       "longitude": "-76.88820000",
       "timezone": "America/Jamaica",
@@ -669,7 +669,7 @@
     },
     {
       "id": 62860,
-      "name": "盖伊山的一部分",
+      "name": "Part of Guys Hill",
       "name_default": "Part of Guys Hill",
       "native": "Part of Guys Hill",
       "type": "city",
@@ -687,7 +687,7 @@
     },
     {
       "id": 62862,
-      "name": "Keystone 的一部分",
+      "name": "Part of Keystone",
       "name_default": "Part of Keystone",
       "native": "Part of Keystone",
       "type": "city",
@@ -705,7 +705,7 @@
     },
     {
       "id": 62863,
-      "name": "摇滚名人堂的一部分",
+      "name": "Part of Rock Hall",
       "name_default": "Part of Rock Hall",
       "native": "Part of Rock Hall",
       "type": "city",
@@ -741,7 +741,7 @@
     },
     {
       "id": 62870,
-      "name": "梨树林",
+      "name": "Pear Tree Grove",
       "name_default": "Pear Tree Grove",
       "native": "Pear Tree Grove",
       "type": "locality",
@@ -795,7 +795,7 @@
     },
     {
       "id": 62920,
-      "name": "红木",
+      "name": "Redwood",
       "name_default": "Redwood",
       "native": "Redwood",
       "type": "locality",

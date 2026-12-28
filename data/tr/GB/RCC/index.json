@@ -5,7 +5,7 @@
     "code": "GB",
     "iso3": "GBR",
     "numeric_code": "826",
-    "name": "Birleşik Krallik",
+    "name": "Birleşik Krallık",
     "name_default": "United Kingdom",
     "native": "United Kingdom",
     "capital": "London",
@@ -55,24 +55,6 @@
     "country_code": "GB"
   },
   "cities": [
-    {
-      "id": 48510,
-      "name": "Bilsdale",
-      "name_default": "Bilsdale",
-      "native": "Bilsdale",
-      "type": "locality",
-      "level": null,
-      "parent_id": null,
-      "population": 1841,
-      "latitude": "54.37356000",
-      "longitude": "-1.11923000",
-      "timezone": "Europe/London",
-      "wikiDataId": null,
-      "country_code": "GB",
-      "state_code": "RCC",
-      "state_id": 2527,
-      "country_id": 232
-    },
     {
       "id": 48593,
       "name": "Boosbeck",

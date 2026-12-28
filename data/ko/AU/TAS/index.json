@@ -51,13 +51,6 @@
         "tzName": "Australian Central Standard Time"
       },
       {
-        "zoneName": "Australia/Currie",
-        "gmtOffset": 36000,
-        "gmtOffsetName": "UTC+10:00",
-        "abbreviation": "AEST",
-        "tzName": "Australian Eastern Standard Time"
-      },
-      {
         "zoneName": "Australia/Darwin",
         "gmtOffset": 34200,
         "gmtOffsetName": "UTC+09:30",
@@ -501,7 +494,7 @@
     },
     {
       "id": 4707,
-      "name": "원형 헤드",
+      "name": "Circular Head",
       "name_default": "Circular Head",
       "native": "Circular Head",
       "type": "municipality",
@@ -609,7 +602,7 @@
     },
     {
       "id": 4917,
-      "name": "백조",
+      "name": "Cygnet",
       "name_default": "Cygnet",
       "native": "Cygnet",
       "type": "locality",
@@ -789,7 +782,7 @@
     },
     {
       "id": 5250,
-      "name": "파편",
+      "name": "Flinders",
       "name_default": "Flinders",
       "native": "Flinders",
       "type": "municipality",
@@ -1977,7 +1970,7 @@
     },
     {
       "id": 7024,
-      "name": "강변",
+      "name": "Riverside",
       "name_default": "Riverside",
       "native": "Riverside",
       "type": "locality",
@@ -2157,7 +2150,7 @@
     },
     {
       "id": 7194,
-      "name": "슴새",
+      "name": "Shearwater",
       "name_default": "Shearwater",
       "native": "Shearwater",
       "type": "locality",
@@ -2229,7 +2222,7 @@
     },
     {
       "id": 7234,
-      "name": "아늑한",
+      "name": "Snug",
       "name_default": "Snug",
       "native": "Snug",
       "type": "locality",
@@ -2247,7 +2240,7 @@
     },
     {
       "id": 7242,
-      "name": "공중제비",
+      "name": "Somerset",
       "name_default": "Somerset",
       "native": "Somerset",
       "type": "locality",
@@ -2272,8 +2265,8 @@
       "level": "2",
       "parent_id": null,
       "population": 16734,
-      "latitude": "-42.78908000",
-      "longitude": "147.69488000",
+      "latitude": "-42.78472200",
+      "longitude": "147.56194400",
       "timezone": "Australia/Hobart",
       "wikiDataId": "Q1848526",
       "country_code": "AU",

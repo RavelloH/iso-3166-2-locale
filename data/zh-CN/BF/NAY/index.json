@@ -54,5 +54,24 @@
     "wikiDataId": "Q1141776",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9244,
+      "name": "托马",
+      "name_default": "Toma",
+      "native": "Toma",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 15851,
+      "latitude": "12.75844000",
+      "longitude": "-2.89879000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q2304523",
+      "country_code": "BF",
+      "state_code": "NAY",
+      "state_id": 3142,
+      "country_id": 35
+    }
+  ]
 }

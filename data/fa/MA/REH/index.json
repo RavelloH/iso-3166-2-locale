@@ -50,7 +50,7 @@
     "fips_code": "07",
     "name": "رحمنا",
     "name_default": "Rehamna",
-    "native": "رحمنة",
+    "native": "الرحامنة",
     "type": "province",
     "level": "2",
     "parent_id": "3288",
@@ -61,5 +61,24 @@
     "wikiDataId": "Q3408399",
     "country_code": "MA"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67195,
+      "name": "رحمنا",
+      "name_default": "Rehamna",
+      "native": "رحمنة",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "32.24581000",
+      "longitude": "-7.93144000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": null,
+      "country_code": "MA",
+      "state_code": "REH",
+      "state_id": 4943,
+      "country_id": 149
+    }
+  ]
 }

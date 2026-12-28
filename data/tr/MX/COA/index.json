@@ -8,7 +8,7 @@
     "name": "Meksika",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -127,7 +127,7 @@
     "population": 3146771,
     "latitude": "27.33333310",
     "longitude": "-102.00000010",
-    "timezone": "America/Mexico_City",
+    "timezone": "America/Monterrey",
     "wikiDataId": "Q53079",
     "country_code": "MX"
   },
@@ -152,7 +152,7 @@
     },
     {
       "id": 168783,
-      "name": "Abasolo (belediye), Coahuila",
+      "name": "Abasolo",
       "name_default": "Abasolo",
       "native": "Abasolo",
       "type": "municipality",
@@ -260,7 +260,7 @@
     },
     {
       "id": 168785,
-      "name": "Allende (belediye), Coahuila",
+      "name": "Allende",
       "name_default": "Allende",
       "native": "Allende",
       "type": "municipality",
@@ -296,7 +296,7 @@
     },
     {
       "id": 168786,
-      "name": "Arteaga (belediye), Coahuila",
+      "name": "Arteaga",
       "name_default": "Arteaga",
       "native": "Arteaga",
       "type": "municipality",
@@ -818,7 +818,7 @@
     },
     {
       "id": 168791,
-      "name": "Francisco I. Madero (belediye), Coahuila",
+      "name": "Francisco I. Madero",
       "name_default": "Francisco I. Madero",
       "native": "Francisco I. Madero",
       "type": "municipality",
@@ -980,7 +980,7 @@
     },
     {
       "id": 168794,
-      "name": "Guerrero (belediye), Coahuila",
+      "name": "Guerrero",
       "name_default": "Guerrero",
       "native": "Guerrero",
       "type": "municipality",
@@ -1034,7 +1034,7 @@
     },
     {
       "id": 168795,
-      "name": "Hidalgo (belediye), Coahuila",
+      "name": "Hidalgo",
       "name_default": "Hidalgo",
       "native": "Hidalgo",
       "type": "municipality",
@@ -1133,7 +1133,7 @@
       "population": 1162,
       "latitude": "29.06975000",
       "longitude": "-100.67895000",
-      "timezone": "America/Monterrey",
+      "timezone": "America/Matamoros",
       "wikiDataId": "Q6201745",
       "country_code": "MX",
       "state_code": "COA",
@@ -1142,7 +1142,7 @@
     },
     {
       "id": 168796,
-      "name": "Jiménez (belediye), Coahuila",
+      "name": "Jiménez",
       "name_default": "Jiménez",
       "native": "Jiménez",
       "type": "municipality",
@@ -1160,7 +1160,7 @@
     },
     {
       "id": 168797,
-      "name": "Juárez (belediye), Coahuila",
+      "name": "Juárez",
       "name_default": "Juárez",
       "native": "Juárez",
       "type": "municipality",
@@ -1538,7 +1538,7 @@
     },
     {
       "id": 168799,
-      "name": "Matamoros (belediye), Coahuila",
+      "name": "Matamoros",
       "name_default": "Matamoros",
       "native": "Matamoros",
       "type": "municipality",
@@ -1646,7 +1646,7 @@
     },
     {
       "id": 168801,
-      "name": "Morelos (belediye), Coahuila",
+      "name": "Morelos",
       "name_default": "Morelos",
       "native": "Morelos",
       "type": "municipality",
@@ -1808,7 +1808,7 @@
     },
     {
       "id": 168805,
-      "name": "Ocampo (belediye), Coahuila",
+      "name": "Ocampo",
       "name_default": "Ocampo",
       "native": "Ocampo",
       "type": "municipality",
@@ -1980,7 +1980,7 @@
       "latitude": "27.42841000",
       "longitude": "-100.98892000",
       "timezone": "America/Monterrey",
-      "wikiDataId": "Q7248518",
+      "wikiDataId": "Q3844650",
       "country_code": "MX",
       "state_code": "COA",
       "state_id": 3471,
@@ -2088,7 +2088,7 @@
       "latitude": "27.85591000",
       "longitude": "-101.11738000",
       "timezone": "America/Monterrey",
-      "wikiDataId": "Q20275847",
+      "wikiDataId": "Q2656443",
       "country_code": "MX",
       "state_code": "COA",
       "state_id": 3471,
@@ -2222,7 +2222,7 @@
     },
     {
       "id": 168811,
-      "name": "San Buenaventura (belediye), Coahuila",
+      "name": "San Buenaventura",
       "name_default": "San Buenaventura",
       "native": "San Buenaventura",
       "type": "municipality",
@@ -2438,7 +2438,7 @@
     },
     {
       "id": 168812,
-      "name": "San Pedro (belediye), Coahuila",
+      "name": "San Pedro",
       "name_default": "San Pedro",
       "native": "San Pedro",
       "type": "municipality",
@@ -2466,7 +2466,7 @@
       "latitude": "25.75777800",
       "longitude": "-102.98315600",
       "timezone": "America/Monterrey",
-      "wikiDataId": null,
+      "wikiDataId": "Q2449386",
       "country_code": "MX",
       "state_code": "COA",
       "state_id": 3471,
@@ -2690,7 +2690,7 @@
     },
     {
       "id": 75956,
-      "name": "Pencere",
+      "name": "Ventana",
       "name_default": "Ventana",
       "native": "Ventana",
       "type": "city",
@@ -2834,7 +2834,7 @@
     },
     {
       "id": 168817,
-      "name": "Zaragoza (belediye), Coahuila",
+      "name": "Zaragoza",
       "name_default": "Zaragoza",
       "native": "Zaragoza",
       "type": "municipality",

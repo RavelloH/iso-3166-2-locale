@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -277,7 +277,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 2358,
+      "population": null,
       "latitude": "34.22257000",
       "longitude": "-82.45871000",
       "timezone": "America/New_York",
@@ -595,7 +595,7 @@
     },
     {
       "id": 112152,
-      "name": "전망대",
+      "name": "Belvedere",
       "name_default": "Belvedere",
       "native": "Belvedere",
       "type": "locality",
@@ -793,7 +793,7 @@
     },
     {
       "id": 113009,
-      "name": "물소",
+      "name": "Buffalo",
       "name_default": "Buffalo",
       "native": "Buffalo",
       "type": "locality",
@@ -955,7 +955,7 @@
     },
     {
       "id": 113665,
-      "name": "본부",
+      "name": "Central",
       "name_default": "Central",
       "native": "Central",
       "type": "town",
@@ -1063,7 +1063,7 @@
     },
     {
       "id": 113902,
-      "name": "침대 겸용 소파",
+      "name": "Chesterfield",
       "name_default": "Chesterfield",
       "native": "Chesterfield",
       "type": "town",
@@ -1315,7 +1315,7 @@
     },
     {
       "id": 115506,
-      "name": "정서",
+      "name": "Due West",
       "name_default": "Due West",
       "native": "Due West",
       "type": "town",
@@ -2089,7 +2089,7 @@
     },
     {
       "id": 118616,
-      "name": "호네아 경로",
+      "name": "Honea Path",
       "name_default": "Honea Path",
       "native": "Honea Path",
       "type": "town",
@@ -2293,7 +2293,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 6884,
+      "population": null,
       "latitude": "32.42195000",
       "longitude": "-81.02327000",
       "timezone": "America/New_York",
@@ -2581,7 +2581,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 246,
+      "population": null,
       "latitude": "34.68670000",
       "longitude": "-80.70543000",
       "timezone": "America/New_York",
@@ -2779,7 +2779,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 10348,
+      "population": null,
       "latitude": "33.90233000",
       "longitude": "-81.27219000",
       "timezone": "America/New_York",
@@ -2953,7 +2953,7 @@
     },
     {
       "id": 121444,
-      "name": "마요네즈",
+      "name": "Mayo",
       "name_default": "Mayo",
       "native": "Mayo",
       "type": "locality",
@@ -3547,7 +3547,7 @@
     },
     {
       "id": 124699,
-      "name": "사략선",
+      "name": "Privateer",
       "name_default": "Privateer",
       "native": "Privateer",
       "type": "locality",
@@ -3565,7 +3565,7 @@
     },
     {
       "id": 124712,
-      "name": "번영",
+      "name": "Prosperity",
       "name_default": "Prosperity",
       "native": "Prosperity",
       "type": "town",
@@ -3835,7 +3835,7 @@
     },
     {
       "id": 125984,
-      "name": "색슨 족",
+      "name": "Saxon",
       "name_default": "Saxon",
       "native": "Saxon",
       "type": "locality",
@@ -4015,7 +4015,7 @@
     },
     {
       "id": 126769,
-      "name": "남부 상점",
+      "name": "Southern Shops",
       "name_default": "Southern Shops",
       "native": "Southern Shops",
       "type": "locality",
@@ -4249,7 +4249,7 @@
     },
     {
       "id": 127974,
-      "name": "노동 조합",
+      "name": "Union",
       "name_default": "Union",
       "native": "Union",
       "type": "city",
@@ -4501,7 +4501,7 @@
     },
     {
       "id": 129045,
-      "name": "영국 국회 의사당",
+      "name": "Westminster",
       "name_default": "Westminster",
       "native": "Westminster",
       "type": "city",

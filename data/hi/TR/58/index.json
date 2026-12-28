@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -41,7 +41,7 @@
     "iso2": "58",
     "iso3166_2": "TR-58",
     "fips_code": "58",
-    "name": "Sivas,",
+    "name": "सिवास",
     "name_default": "Sivas",
     "native": "Sivas",
     "type": "province",
@@ -147,7 +147,7 @@
     },
     {
       "id": 107700,
-      "name": "golova",
+      "name": "गोलोवा",
       "name_default": "Gölova",
       "native": "Gölova",
       "type": "municipality",

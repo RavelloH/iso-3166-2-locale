@@ -8,7 +8,7 @@
     "name": "墨西哥",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -548,7 +548,7 @@
     },
     {
       "id": 69489,
-      "name": "Corral del Risco（蓬塔米塔）",
+      "name": "Corral del Risco (Punta de Mita)",
       "name_default": "Corral del Risco (Punta de Mita)",
       "native": "Corral del Risco (Punta de Mita)",
       "type": "locality",
@@ -1538,7 +1538,7 @@
     },
     {
       "id": 72263,
-      "name": "墨西哥",
+      "name": "Méxpan",
       "name_default": "Méxpan",
       "native": "Méxpan",
       "type": "locality",
@@ -1754,7 +1754,7 @@
     },
     {
       "id": 72961,
-      "name": "芒果门",
+      "name": "Puerta de Mangos",
       "name_default": "Puerta de Mangos",
       "native": "Puerta de Mangos",
       "type": "locality",
@@ -1988,7 +1988,7 @@
     },
     {
       "id": 73541,
-      "name": "旧金山",
+      "name": "San Francisco",
       "name_default": "San Francisco",
       "native": "San Francisco",
       "type": "locality",
@@ -2600,7 +2600,7 @@
     },
     {
       "id": 76013,
-      "name": "伊达尔戈别墅",
+      "name": "Villa Hidalgo",
       "name_default": "Villa Hidalgo",
       "native": "Villa Hidalgo",
       "type": "locality",

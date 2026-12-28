@@ -2277,7 +2277,7 @@
       "type": "town",
       "level": "2",
       "parent_id": null,
-      "population": 614,
+      "population": null,
       "latitude": "45.08904000",
       "longitude": "24.28162000",
       "timezone": "Europe/Bucharest",
@@ -2379,7 +2379,7 @@
     },
     {
       "id": 95484,
-      "name": "Oraș Băile Olănești",
+      "name": "بايلي يولانيشت",
       "name_default": "Oraș Băile Olănești",
       "native": "Oraș Băile Olănești",
       "type": "town",
@@ -3801,7 +3801,7 @@
     },
     {
       "id": 96874,
-      "name": "صوت",
+      "name": "Voicești",
       "name_default": "Voicești",
       "native": "Voicești",
       "type": "village",

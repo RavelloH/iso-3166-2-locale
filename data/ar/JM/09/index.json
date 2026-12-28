@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -93,7 +93,7 @@
     },
     {
       "id": 62410,
-      "name": "قلعة كاكون",
+      "name": "Cacoon Castle",
       "name_default": "Cacoon Castle",
       "native": "Cacoon Castle",
       "type": "locality",
@@ -111,7 +111,7 @@
     },
     {
       "id": 62422,
-      "name": "شلال",
+      "name": "Cascade",
       "name_default": "Cascade",
       "native": "Cascade",
       "type": "locality",
@@ -165,7 +165,7 @@
     },
     {
       "id": 62443,
-      "name": "قلم تشامبرز",
+      "name": "Chambers Pen",
       "name_default": "Chambers Pen",
       "native": "Chambers Pen",
       "type": "locality",
@@ -183,7 +183,7 @@
     },
     {
       "id": 62452,
-      "name": "قلعة تشيستر",
+      "name": "Chester Castle",
       "name_default": "Chester Castle",
       "native": "Chester Castle",
       "type": "locality",
@@ -201,7 +201,7 @@
     },
     {
       "id": 62479,
-      "name": "أيكة",
+      "name": "Copse",
       "name_default": "Copse",
       "native": "Copse",
       "type": "locality",
@@ -255,7 +255,7 @@
     },
     {
       "id": 62608,
-      "name": "الوادي العظيم",
+      "name": "Great Valley",
       "name_default": "Great Valley",
       "native": "Great Valley",
       "type": "locality",
@@ -273,7 +273,7 @@
     },
     {
       "id": 62610,
-      "name": "الجزيرة الخضراء",
+      "name": "Green Island",
       "name_default": "Green Island",
       "native": "Green Island",
       "type": "town",
@@ -399,7 +399,7 @@
     },
     {
       "id": 62723,
-      "name": "خشب البقم",
+      "name": "Logwood",
       "name_default": "Logwood",
       "native": "Logwood",
       "type": "locality",
@@ -567,7 +567,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 4520,
+      "population": null,
       "latitude": "18.40222000",
       "longitude": "-78.07344000",
       "timezone": "America/Jamaica",
@@ -579,7 +579,7 @@
     },
     {
       "id": 62913,
-      "name": "نزهة",
+      "name": "Ramble",
       "name_default": "Ramble",
       "native": "Ramble",
       "type": "locality",
@@ -597,7 +597,7 @@
     },
     {
       "id": 62945,
-      "name": "نبع الصخور",
+      "name": "Rock Spring",
       "name_default": "Rock Spring",
       "native": "Rock Spring",
       "type": "locality",
@@ -625,7 +625,7 @@
       "latitude": "18.43750000",
       "longitude": "-78.08383000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7417150",
       "country_code": "JM",
       "state_code": "09",
       "state_id": 3749,
@@ -651,7 +651,7 @@
     },
     {
       "id": 63038,
-      "name": "نجاح",
+      "name": "Success",
       "name_default": "Success",
       "native": "Success",
       "type": "locality",
@@ -669,7 +669,7 @@
     },
     {
       "id": 63120,
-      "name": "الغابات",
+      "name": "Woodlands",
       "name_default": "Woodlands",
       "native": "Woodlands",
       "type": "locality",

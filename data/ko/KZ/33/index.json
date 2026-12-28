@@ -12,7 +12,7 @@
     "phonecode": "7",
     "currency": "KZT",
     "currency_name": "Kazakhstani tenge",
-    "currency_symbol": "лв",
+    "currency_symbol": "₸",
     "tld": ".kz",
     "population": 20407844,
     "gdp": 300538,
@@ -33,15 +33,15 @@
         "zoneName": "Asia/Aqtau",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Aqtobe",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Atyrau",
@@ -54,8 +54,8 @@
         "zoneName": "Asia/Oral",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "ORAT",
-        "tzName": "Oral Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Qostanay",
@@ -152,10 +152,46 @@
       "country_id": 112
     },
     {
+      "id": 65715,
+      "name": "Lepsi",
+      "name_default": "Lepsi",
+      "native": "Лепсі",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "46.23500000",
+      "longitude": "78.94556000",
+      "timezone": "Asia/Almaty",
+      "wikiDataId": "Q4259190",
+      "country_code": "KZ",
+      "state_code": "33",
+      "state_id": 5456,
+      "country_id": 112
+    },
+    {
+      "id": 65726,
+      "name": "마타이",
+      "name_default": "Matay",
+      "native": "Матай",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 3000,
+      "latitude": "45.89500000",
+      "longitude": "78.71806000",
+      "timezone": "Asia/Almaty",
+      "wikiDataId": "Q4284469",
+      "country_code": "KZ",
+      "state_code": "33",
+      "state_id": 5456,
+      "country_id": 112
+    },
+    {
       "id": 65763,
       "name": "사르칸드",
       "name_default": "Sarkand",
-      "native": "Сарқанд",
+      "native": "Сарқан",
       "type": "city",
       "level": "3",
       "parent_id": null,
@@ -218,6 +254,24 @@
       "longitude": "78.83089000",
       "timezone": "Asia/Almaty",
       "wikiDataId": "Q2302185",
+      "country_code": "KZ",
+      "state_code": "33",
+      "state_id": 5456,
+      "country_id": 112
+    },
+    {
+      "id": 65823,
+      "name": "우쉬튜베",
+      "name_default": "Ushtobe",
+      "native": "Үш-Төбе",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "45.25201000",
+      "longitude": "77.98007000",
+      "timezone": "Asia/Almaty",
+      "wikiDataId": "Q254928",
       "country_code": "KZ",
       "state_code": "33",
       "state_id": 5456,

@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -239,7 +239,7 @@
     "fips_code": "02",
     "name": "अलास्का",
     "name_default": "Alaska",
-    "native": "Down",
+    "native": "Alaska",
     "type": "state",
     "level": "1",
     "parent_id": null,
@@ -605,7 +605,7 @@
       "latitude": "61.25703000",
       "longitude": "-149.63139000",
       "timezone": "America/Anchorage",
-      "wikiDataId": null,
+      "wikiDataId": "Q49349666",
       "country_code": "US",
       "state_code": "AK",
       "state_id": 1400,
@@ -667,7 +667,7 @@
     },
     {
       "id": 116404,
-      "name": "किसान लूप",
+      "name": "Farmers Loop",
       "name_default": "Farmers Loop",
       "native": "Farmers Loop",
       "type": "locality",
@@ -739,7 +739,7 @@
     },
     {
       "id": 117124,
-      "name": "द्वार",
+      "name": "Gateway",
       "name_default": "Gateway",
       "native": "Gateway",
       "type": "locality",
@@ -1171,7 +1171,7 @@
     },
     {
       "id": 123760,
-      "name": "बाज़ीगर",
+      "name": "Palmer",
       "name_default": "Palmer",
       "native": "Palmer",
       "type": "city",
@@ -1351,7 +1351,7 @@
     },
     {
       "id": 127031,
-      "name": "वास्तविक",
+      "name": "Sterling",
       "name_default": "Sterling",
       "native": "Sterling",
       "type": "locality",
@@ -1441,7 +1441,7 @@
     },
     {
       "id": 111852,
-      "name": "ठेला",
+      "name": "Utqiagvik",
       "name_default": "Utqiagvik",
       "native": "Utqiagvik",
       "type": "city",

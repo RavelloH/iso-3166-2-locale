@@ -47,7 +47,7 @@
     "type": "department",
     "level": "1",
     "parent_id": null,
-    "population": 91520,
+    "population": 330668,
     "latitude": "47.78917630",
     "longitude": "22.87255980",
     "timezone": "Europe/Bucharest",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 89878,
-      "name": "acas",
+      "name": "आकाश",
       "name_default": "Acâș",
       "native": "Acâș",
       "type": "village",
@@ -273,7 +273,7 @@
     },
     {
       "id": 90458,
-      "name": "Bârsău de Sus",
+      "name": "बिर्सौ दे सुस",
       "name_default": "Bârsău de Sus",
       "native": "Bârsău de Sus",
       "type": "village",
@@ -471,7 +471,7 @@
     },
     {
       "id": 90204,
-      "name": "Boinești",
+      "name": "बोइनेश्टी",
       "name_default": "Boinești",
       "native": "Boinești",
       "type": "village",
@@ -543,7 +543,7 @@
     },
     {
       "id": 93840,
-      "name": "Călinești-Oaș",
+      "name": "कालिनेश्ती-ओआश",
       "name_default": "Călinești-Oaș",
       "native": "Călinești-Oaș",
       "type": "village",
@@ -597,7 +597,7 @@
     },
     {
       "id": 93853,
-      "name": "Camin",
+      "name": "कामिन",
       "name_default": "Cămin",
       "native": "Cămin",
       "type": "village",
@@ -669,7 +669,7 @@
     },
     {
       "id": 93872,
-      "name": "Cărășeu",
+      "name": "करासेउ",
       "name_default": "Cărășeu",
       "native": "Cărășeu",
       "type": "village",
@@ -902,24 +902,6 @@
       "country_id": 181
     },
     {
-      "id": 92316,
-      "name": "कोमुना मोफ्टिनु",
-      "name_default": "Comuna Moftinu",
-      "native": "Comuna Moftinu",
-      "type": "municipality",
-      "level": "2",
-      "parent_id": null,
-      "population": 4222,
-      "latitude": "47.68333000",
-      "longitude": "22.60000000",
-      "timezone": "Europe/Bucharest",
-      "wikiDataId": "Q2604612",
-      "country_code": "RO",
-      "state_code": "SM",
-      "state_id": 4746,
-      "country_id": 181
-    },
-    {
       "id": 91484,
       "name": "Craidorolț",
       "name_default": "Craidorolț",
@@ -939,7 +921,7 @@
     },
     {
       "id": 93703,
-      "name": "Craidorolț",
+      "name": "क्रायदोरोल्ट गाँव",
       "name_default": "Craidorolț",
       "native": "Craidorolț",
       "type": "village",
@@ -1075,7 +1057,7 @@
       "latitude": "47.76630000",
       "longitude": "22.75603000",
       "timezone": "Europe/Bucharest",
-      "wikiDataId": "Q4969410",
+      "wikiDataId": "Q903230",
       "country_code": "RO",
       "state_code": "SM",
       "state_id": 4746,
@@ -1137,7 +1119,7 @@
     },
     {
       "id": 93994,
-      "name": "Domănești",
+      "name": "दोमानेश्ती",
       "name_default": "Domănești",
       "native": "Domănești",
       "type": "village",
@@ -1299,7 +1281,7 @@
     },
     {
       "id": 94314,
-      "name": "Gherța Mică",
+      "name": "घेर्त्सा मिका",
       "name_default": "Gherța Mică",
       "native": "Gherța Mică",
       "type": "village",
@@ -1605,7 +1587,7 @@
     },
     {
       "id": 94944,
-      "name": "Medieșu Aurit",
+      "name": "मेडिएशु ऑरित",
       "name_default": "Medieșu Aurit",
       "native": "Medieșu Aurit",
       "type": "village",
@@ -1658,6 +1640,24 @@
       "country_id": 181
     },
     {
+      "id": 92316,
+      "name": "कोमुना मोफ्टिनु",
+      "name_default": "Moftin",
+      "native": "Comuna Moftinu",
+      "type": "municipality",
+      "level": "2",
+      "parent_id": null,
+      "population": 4222,
+      "latitude": "47.68333000",
+      "longitude": "22.60000000",
+      "timezone": "Europe/Bucharest",
+      "wikiDataId": "Q2604612",
+      "country_code": "RO",
+      "state_code": "SM",
+      "state_id": 4746,
+      "country_id": 181
+    },
+    {
       "id": 95049,
       "name": "मोफ्टिनु मारे",
       "name_default": "Moftinu Mare",
@@ -1695,7 +1695,7 @@
     },
     {
       "id": 95060,
-      "name": "Moișeni",
+      "name": "मोइशेनी",
       "name_default": "Moișeni",
       "native": "Moișeni",
       "type": "village",
@@ -1749,7 +1749,7 @@
     },
     {
       "id": 95381,
-      "name": "चप्पू",
+      "name": "ओआर",
       "name_default": "Oar",
       "native": "Oar",
       "type": "village",
@@ -2469,7 +2469,7 @@
     },
     {
       "id": 96597,
-      "name": "Târșolț",
+      "name": "तिरशोल्त्स",
       "name_default": "Târșolț",
       "native": "Târșolț",
       "type": "village",
@@ -2597,7 +2597,7 @@
       "id": 106105,
       "name": "टायरम",
       "name_default": "Tiream",
-      "native": "TIREAM",
+      "native": "Tiream",
       "type": "village",
       "level": "3",
       "parent_id": "93158",
@@ -2757,7 +2757,7 @@
     },
     {
       "id": 96752,
-      "name": "Valea Seacă",
+      "name": "वालेया सेका",
       "name_default": "Valea Seacă",
       "native": "Valea Seacă",
       "type": "village",
@@ -2883,7 +2883,7 @@
     },
     {
       "id": 96816,
-      "name": "Viile Satu Mare",
+      "name": "विइले सातू मारे",
       "name_default": "Viile Satu Mare",
       "native": "Viile Satu Mare",
       "type": "village",

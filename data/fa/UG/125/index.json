@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "396",
-    "population": 12789,
+    "population": 275917,
     "latitude": "-0.71447020",
     "longitude": "31.62221370",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q38249546",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110924,
+      "name": "کیوترا",
+      "name_default": "Kyotera",
+      "native": "Kyotera",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 8472,
+      "latitude": "-0.61556000",
+      "longitude": "31.51750000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "125",
+      "state_id": 448,
+      "country_id": 229
+    }
+  ]
 }

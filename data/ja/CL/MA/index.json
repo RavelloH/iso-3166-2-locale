@@ -62,7 +62,7 @@
     "iso2": "MA",
     "iso3166_2": "CL-MA",
     "fips_code": "10",
-    "name": "マガジャネスと南極大陸チレナ",
+    "name": "マガジャネス・イ・デ・ラ・アンタルティカ・チレーナ",
     "name_default": "Magallanes y de la Antártica Chilena",
     "native": "Magallanes y de la Antártica Chilena",
     "type": "region",
@@ -78,9 +78,9 @@
   "cities": [
     {
       "id": 19029,
-      "name": "南極",
+      "name": "Antártica",
       "name_default": "Antártica",
-      "native": "Antártida",
+      "native": "Antártica",
       "type": "city",
       "level": null,
       "parent_id": null,

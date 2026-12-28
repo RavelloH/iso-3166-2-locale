@@ -12,7 +12,7 @@
     "phonecode": "996",
     "currency": "KGS",
     "currency_name": "Kyrgyzstani som",
-    "currency_symbol": "лв",
+    "currency_symbol": "сом",
     "tld": ".kg",
     "population": 7281800,
     "gdp": 19849,
@@ -57,8 +57,8 @@
   "cities": [
     {
       "id": 64907,
-      "name": "카라-부린스키 레이온",
-      "name_default": "Kara-Buurinskiy Rayon",
+      "name": "카라-부우린스키군",
+      "name_default": "Aitmatov District",
       "native": "Кара-Бууринский району",
       "type": "city",
       "level": null,
@@ -111,8 +111,8 @@
     },
     {
       "id": 64926,
-      "name": "탈라스키 레이온",
-      "name_default": "Talasskiy Rayon",
+      "name": "탈라스키군",
+      "name_default": "Talas District",
       "native": "Талас району",
       "type": "city",
       "level": null,

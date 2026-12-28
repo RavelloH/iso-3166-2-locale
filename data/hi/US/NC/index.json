@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -487,7 +487,7 @@
     },
     {
       "id": 111707,
-      "name": "न्यू यॉर्क",
+      "name": "Ayden",
       "name_default": "Ayden",
       "native": "Ayden",
       "type": "town",
@@ -901,7 +901,7 @@
     },
     {
       "id": 112462,
-      "name": "उड़ती चट्टान",
+      "name": "Blowing Rock",
       "name_default": "Blowing Rock",
       "native": "Blowing Rock",
       "type": "town",
@@ -937,7 +937,7 @@
     },
     {
       "id": 112505,
-      "name": "उबलते झरने",
+      "name": "Boiling Springs",
       "name_default": "Boiling Springs",
       "native": "Boiling Springs",
       "type": "town",
@@ -1279,7 +1279,7 @@
     },
     {
       "id": 113174,
-      "name": "हुक़्क़ुम",
+      "name": "Calabash",
       "name_default": "Calabash",
       "native": "Calabash",
       "type": "town",
@@ -2359,7 +2359,7 @@
     },
     {
       "id": 116089,
-      "name": "आयरलैंड",
+      "name": "Emerald Isle",
       "name_default": "Emerald Isle",
       "native": "Emerald Isle",
       "type": "town",
@@ -2683,7 +2683,7 @@
     },
     {
       "id": 116792,
-      "name": "चार ओक्स",
+      "name": "Four Oaks",
       "name_default": "Four Oaks",
       "native": "Four Oaks",
       "type": "town",
@@ -3025,7 +3025,7 @@
     },
     {
       "id": 117500,
-      "name": "ग्रेनाइट खदान",
+      "name": "Granite Quarry",
       "name_default": "Granite Quarry",
       "native": "Granite Quarry",
       "type": "town",
@@ -3115,7 +3115,7 @@
     },
     {
       "id": 117855,
-      "name": "आधा चंद्रमा",
+      "name": "Half Moon",
       "name_default": "Half Moon",
       "native": "Half Moon",
       "type": "locality",
@@ -3341,7 +3341,7 @@
       "latitude": "36.32959000",
       "longitude": "-78.39916000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q13218986",
+      "wikiDataId": "Q12891494",
       "country_code": "US",
       "state_code": "NC",
       "state_id": 1447,
@@ -3529,7 +3529,7 @@
     },
     {
       "id": 118672,
-      "name": "घोड़े की नाल",
+      "name": "Horse Shoe",
       "name_default": "Horse Shoe",
       "native": "Horse Shoe",
       "type": "locality",
@@ -3817,7 +3817,7 @@
     },
     {
       "id": 119576,
-      "name": "राजा",
+      "name": "King",
       "name_default": "King",
       "native": "King",
       "type": "city",
@@ -4249,7 +4249,7 @@
     },
     {
       "id": 120684,
-      "name": "टिड्डी",
+      "name": "Locust",
       "name_default": "Locust",
       "native": "Locust",
       "type": "city",
@@ -4277,7 +4277,7 @@
       "latitude": "33.91045000",
       "longitude": "-78.11777000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6672259",
       "country_code": "US",
       "state_code": "NC",
       "state_id": 1447,
@@ -4285,7 +4285,7 @@
     },
     {
       "id": 120756,
-      "name": "लंबे समय से देखें",
+      "name": "Longview",
       "name_default": "Longview",
       "native": "Longview",
       "type": "town",
@@ -4429,7 +4429,7 @@
     },
     {
       "id": 121049,
-      "name": "कन्या",
+      "name": "Maiden",
       "name_default": "Maiden",
       "native": "Maiden",
       "type": "town",
@@ -4789,7 +4789,7 @@
     },
     {
       "id": 121940,
-      "name": "खनिज स्प्रिंग्स",
+      "name": "मिनरल स्प्रिंग्स",
       "name_default": "Mineral Springs",
       "native": "Mineral Springs",
       "type": "town",
@@ -5095,7 +5095,7 @@
     },
     {
       "id": 122454,
-      "name": "शहतूत",
+      "name": "Mulberry",
       "name_default": "Mulberry",
       "native": "Mulberry",
       "type": "locality",
@@ -5241,7 +5241,7 @@
       "id": 122647,
       "name": "Neuse Forest",
       "name_default": "Neuse Forest",
-      "native": "NEUSE FOREST",
+      "native": "Neuse Forest",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -5275,7 +5275,7 @@
     },
     {
       "id": 122833,
-      "name": "नई भूमि",
+      "name": "न्यूलैंड",
       "name_default": "Newland",
       "native": "Newland",
       "type": "town",
@@ -5689,7 +5689,7 @@
     },
     {
       "id": 124316,
-      "name": "सादा दृश्य",
+      "name": "Plain View",
       "name_default": "Plain View",
       "native": "Plain View",
       "type": "locality",
@@ -5815,7 +5815,7 @@
     },
     {
       "id": 124746,
-      "name": "कद्दू केंद्र",
+      "name": "Pumpkin Center",
       "name_default": "Pumpkin Center",
       "native": "Pumpkin Center",
       "type": "locality",
@@ -6319,7 +6319,7 @@
     },
     {
       "id": 125516,
-      "name": "ग्रामीण हॉल",
+      "name": "Rural Hall",
       "name_default": "Rural Hall",
       "native": "Rural Hall",
       "type": "town",
@@ -6481,7 +6481,7 @@
     },
     {
       "id": 125981,
-      "name": "आराघर",
+      "name": "Sawmills",
       "name_default": "Sawmills",
       "native": "Sawmills",
       "type": "town",
@@ -6553,7 +6553,7 @@
     },
     {
       "id": 126070,
-      "name": "समुद्री हवा",
+      "name": "Sea Breeze",
       "name_default": "Sea Breeze",
       "native": "Sea Breeze",
       "type": "locality",
@@ -6877,7 +6877,7 @@
     },
     {
       "id": 126770,
-      "name": "दक्षिणी तट",
+      "name": "Southern Shores",
       "name_default": "Southern Shores",
       "native": "Southern Shores",
       "type": "town",
@@ -6949,7 +6949,7 @@
     },
     {
       "id": 126821,
-      "name": "विग",
+      "name": "Spencer",
       "name_default": "Spencer",
       "native": "Spencer",
       "type": "town",
@@ -6985,7 +6985,7 @@
     },
     {
       "id": 126863,
-      "name": "वसंत आशा",
+      "name": "स्प्रिंग होप",
       "name_default": "Spring Hope",
       "native": "Spring Hope",
       "type": "town",
@@ -7417,7 +7417,7 @@
     },
     {
       "id": 127689,
-      "name": "सेंकना",
+      "name": "Toast",
       "name_default": "Toast",
       "native": "Toast",
       "type": "locality",
@@ -7543,7 +7543,7 @@
     },
     {
       "id": 127862,
-      "name": "पर कोशिश",
+      "name": "Tryon",
       "name_default": "Tryon",
       "native": "Tryon",
       "type": "locality",
@@ -7579,7 +7579,7 @@
     },
     {
       "id": 127948,
-      "name": "नौसिखिए",
+      "name": "Tyro",
       "name_default": "Tyro",
       "native": "Tyro",
       "type": "locality",
@@ -7921,7 +7921,7 @@
     },
     {
       "id": 128766,
-      "name": "स्वागत",
+      "name": "Welcome",
       "name_default": "Welcome",
       "native": "Welcome",
       "type": "locality",

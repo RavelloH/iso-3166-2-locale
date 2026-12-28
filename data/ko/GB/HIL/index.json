@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 49806,
-      "name": "토끼밭",
+      "name": "Harefield",
       "name_default": "Harefield",
       "native": "Harefield",
       "type": "city",
@@ -122,24 +122,6 @@
       "longitude": "-0.44373000",
       "timezone": "Europe/London",
       "wikiDataId": "Q1951434",
-      "country_code": "GB",
-      "state_code": "HIL",
-      "state_id": 2376,
-      "country_id": 232
-    },
-    {
-      "id": 50088,
-      "name": "아이버 히스",
-      "name_default": "Iver Heath",
-      "native": "Iver Heath",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 8065,
-      "latitude": "51.53642000",
-      "longitude": "-0.51790000",
-      "timezone": "Europe/London",
-      "wikiDataId": null,
       "country_code": "GB",
       "state_code": "HIL",
       "state_id": 2376,

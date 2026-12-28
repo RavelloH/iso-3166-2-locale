@@ -47,7 +47,7 @@
     "type": "province",
     "level": "2",
     "parent_id": "1679",
-    "population": 70421,
+    "population": 286765,
     "latitude": "42.13688530",
     "longitude": "13.61034100",
     "timezone": "Europe/Rome",
@@ -1012,8 +1012,8 @@
     {
       "id": 139431,
       "name": "莱切内伊马尔西",
-      "name_default": "Lecce Nei Marsi",
-      "native": "Lecce Nei Marsi",
+      "name_default": "Lecce nei Marsi",
+      "native": "Lecce nei Marsi",
       "type": "municipality",
       "level": "3",
       "parent_id": null,
@@ -1605,7 +1605,7 @@
     },
     {
       "id": 59088,
-      "name": "Progetto 案例 Coppito 3",
+      "name": "Progetto Case Coppito 3",
       "name_default": "Progetto Case Coppito 3",
       "native": "Progetto Case Coppito 3",
       "type": "locality",
@@ -1623,7 +1623,7 @@
     },
     {
       "id": 59089,
-      "name": "Progetto 案例 Sassa Nsi",
+      "name": "Progetto Case Sassa Nsi",
       "name_default": "Progetto Case Sassa Nsi",
       "native": "Progetto Case Sassa Nsi",
       "type": "locality",
@@ -2181,7 +2181,7 @@
     },
     {
       "id": 62022,
-      "name": "圣天使别墅",
+      "name": "维拉圣安杰洛",
       "name_default": "Villa Sant'Angelo",
       "native": "Villa Sant'Angelo",
       "type": "locality",

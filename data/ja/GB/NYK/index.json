@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 48390,
-      "name": "バールビー・ウィズ・オスゴッドビー",
+      "name": "Barlby",
       "name_default": "Barlby",
       "native": "Barlby",
       "type": "village",
@@ -86,6 +86,24 @@
       "longitude": "-1.59181000",
       "timezone": "Europe/London",
       "wikiDataId": "Q813810",
+      "country_code": "GB",
+      "state_code": "NYK",
+      "state_id": 2522,
+      "country_id": 232
+    },
+    {
+      "id": 48510,
+      "name": "ビルズデール",
+      "name_default": "Bilsdale",
+      "native": "Bilsdale",
+      "type": "locality",
+      "level": null,
+      "parent_id": null,
+      "population": 1841,
+      "latitude": "54.37356000",
+      "longitude": "-1.11923000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
       "country_code": "GB",
       "state_code": "NYK",
       "state_id": 2522,
@@ -668,6 +686,24 @@
       "country_id": 232
     },
     {
+      "id": 50314,
+      "name": "リントン・アポン・ウーズ",
+      "name_default": "Linton upon Ouse",
+      "native": "Linton upon Ouse",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1008,
+      "latitude": "54.04639000",
+      "longitude": "-1.24920000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q2953094",
+      "country_code": "GB",
+      "state_code": "NYK",
+      "state_id": 2522,
+      "country_id": 232
+    },
+    {
       "id": 50421,
       "name": "ロー・ブラッドリー",
       "name_default": "Low Bradley",
@@ -975,7 +1011,7 @@
     },
     {
       "id": 51238,
-      "name": "解決する",
+      "name": "Settle",
       "name_default": "Settle",
       "native": "Settle",
       "type": "town",
@@ -1047,7 +1083,7 @@
     },
     {
       "id": 51330,
-      "name": "手品",
+      "name": "Sleights",
       "name_default": "Sleights",
       "native": "Sleights",
       "type": "village",

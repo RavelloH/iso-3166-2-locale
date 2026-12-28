@@ -47,7 +47,7 @@
     "type": "district",
     "level": "1",
     "parent_id": "370",
-    "population": 15056,
+    "population": 310062,
     "latitude": "-0.70639140",
     "longitude": "29.71429070",
     "timezone": "Africa/Kampala",
@@ -55,6 +55,24 @@
     "country_code": "UG"
   },
   "cities": [
+    {
+      "id": 110908,
+      "name": "Kanungu",
+      "name_default": "Kanungu",
+      "native": "Kanungu",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 16600,
+      "latitude": "-0.95750000",
+      "longitude": "29.78972000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q2470025",
+      "country_code": "UG",
+      "state_code": "414",
+      "state_id": 373,
+      "country_id": 229
+    },
     {
       "id": 165658,
       "name": "Kihihi",

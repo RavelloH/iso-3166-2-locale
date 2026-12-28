@@ -8,7 +8,7 @@
     "name": "Meksika",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -424,7 +424,7 @@
       "id": 69510,
       "name": "Cotorina",
       "name_default": "Cotorina",
-      "native": "Cotorino",
+      "native": "Cotorina",
       "type": "locality",
       "level": "3",
       "parent_id": "68127",
@@ -674,7 +674,7 @@
     },
     {
       "id": 70315,
-      "name": "Merdivenler",
+      "name": "Escaleras",
       "name_default": "Escaleras",
       "native": "Escaleras",
       "type": "city",
@@ -818,7 +818,7 @@
     },
     {
       "id": 71025,
-      "name": "Jesús Gómez Portekiz (Margarita)",
+      "name": "Jesús Gómez Portugal (Margaritas)",
       "name_default": "Jesús Gómez Portugal (Margaritas)",
       "native": "Jesús Gómez Portugal (Margaritas)",
       "type": "locality",
@@ -836,7 +836,7 @@
     },
     {
       "id": 71032,
-      "name": "İsa Maria",
+      "name": "Jesús María",
       "name_default": "Jesús María",
       "native": "Jesús María",
       "type": "municipality",

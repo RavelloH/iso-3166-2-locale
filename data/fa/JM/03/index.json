@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 62296,
-      "name": "قلعه ایری",
+      "name": "Airy Castle",
       "name_default": "Airy Castle",
       "native": "Airy Castle",
       "type": "locality",
@@ -93,7 +93,7 @@
     },
     {
       "id": 62311,
-      "name": "تالار آمیتی",
+      "name": "Amity Hall",
       "name_default": "Amity Hall",
       "native": "Amity Hall",
       "type": "locality",
@@ -157,7 +157,7 @@
       "latitude": "17.89279000",
       "longitude": "-76.28922000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q15196775",
       "country_code": "JM",
       "state_code": "03",
       "state_id": 3750,
@@ -165,7 +165,7 @@
     },
     {
       "id": 62339,
-      "name": "حمام",
+      "name": "Bath",
       "name_default": "Bath",
       "native": "Bath",
       "type": "town",
@@ -219,7 +219,7 @@
     },
     {
       "id": 62455,
-      "name": "گوشه کلیسا",
+      "name": "Church Corner",
       "name_default": "Church Corner",
       "native": "Church Corner",
       "type": "locality",
@@ -247,7 +247,7 @@
       "latitude": "17.90241000",
       "longitude": "-76.25001000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q5211762",
       "country_code": "JM",
       "state_code": "03",
       "state_id": 3750,
@@ -255,7 +255,7 @@
     },
     {
       "id": 62502,
-      "name": "قلم دنورز",
+      "name": "Danvers Pen",
       "name_default": "Danvers Pen",
       "native": "Danvers Pen",
       "type": "locality",
@@ -291,7 +291,7 @@
     },
     {
       "id": 62524,
-      "name": "قلم دوهانی",
+      "name": "Duhaney Pen",
       "name_default": "Duhaney Pen",
       "native": "Duhaney Pen",
       "type": "locality",
@@ -327,7 +327,7 @@
     },
     {
       "id": 62535,
-      "name": "یازده مایل",
+      "name": "Eleven Miles",
       "name_default": "Eleven Miles",
       "native": "Eleven Miles",
       "type": "locality",
@@ -351,7 +351,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2895,
+      "population": null,
       "latitude": "17.94055000",
       "longitude": "-76.51169000",
       "timezone": "America/Jamaica",
@@ -399,7 +399,7 @@
     },
     {
       "id": 62627,
-      "name": "دادگاه همپتون",
+      "name": "Hampton Court",
       "name_default": "Hampton Court",
       "native": "Hampton Court",
       "type": "city",
@@ -435,7 +435,7 @@
     },
     {
       "id": 62649,
-      "name": "تپه",
+      "name": "Hillside",
       "name_default": "Hillside",
       "native": "Hillside",
       "type": "locality",
@@ -657,7 +657,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2895,
+      "population": null,
       "latitude": "17.87570000",
       "longitude": "-76.51736000",
       "timezone": "America/Jamaica",
@@ -669,7 +669,7 @@
     },
     {
       "id": 62869,
-      "name": "درخت گلابی",
+      "name": "Pear Tree",
       "name_default": "Pear Tree",
       "native": "Pear Tree",
       "type": "city",
@@ -687,13 +687,13 @@
     },
     {
       "id": 62891,
-      "name": "گوشه پورمنز",
+      "name": "Poormans Corner",
       "name_default": "Poormans Corner",
       "native": "Poormans Corner",
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2634,
+      "population": null,
       "latitude": "17.89152000",
       "longitude": "-76.58351000",
       "timezone": "America/Jamaica",
@@ -723,7 +723,7 @@
     },
     {
       "id": 62907,
-      "name": "چشم انداز",
+      "name": "Prospect",
       "name_default": "Prospect",
       "native": "Prospect",
       "type": "locality",
@@ -759,7 +759,7 @@
     },
     {
       "id": 62925,
-      "name": "عقب‌نشینی",
+      "name": "Retreat",
       "name_default": "Retreat",
       "native": "Retreat",
       "type": "locality",
@@ -1029,7 +1029,7 @@
     },
     {
       "id": 63124,
-      "name": "یالاها",
+      "name": "Yallahs",
       "name_default": "Yallahs",
       "native": "Yallahs",
       "type": "town",

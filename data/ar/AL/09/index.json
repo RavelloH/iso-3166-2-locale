@@ -20,7 +20,7 @@
     "region_id": 4,
     "subregion": "Southern Europe",
     "subregion_id": 16,
-    "nationality": "Albanian ",
+    "nationality": "Albanian",
     "timezones": [
       {
         "zoneName": "Europe/Tirane",
@@ -93,7 +93,7 @@
     },
     {
       "id": 176,
-      "name": "حصيرة باشكيا",
+      "name": "Bashkia Mat",
       "name_default": "Bashkia Mat",
       "native": "Bashkia Mat",
       "type": "municipality",
@@ -183,7 +183,7 @@
     },
     {
       "id": 157055,
-      "name": "حصيرة",
+      "name": "Mat",
       "name_default": "Mat",
       "native": "Mat",
       "type": "adm3",
@@ -193,7 +193,7 @@
       "latitude": "41.63648120",
       "longitude": "19.84055600",
       "timezone": "Europe/Tirane",
-      "wikiDataId": "Q202665",
+      "wikiDataId": "Q16350058",
       "country_code": "AL",
       "state_code": "09",
       "state_id": 610,
@@ -219,7 +219,7 @@
     },
     {
       "id": 243,
-      "name": "Rrethi i Bulqizës",
+      "name": "منطقة بولتشيزه",
       "name_default": "Rrethi i Bulqizës",
       "native": "Rrethi i Bulqizës",
       "type": "adm3",
@@ -237,7 +237,7 @@
     },
     {
       "id": 246,
-      "name": "Rrethi i Dibrës",
+      "name": "منطقة ديبر",
       "name_default": "Rrethi i Dibrës",
       "native": "Rrethi i Dibrës",
       "type": "area",
@@ -255,7 +255,7 @@
     },
     {
       "id": 256,
-      "name": "Rrethi i Matit",
+      "name": "منطقة مات",
       "name_default": "Rrethi i Matit",
       "native": "Rrethi i Matit",
       "type": "city",

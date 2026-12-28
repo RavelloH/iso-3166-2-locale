@@ -8,7 +8,7 @@
     "name": "Insel Man",
     "name_default": "Man (Isle of)",
     "native": "Isle of Man",
-    "capital": "Douglas, Isle of Man",
+    "capital": "Douglas",
     "phonecode": "44",
     "currency": "GBP",
     "currency_name": "British pound",
@@ -48,8 +48,8 @@
     "level": "3",
     "parent_id": null,
     "population": 8253,
-    "latitude": "54.23592070",
-    "longitude": "-4.51476690",
+    "latitude": "54.21300000",
+    "longitude": "-4.66000000",
     "timezone": "Europe/Isle_of_Man",
     "wikiDataId": "Q432500",
     "country_code": "IM"
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 154088,
-      "name": "Deutsch",
+      "name": "German",
       "name_default": "German",
       "native": "German",
       "type": "parish",

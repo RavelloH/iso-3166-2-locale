@@ -5,7 +5,7 @@
     "code": "PY",
     "iso3": "PRY",
     "numeric_code": "600",
-    "name": "परागुआ",
+    "name": "पराग्वे",
     "name_default": "Paraguay",
     "native": "Paraguay",
     "capital": "Asunción",
@@ -26,8 +26,8 @@
         "zoneName": "America/Asuncion",
         "gmtOffset": -10800,
         "gmtOffsetName": "UTC-03:00",
-        "abbreviation": "PYST",
-        "tzName": "Paraguay Summer Time"
+        "abbreviation": "PYT",
+        "tzName": "Paraguay Time"
       }
     ],
     "latitude": "-23.00000000",
@@ -67,7 +67,7 @@
       "latitude": "-26.48333000",
       "longitude": "-55.25000000",
       "timezone": "America/Asuncion",
-      "wikiDataId": null,
+      "wikiDataId": "Q49344577",
       "country_code": "PY",
       "state_code": "7",
       "state_id": 2778,
@@ -201,7 +201,7 @@
     },
     {
       "id": 89767,
-      "name": "विकिपीडिया",
+      "name": "Fram",
       "name_default": "Fram",
       "native": "Fram",
       "type": "city",
@@ -265,7 +265,7 @@
       "latitude": "-27.07315000",
       "longitude": "-55.64247000",
       "timezone": "America/Asuncion",
-      "wikiDataId": null,
+      "wikiDataId": "Q1984240",
       "country_code": "PY",
       "state_code": "7",
       "state_id": 2778,
@@ -309,7 +309,7 @@
     },
     {
       "id": 89805,
-      "name": "अनिवार्य",
+      "name": "Obligado",
       "name_default": "Obligado",
       "native": "Obligado",
       "type": "city",

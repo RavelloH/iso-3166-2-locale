@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -1056,7 +1021,7 @@
     },
     {
       "id": 16502,
-      "name": "Спадщина Пуент",
+      "name": "Heritage Pointe",
       "name_default": "Heritage Pointe",
       "native": "Heritage Pointe",
       "type": "city",
@@ -1704,7 +1669,7 @@
     },
     {
       "id": 16889,
-      "name": "Парк Рідо",
+      "name": "Rideau Park",
       "name_default": "Rideau Park",
       "native": "Rideau Park",
       "type": "locality",
@@ -1794,7 +1759,7 @@
     },
     {
       "id": 17044,
-      "name": "Срібна ягода",
+      "name": "Silver Berry",
       "name_default": "Silver Berry",
       "native": "Silver Berry",
       "type": "locality",
@@ -2316,7 +2281,7 @@
     },
     {
       "id": 17205,
-      "name": "Дика троянда",
+      "name": "Wild Rose",
       "name_default": "Wild Rose",
       "native": "Wild Rose",
       "type": "locality",
@@ -2326,7 +2291,7 @@
       "latitude": "53.47080000",
       "longitude": "-113.38119000",
       "timezone": "America/Edmonton",
-      "wikiDataId": "Q2058",
+      "wikiDataId": "Q8000780",
       "country_code": "CA",
       "state_code": "AB",
       "state_id": 872,

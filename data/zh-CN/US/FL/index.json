@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1693,7 +1693,7 @@
     },
     {
       "id": 113092,
-      "name": "烧毁商店码头",
+      "name": "Burnt Store Marina",
       "name_default": "Burnt Store Marina",
       "native": "Burnt Store Marina",
       "type": "locality",
@@ -1811,7 +1811,7 @@
       "latitude": "30.60853000",
       "longitude": "-87.33998000",
       "timezone": "America/Chicago",
-      "wikiDataId": null,
+      "wikiDataId": "Q5034002",
       "country_code": "US",
       "state_code": "FL",
       "state_id": 1436,
@@ -2801,7 +2801,7 @@
       "latitude": "25.58066000",
       "longitude": "-80.34672000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q1986600",
+      "wikiDataId": "Q17400769",
       "country_code": "US",
       "state_code": "FL",
       "state_id": 1436,
@@ -3539,7 +3539,7 @@
       "latitude": "30.46298000",
       "longitude": "-86.53940000",
       "timezone": "America/Chicago",
-      "wikiDataId": null,
+      "wikiDataId": "Q49349556",
       "country_code": "US",
       "state_code": "FL",
       "state_id": 1436,
@@ -4771,7 +4771,7 @@
     },
     {
       "id": 117790,
-      "name": "海湾微风",
+      "name": "微风湾",
       "name_default": "Gulf Breeze",
       "native": "Gulf Breeze",
       "type": "city",
@@ -5005,7 +5005,7 @@
     },
     {
       "id": 118321,
-      "name": "遗产松树",
+      "name": "Heritage Pines",
       "name_default": "Heritage Pines",
       "native": "Heritage Pines",
       "type": "locality",
@@ -5275,7 +5275,7 @@
     },
     {
       "id": 118529,
-      "name": "假日",
+      "name": "哈乐迪",
       "name_default": "Holiday",
       "native": "Holiday",
       "type": "locality",
@@ -6337,7 +6337,7 @@
     },
     {
       "id": 119829,
-      "name": "圣母湖",
+      "name": "Lady Lake",
       "name_default": "Lady Lake",
       "native": "Lady Lake",
       "type": "town",
@@ -6931,7 +6931,7 @@
     },
     {
       "id": 120188,
-      "name": "月桂树",
+      "name": "Laurel",
       "name_default": "Laurel",
       "native": "Laurel",
       "type": "locality",
@@ -9237,7 +9237,7 @@
       "id": 123613,
       "name": "奥斯普里",
       "name_default": "Osprey",
-      "native": "OSPREY",
+      "native": "Osprey",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -10433,7 +10433,7 @@
       "latitude": "26.91756000",
       "longitude": "-82.07842000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q953543",
+      "wikiDataId": "Q49362787",
       "country_code": "US",
       "state_code": "FL",
       "state_id": 1436,
@@ -10789,7 +10789,7 @@
       "type": "locality",
       "level": "3",
       "parent_id": null,
-      "population": 858,
+      "population": null,
       "latitude": "26.68173000",
       "longitude": "-80.12504000",
       "timezone": "America/New_York",
@@ -12439,7 +12439,7 @@
     },
     {
       "id": 127553,
-      "name": "面积",
+      "name": "The Acreage",
       "name_default": "The Acreage",
       "native": "The Acreage",
       "type": "locality",
@@ -12457,7 +12457,7 @@
     },
     {
       "id": 127556,
-      "name": "十字路口",
+      "name": "The Crossings",
       "name_default": "The Crossings",
       "native": "The Crossings",
       "type": "locality",
@@ -12511,7 +12511,7 @@
     },
     {
       "id": 127565,
-      "name": "村庄",
+      "name": "The Villages",
       "name_default": "The Villages",
       "native": "The Villages",
       "type": "locality",
@@ -12817,7 +12817,7 @@
     },
     {
       "id": 128025,
-      "name": "大学",
+      "name": "尤尼弗斯蒂",
       "name_default": "University",
       "native": "University",
       "type": "locality",
@@ -13393,7 +13393,7 @@
     },
     {
       "id": 128809,
-      "name": "卫斯理礼拜堂",
+      "name": "韦斯利查普市",
       "name_default": "Wesley Chapel",
       "native": "Wesley Chapel",
       "type": "locality",

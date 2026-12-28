@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -222,7 +222,7 @@
     "type": "administrative region",
     "level": "1",
     "parent_id": null,
-    "population": 203279,
+    "population": 651108,
     "latitude": "57.53587290",
     "longitude": "28.85868260",
     "timezone": "Europe/Moscow",
@@ -611,7 +611,7 @@
     {
       "id": 100882,
       "name": "Псковский район",
-      "name_default": "Pskovskiy Rayon",
+      "name_default": "Pskovsky District",
       "native": "Псковский район",
       "type": "city",
       "level": null,
@@ -629,7 +629,7 @@
     {
       "id": 100899,
       "name": "Пушкино-Горский район",
-      "name_default": "Pushkino-Gorskiy Rayon",
+      "name_default": "Pushkinogorsky District",
       "native": "Пушкино-Горский район",
       "type": "city",
       "level": null,
@@ -728,7 +728,7 @@
       "latitude": "58.15838000",
       "longitude": "28.18576000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q37958070",
+      "wikiDataId": "Q4417912",
       "country_code": "RU",
       "state_code": "PSK",
       "state_id": 1863,
@@ -791,7 +791,7 @@
     {
       "id": 102215,
       "name": "Великолукский район",
-      "name_default": "Velikolukskiy Rayon",
+      "name_default": "Velikoluksky District",
       "native": "Великолукский район",
       "type": "city",
       "level": null,

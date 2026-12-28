@@ -47,12 +47,49 @@
     "type": "district",
     "level": "1",
     "parent_id": "370",
-    "population": 31602,
+    "population": 471111,
     "latitude": "1.02297720",
     "longitude": "30.83308910",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q38249484",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110901,
+      "name": "Кагаді",
+      "name_default": "Kagadi",
+      "native": "Kagadi",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 28000,
+      "latitude": "0.93778000",
+      "longitude": "30.80889000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q6346322",
+      "country_code": "UG",
+      "state_code": "427",
+      "state_id": 403,
+      "country_id": 229
+    },
+    {
+      "id": 110942,
+      "name": "Мухороро",
+      "name_default": "Muhororo",
+      "native": "Muhororo",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1567,
+      "latitude": "0.93806000",
+      "longitude": "30.75944000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "427",
+      "state_id": 403,
+      "country_id": 229
+    }
+  ]
 }

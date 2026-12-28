@@ -219,7 +219,7 @@
     },
     {
       "id": 8674,
-      "name": "طفرة",
+      "name": "Boom",
       "name_default": "Boom",
       "native": "Boom",
       "type": "municipality",
@@ -326,8 +326,26 @@
       "country_id": 22
     },
     {
+      "id": 8730,
+      "name": "ديرن",
+      "name_default": "Deurne",
+      "native": "Deurne",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 85283,
+      "latitude": "51.22134000",
+      "longitude": "4.46595000",
+      "timezone": "Europe/Brussels",
+      "wikiDataId": null,
+      "country_code": "BE",
+      "state_code": "VAN",
+      "state_id": 1381,
+      "country_id": 22
+    },
+    {
       "id": 8742,
-      "name": "حقيبة دافل",
+      "name": "Duffel",
       "name_default": "Duffel",
       "native": "Duffel",
       "type": "municipality",
@@ -499,7 +517,7 @@
       "latitude": "51.05159000",
       "longitude": "4.88231000",
       "timezone": "Europe/Brussels",
-      "wikiDataId": "Q21767799",
+      "wikiDataId": "Q280182",
       "country_code": "BE",
       "state_code": "VAN",
       "state_id": 1381,
@@ -651,7 +669,7 @@
     },
     {
       "id": 8893,
-      "name": "كاذب",
+      "name": "Lier",
       "name_default": "Lier",
       "native": "Lier",
       "type": "city",
@@ -957,7 +975,7 @@
     },
     {
       "id": 9020,
-      "name": "إعادة ربط",
+      "name": "Retie",
       "name_default": "Retie",
       "native": "Retie",
       "type": "municipality",

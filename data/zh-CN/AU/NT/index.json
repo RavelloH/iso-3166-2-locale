@@ -51,13 +51,6 @@
         "tzName": "Australian Central Standard Time"
       },
       {
-        "zoneName": "Australia/Currie",
-        "gmtOffset": 36000,
-        "gmtOffsetName": "UTC+10:00",
-        "abbreviation": "AEST",
-        "tzName": "Australian Eastern Standard Time"
-      },
-      {
         "zoneName": "Australia/Darwin",
         "gmtOffset": 34200,
         "gmtOffsetName": "UTC+09:30",
@@ -195,7 +188,7 @@
     },
     {
       "id": 3989,
-      "name": "环纹",
+      "name": "Anula",
       "name_default": "Anula",
       "native": "Anula",
       "type": "locality",
@@ -465,7 +458,7 @@
     },
     {
       "id": 5027,
-      "name": "司机",
+      "name": "Driver",
       "name_default": "Driver",
       "native": "Driver",
       "type": "locality",
@@ -627,7 +620,7 @@
     },
     {
       "id": 5443,
-      "name": "灰色的",
+      "name": "Gray",
       "name_default": "Gray",
       "native": "Gray",
       "type": "locality",
@@ -1195,7 +1188,7 @@
       "latitude": "-14.73081000",
       "longitude": "134.73102000",
       "timezone": "Australia/Darwin",
-      "wikiDataId": null,
+      "wikiDataId": "Q21074864",
       "country_code": "AU",
       "state_code": "NT",
       "state_id": 3910,
@@ -1653,7 +1646,7 @@
     },
     {
       "id": 8036,
-      "name": "西兰花",
+      "name": "Zuccoli",
       "name_default": "Zuccoli",
       "native": "Zuccoli",
       "type": "locality",

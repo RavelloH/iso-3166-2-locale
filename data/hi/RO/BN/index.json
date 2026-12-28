@@ -41,7 +41,7 @@
     "iso2": "BN",
     "iso3166_2": "RO-BN",
     "fips_code": "06",
-    "name": "Bistrița-Năsăud",
+    "name": "बिस्त्रित्सा-नसउद",
     "name_default": "Bistrița-Năsăud",
     "native": "Bistrița-Năsăud",
     "type": "department",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 89899,
-      "name": "Agrieș",
+      "name": "अग्रिश",
       "name_default": "Agrieș",
       "native": "Agrieș",
       "type": "village",
@@ -75,7 +75,7 @@
     },
     {
       "id": 89961,
-      "name": "अनीș",
+      "name": "आनिएश",
       "name_default": "Anieș",
       "native": "Anieș",
       "type": "village",
@@ -147,7 +147,7 @@
     },
     {
       "id": 90147,
-      "name": "बुखारेस्ट",
+      "name": "Bistrița",
       "name_default": "Bistrița",
       "native": "Bistrița",
       "type": "locality",
@@ -183,7 +183,7 @@
     },
     {
       "id": 90148,
-      "name": "Bistrița Bârgăului",
+      "name": "बिस्त्रिता बर्गाउलुई",
       "name_default": "Bistrița Bârgăului",
       "native": "Bistrița Bârgăului",
       "type": "village",
@@ -363,7 +363,7 @@
     },
     {
       "id": 93827,
-      "name": "Căianu Mic",
+      "name": "कैयानु मिक",
       "name_default": "Căianu Mic",
       "native": "Căianu Mic",
       "type": "village",
@@ -374,6 +374,24 @@
       "longitude": "24.15000000",
       "timezone": "Europe/Bucharest",
       "wikiDataId": "Q507693",
+      "country_code": "RO",
+      "state_code": "BN",
+      "state_id": 4733,
+      "country_id": 181
+    },
+    {
+      "id": 92854,
+      "name": "Comuna Războeni-Cetate",
+      "name_default": "Cetate",
+      "native": "Comuna Războeni-Cetate",
+      "type": "municipality",
+      "level": "2",
+      "parent_id": null,
+      "population": 2617,
+      "latitude": "47.11072000",
+      "longitude": "24.62878000",
+      "timezone": "Europe/Bucharest",
+      "wikiDataId": "Q859805",
       "country_code": "RO",
       "state_code": "BN",
       "state_id": 4733,
@@ -525,7 +543,7 @@
     },
     {
       "id": 90735,
-      "name": "Cireșoaia",
+      "name": "चिरेशोआया",
       "name_default": "Cireșoaia",
       "native": "Cireșoaia",
       "type": "village",
@@ -572,24 +590,6 @@
       "longitude": "24.13440000",
       "timezone": "Europe/Bucharest",
       "wikiDataId": "Q5065562",
-      "country_code": "RO",
-      "state_code": "BN",
-      "state_id": 4733,
-      "country_id": 181
-    },
-    {
-      "id": 92854,
-      "name": "Comuna Războeni-Cetate",
-      "name_default": "Comuna Războeni-Cetate",
-      "native": "Comuna Războeni-Cetate",
-      "type": "municipality",
-      "level": "2",
-      "parent_id": null,
-      "population": 2617,
-      "latitude": "47.11072000",
-      "longitude": "24.62878000",
-      "timezone": "Europe/Bucharest",
-      "wikiDataId": "Q859805",
       "country_code": "RO",
       "state_code": "BN",
       "state_id": 4733,
@@ -651,7 +651,7 @@
     },
     {
       "id": 93721,
-      "name": "Cristeștii Ciceului",
+      "name": "क्रिस्तेश्तिई चिचेउलुई",
       "name_default": "Cristeștii Ciceului",
       "native": "Cristeștii Ciceului",
       "type": "village",
@@ -831,7 +831,7 @@
     },
     {
       "id": 94273,
-      "name": "Galații Bistriței",
+      "name": "गलाश्ती बिस्ट्रित्सेई",
       "name_default": "Galații Bistriței",
       "native": "Galații Bistriței",
       "type": "village",
@@ -939,7 +939,7 @@
     },
     {
       "id": 94749,
-      "name": "Josenii Bârgăului",
+      "name": "जोसेनी बर्गाउलुई",
       "name_default": "Josenii Bârgăului",
       "native": "Josenii Bârgăului",
       "type": "village",
@@ -1281,7 +1281,7 @@
     },
     {
       "id": 94966,
-      "name": "Miceștii de Câmpie",
+      "name": "मिचेश्ती दे कैम्पिए",
       "name_default": "Miceștii de Câmpie",
       "native": "Miceștii de Câmpie",
       "type": "village",
@@ -1299,7 +1299,7 @@
     },
     {
       "id": 94999,
-      "name": "Mijlocenii Bârgăului",
+      "name": "मिजलोचेनी बरगाउलुई",
       "name_default": "Mijlocenii Bârgăului",
       "native": "Mijlocenii Bârgăului",
       "type": "village",
@@ -1443,7 +1443,7 @@
     },
     {
       "id": 95322,
-      "name": "Negrilești",
+      "name": "नेग्रिलेश्ती",
       "name_default": "Negrilești",
       "native": "Negrilești",
       "type": "village",
@@ -1623,7 +1623,7 @@
     },
     {
       "id": 95754,
-      "name": "Petriș",
+      "name": "पेट्रिश",
       "name_default": "Petriș",
       "native": "Petriș",
       "type": "village",
@@ -1713,7 +1713,7 @@
     },
     {
       "id": 95967,
-      "name": "Prundu Bârgăului",
+      "name": "प्रुंदु बर्गाउलुई",
       "name_default": "Prundu Bârgăului",
       "native": "Prundu Bârgăului",
       "type": "village",
@@ -2019,7 +2019,7 @@
     },
     {
       "id": 96536,
-      "name": "Sânmihaiu de Câmpie",
+      "name": "सैनमिहाइउ दे कैम्पी",
       "name_default": "Sânmihaiu de Câmpie",
       "native": "Sânmihaiu de Câmpie",
       "type": "village",
@@ -2055,7 +2055,7 @@
     },
     {
       "id": 97113,
-      "name": "Șanț",
+      "name": "शानत्स",
       "name_default": "Șanț",
       "native": "Șanț",
       "type": "village",
@@ -2109,7 +2109,7 @@
     },
     {
       "id": 97044,
-      "name": "Siêu",
+      "name": "शियू",
       "name_default": "Șieu",
       "native": "Șieu",
       "type": "village",
@@ -2145,7 +2145,7 @@
     },
     {
       "id": 97045,
-      "name": "Sieu-Măgheruș",
+      "name": "श्येउ-मगेरुश",
       "name_default": "Șieu-Măgheruș",
       "native": "Șieu-Măgheruș",
       "type": "village",
@@ -2181,7 +2181,7 @@
     },
     {
       "id": 97046,
-      "name": "Sieu-Odorhei",
+      "name": "शियू-ओदोरहेई",
       "name_default": "Șieu-Odorhei",
       "native": "Șieu-Odorhei",
       "type": "village",
@@ -2217,7 +2217,7 @@
     },
     {
       "id": 97047,
-      "name": "Șieuț",
+      "name": "शियुत",
       "name_default": "Șieuț",
       "native": "Șieuț",
       "type": "village",
@@ -2253,7 +2253,7 @@
     },
     {
       "id": 96338,
-      "name": "Silivașu de Câmpie",
+      "name": "सिलिवाशू दे कम्पिए",
       "name_default": "Silivașu de Câmpie",
       "native": "Silivașu de Câmpie",
       "type": "village",
@@ -2289,7 +2289,7 @@
     },
     {
       "id": 97055,
-      "name": "Șintereag",
+      "name": "शिंटेरेआग",
       "name_default": "Șintereag",
       "native": "Șintereag",
       "type": "village",
@@ -2343,7 +2343,7 @@
     },
     {
       "id": 96513,
-      "name": "Susenii Bârgăului",
+      "name": "सुसेनी बिर्गाउलुई",
       "name_default": "Susenii Bârgăului",
       "native": "Susenii Bârgăului",
       "type": "village",
@@ -2505,7 +2505,7 @@
     },
     {
       "id": 106097,
-      "name": "Tiha Bârgăului",
+      "name": "टिहा बिर्गाउलुई",
       "name_default": "Tiha Bârgăului",
       "native": "Tiha Bârgăului",
       "type": "village",

@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,7 +57,7 @@
     "population": null,
     "latitude": "48.66258900",
     "longitude": "34.95017150",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q170672",
     "country_code": "UA"
   },
@@ -192,7 +178,7 @@
       "type": "district",
       "level": null,
       "parent_id": null,
-      "population": 334000,
+      "population": null,
       "latitude": "48.45608000",
       "longitude": "35.02167000",
       "timezone": "Europe/Kyiv",
@@ -385,7 +371,7 @@
     {
       "id": 109971,
       "name": "Mahdalynivs’kyy Rayon",
-      "name_default": "Mahdalynivs’kyy Rayon",
+      "name_default": "Mahdalynivka Raion",
       "native": "Магдалинівський район",
       "type": "city",
       "level": null,
@@ -412,7 +398,7 @@
       "latitude": "47.63543000",
       "longitude": "34.62769000",
       "timezone": "Europe/Kyiv",
-      "wikiDataId": null,
+      "wikiDataId": "Q610813",
       "country_code": "UA",
       "state_code": "12",
       "state_id": 4675,
@@ -619,7 +605,7 @@
     {
       "id": 110262,
       "name": "Petrykivs’kyy Rayon",
-      "name_default": "Petrykivs’kyy Rayon",
+      "name_default": "Petrykivka Raion",
       "native": "Петриківський район",
       "type": "adm2",
       "level": null,
@@ -818,7 +804,7 @@
       "id": 110509,
       "name": "Solone Raion",
       "name_default": "Solone Raion",
-      "native": "Солонський район",
+      "native": "Солонянський район",
       "type": "district",
       "level": null,
       "parent_id": null,
@@ -961,7 +947,7 @@
     {
       "id": 110627,
       "name": "Rayon Tsarychans'kyy",
-      "name_default": "Tsarychans’kyy Rayon",
+      "name_default": "Tsarychanka Raion",
       "native": "Царичанський район",
       "type": "city",
       "level": null,
@@ -1006,7 +992,7 @@
       "latitude": "47.63645000",
       "longitude": "34.81387000",
       "timezone": "Europe/Kyiv",
-      "wikiDataId": "Q3407833",
+      "wikiDataId": "Q4124640",
       "country_code": "UA",
       "state_code": "12",
       "state_id": 4675,
@@ -1069,7 +1055,7 @@
     {
       "id": 110803,
       "name": "Yur”yivs’kyy Rayon",
-      "name_default": "Yur”yivs’kyy Rayon",
+      "name_default": "Yurivka Raion",
       "native": "Юр'ївський район",
       "type": "city",
       "level": null,

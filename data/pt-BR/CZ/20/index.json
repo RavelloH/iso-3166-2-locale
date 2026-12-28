@@ -41,7 +41,7 @@
     "iso2": "20",
     "iso3166_2": "CZ-20",
     "fips_code": "88",
-    "name": "Território de Středočeský",
+    "name": "Boêmia Central",
     "name_default": "Středočeský kraj",
     "native": "Středočeský kraj",
     "type": "region",
@@ -54,24 +54,5 @@
     "wikiDataId": "Q188399",
     "country_code": "CZ"
   },
-  "cities": [
-    {
-      "id": 22415,
-      "name": "Hradištko",
-      "name_default": "Hradištko",
-      "native": "Hradištko",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 1320,
-      "latitude": "49.86828000",
-      "longitude": "14.40935000",
-      "timezone": "Europe/Prague",
-      "wikiDataId": "Q12020609",
-      "country_code": "CZ",
-      "state_code": "20",
-      "state_id": 4554,
-      "country_id": 58
-    }
-  ]
+  "cities": []
 }

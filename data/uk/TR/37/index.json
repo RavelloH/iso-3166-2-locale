@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -183,7 +183,7 @@
     },
     {
       "id": 107439,
-      "name": "День",
+      "name": "Daday",
       "name_default": "Daday",
       "native": "Daday",
       "type": "municipality",

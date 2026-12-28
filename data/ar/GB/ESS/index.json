@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 48187,
-      "name": "مختصر",
+      "name": "Abridge",
       "name_default": "Abridge",
       "native": "Abridge",
       "type": "village",
@@ -201,7 +201,7 @@
     },
     {
       "id": 48639,
-      "name": "صندوق",
+      "name": "Boxted",
       "name_default": "Boxted",
       "native": "Boxted",
       "type": "village",
@@ -290,24 +290,6 @@
       "country_id": 232
     },
     {
-      "id": 48764,
-      "name": "بوريس سانت ماري",
-      "name_default": "Bures Saint Mary",
-      "native": "Bures Saint Mary",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 1433,
-      "latitude": "51.97240000",
-      "longitude": "0.77488000",
-      "timezone": "Europe/London",
-      "wikiDataId": "Q2315726",
-      "country_code": "GB",
-      "state_code": "ESS",
-      "state_id": 2410,
-      "country_id": 232
-    },
-    {
       "id": 48775,
       "name": "بيرنهام أون كراوتش",
       "name_default": "Burnham-on-Crouch",
@@ -363,7 +345,7 @@
     },
     {
       "id": 48879,
-      "name": "قلعة هيدينغهام",
+      "name": "Castle Hedingham",
       "name_default": "Castle Hedingham",
       "native": "Castle Hedingham",
       "type": "village",
@@ -597,7 +579,7 @@
     },
     {
       "id": 49459,
-      "name": "سوق إلمستيد",
+      "name": "Elmstead Market",
       "name_default": "Elmstead Market",
       "native": "Elmstead Market",
       "type": "village",
@@ -686,6 +668,24 @@
       "country_id": 232
     },
     {
+      "id": 49696,
+      "name": "غرينج هيل",
+      "name_default": "Grange Hill",
+      "native": "Grange Hill",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 7602,
+      "latitude": "51.61185000",
+      "longitude": "0.08612000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q26016167",
+      "country_code": "GB",
+      "state_code": "ESS",
+      "state_id": 2410,
+      "country_id": 232
+    },
+    {
       "id": 49708,
       "name": "باردفيلد العظيمة",
       "name_default": "Great Bardfield",
@@ -723,7 +723,7 @@
     },
     {
       "id": 49714,
-      "name": "تشيسترفورد العظيمة",
+      "name": "Great Chesterford",
       "name_default": "Great Chesterford",
       "native": "Great Chesterford",
       "type": "village",
@@ -759,7 +759,7 @@
     },
     {
       "id": 49723,
-      "name": "هوركسلي العظيم",
+      "name": "Great Horkesley",
       "name_default": "Great Horkesley",
       "native": "Great Horkesley",
       "type": "village",
@@ -795,7 +795,7 @@
     },
     {
       "id": 49733,
-      "name": "الاستيقاظ العظيم",
+      "name": "Great Wakering",
       "name_default": "Great Wakering",
       "native": "Great Wakering",
       "type": "village",
@@ -975,7 +975,7 @@
     },
     {
       "id": 50054,
-      "name": "نقش",
+      "name": "Ingrave",
       "name_default": "Ingrave",
       "native": "Ingrave",
       "type": "village",
@@ -1028,8 +1028,26 @@
       "country_id": 232
     },
     {
+      "id": 50254,
+      "name": "لاتشينجدون وسنورهام",
+      "name_default": "Latchingdon and Snoreham",
+      "native": "Latchingdon and Snoreham",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1182,
+      "latitude": "51.67160000",
+      "longitude": "0.72578000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q2502818",
+      "country_code": "GB",
+      "state_code": "ESS",
+      "state_id": 2410,
+      "country_id": 232
+    },
+    {
       "id": 50262,
-      "name": "طبقة دي لا هاي",
+      "name": "Layer de la Haye",
       "name_default": "Layer de la Haye",
       "native": "Layer de la Haye",
       "type": "village",
@@ -1208,6 +1226,24 @@
       "country_id": 232
     },
     {
+      "id": 50802,
+      "name": "هارلو القديمة",
+      "name_default": "Old Harlow",
+      "native": "Old Harlow",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 6968,
+      "latitude": "51.78353000",
+      "longitude": "0.13381000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "ESS",
+      "state_id": 2410,
+      "country_id": 232
+    },
+    {
       "id": 50919,
       "name": "بيتسيا",
       "name_default": "Pitsea",
@@ -1335,7 +1371,7 @@
     },
     {
       "id": 51175,
-      "name": "القديس أوسيث",
+      "name": "Saint Osyth",
       "name_default": "Saint Osyth",
       "native": "Saint Osyth",
       "type": "village",
@@ -1389,7 +1425,7 @@
     },
     {
       "id": 51309,
-      "name": "النهاية الفضية",
+      "name": "Silver End",
       "name_default": "Silver End",
       "native": "Silver End",
       "type": "village",
@@ -1479,7 +1515,7 @@
     },
     {
       "id": 51454,
-      "name": "مخزون",
+      "name": "Stock",
       "name_default": "Stock",
       "native": "Stock",
       "type": "village",
@@ -1731,7 +1767,7 @@
     },
     {
       "id": 51893,
-      "name": "أساقفة ويكهام",
+      "name": "Wickham Bishops",
       "name_default": "Wickham Bishops",
       "native": "Wickham Bishops",
       "type": "village",

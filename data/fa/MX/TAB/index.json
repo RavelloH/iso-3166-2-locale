@@ -8,7 +8,7 @@
     "name": "مکزیک",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -134,7 +134,7 @@
   "cities": [
     {
       "id": 68022,
-      "name": "Acachapan y Colmena 3ra. بخش",
+      "name": "Acachapan y Colmena 3ra. Sección",
       "name_default": "Acachapan y Colmena 3ra. Sección",
       "native": "Acachapan y Colmena 3ra. Sección",
       "type": "locality",
@@ -170,7 +170,7 @@
     },
     {
       "id": 76403,
-      "name": "آلوارو اوبرگون 2da. Sección (El Lechugal)",
+      "name": "Álvaro Obregón 2da. Sección (El Lechugal)",
       "name_default": "Álvaro Obregón 2da. Sección (El Lechugal)",
       "native": "Álvaro Obregón 2da. Sección (El Lechugal)",
       "type": "locality",
@@ -206,7 +206,7 @@
     },
     {
       "id": 68265,
-      "name": "Anacleto Canabal 2da. بخش",
+      "name": "Anacleto Canabal 2da. Sección",
       "name_default": "Anacleto Canabal 2da. Sección",
       "native": "Anacleto Canabal 2DA. Sección",
       "type": "locality",
@@ -224,7 +224,7 @@
     },
     {
       "id": 68266,
-      "name": "Anacleto Canabal 3ra. بخش",
+      "name": "Anacleto Canabal 3ra. Sección",
       "name_default": "Anacleto Canabal 3ra. Sección",
       "native": "Anacleto Canabal 3ra. Sección",
       "type": "locality",
@@ -368,7 +368,7 @@
     },
     {
       "id": 68344,
-      "name": "آرنا 6ta. Sección (La Bolsa)",
+      "name": "Arena 6ta. Sección (La Bolsa)",
       "name_default": "Arena 6ta. Sección (La Bolsa)",
       "native": "Arena 6ta. Sección (La Bolsa)",
       "type": "locality",
@@ -386,7 +386,7 @@
     },
     {
       "id": 68345,
-      "name": "ورزشگاه هیدالگو",
+      "name": "Arena de Hidalgo",
       "name_default": "Arena de Hidalgo",
       "native": "Arena de Hidalgo",
       "type": "locality",
@@ -512,7 +512,7 @@
     },
     {
       "id": 68521,
-      "name": "Barrancas y Amate 3ra. بخش",
+      "name": "Barrancas y Amate 3ra. Sección",
       "name_default": "Barrancas y Amate 3ra. Sección",
       "native": "Barrancas y Amate 3ra. Sección",
       "type": "locality",
@@ -638,7 +638,7 @@
     },
     {
       "id": 68618,
-      "name": "Blasillo 1ra. Sección (نیکلاس براوو)",
+      "name": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "name_default": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "native": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "type": "locality",
@@ -1106,7 +1106,7 @@
     },
     {
       "id": 69464,
-      "name": "قانون اساسی",
+      "name": "Constitución",
       "name_default": "Constitución",
       "native": "Constitución",
       "type": "locality",
@@ -1124,7 +1124,7 @@
     },
     {
       "id": 69493,
-      "name": "بخش ۱. (بخش ۱)",
+      "name": "Corriente 1ra. Sección",
       "name_default": "Corriente 1ra. Sección",
       "native": "Corriente 1ra. Sección",
       "type": "locality",
@@ -1214,7 +1214,7 @@
     },
     {
       "id": 170133,
-      "name": "ویلا د الوارز",
+      "name": "Cunduacán",
       "name_default": "Cunduacán",
       "native": "Cunduacán",
       "type": "municipality",
@@ -1436,7 +1436,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 12,
+      "population": null,
       "latitude": "18.31413000",
       "longitude": "-93.28499000",
       "timezone": "America/Mexico_City",
@@ -1494,7 +1494,7 @@
       "latitude": "17.74058000",
       "longitude": "-91.76635000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q10758396",
+      "wikiDataId": "Q6330764",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -1520,7 +1520,7 @@
     },
     {
       "id": 70302,
-      "name": "Encrucijada 3ra. Sección (لاس کالزاداس)",
+      "name": "Encrucijada 3ra. Sección (Las Calzadas)",
       "name_default": "Encrucijada 3ra. Sección (Las Calzadas)",
       "native": "Encrucijada 3ra. Sección (Las Calzadas)",
       "type": "locality",
@@ -1790,7 +1790,7 @@
     },
     {
       "id": 70649,
-      "name": "Habanero 1ra. Sección (ونوستیانو کارانزا)",
+      "name": "Habanero 1ra. Sección (Venustiano Carranza)",
       "name_default": "Habanero 1ra. Sección (Venustiano Carranza)",
       "native": "Habanero 1ra. Sección (Venustiano Carranza)",
       "type": "locality",
@@ -1808,7 +1808,7 @@
     },
     {
       "id": 70670,
-      "name": "Hermenegildo Galeana 2da. بخش",
+      "name": "Hermenegildo Galeana 2da. Sección",
       "name_default": "Hermenegildo Galeana 2da. Sección",
       "native": "Hermenegildo Galeana 2da. Sección",
       "type": "locality",
@@ -1862,7 +1862,7 @@
     },
     {
       "id": 70736,
-      "name": "Huapacal 2da. Sección (پونتا براوا)",
+      "name": "Huapacal 2da. Sección (Punta Brava)",
       "name_default": "Huapacal 2da. Sección (Punta Brava)",
       "native": "Huapacal 2da. Sección (Punta Brava)",
       "type": "locality",
@@ -1908,7 +1908,7 @@
       "latitude": "17.83366000",
       "longitude": "-93.38926000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20146492",
+      "wikiDataId": "Q1962816",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -2098,7 +2098,7 @@
       "id": 70994,
       "name": "جالوپا",
       "name_default": "Jalupa",
-      "native": "Pie",
+      "native": "Jalupa",
       "type": "locality",
       "level": "3",
       "parent_id": "70977",
@@ -2132,7 +2132,7 @@
     },
     {
       "id": 71072,
-      "name": "جولوچرو ۲ روز. بخش",
+      "name": "Jolochero 2da. Sección",
       "name_default": "Jolochero 2da. Sección",
       "native": "Jolochero 2da. Sección",
       "type": "locality",
@@ -2160,7 +2160,7 @@
       "latitude": "18.08984000",
       "longitude": "-92.13807000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20149648",
+      "wikiDataId": "Q2669544",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -2312,7 +2312,7 @@
     },
     {
       "id": 71388,
-      "name": "La Manga 2da. Sección (ال جوبال)",
+      "name": "La Manga 2da. Sección (El Jobal)",
       "name_default": "La Manga 2da. Sección (El Jobal)",
       "native": "La Manga 2da. Sección (El Jobal)",
       "type": "locality",
@@ -2546,7 +2546,7 @@
     },
     {
       "id": 71859,
-      "name": "سس لس",
+      "name": "Los Sauces",
       "name_default": "Los Sauces",
       "native": "Los Sauces",
       "type": "locality",
@@ -2708,7 +2708,7 @@
     },
     {
       "id": 72060,
-      "name": "Mecoacán 2da. Sección (سان لورنزو)",
+      "name": "Mecoacán 2da. Sección (San Lorenzo)",
       "name_default": "Mecoacán 2da. Sección (San Lorenzo)",
       "native": "Mecoacán 2da. Sección (San Lorenzo)",
       "type": "locality",
@@ -2780,7 +2780,7 @@
     },
     {
       "id": 72133,
-      "name": "میگل هیدالگو 2da. Sección B (La Natividad)",
+      "name": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "name_default": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "native": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "type": "locality",
@@ -2978,7 +2978,7 @@
     },
     {
       "id": 72326,
-      "name": "نیکلاس براوو 5ta. Sección (پونتا براوا)",
+      "name": "Nicolás Bravo 5ta. Sección (Punta Brava)",
       "name_default": "Nicolás Bravo 5ta. Sección (Punta Brava)",
       "native": "Nicolás Bravo 5ta. Sección (Punta Brava)",
       "type": "locality",
@@ -2996,7 +2996,7 @@
     },
     {
       "id": 72356,
-      "name": "Norte 1ra. Sección (سان جولیان)",
+      "name": "Norte 1ra. Sección (San Julián)",
       "name_default": "Norte 1ra. Sección (San Julián)",
       "native": "Norte 1ra. Sección (San Julián)",
       "type": "locality",
@@ -3014,7 +3014,7 @@
     },
     {
       "id": 72363,
-      "name": "Nueva División del Bayo (گواتمالا)",
+      "name": "Nueva División del Bayo (Guatemala)",
       "name_default": "Nueva División del Bayo (Guatemala)",
       "native": "Nueva División del Bayo (Guatemala)",
       "type": "locality",
@@ -3122,7 +3122,7 @@
     },
     {
       "id": 72521,
-      "name": "بخش اول",
+      "name": "Oriente 1ra. Sección",
       "name_default": "Oriente 1ra. Sección",
       "native": "Oriente 1ra. Sección",
       "type": "locality",
@@ -3140,7 +3140,7 @@
     },
     {
       "id": 72522,
-      "name": "Oriente 1ra. Sección (سانتو دومینگو)",
+      "name": "Oriente 1ra. Sección (Santo Domingo)",
       "name_default": "Oriente 1ra. Sección (Santo Domingo)",
       "native": "Oriente 1ra. Sección (Santo Domingo)",
       "type": "locality",
@@ -3194,7 +3194,7 @@
     },
     {
       "id": 72525,
-      "name": "Oriente 6ta. Sección (لس مولاتوس)",
+      "name": "Oriente 6ta. Sección (Los Mulatos)",
       "name_default": "Oriente 6ta. Sección (Los Mulatos)",
       "native": "Oriente 6ta. Sección (Los Mulatos)",
       "type": "locality",
@@ -3301,24 +3301,6 @@
       "country_id": 142
     },
     {
-      "id": 72642,
-      "name": "پارایسو",
-      "name_default": "Paraiso",
-      "native": "Paraíso",
-      "type": "locality",
-      "level": "3",
-      "parent_id": "170136",
-      "population": 25555,
-      "latitude": "18.40116000",
-      "longitude": "-93.21406000",
-      "timezone": "America/Mexico_City",
-      "wikiDataId": "Q2072540",
-      "country_code": "MX",
-      "state_code": "TAB",
-      "state_id": 3454,
-      "country_id": 142
-    },
-    {
       "id": 170136,
       "name": "Paraíso",
       "name_default": "Paraíso",
@@ -3337,10 +3319,28 @@
       "country_id": 142
     },
     {
+      "id": 72642,
+      "name": "پارایسو",
+      "name_default": "Paraiso",
+      "native": "Paraíso",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "170136",
+      "population": 25555,
+      "latitude": "18.40116000",
+      "longitude": "-93.21406000",
+      "timezone": "America/Mexico_City",
+      "wikiDataId": "Q2072540",
+      "country_code": "MX",
+      "state_code": "TAB",
+      "state_id": 3454,
+      "country_id": 142
+    },
+    {
       "id": 72656,
       "name": "پاریلا",
       "name_default": "Parilla",
-      "native": "En la pareja",
+      "native": "Parilla",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -3428,7 +3428,7 @@
     },
     {
       "id": 72719,
-      "name": "Pechucalco 2da. Sección (لاس کروسس)",
+      "name": "Pechucalco 2da. Sección (Las Cruces)",
       "name_default": "Pechucalco 2da. Sección (Las Cruces)",
       "native": "Pechucalco 2da. Sección (Las Cruces)",
       "type": "locality",
@@ -3752,7 +3752,7 @@
     },
     {
       "id": 73183,
-      "name": "ریو سکو 2da. Sección (Santiaguito)",
+      "name": "Río Seco 2da. Sección (Santiaguito)",
       "name_default": "Río Seco 2da. Sección (Santiaguito)",
       "native": "Río Seco 2da. Sección (Santiaguito)",
       "type": "locality",
@@ -3788,7 +3788,7 @@
     },
     {
       "id": 73221,
-      "name": "سالویا ۲ روز. بخش",
+      "name": "Saloya 2da. Sección",
       "name_default": "Saloya 2da. Sección",
       "native": "Saloya 2da. Sección",
       "type": "locality",
@@ -3896,7 +3896,7 @@
     },
     {
       "id": 75041,
-      "name": "سارجنتو لوپز 2da. Sección (ال چوزو)",
+      "name": "Sargento López 2da. Sección (El Chuzo)",
       "name_default": "Sargento López 2da. Sección (El Chuzo)",
       "native": "Sargento López 2da. Sección (El Chuzo)",
       "type": "locality",
@@ -4094,7 +4094,7 @@
     },
     {
       "id": 75278,
-      "name": "تکولوتا ۲ روز. بخش",
+      "name": "Tecoluta 2da. Sección",
       "name_default": "Tecoluta 2da. Sección",
       "native": "Tecoluta 2da. Sección",
       "type": "locality",
@@ -4202,7 +4202,7 @@
     },
     {
       "id": 75460,
-      "name": "تکیلا 1ra. Sección (La Aurora)",
+      "name": "Tequila 1ra. Sección (La Aurora)",
       "name_default": "Tequila 1ra. Sección (La Aurora)",
       "native": "Tequila 1ra. Sección (La Aurora)",
       "type": "locality",

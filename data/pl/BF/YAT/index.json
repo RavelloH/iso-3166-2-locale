@@ -43,7 +43,7 @@
     "fips_code": "76",
     "name": "Yatenga",
     "name_default": "Yatenga",
-    "native": "A pris",
+    "native": "Yatenga",
     "type": "province",
     "level": "2",
     "parent_id": "3164",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q1074521",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9194,
+      "name": "Ouahigouya",
+      "name_default": "Ouahigouya",
+      "native": "Ouahigouya",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 124580,
+      "latitude": "13.58278000",
+      "longitude": "-2.42158000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q569904",
+      "country_code": "BF",
+      "state_code": "YAT",
+      "state_id": 3150,
+      "country_id": 35
+    }
+  ]
 }

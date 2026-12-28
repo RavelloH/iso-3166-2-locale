@@ -43,7 +43,7 @@
     "fips_code": "57",
     "name": "کومپینگا",
     "name_default": "Kompienga",
-    "native": "Kompieng",
+    "native": "Kompienga",
     "type": "province",
     "level": "2",
     "parent_id": "3158",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q1142059",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9197,
+      "name": "پاما",
+      "name_default": "Pama",
+      "native": "Pama",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 13579,
+      "latitude": "11.24972000",
+      "longitude": "0.70750000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q2048608",
+      "country_code": "BF",
+      "state_code": "KMP",
+      "state_id": 3157,
+      "country_id": 35
+    }
+  ]
 }

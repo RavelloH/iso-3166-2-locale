@@ -51,7 +51,7 @@
     "latitude": "35.15472000",
     "longitude": "126.91556000",
     "timezone": "Asia/Seoul",
-    "wikiDataId": null,
+    "wikiDataId": "Q138870299",
     "country_code": "KR"
   },
   "cities": [
@@ -76,7 +76,7 @@
     {
       "id": 65272,
       "name": "Boseong-gun",
-      "name_default": "Boseong-gun",
+      "name_default": "Boseong County",
       "native": "보성군",
       "type": "adm3",
       "level": null,
@@ -94,7 +94,7 @@
     {
       "id": 65304,
       "name": "Damyang-gun",
-      "name_default": "Damyang-gun",
+      "name_default": "Damyang County",
       "native": "담양군",
       "type": "county",
       "level": null,
@@ -112,7 +112,7 @@
     {
       "id": 65320,
       "name": "Gangjin-gun",
-      "name_default": "Gangjin-gun",
+      "name_default": "Gangjin County",
       "native": "강진군",
       "type": "county",
       "level": null,
@@ -130,7 +130,7 @@
     {
       "id": 65342,
       "name": "Goheung-gun",
-      "name_default": "Goheung-gun",
+      "name_default": "Goheung County",
       "native": "고흥군",
       "type": "county",
       "level": null,
@@ -148,7 +148,7 @@
     {
       "id": 65343,
       "name": "Gokseong-gun",
-      "name_default": "Gokseong-gun",
+      "name_default": "Gokseong County",
       "native": "곡성군",
       "type": "county",
       "level": null,
@@ -166,7 +166,7 @@
     {
       "id": 65358,
       "name": "Gurye-gun",
-      "name_default": "Gurye-gun",
+      "name_default": "Gurye County",
       "native": "구례군",
       "type": "county",
       "level": null,
@@ -202,7 +202,7 @@
     {
       "id": 65366,
       "name": "Gwangsan-gu",
-      "name_default": "Gwangsan-gu",
+      "name_default": "Gwangsan District",
       "native": "광산구",
       "type": "area",
       "level": null,
@@ -274,7 +274,7 @@
     {
       "id": 65374,
       "name": "Haenam-gun",
-      "name_default": "Haenam-gun",
+      "name_default": "Haenam County",
       "native": "해남군",
       "type": "city",
       "level": null,
@@ -292,7 +292,7 @@
     {
       "id": 65377,
       "name": "Hampyeong-gun",
-      "name_default": "Hampyeong-gun",
+      "name_default": "Hampyeong County",
       "native": "함평군",
       "type": "county",
       "level": null,
@@ -346,7 +346,7 @@
     {
       "id": 65402,
       "name": "Jangheung-gun",
-      "name_default": "Jangheung-gun",
+      "name_default": "Jangheung County",
       "native": "장흥군",
       "type": "county",
       "level": null,
@@ -381,8 +381,8 @@
     },
     {
       "id": 65417,
-      "name": "Jindo-gun",
-      "name_default": "Jindo-gun",
+      "name": "Jindo County",
+      "name_default": "Jindo County",
       "native": "진도군",
       "type": "city",
       "level": null,
@@ -508,7 +508,7 @@
     {
       "id": 65444,
       "name": "Muan-gun",
-      "name_default": "Muan-gun",
+      "name_default": "Muan County",
       "native": "무안군",
       "type": "county",
       "level": null,
@@ -580,12 +580,12 @@
     {
       "id": 65501,
       "name": "Sinan-gun",
-      "name_default": "Sinan-gun",
+      "name_default": "Sinan County",
       "native": "신안군",
       "type": "county",
       "level": null,
       "parent_id": null,
-      "population": null,
+      "population": 42281,
       "latitude": "34.83107000",
       "longitude": "126.09872000",
       "timezone": "Asia/Seoul",
@@ -634,7 +634,7 @@
     {
       "id": 65531,
       "name": "Wando-gun",
-      "name_default": "Wando-gun",
+      "name_default": "Wando County",
       "native": "완도군",
       "type": "county",
       "level": null,
@@ -670,7 +670,7 @@
     {
       "id": 65548,
       "name": "Yeongam-gun",
-      "name_default": "Yeongam-gun",
+      "name_default": "Yeongam County",
       "native": "영암군",
       "type": "county",
       "level": null,
@@ -706,7 +706,7 @@
     {
       "id": 65556,
       "name": "Yeonggwang-gun",
-      "name_default": "Yeonggwang-gun",
+      "name_default": "Yeonggwang County",
       "native": "영광군",
       "type": "city",
       "level": null,

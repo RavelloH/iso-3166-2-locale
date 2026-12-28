@@ -47,7 +47,7 @@
     "type": "province",
     "level": "2",
     "parent_id": "1664",
-    "population": 98778,
+    "population": 419588,
     "latitude": "43.72283150",
     "longitude": "10.40171940",
     "timezone": "Europe/Rome",
@@ -687,7 +687,7 @@
     },
     {
       "id": 139891,
-      "name": "比萨的码头",
+      "name": "Marina di Pisa",
       "name_default": "Marina di Pisa",
       "native": "Marina di Pisa",
       "type": "city",
@@ -705,7 +705,7 @@
     },
     {
       "id": 139892,
-      "name": "比萨-蒂雷尼亚-卡拉布罗内码头",
+      "name": "马里纳迪比萨-蒂雷尼亚-卡拉布罗内",
       "name_default": "Marina di Pisa-Tirrenia-Calambrone",
       "native": "Marina di Pisa-Tirrenia-Calambrone",
       "type": "locality",
@@ -1191,7 +1191,7 @@
     },
     {
       "id": 60175,
-      "name": "圣彼得大教堂",
+      "name": "San Pietro Belvedere",
       "name_default": "San Pietro Belvedere",
       "native": "San Pietro Belvedere",
       "type": "locality",

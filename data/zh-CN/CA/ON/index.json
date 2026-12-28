@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -282,7 +247,7 @@
     },
     {
       "id": 16158,
-      "name": "安大略",
+      "name": "Alliston",
       "name_default": "Alliston",
       "native": "Alliston",
       "type": "city",
@@ -508,7 +473,7 @@
       "latitude": "45.05752000",
       "longitude": "-77.85702000",
       "timezone": "America/Toronto",
-      "wikiDataId": null,
+      "wikiDataId": "Q1850051",
       "country_code": "CA",
       "state_code": "ON",
       "state_id": 866,
@@ -534,7 +499,7 @@
     },
     {
       "id": 16197,
-      "name": "洗澡",
+      "name": "Bath",
       "name_default": "Bath",
       "native": "Bath",
       "type": "city",
@@ -1290,7 +1255,7 @@
     },
     {
       "id": 16390,
-      "name": "耳坠",
+      "name": "Ear Falls",
       "name_default": "Ear Falls",
       "native": "Ear Falls",
       "type": "municipality",
@@ -1440,7 +1405,7 @@
       "type": "section",
       "level": null,
       "parent_id": null,
-      "population": 10529,
+      "population": null,
       "latitude": "43.65421000",
       "longitude": "-79.56711000",
       "timezone": "America/Toronto",
@@ -1459,8 +1424,8 @@
       "level": null,
       "parent_id": null,
       "population": null,
-      "latitude": "43.34358630",
-      "longitude": "-81.49726020",
+      "latitude": "43.35000000",
+      "longitude": "-81.48330000",
       "timezone": "America/Toronto",
       "wikiDataId": "Q5420085",
       "country_code": "CA",
@@ -1596,7 +1561,7 @@
     },
     {
       "id": 16459,
-      "name": "金的",
+      "name": "Golden",
       "name_default": "Golden",
       "native": "Golden",
       "type": "city",
@@ -1668,7 +1633,7 @@
     },
     {
       "id": 16474,
-      "name": "绿玉",
+      "name": "格林斯通",
       "name_default": "Greenstone",
       "native": "Greenstone",
       "type": "municipality",
@@ -1764,7 +1729,7 @@
       "type": "adm2",
       "level": null,
       "parent_id": null,
-      "population": 132979,
+      "population": 596637,
       "latitude": "43.50011000",
       "longitude": "-79.88294000",
       "timezone": "America/Toronto",
@@ -1822,7 +1787,7 @@
       "latitude": "43.90009000",
       "longitude": "-80.88302000",
       "timezone": "America/Toronto",
-      "wikiDataId": null,
+      "wikiDataId": "Q5666261",
       "country_code": "CA",
       "state_code": "ON",
       "state_id": 866,
@@ -2172,7 +2137,7 @@
     },
     {
       "id": 16560,
-      "name": "欧莱雅",
+      "name": "L'Orignal",
       "name_default": "L'Orignal",
       "native": "L'Orignal",
       "type": "city",
@@ -2352,7 +2317,7 @@
     },
     {
       "id": 16624,
-      "name": "热闹",
+      "name": "Lively",
       "name_default": "Lively",
       "native": "Lively",
       "type": "locality",
@@ -2488,7 +2453,7 @@
       "latitude": "44.31680000",
       "longitude": "-80.64971000",
       "timezone": "America/Toronto",
-      "wikiDataId": null,
+      "wikiDataId": "Q6770590",
       "country_code": "CA",
       "state_code": "ON",
       "state_id": 866,
@@ -3216,7 +3181,7 @@
     },
     {
       "id": 16806,
-      "name": "果皮",
+      "name": "皮尔区",
       "name_default": "Peel",
       "native": "Peel",
       "type": "city",
@@ -3272,7 +3237,7 @@
       "id": 16813,
       "name": "佩塔瓦瓦",
       "name_default": "Petawawa",
-      "native": "PETAWAWA",
+      "native": "Petawawa",
       "type": "town",
       "level": "3",
       "parent_id": null,
@@ -3360,7 +3325,7 @@
     },
     {
       "id": 16827,
-      "name": "金雀花王朝",
+      "name": "Plantagenet",
       "name_default": "Plantagenet",
       "native": "Plantagenet",
       "type": "city",
@@ -3504,7 +3469,7 @@
     },
     {
       "id": 16855,
-      "name": "爱德华王子",
+      "name": "爱德华王子县",
       "name_default": "Prince Edward",
       "native": "Prince Edward",
       "type": "city",
@@ -3864,7 +3829,7 @@
     },
     {
       "id": 17048,
-      "name": "滑板公园",
+      "name": "Skatepark",
       "name_default": "Skatepark",
       "native": "Skatepark",
       "type": "section",
@@ -3900,7 +3865,7 @@
     },
     {
       "id": 17057,
-      "name": "森特勒利亚",
+      "name": "South Huron",
       "name_default": "South Huron",
       "native": "South Huron",
       "type": "municipality",
@@ -4134,7 +4099,7 @@
     },
     {
       "id": 17106,
-      "name": "帖撒罗尼迦前书",
+      "name": "Thessalon",
       "name_default": "Thessalon",
       "native": "Thessalon",
       "type": "city",
@@ -4159,8 +4124,8 @@
       "level": null,
       "parent_id": null,
       "population": null,
-      "latitude": "43.81708480",
-      "longitude": "-79.45011940",
+      "latitude": "43.81611100",
+      "longitude": "-79.42444400",
       "timezone": "America/Toronto",
       "wikiDataId": "Q3525848",
       "country_code": "CA",
@@ -4302,7 +4267,7 @@
       "type": "county",
       "level": null,
       "parent_id": null,
-      "population": 11785,
+      "population": null,
       "latitude": "43.69655000",
       "longitude": "-79.42909000",
       "timezone": "America/Toronto",
@@ -4324,7 +4289,7 @@
       "latitude": "44.02437000",
       "longitude": "-79.80553000",
       "timezone": "America/Toronto",
-      "wikiDataId": null,
+      "wikiDataId": "Q7828438",
       "country_code": "CA",
       "state_code": "ON",
       "state_id": 866,
@@ -4332,7 +4297,7 @@
     },
     {
       "id": 17130,
-      "name": "粗花呢",
+      "name": "Tweed",
       "name_default": "Tweed",
       "native": "Tweed",
       "type": "city",
@@ -4342,7 +4307,7 @@
       "latitude": "44.47512000",
       "longitude": "-77.31616000",
       "timezone": "America/Toronto",
-      "wikiDataId": null,
+      "wikiDataId": "Q7857465",
       "country_code": "CA",
       "state_code": "ON",
       "state_id": 866,

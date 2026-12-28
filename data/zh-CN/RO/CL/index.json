@@ -345,7 +345,7 @@
     },
     {
       "id": 90682,
-      "name": "凿子",
+      "name": "Chiselet",
       "name_default": "Chiselet",
       "native": "Chiselet",
       "type": "village",
@@ -543,7 +543,7 @@
     },
     {
       "id": 93784,
-      "name": "喝醉了",
+      "name": "Cuza Vodă",
       "name_default": "Cuza Vodă",
       "native": "Cuza Vodă",
       "type": "village",
@@ -909,7 +909,7 @@
       "type": "town",
       "level": "2",
       "parent_id": null,
-      "population": 800,
+      "population": null,
       "latitude": "44.46456000",
       "longitude": "26.49901000",
       "timezone": "Europe/Bucharest",
@@ -1119,7 +1119,7 @@
     },
     {
       "id": 94666,
-      "name": "独立日",
+      "name": "Independența",
       "name_default": "Independența",
       "native": "Independența",
       "type": "village",

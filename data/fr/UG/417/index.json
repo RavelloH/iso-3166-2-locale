@@ -5,7 +5,7 @@
     "code": "UG",
     "iso3": "UGA",
     "numeric_code": "800",
-    "name": "Uganda",
+    "name": "Ouganda",
     "name_default": "Uganda",
     "native": "Uganda",
     "capital": "Kampala",
@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "370",
-    "population": 126088,
+    "population": 309466,
     "latitude": "-0.06121830",
     "longitude": "30.49161600",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1318877",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110896,
+      "name": "Ibanda",
+      "name_default": "Ibanda",
+      "native": "Ibanda",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 117700,
+      "latitude": "-0.13398000",
+      "longitude": "30.49616000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q3459039",
+      "country_code": "UG",
+      "state_code": "417",
+      "state_id": 339,
+      "country_id": 229
+    }
+  ]
 }

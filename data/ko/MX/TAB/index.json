@@ -8,7 +8,7 @@
     "name": "멕시코",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -134,7 +134,7 @@
   "cities": [
     {
       "id": 68022,
-      "name": "Acachapan y Colmena 3ra. 섹션",
+      "name": "Acachapan y Colmena 3ra. Sección",
       "name_default": "Acachapan y Colmena 3ra. Sección",
       "native": "Acachapan y Colmena 3ra. Sección",
       "type": "locality",
@@ -206,7 +206,7 @@
     },
     {
       "id": 68265,
-      "name": "아나클레토 카나발 2da. 섹션",
+      "name": "아나클레토 카나발 제2구역",
       "name_default": "Anacleto Canabal 2da. Sección",
       "native": "Anacleto Canabal 2DA. Sección",
       "type": "locality",
@@ -224,7 +224,7 @@
     },
     {
       "id": 68266,
-      "name": "아나클레토 카나발 3ra. 섹션",
+      "name": "아나클레토 카나발 제3구역",
       "name_default": "Anacleto Canabal 3ra. Sección",
       "native": "Anacleto Canabal 3ra. Sección",
       "type": "locality",
@@ -350,7 +350,7 @@
     },
     {
       "id": 68343,
-      "name": "아레나 1ra. 섹션",
+      "name": "아레나 제1구역",
       "name_default": "Arena 1ra. Sección",
       "native": "Arena 1ra. Sección",
       "type": "locality",
@@ -512,7 +512,7 @@
     },
     {
       "id": 68521,
-      "name": "Barrancas y Amate 3ra. 섹션",
+      "name": "Barrancas y Amate 3ra. Sección",
       "name_default": "Barrancas y Amate 3ra. Sección",
       "native": "Barrancas y Amate 3ra. Sección",
       "type": "locality",
@@ -854,7 +854,7 @@
     },
     {
       "id": 68806,
-      "name": "Capitán Felipe Castellanos Díaz (산 페드로)",
+      "name": "Capitán Felipe Castellanos Díaz (San Pedro)",
       "name_default": "Capitán Felipe Castellanos Díaz (San Pedro)",
       "native": "Capitán Felipe Castellanos Díaz (San Pedro)",
       "type": "locality",
@@ -998,7 +998,7 @@
     },
     {
       "id": 69023,
-      "name": "치치캐슬 1ra. Sección",
+      "name": "Chichicastle 1ra. Sección",
       "name_default": "Chichicastle 1ra. Sección",
       "native": "Chichicastle 1ra. Sección",
       "type": "locality",
@@ -1106,7 +1106,7 @@
     },
     {
       "id": 69464,
-      "name": "헌법",
+      "name": "Constitución",
       "name_default": "Constitución",
       "native": "Constitución",
       "type": "locality",
@@ -1436,7 +1436,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 12,
+      "population": null,
       "latitude": "18.31413000",
       "longitude": "-93.28499000",
       "timezone": "America/Mexico_City",
@@ -1494,7 +1494,7 @@
       "latitude": "17.74058000",
       "longitude": "-91.76635000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q10758396",
+      "wikiDataId": "Q6330764",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -1520,7 +1520,7 @@
     },
     {
       "id": 70302,
-      "name": "Encrucijada 3ra. 세시온(라스 칼자다스)",
+      "name": "Encrucijada 3ra. Sección (Las Calzadas)",
       "name_default": "Encrucijada 3ra. Sección (Las Calzadas)",
       "native": "Encrucijada 3ra. Sección (Las Calzadas)",
       "type": "locality",
@@ -1664,7 +1664,7 @@
     },
     {
       "id": 70539,
-      "name": "루이스 펠리페 도밍게스 수아레스 장군",
+      "name": "General Luis Felipe Domínguez Suárez",
       "name_default": "General Luis Felipe Domínguez Suárez",
       "native": "General Luis Felipe Domínguez Suárez",
       "type": "locality",
@@ -1808,7 +1808,7 @@
     },
     {
       "id": 70670,
-      "name": "에르메네질도 갈레아나 2da. 섹션",
+      "name": "에르메네힐도 갈레아나 제2구역",
       "name_default": "Hermenegildo Galeana 2da. Sección",
       "native": "Hermenegildo Galeana 2da. Sección",
       "type": "locality",
@@ -1844,7 +1844,7 @@
     },
     {
       "id": 70735,
-      "name": "우아파칼 1ra. Sección",
+      "name": "Huapacal 1ra. Sección",
       "name_default": "Huapacal 1ra. Sección",
       "native": "Huapacal 1ra. Sección",
       "type": "locality",
@@ -1908,7 +1908,7 @@
       "latitude": "17.83366000",
       "longitude": "-93.38926000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20146492",
+      "wikiDataId": "Q1962816",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -1970,7 +1970,7 @@
     },
     {
       "id": 70859,
-      "name": "이그나시오 사라고사 1ra. 섹션",
+      "name": "이그나시오 사라고사 제1구역",
       "name_default": "Ignacio Zaragoza 1ra. Sección",
       "native": "Ignacio Zaragoza 1ra. Sección",
       "type": "locality",
@@ -2098,7 +2098,7 @@
       "id": 70994,
       "name": "잘루파",
       "name_default": "Jalupa",
-      "native": "Pie",
+      "native": "Jalupa",
       "type": "locality",
       "level": "3",
       "parent_id": "70977",
@@ -2160,7 +2160,7 @@
       "latitude": "18.08984000",
       "longitude": "-92.13807000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20149648",
+      "wikiDataId": "Q2669544",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -2780,7 +2780,7 @@
     },
     {
       "id": 72133,
-      "name": "미구엘 이달고 2da. 섹션 B(La Natividad)",
+      "name": "미겔 이달고 제2구역 비",
       "name_default": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "native": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "type": "locality",
@@ -2816,7 +2816,7 @@
     },
     {
       "id": 72203,
-      "name": "몬테 라르고 1ra. Sección",
+      "name": "Monte Largo 1ra. Sección",
       "name_default": "Monte Largo 1ra. Sección",
       "native": "Monte Largo 1ra. Sección",
       "type": "locality",
@@ -3301,24 +3301,6 @@
       "country_id": 142
     },
     {
-      "id": 72642,
-      "name": "파라이소",
-      "name_default": "Paraiso",
-      "native": "Paraíso",
-      "type": "locality",
-      "level": "3",
-      "parent_id": "170136",
-      "population": 25555,
-      "latitude": "18.40116000",
-      "longitude": "-93.21406000",
-      "timezone": "America/Mexico_City",
-      "wikiDataId": "Q2072540",
-      "country_code": "MX",
-      "state_code": "TAB",
-      "state_id": 3454,
-      "country_id": 142
-    },
-    {
       "id": 170136,
       "name": "Paraíso",
       "name_default": "Paraíso",
@@ -3337,10 +3319,28 @@
       "country_id": 142
     },
     {
+      "id": 72642,
+      "name": "파라이소",
+      "name_default": "Paraiso",
+      "native": "Paraíso",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "170136",
+      "population": 25555,
+      "latitude": "18.40116000",
+      "longitude": "-93.21406000",
+      "timezone": "America/Mexico_City",
+      "wikiDataId": "Q2072540",
+      "country_code": "MX",
+      "state_code": "TAB",
+      "state_id": 3454,
+      "country_id": 142
+    },
+    {
       "id": 72656,
       "name": "파릴라",
       "name_default": "Parilla",
-      "native": "En la pareja",
+      "native": "Parilla",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -3536,7 +3536,7 @@
     },
     {
       "id": 72823,
-      "name": "포블라도 C-33 20 de Noviembre",
+      "name": "Poblado C-33 20 de Noviembre",
       "name_default": "Poblado C-33 20 de Noviembre",
       "native": "Poblado C-33 20 de Noviembre",
       "type": "locality",
@@ -3878,7 +3878,7 @@
     },
     {
       "id": 74864,
-      "name": "산타나 2다. 섹션 B(라 팔마)",
+      "name": "산타나 제2구역 비",
       "name_default": "Santana 2da. Sección B (La Palma)",
       "native": "Santana 2da. Sección B (La Palma)",
       "type": "locality",
@@ -4238,7 +4238,7 @@
     },
     {
       "id": 75770,
-      "name": "트레스 보카스 1ra. 섹션",
+      "name": "트레스 보카스 제1구역",
       "name_default": "Tres Bocas 1ra. Sección",
       "native": "Tres Bocas 1ra. Sección",
       "type": "locality",

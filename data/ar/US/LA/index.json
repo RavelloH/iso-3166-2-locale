@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1351,7 +1351,7 @@
     },
     {
       "id": 114577,
-      "name": "دير",
+      "name": "Convent",
       "name_default": "Convent",
       "native": "Convent",
       "type": "locality",
@@ -1945,7 +1945,7 @@
     },
     {
       "id": 116932,
-      "name": "المستوطنة الفرنسية",
+      "name": "French Settlement",
       "name_default": "French Settlement",
       "native": "French Settlement",
       "type": "village",
@@ -2233,7 +2233,7 @@
     },
     {
       "id": 117826,
-      "name": "شجر الميس",
+      "name": "هاكبيري",
       "name_default": "Hackberry",
       "native": "Hackberry",
       "type": "locality",
@@ -2863,7 +2863,7 @@
     },
     {
       "id": 120028,
-      "name": "شاطئ البحيرة",
+      "name": "Lakeshore",
       "name_default": "Lakeshore",
       "native": "Lakeshore",
       "type": "locality",
@@ -3395,7 +3395,7 @@
       "latitude": "29.97854000",
       "longitude": "-90.16396000",
       "timezone": "America/Chicago",
-      "wikiDataId": "Q126661",
+      "wikiDataId": "Q35728355",
       "country_code": "US",
       "state_code": "LA",
       "state_id": 1457,
@@ -3403,7 +3403,7 @@
     },
     {
       "id": 121815,
-      "name": "منتصف الطريق",
+      "name": "ميدواي",
       "name_default": "Midway",
       "native": "Midway",
       "type": "locality",
@@ -4285,7 +4285,7 @@
     },
     {
       "id": 125034,
-      "name": "احتياطي",
+      "name": "Reserve",
       "name_default": "Reserve",
       "native": "Reserve",
       "type": "locality",
@@ -4897,7 +4897,7 @@
     },
     {
       "id": 128235,
-      "name": "منحنى فيينا",
+      "name": "Vienna Bend",
       "name_default": "Vienna Bend",
       "native": "Vienna Bend",
       "type": "locality",

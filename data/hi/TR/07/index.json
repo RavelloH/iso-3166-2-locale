@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -118,8 +118,8 @@
       "level": null,
       "parent_id": null,
       "population": 2426356,
-      "latitude": "36.89809830",
-      "longitude": "30.55329070",
+      "latitude": "36.90812000",
+      "longitude": "30.69556000",
       "timezone": "Europe/Istanbul",
       "wikiDataId": "Q6487",
       "country_code": "TR",
@@ -147,7 +147,7 @@
     },
     {
       "id": 107541,
-      "name": "Döşemealtı",
+      "name": "डोशेमेआल्टी",
       "name_default": "Döşemealtı",
       "native": "Döşemealtı",
       "type": "adm3",

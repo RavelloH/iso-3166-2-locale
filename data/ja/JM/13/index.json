@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -129,7 +129,7 @@
     },
     {
       "id": 62331,
-      "name": "銀行",
+      "name": "Banks",
       "name_default": "Banks",
       "native": "Banks",
       "type": "city",
@@ -345,7 +345,7 @@
     },
     {
       "id": 62485,
-      "name": "船長",
+      "name": "Coxswain",
       "name_default": "Coxswain",
       "native": "Coxswain",
       "type": "locality",
@@ -423,7 +423,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 44755,
+      "population": null,
       "latitude": "17.93982000",
       "longitude": "-77.24836000",
       "timezone": "America/Jamaica",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62565,
-      "name": "4つの道",
+      "name": "Four Paths",
       "name_default": "Four Paths",
       "native": "Four Paths",
       "type": "locality",
@@ -525,7 +525,7 @@
     },
     {
       "id": 62585,
-      "name": "ちょっとちょうだい",
+      "name": "Gimme-me-bit",
       "name_default": "Gimme-me-bit",
       "native": "Gimme-me-bit",
       "type": "locality",
@@ -615,7 +615,7 @@
     },
     {
       "id": 62640,
-      "name": "危険",
+      "name": "Hazard",
       "name_default": "Hazard",
       "native": "Hazard",
       "type": "locality",
@@ -705,7 +705,7 @@
     },
     {
       "id": 62712,
-      "name": "制限",
+      "name": "Limit",
       "name_default": "Limit",
       "native": "Limit",
       "type": "city",
@@ -837,7 +837,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 9701,
+      "population": null,
       "latitude": "17.94183000",
       "longitude": "-77.23276000",
       "timezone": "America/Jamaica",
@@ -1083,7 +1083,7 @@
     },
     {
       "id": 62859,
-      "name": "ダグラス城の一部",
+      "name": "Part of Douglas Castle",
       "name_default": "Part of Douglas Castle",
       "native": "Part of Douglas Castle",
       "type": "city",
@@ -1291,7 +1291,7 @@
       "latitude": "17.77695000",
       "longitude": "-77.24816000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7355961",
       "country_code": "JM",
       "state_code": "13",
       "state_id": 3753,
@@ -1461,7 +1461,7 @@
     },
     {
       "id": 63053,
-      "name": "料金所",
+      "name": "Tollgate",
       "name_default": "Tollgate",
       "native": "Tollgate",
       "type": "locality",

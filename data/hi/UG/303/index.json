@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "332",
-    "population": 384656,
-    "latitude": "3.00140960",
-    "longitude": "31.00935270",
+    "population": 159722,
+    "latitude": "2.91666667",
+    "longitude": "31.08333333",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1229758",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110877,
+      "name": "अरुआ",
+      "name_default": "Arua",
+      "native": "Arua",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 72400,
+      "latitude": "3.02013000",
+      "longitude": "30.91105000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q500111",
+      "country_code": "UG",
+      "state_code": "303",
+      "state_id": 447,
+      "country_id": 229
+    }
+  ]
 }

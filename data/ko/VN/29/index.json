@@ -182,24 +182,6 @@
       "country_id": 240
     },
     {
-      "id": 130321,
-      "name": "후옌 이아 흐드라이",
-      "name_default": "Huyện Ia H'Drai",
-      "native": "Huyện Ia H'Drai",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": null,
-      "latitude": "14.06032000",
-      "longitude": "107.46243000",
-      "timezone": "Asia/Ho_Chi_Minh",
-      "wikiDataId": "Q20025812",
-      "country_code": "VN",
-      "state_code": "29",
-      "state_id": 3828,
-      "country_id": 240
-    },
-    {
       "id": 130348,
       "name": "후옌 리 손",
       "name_default": "Huyện Lý Sơn",
@@ -290,6 +272,24 @@
       "country_id": 240
     },
     {
+      "id": 130321,
+      "name": "후옌 이아 흐드라이",
+      "name_default": "Ia H'Drai District",
+      "native": "Huyện Ia H'Drai",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "14.06032000",
+      "longitude": "107.46243000",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "wikiDataId": "Q20025812",
+      "country_code": "VN",
+      "state_code": "29",
+      "state_id": 3828,
+      "country_id": 240
+    },
+    {
       "id": 130565,
       "name": "콘 툼",
       "name_default": "Kon Tum",
@@ -363,7 +363,7 @@
     },
     {
       "id": 130585,
-      "name": "꽝응아이성",
+      "name": "Quảng Ngãi",
       "name_default": "Quảng Ngãi",
       "native": "Quảng Ngãi",
       "type": "adm1",

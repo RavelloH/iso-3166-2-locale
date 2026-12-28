@@ -47,12 +47,31 @@
     "type": "municipality",
     "level": "1",
     "parent_id": null,
-    "population": null,
+    "population": 3138,
     "latitude": "45.92367480",
     "longitude": "15.16793930",
     "timezone": "Europe/Ljubljana",
     "wikiDataId": "Q1027078",
     "country_code": "SI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 104195,
+      "name": "موکرونوگ",
+      "name_default": "Mokronog",
+      "native": "Mokronog",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 702,
+      "latitude": "45.93417000",
+      "longitude": "15.14083000",
+      "timezone": "Europe/Ljubljana",
+      "wikiDataId": "Q2134569",
+      "country_code": "SI",
+      "state_code": "199",
+      "state_id": 4297,
+      "country_id": 201
+    }
+  ]
 }

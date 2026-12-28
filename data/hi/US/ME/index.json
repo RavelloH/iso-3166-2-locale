@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -721,7 +721,7 @@
     },
     {
       "id": 111897,
-      "name": "नहाना",
+      "name": "Bath",
       "name_default": "Bath",
       "native": "Bath",
       "type": "city",
@@ -1279,7 +1279,7 @@
     },
     {
       "id": 112916,
-      "name": "ब्राउन",
+      "name": "Brownfield",
       "name_default": "Brownfield",
       "native": "Brownfield",
       "type": "town",
@@ -2305,7 +2305,7 @@
     },
     {
       "id": 115172,
-      "name": "हिरण द्वीप",
+      "name": "Deer Isle",
       "name_default": "Deer Isle",
       "native": "Deer Isle",
       "type": "town",
@@ -2377,7 +2377,7 @@
     },
     {
       "id": 115308,
-      "name": "दायां",
+      "name": "Dexter",
       "name_default": "Dexter",
       "native": "Dexter",
       "type": "town",
@@ -2431,7 +2431,7 @@
     },
     {
       "id": 115457,
-      "name": "डोवर-Foxcroft",
+      "name": "Dover-Foxcroft",
       "name_default": "Dover-Foxcroft",
       "native": "Dover-Foxcroft",
       "type": "town",
@@ -3061,7 +3061,7 @@
     },
     {
       "id": 116948,
-      "name": "दोस्ती",
+      "name": "Friendship",
       "name_default": "Friendship",
       "native": "Friendship",
       "type": "town",
@@ -3133,7 +3133,7 @@
     },
     {
       "id": 117089,
-      "name": "माला",
+      "name": "Garland",
       "name_default": "Garland",
       "native": "Garland",
       "type": "town",
@@ -3158,8 +3158,8 @@
       "level": "3",
       "parent_id": null,
       "population": 1058,
-      "latitude": "43.70840500",
-      "longitude": "-69.75789900",
+      "latitude": "43.81055556",
+      "longitude": "-69.74333333",
       "timezone": "America/New_York",
       "wikiDataId": "Q3448154",
       "country_code": "US",
@@ -3554,8 +3554,8 @@
       "level": "3",
       "parent_id": null,
       "population": 962,
-      "latitude": "44.52815600",
-      "longitude": "-67.79992200",
+      "latitude": "44.61916667",
+      "longitude": "-67.81027778",
       "timezone": "America/New_York",
       "wikiDataId": "Q3450768",
       "country_code": "US",
@@ -3781,7 +3781,7 @@
     },
     {
       "id": 118644,
-      "name": "आशा",
+      "name": "Hope",
       "name_default": "Hope",
       "native": "Hope",
       "type": "town",
@@ -3979,7 +3979,7 @@
     },
     {
       "id": 119154,
-      "name": "नीलकंठ",
+      "name": "Jay",
       "name_default": "Jay",
       "native": "Jay",
       "type": "town",
@@ -4475,7 +4475,7 @@
       "latitude": "46.05037200",
       "longitude": "-67.97219600",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q595859",
       "country_code": "US",
       "state_code": "ME",
       "state_id": 1453,
@@ -5623,7 +5623,7 @@
       "type": "section",
       "level": "4",
       "parent_id": "111897",
-      "population": 9363,
+      "population": null,
       "latitude": "43.93480000",
       "longitude": "-69.81588000",
       "timezone": "America/New_York",
@@ -5995,7 +5995,7 @@
     },
     {
       "id": 123671,
-      "name": "उल्लू का सिर",
+      "name": "Owls Head",
       "name_default": "Owls Head",
       "native": "Owls Head",
       "type": "town",
@@ -6139,7 +6139,7 @@
     },
     {
       "id": 123914,
-      "name": "खड़ाऊँ",
+      "name": "Patten",
       "name_default": "Patten",
       "native": "Patten",
       "type": "town",
@@ -7229,7 +7229,7 @@
       "latitude": "43.63897000",
       "longitude": "-70.31533000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q1000166",
+      "wikiDataId": "Q33491564",
       "country_code": "US",
       "state_code": "ME",
       "state_id": 1453,
@@ -7597,7 +7597,7 @@
     },
     {
       "id": 127138,
-      "name": "मज़बूत",
+      "name": "स्ट्रॉन्ग",
       "name_default": "Strong",
       "native": "Strong",
       "type": "town",
@@ -7921,7 +7921,7 @@
     },
     {
       "id": 127975,
-      "name": "मिलन",
+      "name": "Union",
       "name_default": "Union",
       "native": "Union",
       "type": "town",

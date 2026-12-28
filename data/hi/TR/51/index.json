@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -41,7 +41,7 @@
     "iso2": "51",
     "iso3166_2": "TR-51",
     "fips_code": "73",
-    "name": "निज",
+    "name": "नीदे",
     "name_default": "Niğde",
     "native": "Niğde",
     "type": "province",
@@ -111,7 +111,7 @@
     },
     {
       "id": 108829,
-      "name": "Çiftlik",
+      "name": "चिफ़्टलिक",
       "name_default": "Çiftlik",
       "native": "Çiftlik",
       "type": "adm2",

@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -461,7 +461,7 @@
       "latitude": "39.34857000",
       "longitude": "-76.68324000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q4792243",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -479,7 +479,7 @@
       "latitude": "39.30177400",
       "longitude": "-76.54940910",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q4793596",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -865,7 +865,7 @@
     },
     {
       "id": 112629,
-      "name": "잔디 볼링장",
+      "name": "Bowling Green",
       "name_default": "Bowling Green",
       "native": "Bowling Green",
       "type": "locality",
@@ -1091,7 +1091,7 @@
       "latitude": "39.28955000",
       "longitude": "-76.58830000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q5002463",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -1469,7 +1469,7 @@
       "latitude": "39.36399530",
       "longitude": "-76.68913780",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q5094038",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -1555,7 +1555,7 @@
       "type": "section",
       "level": null,
       "parent_id": null,
-      "population": 5497,
+      "population": null,
       "latitude": "39.29720160",
       "longitude": "-76.61504790",
       "timezone": "America/New_York",
@@ -2441,7 +2441,7 @@
       "latitude": "39.28260720",
       "longitude": "-76.59329950",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q764664",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -2611,7 +2611,7 @@
     },
     {
       "id": 116787,
-      "name": "네거리",
+      "name": "Four Corners",
       "name_default": "Four Corners",
       "native": "Four Corners",
       "type": "locality",
@@ -2791,7 +2791,7 @@
     },
     {
       "id": 117102,
-      "name": "수비대",
+      "name": "Garrison",
       "name_default": "Garrison",
       "native": "Garrison",
       "type": "locality",
@@ -3071,7 +3071,7 @@
       "latitude": "39.33482900",
       "longitude": "-76.61802340",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q5615899",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3115,7 +3115,7 @@
     },
     {
       "id": 117857,
-      "name": "중간쯤",
+      "name": "Halfway",
       "name_default": "Halfway",
       "native": "Halfway",
       "type": "locality",
@@ -3295,7 +3295,7 @@
     },
     {
       "id": 118395,
-      "name": "고지",
+      "name": "Highland",
       "name_default": "Highland",
       "native": "Highland",
       "type": "locality",
@@ -3395,7 +3395,7 @@
       "latitude": "39.35816230",
       "longitude": "-76.62441290",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q5889472",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3485,7 +3485,7 @@
       "latitude": "38.62095000",
       "longitude": "-76.61607000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q754761",
+      "wikiDataId": "Q49354228",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3593,7 +3593,7 @@
       "latitude": "39.28288000",
       "longitude": "-76.68608000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6074885",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3863,7 +3863,7 @@
       "latitude": "39.25816260",
       "longitude": "-76.65080160",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6478748",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -4357,7 +4357,7 @@
     },
     {
       "id": 121443,
-      "name": "마요네즈",
+      "name": "Mayo",
       "name_default": "Mayo",
       "native": "Mayo",
       "type": "locality",
@@ -4547,7 +4547,7 @@
       "latitude": "39.26455130",
       "longitude": "-76.66080210",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6913495",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -4741,7 +4741,7 @@
       "type": "section",
       "level": "4",
       "parent_id": "112046",
-      "population": 33925,
+      "population": null,
       "latitude": "39.53983000",
       "longitude": "-76.35496000",
       "timezone": "America/New_York",
@@ -5059,7 +5059,7 @@
     },
     {
       "id": 123887,
-      "name": "맹세",
+      "name": "Parole",
       "name_default": "Parole",
       "native": "Parole",
       "type": "locality",
@@ -5329,7 +5329,7 @@
     },
     {
       "id": 124673,
-      "name": "프레드릭 왕자",
+      "name": "Prince Frederick",
       "name_default": "Prince Frederick",
       "native": "Prince Frederick",
       "type": "locality",
@@ -5347,7 +5347,7 @@
     },
     {
       "id": 124679,
-      "name": "앤 공주",
+      "name": "Princess Anne",
       "name_default": "Princess Anne",
       "native": "Princess Anne",
       "type": "town",
@@ -5383,7 +5383,7 @@
     },
     {
       "id": 124785,
-      "name": "앤 여왕",
+      "name": "Queen Anne",
       "name_default": "Queen Anne",
       "native": "Queen Anne",
       "type": "locality",
@@ -5473,7 +5473,7 @@
     },
     {
       "id": 125125,
-      "name": "능선",
+      "name": "Ridgely",
       "name_default": "Ridgely",
       "native": "Ridgely",
       "type": "town",
@@ -5491,7 +5491,7 @@
     },
     {
       "id": 125170,
-      "name": "떠오르는 태양",
+      "name": "Rising Sun",
       "name_default": "Rising Sun",
       "native": "Rising Sun",
       "type": "town",
@@ -5545,7 +5545,7 @@
     },
     {
       "id": 125202,
-      "name": "강변",
+      "name": "Riverside",
       "name_default": "Riverside",
       "native": "Riverside",
       "type": "locality",
@@ -5779,7 +5779,7 @@
     },
     {
       "id": 125971,
-      "name": "야만적인",
+      "name": "Savage",
       "name_default": "Savage",
       "native": "Savage",
       "type": "locality",
@@ -5833,7 +5833,7 @@
     },
     {
       "id": 126103,
-      "name": "좌석이 편안하다",
+      "name": "Seat Pleasant",
       "name_default": "Seat Pleasant",
       "native": "Seat Pleasant",
       "type": "city",
@@ -5905,7 +5905,7 @@
     },
     {
       "id": 126207,
-      "name": "그늘진 면",
+      "name": "Shady Side",
       "name_default": "Shady Side",
       "native": "Shady Side",
       "type": "locality",
@@ -6013,7 +6013,7 @@
     },
     {
       "id": 126579,
-      "name": "공중제비",
+      "name": "Somerset",
       "name_default": "Somerset",
       "native": "Somerset",
       "type": "town",
@@ -6037,7 +6037,7 @@
       "type": "section",
       "level": "4",
       "parent_id": "112046",
-      "population": 48828,
+      "population": null,
       "latitude": "39.53316000",
       "longitude": "-76.33746000",
       "timezone": "America/New_York",
@@ -6473,7 +6473,7 @@
       "latitude": "39.30899560",
       "longitude": "-76.67135870",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q7961310",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -6545,7 +6545,7 @@
       "latitude": "39.34649590",
       "longitude": "-76.56274360",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q7966687",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -6625,7 +6625,7 @@
     },
     {
       "id": 129043,
-      "name": "영국 국회 의사당",
+      "name": "Westminster",
       "name_default": "Westminster",
       "native": "Westminster",
       "type": "city",

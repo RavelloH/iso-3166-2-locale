@@ -8,7 +8,7 @@
     "name": "Мексика",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -170,7 +170,7 @@
     },
     {
       "id": 68336,
-      "name": "Арболедас Пасо Бланко [Fraccionamiento]",
+      "name": "Арболедас-Пасо-Бланко",
       "name_default": "Arboledas Paso Blanco [Fraccionamiento]",
       "native": "Arboledas Paso Blanco [Fraccionamiento]",
       "type": "locality",
@@ -314,7 +314,7 @@
     },
     {
       "id": 68844,
-      "name": "Картахена [Fraccionamiento]",
+      "name": "Картахена",
       "name_default": "Cartagena [Fraccionamiento]",
       "native": "Cartagena [Fraccionamiento]",
       "type": "locality",
@@ -424,7 +424,7 @@
       "id": 69510,
       "name": "Которина",
       "name_default": "Cotorina",
-      "native": "Cotorino",
+      "native": "Cotorina",
       "type": "locality",
       "level": "3",
       "parent_id": "68127",
@@ -530,7 +530,7 @@
     },
     {
       "id": 69935,
-      "name": "El Cuervero (Куэрверос)",
+      "name": "Эль-Куэрверо",
       "name_default": "El Cuervero (Cuerveros)",
       "native": "El Cuervero (Cuerveros)",
       "type": "locality",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": 72671,
-      "name": "Пасеос-де-ла-Провиденсия [Fraccionamiento]",
+      "name": "Пасеос-де-ла-Провиденсия",
       "name_default": "Paseos de la Providencia [Fraccionamiento]",
       "native": "Paseos de la Providencia [Fraccionamiento]",
       "type": "locality",
@@ -1394,7 +1394,7 @@
     },
     {
       "id": 72672,
-      "name": "Пасеос-де-лас-Асиендас [Fraccionamiento]",
+      "name": "Пасеос-де-лас-Асиендас",
       "name_default": "Paseos de las Haciendas [Fraccionamiento]",
       "native": "Paseos de las Haciendas [Fraccionamiento]",
       "type": "locality",
@@ -1736,7 +1736,7 @@
     },
     {
       "id": 74475,
-      "name": "Сан-Себастьян [Fraccionamiento]",
+      "name": "Сан-Себастьян",
       "name_default": "San Sebastián [Fraccionamiento]",
       "native": "San Sebastián [Fraccionamiento]",
       "type": "city",
@@ -1916,7 +1916,7 @@
     },
     {
       "id": 75915,
-      "name": "Валье-Уэхукар (Fraccionamiento Popular) [Fraccionamiento]",
+      "name": "Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]",
       "name_default": "Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]",
       "native": "Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]",
       "type": "locality",

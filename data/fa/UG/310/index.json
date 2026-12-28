@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "332",
-    "population": 49191,
+    "population": 299398,
     "latitude": "2.43294060",
     "longitude": "31.16198880",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1375825",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110946,
+      "name": "نبی",
+      "name_default": "Nebbi",
+      "native": "Nebbi",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 41400,
+      "latitude": "2.47826000",
+      "longitude": "31.08893000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q2174978",
+      "country_code": "UG",
+      "state_code": "310",
+      "state_id": 446,
+      "country_id": 229
+    }
+  ]
 }

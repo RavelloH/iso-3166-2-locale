@@ -47,7 +47,7 @@
     "type": "province",
     "level": "2",
     "parent_id": "1703",
-    "population": 86186,
+    "population": 338160,
     "latitude": "38.82996030",
     "longitude": "16.43155690",
     "timezone": "Europe/Rome",
@@ -183,7 +183,7 @@
     },
     {
       "id": 135743,
-      "name": "巴多拉托码头",
+      "name": "巴多拉托马里纳",
       "name_default": "Badolato Marina",
       "native": "Badolato Marina",
       "type": "locality",
@@ -345,7 +345,7 @@
     },
     {
       "id": 137404,
-      "name": "卡瓦酒",
+      "name": "Cava-Cuculera Nobile",
       "name_default": "Cava-Cuculera Nobile",
       "native": "Cava-Cuculera Nobile",
       "type": "locality",
@@ -525,7 +525,7 @@
     },
     {
       "id": 138167,
-      "name": "克罗帕尼码头",
+      "name": "克罗帕尼马里纳",
       "name_default": "Cropani Marina",
       "native": "Cropani Marina",
       "type": "locality",
@@ -777,7 +777,7 @@
     },
     {
       "id": 139157,
-      "name": "瓜尔达瓦莱码头",
+      "name": "瓜尔达瓦莱马里纳",
       "name_default": "Guardavalle Marina",
       "native": "Guardavalle Marina",
       "type": "locality",
@@ -1408,8 +1408,8 @@
     {
       "id": 60278,
       "name": "圣维托-苏洛伊奥尼奥",
-      "name_default": "San Vito Sullo Ionio",
-      "native": "San Vito Sullo Ionio",
+      "name_default": "San Vito sullo Ionio",
+      "native": "San Vito sullo Ionio",
       "type": "municipality",
       "level": "3",
       "parent_id": null,
@@ -1443,7 +1443,7 @@
     },
     {
       "id": 60346,
-      "name": "圣安德烈亚伊奥尼奥码头",
+      "name": "圣安德烈亚伊奥尼奥马里纳",
       "name_default": "Sant'Andrea Ionio Marina",
       "native": "Sant'Andrea Ionio Marina",
       "type": "locality",
@@ -1497,7 +1497,7 @@
     },
     {
       "id": 60417,
-      "name": "圣卡特琳娜德洛爱奥尼奥码头",
+      "name": "圣卡泰里娜德洛伊奥尼奥马里纳",
       "name_default": "Santa Caterina dello Ionio Marina",
       "native": "Santa Caterina dello Ionio Marina",
       "type": "locality",
@@ -1695,7 +1695,7 @@
     },
     {
       "id": 60977,
-      "name": "索韦拉托码头",
+      "name": "索韦拉托马里纳",
       "name_default": "Soverato Marina",
       "native": "Soverato Marina",
       "type": "locality",

@@ -51,13 +51,6 @@
         "tzName": "Australian Central Standard Time"
       },
       {
-        "zoneName": "Australia/Currie",
-        "gmtOffset": 36000,
-        "gmtOffsetName": "UTC+10:00",
-        "abbreviation": "AEST",
-        "tzName": "Australian Eastern Standard Time"
-      },
-      {
         "zoneName": "Australia/Darwin",
         "gmtOffset": 34200,
         "gmtOffsetName": "UTC+09:30",
@@ -2272,8 +2265,8 @@
       "level": "2",
       "parent_id": null,
       "population": 16734,
-      "latitude": "-42.78908000",
-      "longitude": "147.69488000",
+      "latitude": "-42.78472200",
+      "longitude": "147.56194400",
       "timezone": "Australia/Hobart",
       "wikiDataId": "Q1848526",
       "country_code": "AU",

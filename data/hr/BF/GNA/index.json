@@ -43,7 +43,7 @@
     "fips_code": "21",
     "name": "Gnjagna",
     "name_default": "Gnagna",
-    "native": "Gnagne",
+    "native": "Gnagna",
     "type": "province",
     "level": "2",
     "parent_id": "3158",
@@ -55,6 +55,24 @@
     "country_code": "BF"
   },
   "cities": [
+    {
+      "id": 9163,
+      "name": "Bogandé",
+      "name_default": "Bogandé",
+      "native": "Bogandé",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 21443,
+      "latitude": "12.97040000",
+      "longitude": "-0.14953000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q890373",
+      "country_code": "BF",
+      "state_code": "GNA",
+      "state_id": 3122,
+      "country_id": 35
+    },
     {
       "id": 164504,
       "name": "Mani",

@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -99,7 +99,7 @@
       "type": "capital",
       "level": null,
       "parent_id": null,
-      "population": 937700,
+      "population": null,
       "latitude": "17.99150000",
       "longitude": "-76.79829000",
       "timezone": "America/Jamaica",
@@ -435,7 +435,7 @@
     },
     {
       "id": 62493,
-      "name": "교차로",
+      "name": "Cross Roads",
       "name_default": "Cross Roads",
       "native": "Cross Roads",
       "type": "locality",
@@ -597,7 +597,7 @@
     },
     {
       "id": 62554,
-      "name": "나룻배",
+      "name": "Ferry",
       "name_default": "Ferry",
       "native": "Ferry",
       "type": "locality",
@@ -693,7 +693,7 @@
       "type": "capital",
       "level": null,
       "parent_id": null,
-      "population": 937700,
+      "population": null,
       "latitude": "18.03258000",
       "longitude": "-76.78887000",
       "timezone": "America/Jamaica",
@@ -795,7 +795,7 @@
     },
     {
       "id": 62653,
-      "name": "희망 목초지/ UTECH",
+      "name": "Hope Pastures/ UTECH",
       "name_default": "Hope Pastures/ UTECH",
       "native": "Hope Pastures/ UTECH",
       "type": "city",
@@ -891,7 +891,7 @@
       "type": "capital",
       "level": null,
       "parent_id": null,
-      "population": 937700,
+      "population": null,
       "latitude": "17.98422000",
       "longitude": "-76.79691000",
       "timezone": "America/Jamaica",
@@ -909,7 +909,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 11905,
+      "population": null,
       "latitude": "18.00041000",
       "longitude": "-76.79835000",
       "timezone": "America/Jamaica",
@@ -1065,7 +1065,7 @@
     },
     {
       "id": 62761,
-      "name": "메이비스 은행",
+      "name": "Mavis Bank",
       "name_default": "Mavis Bank",
       "native": "Mavis Bank",
       "type": "locality",
@@ -1305,7 +1305,7 @@
       "type": "capital",
       "level": null,
       "parent_id": null,
-      "population": 937700,
+      "population": null,
       "latitude": "18.03558000",
       "longitude": "-76.79563000",
       "timezone": "America/Jamaica",
@@ -1605,7 +1605,7 @@
     },
     {
       "id": 63026,
-      "name": "성 베드로 대성당",
+      "name": "St. Peter's",
       "name_default": "St. Peter's",
       "native": "St. Peter's",
       "type": "locality",
@@ -1767,7 +1767,7 @@
     },
     {
       "id": 63074,
-      "name": "대학교",
+      "name": "University",
       "name_default": "University",
       "native": "University",
       "type": "section",
@@ -1857,7 +1857,7 @@
     },
     {
       "id": 63102,
-      "name": "관청",
+      "name": "Whitehall",
       "name_default": "Whitehall",
       "native": "Whitehall",
       "type": "adm1",

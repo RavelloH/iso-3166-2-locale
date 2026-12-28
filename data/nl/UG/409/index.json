@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "370",
-    "population": 97781,
+    "population": 342635,
     "latitude": "1.69175340",
     "longitude": "31.77375240",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1032238",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110931,
+      "name": "Masindi",
+      "name_default": "Masindi",
+      "native": "Masindi",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 110500,
+      "latitude": "1.67444000",
+      "longitude": "31.71500000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q1907120",
+      "country_code": "UG",
+      "state_code": "409",
+      "state_id": 354,
+      "country_id": 229
+    }
+  ]
 }

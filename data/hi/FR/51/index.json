@@ -103,7 +103,7 @@
       "latitude": "49.05610000",
       "longitude": "4.04140000",
       "timezone": "Europe/Paris",
-      "wikiDataId": null,
+      "wikiDataId": "Q21907046",
       "country_code": "FR",
       "state_code": "51",
       "state_id": 5019,
@@ -597,7 +597,7 @@
     },
     {
       "id": 42557,
-      "name": "Jonchery-sur-वेस्ले",
+      "name": "Jonchery-sur-Vesle",
       "name_default": "Jonchery-sur-Vesle",
       "native": "Jonchery-sur-Vesle",
       "type": "municipality",
@@ -687,7 +687,7 @@
     },
     {
       "id": 43826,
-      "name": "Mareuil-le-पोर्ट",
+      "name": "Mareuil-le-Port",
       "name_default": "Mareuil-le-Port",
       "native": "Mareuil-le-Port",
       "type": "municipality",
@@ -705,7 +705,7 @@
     },
     {
       "id": 43828,
-      "name": "Mareuil-sur-एय",
+      "name": "Mareuil-sur-Ay",
       "name_default": "Mareuil-sur-Ay",
       "native": "Mareuil-sur-Ay",
       "type": "section",
@@ -741,7 +741,7 @@
     },
     {
       "id": 44402,
-      "name": "Mourmelon-le-भव्य",
+      "name": "Mourmelon-le-Grand",
       "name_default": "Mourmelon-le-Grand",
       "native": "Mourmelon-le-Grand",
       "type": "municipality",
@@ -837,7 +837,7 @@
       "type": "section",
       "level": "5",
       "parent_id": "43826",
-      "population": 1243,
+      "population": null,
       "latitude": "49.08202000",
       "longitude": "3.75989000",
       "timezone": "Europe/Paris",
@@ -903,7 +903,7 @@
     },
     {
       "id": 46158,
-      "name": "Saint-बस-Sauvage",
+      "name": "Saint-Just-Sauvage",
       "name_default": "Saint-Just-Sauvage",
       "native": "Saint-Just-Sauvage",
       "type": "municipality",

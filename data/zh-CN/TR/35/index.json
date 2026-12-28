@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -316,8 +316,8 @@
       "level": null,
       "parent_id": null,
       "population": 4493242,
-      "latitude": "38.41782870",
-      "longitude": "26.91490300",
+      "latitude": "38.41273000",
+      "longitude": "27.13838000",
       "timezone": "Europe/Istanbul",
       "wikiDataId": "Q35997",
       "country_code": "TR",
@@ -441,7 +441,7 @@
       "type": "municipality",
       "level": "2",
       "parent_id": null,
-      "population": 208,
+      "population": null,
       "latitude": "38.41448000",
       "longitude": "27.14412000",
       "timezone": "Europe/Istanbul",
@@ -561,7 +561,7 @@
     },
     {
       "id": 108578,
-      "name": "胎",
+      "name": "Tire",
       "name_default": "Tire",
       "native": "Tire",
       "type": "municipality",

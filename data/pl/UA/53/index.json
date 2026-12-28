@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,7 +57,7 @@
     "population": null,
     "latitude": "49.86078090",
     "longitude": "33.74987870",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q169501",
     "country_code": "UA"
   },
@@ -260,7 +246,7 @@
       "id": 149378,
       "name": "Filenkove",
       "name_default": "Filenkove",
-      "native": "Філенкове",
+      "native": "Филенкове",
       "type": "village",
       "level": "4",
       "parent_id": null,
@@ -584,7 +570,7 @@
       "id": 149433,
       "name": "Rejon Krukowski",
       "name_default": "Krukovskiy",
-      "native": "Круківський район",
+      "native": "Крюківський район",
       "type": "district",
       "level": null,
       "parent_id": null,
@@ -764,7 +750,7 @@
       "id": 149451,
       "name": "Maszywka",
       "name_default": "Maschiwka",
-      "native": "Мащівка",
+      "native": "Машівка",
       "type": "town",
       "level": "4",
       "parent_id": null,
@@ -1164,7 +1150,7 @@
       "type": "village",
       "level": "4",
       "parent_id": null,
-      "population": 1844,
+      "population": null,
       "latitude": "49.75900311",
       "longitude": "34.42956716",
       "timezone": "Europe/Kyiv",

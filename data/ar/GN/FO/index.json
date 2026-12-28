@@ -43,7 +43,7 @@
     "fips_code": "10",
     "name": "فوريكاريا",
     "name_default": "Forécariah",
-    "native": "Florécariah",
+    "native": "Forécariah",
     "type": "prefecture",
     "level": "2",
     "parent_id": "2701",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q1439329",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52331,
+      "name": "فوريكاريا",
+      "name_default": "Forécariah",
+      "native": "Forécariah",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 23010,
+      "latitude": "9.43056000",
+      "longitude": "-13.08806000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q3077142",
+      "country_code": "GN",
+      "state_code": "FO",
+      "state_id": 2683,
+      "country_id": 92
+    }
+  ]
 }

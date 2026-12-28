@@ -182,6 +182,24 @@
       "country_id": 232
     },
     {
+      "id": 48764,
+      "name": "بورس سنت مری",
+      "name_default": "Bures Saint Mary",
+      "native": "Bures Saint Mary",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1433,
+      "latitude": "51.97240000",
+      "longitude": "0.77488000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q2315726",
+      "country_code": "GB",
+      "state_code": "SFK",
+      "state_id": 2467,
+      "country_id": 232
+    },
+    {
       "id": 48799,
       "name": "باری سنت ادموندز",
       "name_default": "Bury St Edmunds",
@@ -867,7 +885,7 @@
     },
     {
       "id": 51293,
-      "name": "دروازه شاتلی",
+      "name": "Shotley Gate",
       "name_default": "Shotley Gate",
       "native": "Shotley Gate",
       "type": "village",

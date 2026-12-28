@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -75,7 +75,7 @@
     },
     {
       "id": 62306,
-      "name": "رشته کوه‌های آلپ",
+      "name": "Alps",
       "name_default": "Alps",
       "native": "Alps",
       "type": "city",
@@ -93,7 +93,7 @@
     },
     {
       "id": 62379,
-      "name": "تالار بونتی",
+      "name": "Bounty Hall",
       "name_default": "Bounty Hall",
       "native": "Bounty Hall",
       "type": "locality",
@@ -219,7 +219,7 @@
     },
     {
       "id": 62526,
-      "name": "دانکن‌ها",
+      "name": "Duncans",
       "name_default": "Duncans",
       "native": "Duncans",
       "type": "town",
@@ -255,7 +255,7 @@
     },
     {
       "id": 62569,
-      "name": "تالار فریمنز",
+      "name": "Freemans Hall",
       "name_default": "Freemans Hall",
       "native": "Freemans Hall",
       "type": "locality",
@@ -363,7 +363,7 @@
     },
     {
       "id": 62729,
-      "name": "لوریمرها",
+      "name": "Lorrimers",
       "name_default": "Lorrimers",
       "native": "Lorrimers",
       "type": "locality",
@@ -387,7 +387,7 @@
       "type": "town",
       "level": "2",
       "parent_id": null,
-      "population": 7779,
+      "population": null,
       "latitude": "18.46960000",
       "longitude": "-77.65909000",
       "timezone": "America/Jamaica",
@@ -417,7 +417,7 @@
     },
     {
       "id": 62921,
-      "name": "پناهگاه",
+      "name": "Refuge",
       "name_default": "Refuge",
       "native": "Refuge",
       "type": "locality",
@@ -453,7 +453,7 @@
     },
     {
       "id": 62963,
-      "name": "مرداب نمکی",
+      "name": "Salt Marsh",
       "name_default": "Salt Marsh",
       "native": "Salt Marsh",
       "type": "locality",
@@ -507,7 +507,7 @@
     },
     {
       "id": 62988,
-      "name": "محتوای شروود",
+      "name": "Sherwood Content",
       "name_default": "Sherwood Content",
       "native": "Sherwood Content",
       "type": "town",
@@ -517,7 +517,7 @@
       "latitude": "18.38227000",
       "longitude": "-77.63643000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q1278713",
       "country_code": "JM",
       "state_code": "07",
       "state_id": 3755,
@@ -651,7 +651,7 @@
     },
     {
       "id": 63078,
-      "name": "کمی صبر کن",
+      "name": "Wait-A-Bit",
       "name_default": "Wait-A-Bit",
       "native": "Wait-A-Bit",
       "type": "town",
@@ -679,7 +679,7 @@
       "latitude": "18.41460000",
       "longitude": "-77.70908000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7961022",
       "country_code": "JM",
       "state_code": "07",
       "state_id": 3755,
@@ -705,7 +705,7 @@
     },
     {
       "id": 63110,
-      "name": "فرار ویلسون",
+      "name": "Wilson's Run",
       "name_default": "Wilson's Run",
       "native": "Wilson's Run",
       "type": "locality",

@@ -54,5 +54,24 @@
     "wikiDataId": "Q623139",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52373,
+      "name": "尤莫",
+      "name_default": "Yomou",
+      "native": "Yomou",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 8674,
+      "latitude": "7.56748000",
+      "longitude": "-9.26283000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q623139",
+      "country_code": "GN",
+      "state_code": "YO",
+      "state_id": 2674,
+      "country_id": 92
+    }
+  ]
 }

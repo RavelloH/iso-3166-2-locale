@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -67,7 +67,7 @@
       "latitude": "18.45060000",
       "longitude": "-77.78590000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q15667476",
       "country_code": "JM",
       "state_code": "08",
       "state_id": 3745,
@@ -81,7 +81,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 82867,
+      "population": null,
       "latitude": "18.48471000",
       "longitude": "-77.91408000",
       "timezone": "America/Jamaica",
@@ -171,7 +171,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 82867,
+      "population": null,
       "latitude": "18.43722000",
       "longitude": "-77.92022000",
       "timezone": "America/Jamaica",
@@ -225,7 +225,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 82867,
+      "population": null,
       "latitude": "18.47919000",
       "longitude": "-77.91655000",
       "timezone": "America/Jamaica",
@@ -261,7 +261,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 82867,
+      "population": null,
       "latitude": "18.46258000",
       "longitude": "-77.92286000",
       "timezone": "America/Jamaica",
@@ -291,13 +291,13 @@
     },
     {
       "id": 62469,
-      "name": "قاعة الراحة",
+      "name": "Comfort Hall",
       "name_default": "Comfort Hall",
       "native": "Comfort Hall",
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 82867,
+      "population": null,
       "latitude": "18.41270000",
       "longitude": "-77.91814000",
       "timezone": "America/Jamaica",
@@ -417,7 +417,7 @@
     },
     {
       "id": 62555,
-      "name": "سارية العلم",
+      "name": "Flagstaff",
       "name_default": "Flagstaff",
       "native": "Flagstaff",
       "type": "locality",
@@ -453,7 +453,7 @@
     },
     {
       "id": 62557,
-      "name": "الأجنحة",
+      "name": "Flankers",
       "name_default": "Flankers",
       "native": "Flankers",
       "type": "city",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62560,
-      "name": "تلة الزهور",
+      "name": "Flower Hill",
       "name_default": "Flower Hill",
       "native": "Flower Hill",
       "type": "locality",
@@ -489,7 +489,7 @@
     },
     {
       "id": 62572,
-      "name": "الصداقة",
+      "name": "Friendship",
       "name_default": "Friendship",
       "native": "Friendship",
       "type": "city",
@@ -507,7 +507,7 @@
     },
     {
       "id": 62579,
-      "name": "أكاليل الزهور",
+      "name": "Garlands",
       "name_default": "Garlands",
       "native": "Garlands",
       "type": "locality",
@@ -543,7 +543,7 @@
     },
     {
       "id": 62597,
-      "name": "حسن النية",
+      "name": "Goodwill",
       "name_default": "Goodwill",
       "native": "Goodwill",
       "type": "locality",
@@ -579,7 +579,7 @@
     },
     {
       "id": 62611,
-      "name": "البركة الخضراء",
+      "name": "Green Pond",
       "name_default": "Green Pond",
       "native": "Green Pond",
       "type": "locality",
@@ -669,7 +669,7 @@
     },
     {
       "id": 62675,
-      "name": "قاعة جون",
+      "name": "John's Hall",
       "name_default": "John's Hall",
       "native": "John's Hall",
       "type": "locality",
@@ -705,7 +705,7 @@
     },
     {
       "id": 62730,
-      "name": "اليانصيب",
+      "name": "Lottery",
       "name_default": "Lottery",
       "native": "Lottery",
       "type": "locality",
@@ -939,7 +939,7 @@
     },
     {
       "id": 62852,
-      "name": "جَنَّة",
+      "name": "Paradise",
       "name_default": "Paradise",
       "native": "Paradise",
       "type": "locality",
@@ -993,7 +993,7 @@
     },
     {
       "id": 62914,
-      "name": "قراءة",
+      "name": "Reading",
       "name_default": "Reading",
       "native": "Reading",
       "type": "locality",
@@ -1011,7 +1011,7 @@
     },
     {
       "id": 62922,
-      "name": "التقاعد",
+      "name": "Retirement",
       "name_default": "Retirement",
       "native": "Retirement",
       "type": "locality",
@@ -1029,13 +1029,13 @@
     },
     {
       "id": 62926,
-      "name": "يسترد",
+      "name": "Retrieve",
       "name_default": "Retrieve",
       "native": "Retrieve",
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 3930,
+      "population": null,
       "latitude": "18.28901000",
       "longitude": "-77.90081000",
       "timezone": "America/Jamaica",
@@ -1065,7 +1065,7 @@
     },
     {
       "id": 62950,
-      "name": "قاعة روز",
+      "name": "Rose Hall",
       "name_default": "Rose Hall",
       "native": "Rose Hall",
       "type": "locality",
@@ -1137,7 +1137,7 @@
     },
     {
       "id": 62965,
-      "name": "نبع الملح",
+      "name": "Salt Spring",
       "name_default": "Salt Spring",
       "native": "Salt Spring",
       "type": "locality",
@@ -1155,7 +1155,7 @@
     },
     {
       "id": 62985,
-      "name": "سبعة أنهار",
+      "name": "Seven Rivers",
       "name_default": "Seven Rivers",
       "native": "Seven Rivers",
       "type": "locality",
@@ -1317,7 +1317,7 @@
     },
     {
       "id": 63073,
-      "name": "قاعة الوحدة",
+      "name": "Unity Hall",
       "name_default": "Unity Hall",
       "native": "Unity Hall",
       "type": "locality",
@@ -1353,7 +1353,7 @@
     },
     {
       "id": 63094,
-      "name": "قاعة الترحيب",
+      "name": "Welcome Hall",
       "name_default": "Welcome Hall",
       "native": "Welcome Hall",
       "type": "locality",

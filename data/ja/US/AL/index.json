@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1351,7 +1351,7 @@
     },
     {
       "id": 114337,
-      "name": "石炭供給",
+      "name": "Coaling",
       "name_default": "Coaling",
       "native": "Coaling",
       "type": "city",
@@ -1703,7 +1703,7 @@
       "latitude": "33.74021000",
       "longitude": "-86.64938000",
       "timezone": "America/Chicago",
-      "wikiDataId": "Q31568662",
+      "wikiDataId": "Q20587720",
       "country_code": "US",
       "state_code": "AL",
       "state_id": 1456,
@@ -2773,7 +2773,7 @@
     },
     {
       "id": 118216,
-      "name": "岬",
+      "name": "Headland",
       "name_default": "Headland",
       "native": "Headland",
       "type": "city",
@@ -2963,7 +2963,7 @@
       "latitude": "34.20092830",
       "longitude": "-86.29692480",
       "timezone": "America/Chicago",
-      "wikiDataId": null,
+      "wikiDataId": "Q5906766",
       "country_code": "US",
       "state_code": "AL",
       "state_id": 1456,
@@ -3313,7 +3313,7 @@
     },
     {
       "id": 120404,
-      "name": "平原",
+      "name": "Level Plains",
       "name_default": "Level Plains",
       "native": "Level Plains",
       "type": "town",
@@ -3387,7 +3387,7 @@
       "id": 120595,
       "name": "リプスコーム",
       "name_default": "Lipscomb",
-      "native": "LIPSCOMB",
+      "native": "Lipscomb",
       "type": "city",
       "level": "3",
       "parent_id": null,
@@ -4105,7 +4105,7 @@
     },
     {
       "id": 123498,
-      "name": "反対",
+      "name": "Opp",
       "name_default": "Opp",
       "native": "Opp",
       "type": "city",
@@ -4933,7 +4933,7 @@
     },
     {
       "id": 126532,
-      "name": "煙が上がる",
+      "name": "Smoke Rise",
       "name_default": "Smoke Rise",
       "native": "Smoke Rise",
       "type": "locality",
@@ -5059,7 +5059,7 @@
     },
     {
       "id": 127180,
-      "name": "不機嫌な",
+      "name": "Sulligent",
       "name_default": "Sulligent",
       "native": "Sulligent",
       "type": "town",

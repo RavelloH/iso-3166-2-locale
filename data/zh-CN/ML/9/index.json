@@ -54,5 +54,24 @@
     "wikiDataId": "Q3455550",
     "country_code": "ML"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67605,
+      "name": "伊内卡尔",
+      "name_default": "Inékar",
+      "native": "Inékar",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 8714,
+      "latitude": "15.95944000",
+      "longitude": "3.14111000",
+      "timezone": "Africa/Bamako",
+      "wikiDataId": "Q1988973",
+      "country_code": "ML",
+      "state_code": "9",
+      "state_id": 251,
+      "country_id": 134
+    }
+  ]
 }

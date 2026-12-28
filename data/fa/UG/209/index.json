@@ -43,16 +43,35 @@
     "fips_code": "87",
     "name": "مباله",
     "name_default": "Mbale",
-    "native": "Dish",
+    "native": "Mbale",
     "type": "district",
     "level": "1",
     "parent_id": "372",
-    "population": 290414,
+    "population": 290356,
     "latitude": "0.97657050",
     "longitude": "34.20218690",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q581822",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110934,
+      "name": "مباله",
+      "name_default": "Mbale",
+      "native": "Mbale",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 111300,
+      "latitude": "1.08209000",
+      "longitude": "34.17503000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q1015727",
+      "country_code": "UG",
+      "state_code": "209",
+      "state_id": 350,
+      "country_id": 229
+    }
+  ]
 }

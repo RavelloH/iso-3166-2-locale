@@ -470,6 +470,24 @@
       "country_id": 232
     },
     {
+      "id": 50716,
+      "name": "Ньюмачер",
+      "name_default": "Newmacher",
+      "native": "Newmacher",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 2510,
+      "latitude": "57.26667000",
+      "longitude": "-2.18333000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q1009979",
+      "country_code": "GB",
+      "state_code": "ABD",
+      "state_id": 2401,
+      "country_id": 232
+    },
+    {
       "id": 50735,
       "name": "Ньютонхілл",
       "name_default": "Newtonhill",
@@ -579,7 +597,7 @@
     },
     {
       "id": 51106,
-      "name": "Рожеве серце",
+      "name": "Rosehearty",
       "name_default": "Rosehearty",
       "native": "Rosehearty",
       "type": "village",

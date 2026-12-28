@@ -27,7 +27,7 @@
         "gmtOffset": 39600,
         "gmtOffsetName": "UTC+11:00",
         "abbreviation": "BST",
-        "tzName": "Bougainville Standard Time[6"
+        "tzName": "Bougainville Standard Time"
       },
       {
         "zoneName": "Pacific/Port_Moresby",
@@ -66,7 +66,7 @@
       "id": 81047,
       "name": "Іалібу",
       "name_default": "Ialibu",
-      "native": "IAalibu",
+      "native": "Ialibu",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -74,7 +74,7 @@
       "latitude": "-6.28208000",
       "longitude": "143.99354000",
       "timezone": "Pacific/Port_Moresby",
-      "wikiDataId": null,
+      "wikiDataId": "Q4352076",
       "country_code": "PG",
       "state_code": "SHM",
       "state_id": 4844,
@@ -84,7 +84,7 @@
       "id": 81048,
       "name": "Іалібу Пангія",
       "name_default": "Ialibu Pangia",
-      "native": "Ilipu",
+      "native": "Ialibu Pangia",
       "type": "city",
       "level": null,
       "parent_id": null,

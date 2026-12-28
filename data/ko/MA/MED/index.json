@@ -54,7 +54,7 @@
     "type": "province",
     "level": "2",
     "parent_id": "3303",
-    "population": null,
+    "population": 345787,
     "latitude": "33.45409390",
     "longitude": "-7.51660200",
     "timezone": "Africa/Casablanca",
@@ -62,6 +62,24 @@
     "country_code": "MA"
   },
   "cities": [
+    {
+      "id": 67162,
+      "name": "메디우나",
+      "name_default": "Mediouna",
+      "native": "مديونة",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 29972,
+      "latitude": "33.45555555",
+      "longitude": "-7.52083333",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": "Q2254188",
+      "country_code": "MA",
+      "state_code": "MED",
+      "state_id": 3284,
+      "country_id": 149
+    },
     {
       "id": 67258,
       "name": "티트 멜릴",

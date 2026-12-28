@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -277,7 +277,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 2358,
+      "population": null,
       "latitude": "34.22257000",
       "longitude": "-82.45871000",
       "timezone": "America/New_York",
@@ -793,7 +793,7 @@
     },
     {
       "id": 113009,
-      "name": "水牛",
+      "name": "Buffalo",
       "name_default": "Buffalo",
       "native": "Buffalo",
       "type": "locality",
@@ -1153,7 +1153,7 @@
     },
     {
       "id": 114307,
-      "name": "三叶草",
+      "name": "Clover",
       "name_default": "Clover",
       "native": "Clover",
       "type": "town",
@@ -2293,7 +2293,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 6884,
+      "population": null,
       "latitude": "32.42195000",
       "longitude": "-81.02327000",
       "timezone": "America/New_York",
@@ -2581,7 +2581,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 246,
+      "population": null,
       "latitude": "34.68670000",
       "longitude": "-80.70543000",
       "timezone": "America/New_York",
@@ -2779,7 +2779,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 10348,
+      "population": null,
       "latitude": "33.90233000",
       "longitude": "-81.27219000",
       "timezone": "America/New_York",
@@ -3025,7 +3025,7 @@
     },
     {
       "id": 122034,
-      "name": "君主磨坊",
+      "name": "Monarch Mill",
       "name_default": "Monarch Mill",
       "native": "Monarch Mill",
       "type": "locality",
@@ -3547,7 +3547,7 @@
     },
     {
       "id": 124699,
-      "name": "私掠者",
+      "name": "Privateer",
       "name_default": "Privateer",
       "native": "Privateer",
       "type": "locality",
@@ -3691,7 +3691,7 @@
     },
     {
       "id": 125344,
-      "name": "狍子",
+      "name": "Roebuck",
       "name_default": "Roebuck",
       "native": "Roebuck",
       "type": "locality",
@@ -3817,7 +3817,7 @@
     },
     {
       "id": 125897,
-      "name": "无忧宫",
+      "name": "Sans Souci",
       "name_default": "Sans Souci",
       "native": "Sans Souci",
       "type": "locality",
@@ -3835,7 +3835,7 @@
     },
     {
       "id": 125984,
-      "name": "撒克逊人",
+      "name": "Saxon",
       "name_default": "Saxon",
       "native": "Saxon",
       "type": "locality",
@@ -4015,7 +4015,7 @@
     },
     {
       "id": 126769,
-      "name": "南方商店",
+      "name": "Southern Shops",
       "name_default": "Southern Shops",
       "native": "Southern Shops",
       "type": "locality",

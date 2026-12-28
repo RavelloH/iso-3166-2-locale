@@ -12,7 +12,7 @@
     "phonecode": "7",
     "currency": "KZT",
     "currency_name": "Kazakhstani tenge",
-    "currency_symbol": "лв",
+    "currency_symbol": "₸",
     "tld": ".kz",
     "population": 20407844,
     "gdp": 300538,
@@ -33,15 +33,15 @@
         "zoneName": "Asia/Aqtau",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Aqtobe",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "AQTT",
-        "tzName": "Aqtobe Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Atyrau",
@@ -54,8 +54,8 @@
         "zoneName": "Asia/Oral",
         "gmtOffset": 18000,
         "gmtOffsetName": "UTC+05:00",
-        "abbreviation": "ORAT",
-        "tzName": "Oral Time"
+        "abbreviation": "KZT",
+        "tzName": "Kazakhstan Time"
       },
       {
         "zoneName": "Asia/Qostanay",
@@ -92,7 +92,7 @@
     "population": 745909,
     "latitude": "44.43649180",
     "longitude": "53.79999310",
-    "timezone": "Asia/Almaty",
+    "timezone": "Asia/Aqtau",
     "wikiDataId": "Q238931",
     "country_code": "KZ"
   },
@@ -199,7 +199,7 @@
       "latitude": "43.59786000",
       "longitude": "51.24171000",
       "timezone": "Asia/Aqtau",
-      "wikiDataId": null,
+      "wikiDataId": "Q769028",
       "country_code": "KZ",
       "state_code": "47",
       "state_id": 141,
@@ -307,7 +307,7 @@
       "latitude": "43.59417000",
       "longitude": "52.07889000",
       "timezone": "Asia/Aqtau",
-      "wikiDataId": null,
+      "wikiDataId": "Q4179772",
       "country_code": "KZ",
       "state_code": "47",
       "state_id": 141,

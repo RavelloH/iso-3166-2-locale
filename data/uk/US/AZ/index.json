@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -299,7 +299,7 @@
       "latitude": "33.49838000",
       "longitude": "-112.13432000",
       "timezone": "America/Phoenix",
-      "wikiDataId": null,
+      "wikiDataId": "Q2836049",
       "country_code": "US",
       "state_code": "AZ",
       "state_id": 1434,
@@ -1487,7 +1487,7 @@
       "latitude": "33.61171000",
       "longitude": "-111.71736000",
       "timezone": "America/Phoenix",
-      "wikiDataId": "Q828717",
+      "wikiDataId": "Q31820343",
       "country_code": "US",
       "state_code": "AZ",
       "state_id": 1434,
@@ -1603,7 +1603,7 @@
     },
     {
       "id": 117341,
-      "name": "Золотий табір",
+      "name": "Gold Camp",
       "name_default": "Gold Camp",
       "native": "Gold Camp",
       "type": "locality",
@@ -1639,7 +1639,7 @@
     },
     {
       "id": 117353,
-      "name": "Золоті береги",
+      "name": "Голден-Шорс",
       "name_default": "Golden Shores",
       "native": "Golden Shores",
       "type": "locality",
@@ -1693,7 +1693,7 @@
     },
     {
       "id": 117452,
-      "name": "Великий Каньйон",
+      "name": "Grand Canyon",
       "name_default": "Grand Canyon",
       "native": "Grand Canyon",
       "type": "locality",
@@ -2307,7 +2307,7 @@
       "id": 122531,
       "name": "Нако",
       "name_default": "Naco",
-      "native": "NACO",
+      "native": "Naco",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -3485,7 +3485,7 @@
       "latitude": "33.41421000",
       "longitude": "-111.94348000",
       "timezone": "America/Phoenix",
-      "wikiDataId": "Q51685",
+      "wikiDataId": "Q49368928",
       "country_code": "US",
       "state_code": "AZ",
       "state_id": 1434,
@@ -3763,7 +3763,7 @@
     },
     {
       "id": 112327,
-      "name": "Великий парк",
+      "name": "Вілледж-оф-Оук-Крік",
       "name_default": "Village of Oak Creek (Big Park)",
       "native": "Village of Oak Creek (Big Park)",
       "type": "locality",
@@ -3817,15 +3817,15 @@
     },
     {
       "id": 129122,
-      "name": "Точильний камінь",
+      "name": "Ветстон",
       "name_default": "Whetstone",
       "native": "Whetstone",
       "type": "city",
       "level": null,
       "parent_id": null,
       "population": null,
-      "latitude": "31.95731000",
-      "longitude": "-110.34202000",
+      "latitude": "31.70390000",
+      "longitude": "-110.34800000",
       "timezone": "America/Phoenix",
       "wikiDataId": "Q2097306",
       "country_code": "US",

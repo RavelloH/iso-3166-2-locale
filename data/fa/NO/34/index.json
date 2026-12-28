@@ -12,7 +12,7 @@
     "phonecode": "47",
     "currency": "NOK",
     "currency_name": "Norwegian krone",
-    "currency_symbol": "ko",
+    "currency_symbol": "kr",
     "tld": ".no",
     "population": 5606944,
     "gdp": 504276,
@@ -354,7 +354,7 @@
       "id": 79157,
       "name": "فوسبرگوم",
       "name_default": "Fossbergom",
-      "native": "Fossberg",
+      "native": "Fossbergom",
       "type": "locality",
       "level": "3",
       "parent_id": "79327",
@@ -730,7 +730,7 @@
     },
     {
       "id": 79408,
-      "name": "سرزمین نورد",
+      "name": "Nordre Land",
       "name_default": "Nordre Land",
       "native": "Nordre Land",
       "type": "municipality",
@@ -928,7 +928,7 @@
     },
     {
       "id": 79452,
-      "name": "حلقه‌ساز",
+      "name": "رینگساکر",
       "name_default": "Ringsaker",
       "native": "Ringsaker",
       "type": "municipality",
@@ -1000,7 +1000,7 @@
     },
     {
       "id": 79504,
-      "name": "اسکارن‌ها",
+      "name": "Skarnes",
       "name_default": "Skarnes",
       "native": "Skarnes",
       "type": "locality",
@@ -1090,7 +1090,7 @@
     },
     {
       "id": 79578,
-      "name": "سرزمین سوندر",
+      "name": "ساندر لند",
       "name_default": "Søndre Land",
       "native": "Søndre Land",
       "type": "municipality",

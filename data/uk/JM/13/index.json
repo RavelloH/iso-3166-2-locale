@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -291,7 +291,7 @@
     },
     {
       "id": 62462,
-      "name": "Кабіна пілотів",
+      "name": "Cockpit",
       "name_default": "Cockpit",
       "native": "Cockpit",
       "type": "locality",
@@ -309,7 +309,7 @@
     },
     {
       "id": 62463,
-      "name": "Шматок кави",
+      "name": "Coffee Piece",
       "name_default": "Coffee Piece",
       "native": "Coffee Piece",
       "type": "locality",
@@ -345,7 +345,7 @@
     },
     {
       "id": 62485,
-      "name": "Кермовий",
+      "name": "Coxswain",
       "name_default": "Coxswain",
       "native": "Coxswain",
       "type": "locality",
@@ -423,7 +423,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 44755,
+      "population": null,
       "latitude": "17.93982000",
       "longitude": "-77.24836000",
       "timezone": "America/Jamaica",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62565,
-      "name": "Чотири Шляхи",
+      "name": "Four Paths",
       "name_default": "Four Paths",
       "native": "Four Paths",
       "type": "locality",
@@ -525,7 +525,7 @@
     },
     {
       "id": 62585,
-      "name": "Дай мені трохи",
+      "name": "Gimme-me-bit",
       "name_default": "Gimme-me-bit",
       "native": "Gimme-me-bit",
       "type": "locality",
@@ -615,7 +615,7 @@
     },
     {
       "id": 62640,
-      "name": "Небезпека",
+      "name": "Hazard",
       "name_default": "Hazard",
       "native": "Hazard",
       "type": "locality",
@@ -837,7 +837,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 9701,
+      "population": null,
       "latitude": "17.94183000",
       "longitude": "-77.23276000",
       "timezone": "America/Jamaica",
@@ -1011,7 +1011,7 @@
     },
     {
       "id": 62847,
-      "name": "Магазин Осборна",
+      "name": "Osbourne Store",
       "name_default": "Osbourne Store",
       "native": "Osbourne Store",
       "type": "locality",
@@ -1065,7 +1065,7 @@
     },
     {
       "id": 62858,
-      "name": "Частина бананової землі",
+      "name": "Part of Banana Ground",
       "name_default": "Part of Banana Ground",
       "native": "Part of Banana Ground",
       "type": "city",
@@ -1137,7 +1137,7 @@
     },
     {
       "id": 62875,
-      "name": "Вимпели",
+      "name": "Pennants",
       "name_default": "Pennants",
       "native": "Pennants",
       "type": "locality",
@@ -1173,7 +1173,7 @@
     },
     {
       "id": 62897,
-      "name": "Котедж у Портленді",
+      "name": "Portland Cottage",
       "name_default": "Portland Cottage",
       "native": "Portland Cottage",
       "type": "locality",
@@ -1191,7 +1191,7 @@
     },
     {
       "id": 62910,
-      "name": "Іподром",
+      "name": "Race Course",
       "name_default": "Race Course",
       "native": "Race Course",
       "type": "locality",
@@ -1291,7 +1291,7 @@
       "latitude": "17.77695000",
       "longitude": "-77.24816000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7355961",
       "country_code": "JM",
       "state_code": "13",
       "state_id": 3753,
@@ -1461,7 +1461,7 @@
     },
     {
       "id": 63053,
-      "name": "Платний проїзд",
+      "name": "Tollgate",
       "name_default": "Tollgate",
       "native": "Tollgate",
       "type": "locality",

@@ -8,7 +8,7 @@
     "name": "المكسيك",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -226,7 +226,7 @@
       "id": 68166,
       "name": "أجوتشيتلانسيتو",
       "name_default": "Ajuchitlancito",
-      "native": "AJuchitlancito",
+      "native": "Ajuchitlancito",
       "type": "locality",
       "level": "3",
       "parent_id": "169998",
@@ -1188,7 +1188,7 @@
       "latitude": "20.53996000",
       "longitude": "-100.43817000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": null,
+      "wikiDataId": "Q20246301",
       "country_code": "MX",
       "state_code": "QUE",
       "state_id": 3455,
@@ -1520,7 +1520,7 @@
     },
     {
       "id": 70660,
-      "name": "هاسيندا لا كروز [Fraccionamiento]",
+      "name": "هاسيندا لا كروز",
       "name_default": "Hacienda la Cruz [Fraccionamiento]",
       "native": "Hacienda la Cruz [Fraccionamiento]",
       "type": "locality",
@@ -1620,7 +1620,7 @@
       "latitude": "21.21802000",
       "longitude": "-99.47152000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20148531",
+      "wikiDataId": "Q5925610",
       "country_code": "MX",
       "state_code": "QUE",
       "state_id": 3455,
@@ -1756,7 +1756,7 @@
       "id": 71257,
       "name": "لا د",
       "name_default": "La D",
-      "native": "El D",
+      "native": "La D",
       "type": "locality",
       "level": "3",
       "parent_id": "169998",
@@ -1880,7 +1880,7 @@
     },
     {
       "id": 71360,
-      "name": "الليرة",
+      "name": "La Lira",
       "name_default": "La Lira",
       "native": "La lira",
       "type": "locality",
@@ -2456,7 +2456,7 @@
     },
     {
       "id": 72216,
-      "name": "الجبل الأسود",
+      "name": "Montenegro",
       "name_default": "Montenegro",
       "native": "Montenegro",
       "type": "locality",
@@ -2510,7 +2510,7 @@
     },
     {
       "id": 72488,
-      "name": "عين الماء",
+      "name": "Ojo de Agua",
       "name_default": "Ojo de Agua",
       "native": "Ojo de Agua",
       "type": "locality",
@@ -2852,7 +2852,7 @@
     },
     {
       "id": 72978,
-      "name": "ميناء تشيكيويتي",
+      "name": "Puerto de Chiquihuite",
       "name_default": "Puerto de Chiquihuite",
       "native": "Puerto de Chiquihuite",
       "type": "locality",
@@ -2924,7 +2924,7 @@
     },
     {
       "id": 73058,
-      "name": "رانشو بيلافيستا [Fraccionamiento]",
+      "name": "رانشو بيلافيستا",
       "name_default": "Rancho Bellavista [Fraccionamiento]",
       "native": "Rancho Bellavista [Fraccionamiento]",
       "type": "city",
@@ -3986,7 +3986,7 @@
     },
     {
       "id": 76086,
-      "name": "فيلات Fundadores [Fraccionamiento]",
+      "name": "Villas Fundadores [Fraccionamiento]",
       "name_default": "Villas Fundadores [Fraccionamiento]",
       "native": "Villas Fundadores [Fraccionamiento]",
       "type": "locality",

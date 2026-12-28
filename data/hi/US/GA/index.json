@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -865,7 +865,7 @@
     },
     {
       "id": 112530,
-      "name": "उपहार",
+      "name": "Bonanza",
       "name_default": "Bonanza",
       "native": "Bonanza",
       "type": "locality",
@@ -955,7 +955,7 @@
     },
     {
       "id": 112856,
-      "name": "Brookhaven",
+      "name": "ब्रुकहेवन",
       "name_default": "Brookhaven",
       "native": "Brookhaven",
       "type": "city",
@@ -973,7 +973,7 @@
     },
     {
       "id": 112866,
-      "name": "नाला",
+      "name": "Brooklet",
       "name_default": "Brooklet",
       "native": "Brooklet",
       "type": "city",
@@ -1045,7 +1045,7 @@
     },
     {
       "id": 113000,
-      "name": "अच्छा दृश्य",
+      "name": "Buena Vista",
       "name_default": "Buena Vista",
       "native": "Buena Vista",
       "type": "city",
@@ -1117,7 +1117,7 @@
     },
     {
       "id": 113169,
-      "name": "काहिरा",
+      "name": "Cairo",
       "name_default": "Cairo",
       "native": "Cairo",
       "type": "city",
@@ -1261,7 +1261,7 @@
     },
     {
       "id": 113587,
-      "name": "गुफा झरना",
+      "name": "Cave Spring",
       "name_default": "Cave Spring",
       "native": "Cave Spring",
       "type": "city",
@@ -1567,7 +1567,7 @@
     },
     {
       "id": 114491,
-      "name": "COLUMBUS",
+      "name": "कोलंबस",
       "name_default": "Columbus",
       "native": "Columbus",
       "type": "city",
@@ -1585,7 +1585,7 @@
     },
     {
       "id": 114519,
-      "name": "आगंतुक",
+      "name": "Comer",
       "name_default": "Comer",
       "native": "Comer",
       "type": "city",
@@ -1603,7 +1603,7 @@
     },
     {
       "id": 114522,
-      "name": "व्यापार",
+      "name": "Commerce",
       "name_default": "Commerce",
       "native": "Commerce",
       "type": "city",
@@ -2377,7 +2377,7 @@
     },
     {
       "id": 116139,
-      "name": "पहेली",
+      "name": "Enigma",
       "name_default": "Enigma",
       "native": "Enigma",
       "type": "town",
@@ -2431,7 +2431,7 @@
     },
     {
       "id": 116276,
-      "name": "प्रयोग",
+      "name": "Experiment",
       "name_default": "Experiment",
       "native": "Experiment",
       "type": "locality",
@@ -2531,7 +2531,7 @@
       "latitude": "33.43752000",
       "longitude": "-82.69068000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q49395701",
       "country_code": "US",
       "state_code": "GA",
       "state_id": 1455,
@@ -2863,7 +2863,7 @@
     },
     {
       "id": 117550,
-      "name": "स्लेटी",
+      "name": "Gray",
       "name_default": "Gray",
       "native": "Gray",
       "type": "city",
@@ -3457,7 +3457,7 @@
     },
     {
       "id": 119030,
-      "name": "आशा द्वीप",
+      "name": "Isle of Hope",
       "name_default": "Isle of Hope",
       "native": "Isle of Hope",
       "type": "locality",
@@ -3727,7 +3727,7 @@
     },
     {
       "id": 120013,
-      "name": "स्कोटलैन्ड",
+      "name": "Lakeland",
       "name_default": "Lakeland",
       "native": "Lakeland",
       "type": "city",
@@ -4007,7 +4007,7 @@
       "latitude": "33.94065830",
       "longitude": "-84.70243590",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q65082532",
       "country_code": "US",
       "state_code": "GA",
       "state_id": 1455,
@@ -4033,7 +4033,7 @@
     },
     {
       "id": 120821,
-      "name": "खुशी प्यार",
+      "name": "Lovejoy",
       "name_default": "Lovejoy",
       "native": "Lovejoy",
       "type": "city",
@@ -6229,7 +6229,7 @@
     },
     {
       "id": 127497,
-      "name": "मंदिर",
+      "name": "Temple",
       "name_default": "Temple",
       "native": "Temple",
       "type": "city",
@@ -6319,7 +6319,7 @@
     },
     {
       "id": 127627,
-      "name": "वज्र",
+      "name": "Thunderbolt",
       "name_default": "Thunderbolt",
       "native": "Thunderbolt",
       "type": "town",

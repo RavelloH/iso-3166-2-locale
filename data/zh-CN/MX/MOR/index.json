@@ -8,7 +8,7 @@
     "name": "墨西哥",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -512,7 +512,7 @@
     },
     {
       "id": 70774,
-      "name": "韦亚潘",
+      "name": "Barrio de San Miguel",
       "name_default": "Barrio de San Miguel",
       "native": "Hueyapan",
       "type": "locality",
@@ -944,7 +944,7 @@
     },
     {
       "id": 69361,
-      "name": "科洛尼亚旧金山",
+      "name": "科洛尼亚圣弗朗西斯科",
       "name_default": "Colonia San Francisco",
       "native": "Colonia San Francisco",
       "type": "locality",
@@ -1232,7 +1232,7 @@
     },
     {
       "id": 70385,
-      "name": "前哈西恩达医院",
+      "name": "Ex-Hacienda el Hospital",
       "name_default": "Ex-Hacienda el Hospital",
       "native": "Ex-Hacienda el Hospital",
       "type": "locality",
@@ -1252,7 +1252,7 @@
       "id": 70400,
       "name": "费利佩·内里（Cuatepec）",
       "name_default": "Felipe Neri (Cuatepec)",
-      "native": "Felipe Neri (CuatePec)",
+      "native": "Felipe Neri (Cuatepec)",
       "type": "locality",
       "level": "3",
       "parent_id": "169367",
@@ -1268,7 +1268,7 @@
     },
     {
       "id": 70425,
-      "name": "洛马斯·德·阿瓦特兰分会",
+      "name": "洛马斯德阿瓦特兰住宅区",
       "name_default": "Fraccionamiento Lomas de Ahuatlán",
       "native": "Fraccionamiento Lomas de Ahuatlán",
       "type": "city",
@@ -1286,7 +1286,7 @@
     },
     {
       "id": 70443,
-      "name": "宇宙碎片",
+      "name": "Fraccionamiento Universo",
       "name_default": "Fraccionamiento Universo",
       "native": "Fraccionamiento Universo",
       "type": "city",
@@ -1522,7 +1522,7 @@
       "id": 70840,
       "name": "伊格纳西奥·巴斯蒂达（圣卡塔琳娜·特莱卡）",
       "name_default": "Ignacio Bastida (Santa Catarina Tlayca)",
-      "native": "Construido Ignacio (Santa Catherine Tlayca)",
+      "native": "Ignacio Bastida (Santa Catarina Tlayca)",
       "type": "locality",
       "level": "3",
       "parent_id": "169373",
@@ -1538,7 +1538,7 @@
     },
     {
       "id": 70871,
-      "name": "独立",
+      "name": "Independencia",
       "name_default": "Independencia",
       "native": "Independencia",
       "type": "locality",
@@ -1592,7 +1592,7 @@
     },
     {
       "id": 71003,
-      "name": "詹特电信公司",
+      "name": "Jantetelco",
       "name_default": "Jantetelco",
       "native": "Jantetelco",
       "type": "locality",
@@ -2096,7 +2096,7 @@
     },
     {
       "id": 72335,
-      "name": "Ninguno [Atlacholoaya 社会重新适应中心]",
+      "name": "Ninguno [Centro de Readaptación Social de Atlacholoaya]",
       "name_default": "Ninguno [Centro de Readaptación Social de Atlacholoaya]",
       "native": "Ninguno [Centro de Readaptación Social de Atlacholoaya]",
       "type": "locality",
@@ -2494,7 +2494,7 @@
       "id": 74325,
       "name": "圣佩德罗乔丘拉",
       "name_default": "San Pedro Chochula",
-      "native": "San Pedro fuera",
+      "native": "San Pedro Chochula",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -2960,7 +2960,7 @@
     },
     {
       "id": 75479,
-      "name": "火山口",
+      "name": "Tetela del Volcán",
       "name_default": "Tetela del Volcán",
       "native": "Tetela del Volcán",
       "type": "locality",
@@ -3042,7 +3042,7 @@
       "latitude": "18.80498000",
       "longitude": "-99.20212000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": null,
+      "wikiDataId": "Q20236608",
       "country_code": "MX",
       "state_code": "MOR",
       "state_id": 3465,
@@ -3338,7 +3338,7 @@
     },
     {
       "id": 75780,
-      "name": "五月三日",
+      "name": "Tres de Mayo",
       "name_default": "Tres de Mayo",
       "native": "Tres de Mayo",
       "type": "locality",
@@ -3374,7 +3374,7 @@
     },
     {
       "id": 75870,
-      "name": "4 月 10 日居住联盟",
+      "name": "Unidad Habitacional 10 de Abril",
       "name_default": "Unidad Habitacional 10 de Abril",
       "native": "Unidad Habitacional 10 de Abril",
       "type": "locality",
@@ -3446,7 +3446,7 @@
     },
     {
       "id": 75874,
-      "name": "林科纳达阿科拉帕住宅联盟",
+      "name": "Unidad Habitacional Rinconada Acolapa",
       "name_default": "Unidad Habitacional Rinconada Acolapa",
       "native": "Unidad Habitacional Rinconada Acolapa",
       "type": "locality",
@@ -3482,7 +3482,7 @@
     },
     {
       "id": 76043,
-      "name": "圣地亚哥别墅",
+      "name": "圣地亚哥镇",
       "name_default": "Villa Santiago",
       "native": "Villa Santiago",
       "type": "city",
@@ -3500,7 +3500,7 @@
     },
     {
       "id": 76119,
-      "name": "獐牙鱼",
+      "name": "Xalostoc",
       "name_default": "Xalostoc",
       "native": "Xalostoc",
       "type": "city",
@@ -3520,7 +3520,7 @@
       "id": 76159,
       "name": "霍奇卡尔科（Cirenio Longares）",
       "name_default": "Xochicalco (Cirenio Longares)",
-      "native": "Paraíso (Cirrenium Cirors)",
+      "native": "Xochicalco (Cirenio Longares)",
       "type": "locality",
       "level": "3",
       "parent_id": "169360",

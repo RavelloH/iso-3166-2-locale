@@ -7,7 +7,7 @@
     "numeric_code": "144",
     "name": "Шри-Ланка",
     "name_default": "Sri Lanka",
-    "native": "śrī laṃkāva",
+    "native": "ශ්‍රී ලංකාව",
     "capital": "Colombo",
     "phonecode": "94",
     "currency": "LKR",
@@ -54,5 +54,60 @@
     "wikiDataId": "Q810960",
     "country_code": "LK"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66456,
+      "name": "Баттикалоа",
+      "name_default": "Batticaloa",
+      "native": "மட்டக்களப்பு",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 95489,
+      "latitude": "7.71020000",
+      "longitude": "81.69240000",
+      "timezone": "Asia/Colombo",
+      "wikiDataId": "Q810963",
+      "country_code": "LK",
+      "state_code": "51",
+      "state_id": 2818,
+      "country_id": 208
+    },
+    {
+      "id": 66467,
+      "name": "Город Эравур",
+      "name_default": "Eravur Town",
+      "native": "එරාවූර් නගරය",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 22982,
+      "latitude": "7.77820000",
+      "longitude": "81.60380000",
+      "timezone": "Asia/Colombo",
+      "wikiDataId": null,
+      "country_code": "LK",
+      "state_code": "51",
+      "state_id": 2818,
+      "country_id": 208
+    },
+    {
+      "id": 66537,
+      "name": "Вакарай",
+      "name_default": "Vakarai",
+      "native": "வாகரை",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 21000,
+      "latitude": "8.13333000",
+      "longitude": "81.43333000",
+      "timezone": "Asia/Colombo",
+      "wikiDataId": "Q7908969",
+      "country_code": "LK",
+      "state_code": "51",
+      "state_id": 2818,
+      "country_id": 208
+    }
+  ]
 }

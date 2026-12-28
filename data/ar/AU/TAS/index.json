@@ -51,13 +51,6 @@
         "tzName": "Australian Central Standard Time"
       },
       {
-        "zoneName": "Australia/Currie",
-        "gmtOffset": 36000,
-        "gmtOffsetName": "UTC+10:00",
-        "abbreviation": "AEST",
-        "tzName": "Australian Eastern Standard Time"
-      },
-      {
         "zoneName": "Australia/Darwin",
         "gmtOffset": 34200,
         "gmtOffsetName": "UTC+09:30",
@@ -159,7 +152,7 @@
     },
     {
       "id": 4047,
-      "name": "عبارة أوستنز",
+      "name": "Austins Ferry",
       "name_default": "Austins Ferry",
       "native": "Austins Ferry",
       "type": "locality",
@@ -321,7 +314,7 @@
     },
     {
       "id": 4387,
-      "name": "استراحة اليوم",
+      "name": "Break O'Day",
       "name_default": "Break O'Day",
       "native": "Break O'Day",
       "type": "municipality",
@@ -609,7 +602,7 @@
     },
     {
       "id": 4917,
-      "name": "بجعة",
+      "name": "Cygnet",
       "name_default": "Cygnet",
       "native": "Cygnet",
       "type": "locality",
@@ -1815,7 +1808,7 @@
     },
     {
       "id": 6828,
-      "name": "البطريق",
+      "name": "Penguin",
       "name_default": "Penguin",
       "native": "Penguin",
       "type": "locality",
@@ -2031,7 +2024,7 @@
     },
     {
       "id": 7053,
-      "name": "خس روماني",
+      "name": "Romaine",
       "name_default": "Romaine",
       "native": "Romaine",
       "type": "locality",
@@ -2157,7 +2150,7 @@
     },
     {
       "id": 7194,
-      "name": "طائر النوء",
+      "name": "Shearwater",
       "name_default": "Shearwater",
       "native": "Shearwater",
       "type": "locality",
@@ -2229,7 +2222,7 @@
     },
     {
       "id": 7234,
-      "name": "دافئ",
+      "name": "Snug",
       "name_default": "Snug",
       "native": "Snug",
       "type": "locality",
@@ -2272,8 +2265,8 @@
       "level": "2",
       "parent_id": null,
       "population": 16734,
-      "latitude": "-42.78908000",
-      "longitude": "147.69488000",
+      "latitude": "-42.78472200",
+      "longitude": "147.56194400",
       "timezone": "Australia/Hobart",
       "wikiDataId": "Q1848526",
       "country_code": "AU",

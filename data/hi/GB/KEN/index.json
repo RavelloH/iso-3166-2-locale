@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 48286,
-      "name": "राख",
+      "name": "ऐश",
       "name_default": "Ash",
       "native": "Ash",
       "type": "village",
@@ -237,7 +237,7 @@
     },
     {
       "id": 48679,
-      "name": "पुल",
+      "name": "ब्रिज",
       "name_default": "Bridge",
       "native": "Bridge",
       "type": "village",
@@ -363,7 +363,7 @@
     },
     {
       "id": 49142,
-      "name": "Cranbrook",
+      "name": "क्रैनब्रुक",
       "name_default": "Cranbrook",
       "native": "Cranbrook",
       "type": "village",
@@ -374,6 +374,24 @@
       "longitude": "0.53567000",
       "timezone": "Europe/London",
       "wikiDataId": "Q2160826",
+      "country_code": "GB",
+      "state_code": "KEN",
+      "state_id": 2464,
+      "country_id": 232
+    },
+    {
+      "id": 49205,
+      "name": "कल्वरस्टोन ग्रीन",
+      "name_default": "Culverstone Green",
+      "native": "Culverstone Green",
+      "type": "section",
+      "level": null,
+      "parent_id": null,
+      "population": 4001,
+      "latitude": "51.34085000",
+      "longitude": "0.34686000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q26452664",
       "country_code": "GB",
       "state_code": "KEN",
       "state_id": 2464,
@@ -417,7 +435,7 @@
     },
     {
       "id": 49248,
-      "name": "सौदा",
+      "name": "डील",
       "name_default": "Deal",
       "native": "Deal",
       "type": "town",
@@ -992,6 +1010,24 @@
       "country_id": 232
     },
     {
+      "id": 50251,
+      "name": "लार्कफील्ड",
+      "name_default": "Larkfield",
+      "native": "Larkfield",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 7000,
+      "latitude": "51.30143000",
+      "longitude": "0.44855000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "KEN",
+      "state_id": 2464,
+      "country_id": 232
+    },
+    {
       "id": 50279,
       "name": "लेनहैम",
       "name_default": "Lenham",
@@ -1011,7 +1047,7 @@
     },
     {
       "id": 50297,
-      "name": "Leysdown-ऑन-सी",
+      "name": "Leysdown-on-Sea",
       "name_default": "Leysdown-on-Sea",
       "native": "Leysdown-on-Sea",
       "type": "village",
@@ -1443,7 +1479,7 @@
     },
     {
       "id": 51240,
-      "name": "Sevenoaks",
+      "name": "सेवनोक्स",
       "name_default": "Sevenoaks",
       "native": "Sevenoaks",
       "type": "town",
@@ -1767,7 +1803,7 @@
     },
     {
       "id": 51640,
-      "name": "Tonbridge",
+      "name": "टनब्रिज",
       "name_default": "Tonbridge",
       "native": "Tonbridge",
       "type": "town",

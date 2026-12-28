@@ -12,7 +12,7 @@
     "phonecode": "994",
     "currency": "AZN",
     "currency_name": "Azerbaijani manat",
-    "currency_symbol": "m",
+    "currency_symbol": "₼",
     "tld": ".az",
     "population": 10241722,
     "gdp": 78870,
@@ -54,5 +54,42 @@
     "wikiDataId": "Q641468",
     "country_code": "AZ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 8091,
+      "name": "Heydarabad",
+      "name_default": "Heydarabad",
+      "native": "Heydərabad",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "39.72286000",
+      "longitude": "44.84846000",
+      "timezone": "Asia/Baku",
+      "wikiDataId": "Q1888054",
+      "country_code": "AZ",
+      "state_code": "SAD",
+      "state_id": 522,
+      "country_id": 16
+    },
+    {
+      "id": 8170,
+      "name": "Sedarak",
+      "name_default": "Sedarak",
+      "native": "Sədərək",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1853,
+      "latitude": "39.71427000",
+      "longitude": "44.88455000",
+      "timezone": "Asia/Baku",
+      "wikiDataId": "Q4404519",
+      "country_code": "AZ",
+      "state_code": "SAD",
+      "state_id": 522,
+      "country_id": 16
+    }
+  ]
 }

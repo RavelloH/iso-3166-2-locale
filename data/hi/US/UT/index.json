@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -325,7 +325,7 @@
     },
     {
       "id": 111995,
-      "name": "ऊदबिलाव",
+      "name": "Beaver",
       "name_default": "Beaver",
       "native": "Beaver",
       "type": "city",
@@ -685,7 +685,7 @@
     },
     {
       "id": 115469,
-      "name": "बज़ाज़",
+      "name": "Draper",
       "name_default": "Draper",
       "native": "Draper",
       "type": "city",
@@ -1027,7 +1027,7 @@
     },
     {
       "id": 117090,
-      "name": "माला",
+      "name": "Garland",
       "name_default": "Garland",
       "native": "Garland",
       "type": "city",
@@ -1153,7 +1153,7 @@
     },
     {
       "id": 118262,
-      "name": "सहायक",
+      "name": "Helper",
       "name_default": "Helper",
       "native": "Helper",
       "type": "city",
@@ -1189,7 +1189,7 @@
     },
     {
       "id": 118400,
-      "name": "अधित्यका",
+      "name": "Highland",
       "name_default": "Highland",
       "native": "Highland",
       "type": "city",
@@ -1279,7 +1279,7 @@
     },
     {
       "id": 118633,
-      "name": "राज-हंस",
+      "name": "Hooper",
       "name_default": "Hooper",
       "native": "Hooper",
       "type": "city",
@@ -1315,7 +1315,7 @@
     },
     {
       "id": 118828,
-      "name": "चक्रवात",
+      "name": "Hurricane",
       "name_default": "Hurricane",
       "native": "Hurricane",
       "type": "city",
@@ -2377,7 +2377,7 @@
     },
     {
       "id": 124663,
-      "name": "कीमत",
+      "name": "Price",
       "name_default": "Price",
       "native": "Price",
       "type": "city",
@@ -2395,7 +2395,7 @@
     },
     {
       "id": 124717,
-      "name": "मितव्ययिती",
+      "name": "Providence",
       "name_default": "Providence",
       "native": "Providence",
       "type": "city",
@@ -2647,7 +2647,7 @@
     },
     {
       "id": 125881,
-      "name": "रेतीले",
+      "name": "Sandy",
       "name_default": "Sandy",
       "native": "Sandy",
       "type": "city",
@@ -2675,7 +2675,7 @@
       "latitude": "40.58106000",
       "longitude": "-111.85077000",
       "timezone": "America/Denver",
-      "wikiDataId": "Q52470",
+      "wikiDataId": "Q49006031",
       "country_code": "US",
       "state_code": "UT",
       "state_id": 1414,
@@ -2819,7 +2819,7 @@
       "latitude": "40.56384000",
       "longitude": "-111.94938000",
       "timezone": "America/Denver",
-      "wikiDataId": "Q52467",
+      "wikiDataId": "Q49006055",
       "country_code": "US",
       "state_code": "UT",
       "state_id": 1414,
@@ -3133,7 +3133,7 @@
     },
     {
       "id": 128187,
-      "name": "वसंती",
+      "name": "Vernal",
       "name_default": "Vernal",
       "native": "Vernal",
       "type": "city",

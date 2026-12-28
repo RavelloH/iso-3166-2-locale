@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 67841,
-      "name": "Табір Торел",
+      "name": "Кан-Торель",
       "name_default": "Camp Thorel",
       "native": "Camp Thorel",
       "type": "city",
@@ -175,7 +175,7 @@
       "latitude": "-20.26972000",
       "longitude": "57.63194000",
       "timezone": "Indian/Mauritius",
-      "wikiDataId": null,
+      "wikiDataId": "Q27762547",
       "country_code": "MU",
       "state_code": "MO",
       "state_id": 3253,
@@ -189,7 +189,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 1001,
+      "population": null,
       "latitude": "-20.21889000",
       "longitude": "57.49583000",
       "timezone": "Indian/Mauritius",
@@ -255,7 +255,7 @@
     },
     {
       "id": 67898,
-      "name": "Провидіння",
+      "name": "Providence",
       "name_default": "Providence",
       "native": "Providence",
       "type": "city",
@@ -265,7 +265,7 @@
       "latitude": "-20.24472000",
       "longitude": "57.61222000",
       "timezone": "Indian/Mauritius",
-      "wikiDataId": "Q27762667",
+      "wikiDataId": "Q18380115",
       "country_code": "MU",
       "state_code": "MO",
       "state_id": 3253,
@@ -273,7 +273,7 @@
     },
     {
       "id": 67899,
-      "name": "Військовий квартал",
+      "name": "Quartier Militaire",
       "name_default": "Quartier Militaire",
       "native": "Quartier Militaire",
       "type": "adm1",

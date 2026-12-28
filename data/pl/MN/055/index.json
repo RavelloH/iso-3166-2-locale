@@ -8,7 +8,7 @@
     "name": "Mongolia",
     "name_default": "Mongolia",
     "native": "Монгол улс",
-    "capital": "Ulan Bator",
+    "capital": "Ulaanbaatar",
     "phonecode": "976",
     "currency": "MNT",
     "currency_name": "Mongolian tögrög",
@@ -22,13 +22,6 @@
     "subregion_id": 12,
     "nationality": "Mongolian",
     "timezones": [
-      {
-        "zoneName": "Asia/Choibalsan",
-        "gmtOffset": 28800,
-        "gmtOffsetName": "UTC+08:00",
-        "abbreviation": "CHOT",
-        "tzName": "Choibalsan Standard Time"
-      },
       {
         "zoneName": "Asia/Hovd",
         "gmtOffset": 25200,
@@ -64,7 +57,7 @@
     "population": 115684,
     "latitude": "45.82970390",
     "longitude": "102.72377690",
-    "timezone": "Asia/Choibalsan",
+    "timezone": "Asia/Ulaanbaatar",
     "wikiDataId": "Q234713",
     "country_code": "MN"
   },

@@ -43,7 +43,7 @@
     "fips_code": "17",
     "name": "डेनमार्क राजधानी क्षेत्र",
     "name_default": "Capital Region of Denmark",
-    "native": "Danmark",
+    "native": "Region Hovedstaden",
     "type": "region",
     "level": "1",
     "parent_id": null,
@@ -94,7 +94,7 @@
     {
       "id": 30578,
       "name": "अल्बर्ट्सलुंड कम्यून",
-      "name_default": "Albertslund Kommune",
+      "name_default": "Albertslund Municipality",
       "native": "Albertslund Kommune",
       "type": "adm2",
       "level": null,
@@ -112,7 +112,7 @@
     {
       "id": 30579,
       "name": "Allerød Kommune",
-      "name_default": "Allerød Kommune",
+      "name_default": "Allerød Municipality",
       "native": "Allerød Kommune",
       "type": "city",
       "level": null,
@@ -148,7 +148,7 @@
     {
       "id": 30590,
       "name": "बैलेरुप कम्यून",
-      "name_default": "Ballerup Kommune",
+      "name_default": "Ballerup Municipality",
       "native": "Ballerup Kommune",
       "type": "adm2",
       "level": null,
@@ -202,7 +202,7 @@
     {
       "id": 30601,
       "name": "बोर्नहोम कम्यून",
-      "name_default": "Bornholm Kommune",
+      "name_default": "Bornholm Municipality",
       "native": "Bornholm Kommune",
       "type": "city",
       "level": null,
@@ -220,7 +220,7 @@
     {
       "id": 30610,
       "name": "ब्रोंडबी कम्यून",
-      "name_default": "Brøndby Kommune",
+      "name_default": "Brøndby Municipality",
       "native": "Brøndby Kommune",
       "type": "city",
       "level": null,
@@ -309,7 +309,7 @@
     },
     {
       "id": 30622,
-      "name": "कोपेनहैगन",
+      "name": "ड्रागोर",
       "name_default": "Dragør",
       "native": "Dragør",
       "type": "town",
@@ -328,7 +328,7 @@
     {
       "id": 30623,
       "name": "ड्रैगोर कोम्मुने",
-      "name_default": "Dragør Kommune",
+      "name_default": "Dragør Municipality",
       "native": "Dragør Kommune",
       "type": "city",
       "level": null,
@@ -346,7 +346,7 @@
     {
       "id": 30627,
       "name": "एगेडल कम्यून",
-      "name_default": "Egedal Kommune",
+      "name_default": "Egedal Municipality",
       "native": "Egedal Kommune",
       "type": "city",
       "level": null,
@@ -436,7 +436,7 @@
     {
       "id": 30649,
       "name": "फ्रेडेंसबोर्ग कम्यून",
-      "name_default": "Fredensborg Kommune",
+      "name_default": "Fredensborg Municipality",
       "native": "Fredensborg Kommune",
       "type": "city",
       "level": null,
@@ -472,7 +472,7 @@
     {
       "id": 30654,
       "name": "फ्रेडरिक्सबर्ग कम्यून",
-      "name_default": "Frederiksberg Kommune",
+      "name_default": "Frederiksberg Municipality",
       "native": "Frederiksberg Kommune",
       "type": "adm2",
       "level": null,
@@ -508,7 +508,7 @@
     {
       "id": 30658,
       "name": "फ्रेडरिक्ससुंड कोम्मुने",
-      "name_default": "Frederikssund Kommune",
+      "name_default": "Frederikssund Municipality",
       "native": "Frederikssund Kommune",
       "type": "city",
       "level": null,
@@ -525,7 +525,7 @@
     },
     {
       "id": 30659,
-      "name": "Frederiksvaerk",
+      "name": "फ़्रेडरिक्सवैर्क",
       "name_default": "Frederiksværk",
       "native": "Frederiksværk",
       "type": "town",
@@ -544,7 +544,7 @@
     {
       "id": 30662,
       "name": "फ़्यूरेसो कोम्मुने",
-      "name_default": "Furesø Kommune",
+      "name_default": "Furesø Municipality",
       "native": "Furesø Kommune",
       "type": "adm2",
       "level": null,
@@ -580,7 +580,7 @@
     {
       "id": 30665,
       "name": "जेंटोफ़्टे कम्यून",
-      "name_default": "Gentofte Kommune",
+      "name_default": "Gentofte Municipality",
       "native": "Gentofte Kommune",
       "type": "section",
       "level": null,
@@ -652,7 +652,7 @@
     {
       "id": 30673,
       "name": "ग्लोस्ट्रुप कम्यून",
-      "name_default": "Glostrup Kommune",
+      "name_default": "Glostrup Municipality",
       "native": "Glostrup Kommune",
       "type": "adm2",
       "level": null,
@@ -688,7 +688,7 @@
     {
       "id": 30678,
       "name": "ग्रिब्सकोव कोम्मुने",
-      "name_default": "Gribskov Kommune",
+      "name_default": "Gribskov Municipality",
       "native": "Gribskov Kommune",
       "type": "city",
       "level": null,
@@ -706,7 +706,7 @@
     {
       "id": 30691,
       "name": "हल्सनेस कम्यून",
-      "name_default": "Halsnæs Kommune",
+      "name_default": "Halsnæs Municipality",
       "native": "Halsnæs Kommune",
       "type": "city",
       "level": null,
@@ -796,7 +796,7 @@
     {
       "id": 30703,
       "name": "हेलसिंगोर कम्यून",
-      "name_default": "Helsingør Kommune",
+      "name_default": "Helsingør Municipality",
       "native": "Helsingør Kommune",
       "type": "city",
       "level": null,
@@ -814,7 +814,7 @@
     {
       "id": 30704,
       "name": "हेर्लेव कम्यून",
-      "name_default": "Herlev Kommune",
+      "name_default": "Herlev Municipality",
       "native": "Herlev Kommune",
       "type": "adm2",
       "level": null,
@@ -850,7 +850,7 @@
     {
       "id": 30708,
       "name": "हिलेरोड कोम्मुने",
-      "name_default": "Hillerød Kommune",
+      "name_default": "Hillerød Municipality",
       "native": "Hillerød Kommune",
       "type": "city",
       "level": null,
@@ -886,7 +886,7 @@
     {
       "id": 30736,
       "name": "Høje-Taastrup Kommune",
-      "name_default": "Høje-Taastrup Kommune",
+      "name_default": "Høje-Taastrup Municipality",
       "native": "Høje-Taastrup Kommune",
       "type": "city",
       "level": null,
@@ -922,7 +922,7 @@
     {
       "id": 30740,
       "name": "होर्शोल्म कोम्मुने",
-      "name_default": "Hørsholm Kommune",
+      "name_default": "Hørsholm Municipality",
       "native": "Hørsholm Kommune",
       "type": "adm2",
       "level": null,
@@ -994,7 +994,7 @@
     {
       "id": 30732,
       "name": "ह्विडोव्रे कोम्मुने",
-      "name_default": "Hvidovre Kommune",
+      "name_default": "Hvidovre Municipality",
       "native": "Hvidovre Kommune",
       "type": "city",
       "level": null,
@@ -1011,7 +1011,7 @@
     },
     {
       "id": 30745,
-      "name": "Ishoj",
+      "name": "इशोज",
       "name_default": "Ishøj",
       "native": "Ishøj",
       "type": "town",
@@ -1030,7 +1030,7 @@
     {
       "id": 30746,
       "name": "इशोज कोम्मुने",
-      "name_default": "Ishøj Kommune",
+      "name_default": "Ishøj Municipality",
       "native": "Ishøj Kommune",
       "type": "adm2",
       "level": null,
@@ -1047,7 +1047,7 @@
     },
     {
       "id": 30752,
-      "name": "Jaegerspris",
+      "name": "येगर्सप्रिस",
       "name_default": "Jægerspris",
       "native": "Jægerspris",
       "type": "town",
@@ -1156,7 +1156,7 @@
     {
       "id": 30785,
       "name": "Lyngby-Tårbæk Kommune",
-      "name_default": "Lyngby-Tårbæk Kommune",
+      "name_default": "Lyngby-Taarbæk Municipality",
       "native": "Lyngby-Tårbæk Kommune",
       "type": "adm2",
       "level": null,
@@ -1300,7 +1300,7 @@
     {
       "id": 30858,
       "name": "रोडोव्रे कोम्मुने",
-      "name_default": "Rødovre Kommune",
+      "name_default": "Rødovre Municipality",
       "native": "Rødovre Kommune",
       "type": "adm2",
       "level": null,
@@ -1336,7 +1336,7 @@
     {
       "id": 30849,
       "name": "रुडर्सडल कम्यून",
-      "name_default": "Rudersdal Kommune",
+      "name_default": "Rudersdal Municipality",
       "native": "Rudersdal Kommune",
       "type": "adm2",
       "level": null,
@@ -1353,7 +1353,7 @@
     },
     {
       "id": 30880,
-      "name": "Skaevinge",
+      "name": "स्केविंगे",
       "name_default": "Skævinge",
       "native": "Skævinge",
       "type": "town",
@@ -1443,7 +1443,7 @@
     },
     {
       "id": 30900,
-      "name": "Stenlose",
+      "name": "स्टेनलेसे",
       "name_default": "Stenløse",
       "native": "Stenløse",
       "type": "adm2",
@@ -1498,7 +1498,7 @@
     {
       "id": 30947,
       "name": "टार्नबी कोम्मुने",
-      "name_default": "Tårnby Kommune",
+      "name_default": "Tårnby Municipality",
       "native": "Tårnby Kommune",
       "type": "adm2",
       "level": null,
@@ -1534,7 +1534,7 @@
     {
       "id": 30958,
       "name": "वैलेंसबेक कोम्मुने",
-      "name_default": "Vallensbæk Kommune",
+      "name_default": "Vallensbæk Municipality",
       "native": "Vallensbæk Kommune",
       "type": "adm2",
       "level": null,
@@ -1587,7 +1587,7 @@
     },
     {
       "id": 30988,
-      "name": "Vaerlose",
+      "name": "वेर्लौसे",
       "name_default": "Værløse",
       "native": "Værløse",
       "type": "town",

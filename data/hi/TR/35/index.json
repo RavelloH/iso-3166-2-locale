@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -237,7 +237,7 @@
     },
     {
       "id": 107495,
-      "name": "इस्तांबुल",
+      "name": "दिकिली",
       "name_default": "Dikili",
       "native": "Dikili",
       "type": "municipality",
@@ -255,7 +255,7 @@
     },
     {
       "id": 107642,
-      "name": "FOCA",
+      "name": "फ़ोचा",
       "name_default": "Foça",
       "native": "Foça",
       "type": "municipality",
@@ -316,8 +316,8 @@
       "level": null,
       "parent_id": null,
       "population": 4493242,
-      "latitude": "38.41782870",
-      "longitude": "26.91490300",
+      "latitude": "38.41273000",
+      "longitude": "27.13838000",
       "timezone": "Europe/Istanbul",
       "wikiDataId": "Q35997",
       "country_code": "TR",
@@ -441,7 +441,7 @@
       "type": "municipality",
       "level": "2",
       "parent_id": null,
-      "population": 208,
+      "population": null,
       "latitude": "38.41448000",
       "longitude": "27.14412000",
       "timezone": "Europe/Istanbul",
@@ -471,7 +471,7 @@
     },
     {
       "id": 108171,
-      "name": "इस्तांबुल",
+      "name": "मेनेमेन",
       "name_default": "Menemen",
       "native": "Menemen",
       "type": "municipality",
@@ -525,7 +525,7 @@
     },
     {
       "id": 108423,
-      "name": "Seferihisar",
+      "name": "सेफ़ेरीहिसार",
       "name_default": "Seferihisar",
       "native": "Seferihisar",
       "type": "municipality",

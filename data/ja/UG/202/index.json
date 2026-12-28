@@ -54,5 +54,24 @@
     "wikiDataId": "Q1229800",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110885,
+      "name": "ブシア",
+      "name_default": "Busia",
+      "native": "Busia",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 64900,
+      "latitude": "0.46588000",
+      "longitude": "34.09221000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q1280038",
+      "country_code": "UG",
+      "state_code": "202",
+      "state_id": 431,
+      "country_id": 229
+    }
+  ]
 }

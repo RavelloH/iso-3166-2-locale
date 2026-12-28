@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -225,7 +225,7 @@
     "population": 2500781,
     "latitude": "49.60483390",
     "longitude": "44.29035820",
-    "timezone": "Europe/Moscow",
+    "timezone": "Europe/Volgograd",
     "wikiDataId": "Q3819",
     "country_code": "RU"
   },
@@ -540,7 +540,7 @@
       "id": 146876,
       "name": "エルトン",
       "name_default": "Elton",
-      "native": "Элтон",
+      "native": "Эльтон",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -619,7 +619,7 @@
       "population": 364,
       "latitude": "49.35910000",
       "longitude": "42.04060000",
-      "timezone": "Europe/Moscow",
+      "timezone": "Europe/Volgograd",
       "wikiDataId": "Q24565396",
       "country_code": "RU",
       "state_code": "VGG",
@@ -954,7 +954,7 @@
       "id": 146899,
       "name": "ミトキン",
       "name_default": "Mitkin",
-      "native": "Миткин",
+      "native": "Митькин",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -1264,7 +1264,7 @@
       "type": "village",
       "level": "4",
       "parent_id": null,
-      "population": 2917,
+      "population": null,
       "latitude": "48.55252000",
       "longitude": "44.79595000",
       "timezone": "Europe/Volgograd",

@@ -8,7 +8,7 @@
     "name": "墨西哥",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -314,7 +314,7 @@
     },
     {
       "id": 70206,
-      "name": "寂静之地",
+      "name": "El Silencio",
       "name_default": "El Silencio",
       "native": "El Silencio",
       "type": "locality",
@@ -450,7 +450,7 @@
       "latitude": "22.93672000",
       "longitude": "-109.94235000",
       "timezone": "America/Mazatlan",
-      "wikiDataId": "Q20147663",
+      "wikiDataId": "Q15979055",
       "country_code": "MX",
       "state_code": "BCS",
       "state_id": 3460,
@@ -468,7 +468,7 @@
       "latitude": "23.15028000",
       "longitude": "-109.70611000",
       "timezone": "America/Mazatlan",
-      "wikiDataId": "Q20245630",
+      "wikiDataId": "Q15979075",
       "country_code": "MX",
       "state_code": "BCS",
       "state_id": 3460,
@@ -586,7 +586,7 @@
       "id": 72251,
       "name": "穆莱热",
       "name_default": "Mulegé",
-      "native": "Mulega",
+      "native": "Mulegé",
       "type": "municipality",
       "level": "2",
       "parent_id": null,
@@ -656,7 +656,7 @@
     },
     {
       "id": 73543,
-      "name": "旧金山",
+      "name": "San Francisco",
       "name_default": "San Francisco",
       "native": "San Francisco",
       "type": "locality",
@@ -728,7 +728,7 @@
     },
     {
       "id": 75988,
-      "name": "阿尔贝托·安德烈斯·阿尔瓦拉多·阿兰布罗别墅",
+      "name": "阿尔贝托·安德烈斯·阿尔瓦拉多·阿兰布罗镇",
       "name_default": "Villa Alberto Andrés Alvarado Arámburo",
       "native": "Villa Alberto Andrés Alvarado Arámburo",
       "type": "locality",
@@ -746,7 +746,7 @@
     },
     {
       "id": 76037,
-      "name": "莫雷洛斯别墅",
+      "name": "莫雷洛斯镇",
       "name_default": "Villa Morelos",
       "native": "Villa Morelos",
       "type": "locality",

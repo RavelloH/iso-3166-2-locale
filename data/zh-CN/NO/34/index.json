@@ -12,7 +12,7 @@
     "phonecode": "47",
     "currency": "NOK",
     "currency_name": "Norwegian krone",
-    "currency_symbol": "ko",
+    "currency_symbol": "kr",
     "tld": ".no",
     "population": 5606944,
     "gdp": 504276,
@@ -354,7 +354,7 @@
       "id": 79157,
       "name": "福斯贝戈姆",
       "name_default": "Fossbergom",
-      "native": "Fossberg",
+      "native": "Fossbergom",
       "type": "locality",
       "level": "3",
       "parent_id": "79327",
@@ -730,7 +730,7 @@
     },
     {
       "id": 79408,
-      "name": "诺德兰",
+      "name": "北兰",
       "name_default": "Nordre Land",
       "native": "Nordre Land",
       "type": "municipality",
@@ -748,7 +748,7 @@
     },
     {
       "id": 79422,
-      "name": "操作系统",
+      "name": "乌斯",
       "name_default": "Os",
       "native": "OS",
       "type": "municipality",
@@ -784,7 +784,7 @@
     },
     {
       "id": 79699,
-      "name": "Østre Toten",
+      "name": "东图滕",
       "name_default": "Østre Toten",
       "native": "Østre Toten",
       "type": "municipality",
@@ -928,7 +928,7 @@
     },
     {
       "id": 79452,
-      "name": "戒指猎手",
+      "name": "灵萨克",
       "name_default": "Ringsaker",
       "native": "Ringsaker",
       "type": "municipality",
@@ -1090,7 +1090,7 @@
     },
     {
       "id": 79578,
-      "name": "南方土地",
+      "name": "南兰",
       "name_default": "Søndre Land",
       "native": "Søndre Land",
       "type": "municipality",
@@ -1126,7 +1126,7 @@
     },
     {
       "id": 79580,
-      "name": "南面",
+      "name": "南弗龙",
       "name_default": "Sør-Fron",
       "native": "Sør-Fron",
       "type": "municipality",

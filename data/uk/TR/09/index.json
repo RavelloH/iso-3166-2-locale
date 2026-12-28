@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -47,7 +47,7 @@
     "type": "province",
     "level": "1",
     "parent_id": null,
-    "population": 259027,
+    "population": null,
     "latitude": "37.74057980",
     "longitude": "28.06764040",
     "timezone": "Europe/Istanbul",

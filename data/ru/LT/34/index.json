@@ -47,12 +47,31 @@
     "type": "district municipality",
     "level": "2",
     "parent_id": "1558",
-    "population": 6411,
+    "population": 21228,
     "latitude": "56.06046190",
     "longitude": "24.39629100",
     "timezone": "Europe/Vilnius",
     "wikiDataId": "Q1461920",
     "country_code": "LT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66654,
+      "name": "Пасвалис",
+      "name_default": "Pasvalys",
+      "native": "Pasvalys",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 6411,
+      "latitude": "56.06667000",
+      "longitude": "24.40000000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": "Q945484",
+      "country_code": "LT",
+      "state_code": "34",
+      "state_id": 1616,
+      "country_id": 126
+    }
+  ]
 }

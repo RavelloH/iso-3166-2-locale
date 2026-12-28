@@ -54,5 +54,24 @@
     "wikiDataId": "Q1142050",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9172,
+      "name": "デドゥグ",
+      "name_default": "Dédougou",
+      "native": "Dédougou",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 63617,
+      "latitude": "12.46338000",
+      "longitude": "-3.46075000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q934436",
+      "country_code": "BF",
+      "state_code": "MOU",
+      "state_id": 3123,
+      "country_id": 35
+    }
+  ]
 }

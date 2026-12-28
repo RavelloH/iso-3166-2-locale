@@ -130,8 +130,8 @@
     {
       "id": 39422,
       "name": "아노엘린",
-      "name_default": "Annoeullin",
-      "native": "Annoeullin",
+      "name_default": "Annœullin",
+      "native": "Annœullin",
       "type": "municipality",
       "level": "4",
       "parent_id": null,
@@ -273,7 +273,7 @@
     },
     {
       "id": 39530,
-      "name": "예술",
+      "name": "Artres",
       "name_default": "Artres",
       "native": "Artres",
       "type": "municipality",
@@ -1641,7 +1641,7 @@
     },
     {
       "id": 41528,
-      "name": "두목",
+      "name": "Don",
       "name_default": "Don",
       "native": "Don",
       "type": "municipality",
@@ -3999,7 +3999,7 @@
     },
     {
       "id": 44484,
-      "name": "미터",
+      "name": "Méteren",
       "name_default": "Méteren",
       "native": "Méteren",
       "type": "municipality",
@@ -4557,7 +4557,7 @@
     },
     {
       "id": 45370,
-      "name": "다툼",
+      "name": "Quarouble",
       "name_default": "Quarouble",
       "native": "Quarouble",
       "type": "municipality",
@@ -5373,7 +5373,7 @@
       "type": "locality",
       "level": "5",
       "parent_id": "47939",
-      "population": 2162,
+      "population": null,
       "latitude": "50.07971000",
       "longitude": "3.34899000",
       "timezone": "Europe/Paris",

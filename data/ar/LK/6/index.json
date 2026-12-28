@@ -7,7 +7,7 @@
     "numeric_code": "144",
     "name": "سري لانكا",
     "name_default": "Sri Lanka",
-    "native": "śrī laṃkāva",
+    "native": "ශ්‍රී ලංකාව",
     "capital": "Colombo",
     "phonecode": "94",
     "currency": "LKR",
@@ -55,24 +55,6 @@
     "country_code": "LK"
   },
   "cities": [
-    {
-      "id": 66501,
-      "name": "كوليابيتيا",
-      "name_default": "Kuliyapitiya",
-      "native": "කුලියපිටිය",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 6877,
-      "latitude": "7.46880000",
-      "longitude": "80.04010000",
-      "timezone": "Asia/Colombo",
-      "wikiDataId": null,
-      "country_code": "LK",
-      "state_code": "6",
-      "state_id": 2817,
-      "country_id": 208
-    },
     {
       "id": 66503,
       "name": "مديرية كورونيغالا",

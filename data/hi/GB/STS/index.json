@@ -147,7 +147,7 @@
     },
     {
       "id": 48415,
-      "name": "नीडवुड के अंतर्गत बार्टन",
+      "name": "बार्टन-अंडर-नीडवुड",
       "name_default": "Barton under Needwood",
       "native": "Barton under Needwood",
       "type": "village",
@@ -362,6 +362,24 @@
       "country_id": 232
     },
     {
+      "id": 49126,
+      "name": "कोवेन",
+      "name_default": "Coven",
+      "native": "Coven",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 2694,
+      "latitude": "52.65587000",
+      "longitude": "-2.13530000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q5178959",
+      "country_code": "GB",
+      "state_code": "STS",
+      "state_id": 2447,
+      "country_id": 232
+    },
+    {
       "id": 49433,
       "name": "एक्लेशैल",
       "name_default": "Eccleshall",
@@ -542,8 +560,26 @@
       "country_id": 232
     },
     {
+      "id": 50190,
+      "name": "किन्वेरे",
+      "name_default": "Kinvere",
+      "native": "Kinvere",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 4723,
+      "latitude": "52.45000000",
+      "longitude": "-2.23333000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "STS",
+      "state_id": 2447,
+      "country_id": 232
+    },
+    {
       "id": 50271,
-      "name": "हरा प्याज",
+      "name": "Leek",
       "name_default": "Leek",
       "native": "Leek",
       "type": "town",
@@ -741,7 +777,7 @@
     },
     {
       "id": 51421,
-      "name": "पर खड़े",
+      "name": "स्टैंडन",
       "name_default": "Standon",
       "native": "Standon",
       "type": "village",
@@ -759,7 +795,7 @@
     },
     {
       "id": 51472,
-      "name": "पत्थर",
+      "name": "स्टोन",
       "name_default": "Stone",
       "native": "Stone",
       "type": "town",

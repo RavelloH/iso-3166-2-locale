@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -64,8 +64,8 @@
       "level": null,
       "parent_id": null,
       "population": 1810646,
-      "latitude": "36.99757530",
-      "longitude": "35.12325260",
+      "latitude": "36.98635990",
+      "longitude": "35.32528610",
       "timezone": "Europe/Istanbul",
       "wikiDataId": "Q38545",
       "country_code": "TR",
@@ -333,7 +333,7 @@
       "type": "municipality",
       "level": "2",
       "parent_id": null,
-      "population": 2039,
+      "population": null,
       "latitude": "36.97439000",
       "longitude": "35.35916000",
       "timezone": "Europe/Istanbul",

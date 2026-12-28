@@ -5,7 +5,7 @@
     "code": "GB",
     "iso3": "GBR",
     "numeric_code": "826",
-    "name": "Birleşik Krallik",
+    "name": "Birleşik Krallık",
     "name_default": "United Kingdom",
     "native": "United Kingdom",
     "capital": "London",
@@ -47,7 +47,7 @@
     "type": "unitary authority",
     "level": "2",
     "parent_id": "2336",
-    "population": 117,
+    "population": 180686,
     "latitude": "51.54592690",
     "longitude": "0.70771230",
     "timezone": "Europe/London",
@@ -55,24 +55,6 @@
     "country_code": "GB"
   },
   "cities": [
-    {
-      "id": 50254,
-      "name": "Latchingdon and Snoreham",
-      "name_default": "Latchingdon and Snoreham",
-      "native": "Latchingdon and Snoreham",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 1182,
-      "latitude": "51.67160000",
-      "longitude": "0.72578000",
-      "timezone": "Europe/London",
-      "wikiDataId": "Q2502818",
-      "country_code": "GB",
-      "state_code": "SOS",
-      "state_id": 2323,
-      "country_id": 232
-    },
     {
       "id": 51372,
       "name": "Southchurch Village",

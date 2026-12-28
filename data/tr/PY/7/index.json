@@ -26,8 +26,8 @@
         "zoneName": "America/Asuncion",
         "gmtOffset": -10800,
         "gmtOffsetName": "UTC-03:00",
-        "abbreviation": "PYST",
-        "tzName": "Paraguay Summer Time"
+        "abbreviation": "PYT",
+        "tzName": "Paraguay Time"
       }
     ],
     "latitude": "-23.00000000",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 89721,
-      "name": "Mimar Tomás Romero Pereira",
+      "name": "Arquitecto Tomás Romero Pereira",
       "name_default": "Arquitecto Tomás Romero Pereira",
       "native": "Arquitecto Tomás Romero Pereira",
       "type": "city",
@@ -67,7 +67,7 @@
       "latitude": "-26.48333000",
       "longitude": "-55.25000000",
       "timezone": "America/Asuncion",
-      "wikiDataId": null,
+      "wikiDataId": "Q49344577",
       "country_code": "PY",
       "state_code": "7",
       "state_id": 2778,
@@ -265,7 +265,7 @@
       "latitude": "-27.07315000",
       "longitude": "-55.64247000",
       "timezone": "America/Asuncion",
-      "wikiDataId": null,
+      "wikiDataId": "Q1984240",
       "country_code": "PY",
       "state_code": "7",
       "state_id": 2778,

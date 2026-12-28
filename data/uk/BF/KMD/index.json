@@ -54,5 +54,24 @@
     "wikiDataId": "Q1074479",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9175,
+      "name": "Гайєрі",
+      "name_default": "Gayéri",
+      "native": "Gayéri",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 15170,
+      "latitude": "12.64824000",
+      "longitude": "0.49314000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": null,
+      "country_code": "BF",
+      "state_code": "KMD",
+      "state_id": 3132,
+      "country_id": 35
+    }
+  ]
 }

@@ -164,24 +164,6 @@
       "country_id": 232
     },
     {
-      "id": 49093,
-      "name": "كونوي",
-      "name_default": "Conwy",
-      "native": "Conwy",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 114741,
-      "latitude": "53.08333000",
-      "longitude": "-3.75000000",
-      "timezone": "Europe/London",
-      "wikiDataId": "Q817971",
-      "country_code": "GB",
-      "state_code": "GWN",
-      "state_id": 2379,
-      "country_id": 232
-    },
-    {
       "id": 49156,
       "name": "كريسيث",
       "name_default": "Criccieth",
@@ -427,7 +409,7 @@
       "latitude": "52.77471000",
       "longitude": "-4.09224000",
       "timezone": "Europe/London",
-      "wikiDataId": null,
+      "wikiDataId": "Q3402540",
       "country_code": "GB",
       "state_code": "GWN",
       "state_id": 2379,

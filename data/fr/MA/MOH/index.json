@@ -61,5 +61,24 @@
     "wikiDataId": "Q1149096",
     "country_code": "MA"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67170,
+      "name": "Mohammédia",
+      "name_default": "Mohammedia",
+      "native": "المحمدية",
+      "type": "adm3",
+      "level": null,
+      "parent_id": null,
+      "population": 227799,
+      "latitude": "33.68607000",
+      "longitude": "-7.38298000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": "Q647417",
+      "country_code": "MA",
+      "state_code": "MOH",
+      "state_id": 4939,
+      "country_id": 149
+    }
+  ]
 }

@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -570,7 +535,7 @@
     },
     {
       "id": 16593,
-      "name": "Достопримечательность",
+      "name": "Landmark",
       "name_default": "Landmark",
       "native": "Landmark",
       "type": "city",
@@ -750,7 +715,7 @@
     },
     {
       "id": 16894,
-      "name": "Реки",
+      "name": "Rivers",
       "name_default": "Rivers",
       "native": "Rivers",
       "type": "city",
@@ -840,7 +805,7 @@
     },
     {
       "id": 17067,
-      "name": "Святой Адольф",
+      "name": "St. Adolphe",
       "name_default": "St. Adolphe",
       "native": "St. Adolphe",
       "type": "city",
@@ -850,7 +815,7 @@
       "latitude": "49.67440000",
       "longitude": "-97.11124000",
       "timezone": "America/Winnipeg",
-      "wikiDataId": null,
+      "wikiDataId": "Q7586694",
       "country_code": "CA",
       "state_code": "MB",
       "state_id": 867,
@@ -921,7 +886,7 @@
       "population": 5639,
       "latitude": "53.82509000",
       "longitude": "-101.25413000",
-      "timezone": "America/Toronto",
+      "timezone": "America/Winnipeg",
       "wikiDataId": "Q61422",
       "country_code": "CA",
       "state_code": "MB",

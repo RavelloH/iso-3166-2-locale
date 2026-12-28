@@ -12,7 +12,7 @@
     "phonecode": "994",
     "currency": "AZN",
     "currency_name": "Azerbaijani manat",
-    "currency_symbol": "m",
+    "currency_symbol": "₼",
     "tld": ".az",
     "population": 10241722,
     "gdp": 78870,
@@ -43,7 +43,7 @@
     "fips_code": "29",
     "name": "Ленкорань",
     "name_default": "Lankaran",
-    "native": "Lankaran",
+    "native": "Lənkəran",
     "type": "district",
     "level": "1",
     "parent_id": null,
@@ -55,24 +55,6 @@
     "country_code": "AZ"
   },
   "cities": [
-    {
-      "id": 8090,
-      "name": "Гафтони",
-      "name_default": "Haftoni",
-      "native": "Haftoni",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 2003,
-      "latitude": "38.76325000",
-      "longitude": "48.76223000",
-      "timezone": "Asia/Baku",
-      "wikiDataId": "Q4134282",
-      "country_code": "AZ",
-      "state_code": "LA",
-      "state_id": 558,
-      "country_id": 16
-    },
     {
       "id": 8108,
       "name": "Ленкорань",

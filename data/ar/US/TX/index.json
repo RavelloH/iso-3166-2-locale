@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -2521,7 +2521,7 @@
     },
     {
       "id": 113100,
-      "name": "الأدغال",
+      "name": "Bushland",
       "name_default": "Bushland",
       "native": "Bushland",
       "type": "locality",
@@ -3115,7 +3115,7 @@
     },
     {
       "id": 125445,
-      "name": "روزيتا نورث",
+      "name": "Chula Vista",
       "name_default": "Chula Vista",
       "native": "Chula Vista",
       "type": "locality",
@@ -5347,7 +5347,7 @@
     },
     {
       "id": 116366,
-      "name": "عقارات فالكون ليك",
+      "name": "Falcon Lake Estates",
       "name_default": "Falcon Lake Estates",
       "native": "Falcon Lake Estates",
       "type": "locality",
@@ -7993,7 +7993,7 @@
     },
     {
       "id": 118907,
-      "name": "التلال الهندية",
+      "name": "Indian Hills",
       "name_default": "Indian Hills",
       "native": "Indian Hills",
       "type": "locality",
@@ -10891,7 +10891,7 @@
     },
     {
       "id": 121603,
-      "name": "المدينة المنورة",
+      "name": "Medina",
       "name_default": "Medina",
       "native": "Medina",
       "type": "locality",
@@ -11977,7 +11977,7 @@
       "type": "section",
       "level": "4",
       "parent_id": "126006",
-      "population": 33433,
+      "population": null,
       "latitude": "29.62106000",
       "longitude": "-98.22473000",
       "timezone": "America/Chicago",
@@ -13213,7 +13213,7 @@
     },
     {
       "id": 124394,
-      "name": "بستان البرقوق",
+      "name": "Plum Grove",
       "name_default": "Plum Grove",
       "native": "Plum Grove",
       "type": "locality",
@@ -14761,7 +14761,7 @@
     },
     {
       "id": 125702,
-      "name": "القديس بولس",
+      "name": "سانت باول",
       "name_default": "Saint Paul",
       "native": "Saint Paul",
       "type": "town",
@@ -15211,7 +15211,7 @@
     },
     {
       "id": 126029,
-      "name": "مقص",
+      "name": "Scissors",
       "name_default": "Scissors",
       "native": "Scissors",
       "type": "locality",
@@ -15679,7 +15679,7 @@
     },
     {
       "id": 126400,
-      "name": "مزرعة سيينا",
+      "name": "Sienna Plantation",
       "name_default": "Sienna Plantation",
       "native": "Sienna Plantation",
       "type": "locality",
@@ -15877,7 +15877,7 @@
     },
     {
       "id": 126560,
-      "name": "مهمة سوكورو رقم 1 كولونيا",
+      "name": "Socorro Mission Number 1 Colonia",
       "name_default": "Socorro Mission Number 1 Colonia",
       "native": "Socorro Mission Number 1 Colonia",
       "type": "section",
@@ -16921,7 +16921,7 @@
     },
     {
       "id": 127661,
-      "name": "منتزه تيمبروود",
+      "name": "Timberwood Park",
       "name_default": "Timberwood Park",
       "native": "Timberwood Park",
       "type": "locality",
@@ -17029,7 +17029,7 @@
     },
     {
       "id": 127788,
-      "name": "مزرعة ترافيس",
+      "name": "Travis Ranch",
       "name_default": "Travis Ranch",
       "native": "Travis Ranch",
       "type": "locality",

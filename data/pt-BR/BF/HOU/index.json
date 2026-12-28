@@ -43,7 +43,7 @@
     "fips_code": "51",
     "name": "Houet",
     "name_default": "Houet",
-    "native": "Houetter",
+    "native": "Houet",
     "type": "province",
     "level": "2",
     "parent_id": "3165",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q1074161",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9162,
+      "name": "Bobo Dioulasso",
+      "name_default": "Bobo-Dioulasso",
+      "native": "Bobo-Dioulasso",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 903887,
+      "latitude": "11.17715000",
+      "longitude": "-4.29790000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q223761",
+      "country_code": "BF",
+      "state_code": "HOU",
+      "state_id": 3129,
+      "country_id": 35
+    }
+  ]
 }

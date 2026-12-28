@@ -48,21 +48,21 @@
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AMT",
-        "tzName": "Amazon Time (Brazil)[3"
+        "tzName": "Amazon Time (Brazil)"
       },
       {
         "zoneName": "America/Campo_Grande",
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AMT",
-        "tzName": "Amazon Time (Brazil)[3"
+        "tzName": "Amazon Time (Brazil)"
       },
       {
         "zoneName": "America/Cuiaba",
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
-        "abbreviation": "BRT",
-        "tzName": "Brasilia Time"
+        "abbreviation": "AMT",
+        "tzName": "Amazon Time (Brazil)"
       },
       {
         "zoneName": "America/Eirunepe",
@@ -104,7 +104,7 @@
         "gmtOffset": -14400,
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AMT",
-        "tzName": "Amazon Time (Brazil)[3"
+        "tzName": "Amazon Time (Brazil)"
       },
       {
         "zoneName": "America/Recife",
@@ -241,8 +241,8 @@
       "level": "2",
       "parent_id": null,
       "population": 14376,
-      "latitude": "-20.54245000",
-      "longitude": "-40.82368000",
+      "latitude": "-20.63500000",
+      "longitude": "-40.75000000",
       "timezone": "America/Sao_Paulo",
       "wikiDataId": "Q596538",
       "country_code": "BR",
@@ -326,7 +326,7 @@
       "id": 10441,
       "name": "آتیلیو ویواکوا",
       "name_default": "Atílio Vivacqua",
-      "native": "Atílio Vivacqua",
+      "native": "Atílio Vivácqua",
       "type": "municipality",
       "level": "2",
       "parent_id": null,
@@ -612,15 +612,15 @@
     },
     {
       "id": 11904,
-      "name": "صندوق",
+      "name": "Fundão",
       "name_default": "Fundão",
       "native": "Fundão",
       "type": "municipality",
       "level": "2",
       "parent_id": null,
       "population": 18941,
-      "latitude": "-19.98985000",
-      "longitude": "-40.31579000",
+      "latitude": "-19.93277778",
+      "longitude": "-40.40694444",
       "timezone": "America/Sao_Paulo",
       "wikiDataId": "Q593133",
       "country_code": "BR",
@@ -853,8 +853,8 @@
       "level": "2",
       "parent_id": null,
       "population": 31858,
-      "latitude": "-18.99187000",
-      "longitude": "-39.97521000",
+      "latitude": "-18.90583333",
+      "longitude": "-40.07583333",
       "timezone": "America/Sao_Paulo",
       "wikiDataId": "Q668992",
       "country_code": "BR",
@@ -1213,8 +1213,8 @@
       "level": "2",
       "parent_id": null,
       "population": 6640,
-      "latitude": "-18.25222000",
-      "longitude": "-40.49863000",
+      "latitude": "-18.12388889",
+      "longitude": "-40.54083333",
       "timezone": "America/Sao_Paulo",
       "wikiDataId": "Q1806678",
       "country_code": "BR",
@@ -1447,8 +1447,8 @@
       "level": "2",
       "parent_id": null,
       "population": 28876,
-      "latitude": "-19.08218000",
-      "longitude": "-40.14134000",
+      "latitude": "-19.19694444",
+      "longitude": "-40.09777778",
       "timezone": "America/Sao_Paulo",
       "wikiDataId": "Q1806732",
       "country_code": "BR",

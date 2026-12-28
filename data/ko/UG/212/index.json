@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "372",
-    "population": 42865,
+    "population": 609939,
     "latitude": "0.74074210",
     "longitude": "34.10268620",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1186541",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110960,
+      "name": "토로로",
+      "name_default": "Tororo",
+      "native": "Tororo",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 48500,
+      "latitude": "0.69299000",
+      "longitude": "34.18085000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q1207825",
+      "country_code": "UG",
+      "state_code": "212",
+      "state_id": 359,
+      "country_id": 229
+    }
+  ]
 }

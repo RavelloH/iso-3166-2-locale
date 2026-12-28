@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -222,7 +222,7 @@
     "type": "administrative region",
     "level": "1",
     "parent_id": null,
-    "population": 1473754,
+    "population": 2746822,
     "latitude": "54.96781440",
     "longitude": "82.95159890",
     "timezone": "Asia/Novosibirsk",
@@ -485,7 +485,7 @@
     {
       "id": 98712,
       "name": "Iskitimskiy Rayon",
-      "name_default": "Iskitimskiy Rayon",
+      "name_default": "Iskitimsky District",
       "native": "Искитимский район",
       "type": "city",
       "level": null,
@@ -580,7 +580,7 @@
       "type": "town",
       "level": "3",
       "parent_id": null,
-      "population": 5024,
+      "population": null,
       "latitude": "54.93760000",
       "longitude": "83.18250000",
       "timezone": "Asia/Novosibirsk",
@@ -738,7 +738,7 @@
       "id": 99631,
       "name": "Linëvo",
       "name_default": "Linëvo",
-      "native": "Линэво",
+      "native": "Линёво",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -827,7 +827,7 @@
     {
       "id": 99976,
       "name": "Moshkovskiy Rayon",
-      "name_default": "Moshkovskiy Rayon",
+      "name_default": "Moshkovsky District",
       "native": "Мошковский район",
       "type": "county",
       "level": null,
@@ -881,7 +881,7 @@
     {
       "id": 100303,
       "name": "Rayon Novosibirski",
-      "name_default": "Novosibirskiy Rayon",
+      "name_default": "Novosibirsky District",
       "native": "Новосибирский район",
       "type": "city",
       "level": null,
@@ -915,24 +915,6 @@
       "country_id": 182
     },
     {
-      "id": 100458,
-      "name": "Rayon Ordynskiy",
-      "name_default": "Ordynskiy Rayon",
-      "native": "Ордынский район",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": null,
-      "latitude": "54.33333000",
-      "longitude": "81.66667000",
-      "timezone": "Asia/Novosibirsk",
-      "wikiDataId": "Q554413",
-      "country_code": "RU",
-      "state_code": "NVS",
-      "state_id": 1888,
-      "country_id": 182
-    },
-    {
       "id": 100459,
       "name": "Ordynskoye",
       "name_default": "Ordynskoye",
@@ -945,6 +927,24 @@
       "longitude": "81.89940000",
       "timezone": "Asia/Novosibirsk",
       "wikiDataId": "Q951185",
+      "country_code": "RU",
+      "state_code": "NVS",
+      "state_id": 1888,
+      "country_id": 182
+    },
+    {
+      "id": 100458,
+      "name": "Rayon Ordynskiy",
+      "name_default": "Ordynsky District",
+      "native": "Ордынский район",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "54.33333000",
+      "longitude": "81.66667000",
+      "timezone": "Asia/Novosibirsk",
+      "wikiDataId": "Q554413",
       "country_code": "RU",
       "state_code": "NVS",
       "state_id": 1888,

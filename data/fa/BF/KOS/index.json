@@ -43,7 +43,7 @@
     "fips_code": "58",
     "name": "کوسی",
     "name_default": "Kossi",
-    "native": "Baiser",
+    "native": "Kossi",
     "type": "province",
     "level": "2",
     "parent_id": "3138",
@@ -54,5 +54,42 @@
     "wikiDataId": "Q1074485",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9159,
+      "name": "بارانی",
+      "name_default": "Barani",
+      "native": "Barani",
+      "type": "adm3",
+      "level": null,
+      "parent_id": null,
+      "population": 5000,
+      "latitude": "13.16910000",
+      "longitude": "-3.88990000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": null,
+      "country_code": "BF",
+      "state_code": "KOS",
+      "state_id": 3146,
+      "country_id": 35
+    },
+    {
+      "id": 9192,
+      "name": "نونا",
+      "name_default": "Nouna",
+      "native": "Nouna",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 32428,
+      "latitude": "12.72939000",
+      "longitude": "-3.86305000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q3344855",
+      "country_code": "BF",
+      "state_code": "KOS",
+      "state_id": 3146,
+      "country_id": 35
+    }
+  ]
 }

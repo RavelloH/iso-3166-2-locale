@@ -43,7 +43,7 @@
     "fips_code": "21",
     "name": "Южная Дания",
     "name_default": "Southern Denmark",
-    "native": "Sydlige Danmark",
+    "native": "Region Syddanmark",
     "type": "region",
     "level": "1",
     "parent_id": null,
@@ -76,7 +76,7 @@
     {
       "id": 30574,
       "name": "Aabenraa Kommune",
-      "name_default": "Aabenraa Kommune",
+      "name_default": "Aabenraa Municipality",
       "native": "Aabenraa Kommune",
       "type": "city",
       "level": null,
@@ -148,7 +148,7 @@
     {
       "id": 30584,
       "name": "Ассенс Коммуна",
-      "name_default": "Assens Kommune",
+      "name_default": "Assens Municipality",
       "native": "Assens Kommune",
       "type": "city",
       "level": null,
@@ -183,8 +183,8 @@
     },
     {
       "id": 30997,
-      "name": "Ærø Kommune",
-      "name_default": "Ærø Kommune",
+      "name": "Эрё",
+      "name_default": "Ærø Municipality",
       "native": "Ærø Kommune",
       "type": "city",
       "level": null,
@@ -256,7 +256,7 @@
     {
       "id": 30594,
       "name": "Биллунд Коммуна",
-      "name_default": "Billund Kommune",
+      "name_default": "Billund Municipality",
       "native": "Billund Kommune",
       "type": "city",
       "level": null,
@@ -508,7 +508,7 @@
     {
       "id": 30632,
       "name": "Эсбьерг Коммуна",
-      "name_default": "Esbjerg Kommune",
+      "name_default": "Esbjerg Municipality",
       "native": "Esbjerg Kommune",
       "type": "adm2",
       "level": null,
@@ -543,8 +543,8 @@
     },
     {
       "id": 30635,
-      "name": "Faaborg-Midtfyn Kommune",
-      "name_default": "Faaborg-Midtfyn Kommune",
+      "name": "Фоборг-Миттфюн",
+      "name_default": "Faaborg-Midtfyn Municipality",
       "native": "Faaborg-Midtfyn Kommune",
       "type": "city",
       "level": null,
@@ -562,7 +562,7 @@
     {
       "id": 30636,
       "name": "Фанё",
-      "name_default": "Fanø Kommune",
+      "name_default": "Fanø Municipality",
       "native": "Fanø Kommune",
       "type": "city",
       "level": null,
@@ -598,7 +598,7 @@
     {
       "id": 30651,
       "name": "Фредерисия Коммуна",
-      "name_default": "Fredericia Kommune",
+      "name_default": "Fredericia Municipality",
       "native": "Fredericia Kommune",
       "type": "city",
       "level": null,
@@ -760,7 +760,7 @@
     {
       "id": 30687,
       "name": "Хадерслев Коммуна",
-      "name_default": "Haderslev Kommune",
+      "name_default": "Haderslev Municipality",
       "native": "Haderslev Kommune",
       "type": "city",
       "level": null,
@@ -868,7 +868,7 @@
     {
       "id": 30757,
       "name": "Kerteminde Kommune",
-      "name_default": "Kerteminde Kommune",
+      "name_default": "Kerteminde Municipality",
       "native": "Kerteminde Kommune",
       "type": "city",
       "level": null,
@@ -904,7 +904,7 @@
     {
       "id": 30764,
       "name": "Kolding Kommune",
-      "name_default": "Kolding Kommune",
+      "name_default": "Kolding Municipality",
       "native": "Kolding Kommune",
       "type": "adm2",
       "level": null,
@@ -940,7 +940,7 @@
     {
       "id": 30773,
       "name": "Коммуна Лангеланда",
-      "name_default": "Langeland Kommune",
+      "name_default": "Langeland Municipality",
       "native": "Langeland Kommune",
       "type": "city",
       "level": null,
@@ -1066,7 +1066,7 @@
     {
       "id": 30800,
       "name": "Middelfart Kommune",
-      "name_default": "Middelfart Kommune",
+      "name_default": "Middelfart Municipality",
       "native": "Middelfart Kommune",
       "type": "city",
       "level": null,
@@ -1103,7 +1103,7 @@
       "id": 30806,
       "name": "Недер Холлуф",
       "name_default": "Neder Holluf",
-      "native": "Nedered Holluf",
+      "native": "Neder Holluf",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -1155,8 +1155,8 @@
     },
     {
       "id": 30814,
-      "name": "Nordfyns Kommune",
-      "name_default": "Nordfyns Kommune",
+      "name": "Норфюнс",
+      "name_default": "Nordfyn Municipality",
       "native": "Nordfyns Kommune",
       "type": "city",
       "level": null,
@@ -1210,7 +1210,7 @@
     {
       "id": 30816,
       "name": "Нюборг",
-      "name_default": "Nyborg Kommune",
+      "name_default": "Nyborg Municipality",
       "native": "Nyborg Kommune",
       "type": "adm2",
       "level": null,
@@ -1246,7 +1246,7 @@
     {
       "id": 30830,
       "name": "Оденсе",
-      "name_default": "Odense Kommune",
+      "name_default": "Odense Municipality",
       "native": "Odense Kommune",
       "type": "adm2",
       "level": null,
@@ -1516,7 +1516,7 @@
     {
       "id": 30928,
       "name": "Сённерборгская коммуна",
-      "name_default": "Sønderborg Kommune",
+      "name_default": "Sønderborg Municipality",
       "native": "Sønderborg Kommune",
       "type": "adm2",
       "level": null,
@@ -1624,7 +1624,7 @@
     {
       "id": 30919,
       "name": "Свендборгская коммуна",
-      "name_default": "Svendborg Kommune",
+      "name_default": "Svendborg Municipality",
       "native": "Svendborg Kommune",
       "type": "adm2",
       "level": null,
@@ -1786,7 +1786,7 @@
     {
       "id": 30951,
       "name": "Tønder Kommune",
-      "name_default": "Tønder Kommune",
+      "name_default": "Tønder Municipality",
       "native": "Tønder Kommune",
       "type": "adm2",
       "level": null,
@@ -1858,7 +1858,7 @@
     {
       "id": 30962,
       "name": "Varde Kommune",
-      "name_default": "Varde Kommune",
+      "name_default": "Varde Municipality",
       "native": "Varde Kommune",
       "type": "city",
       "level": null,
@@ -1894,7 +1894,7 @@
     {
       "id": 30964,
       "name": "Vejen Kommune",
-      "name_default": "Vejen Kommune",
+      "name_default": "Vejen Municipality",
       "native": "Vejen Kommune",
       "type": "city",
       "level": null,
@@ -1930,7 +1930,7 @@
     {
       "id": 30966,
       "name": "Вайле Коммуна",
-      "name_default": "Vejle Kommune",
+      "name_default": "Vejle Municipality",
       "native": "Vejle Kommune",
       "type": "city",
       "level": null,

@@ -7,7 +7,7 @@
     "numeric_code": "144",
     "name": "Шрі-Ланка",
     "name_default": "Sri Lanka",
-    "native": "śrī laṃkāva",
+    "native": "ශ්‍රී ලංකාව",
     "capital": "Colombo",
     "phonecode": "94",
     "currency": "LKR",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q612614",
     "country_code": "LK"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66509,
+      "name": "Міхінтале",
+      "name_default": "Mihintale",
+      "native": "මහිනතේල්",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 5000,
+      "latitude": "8.35930000",
+      "longitude": "80.51030000",
+      "timezone": "Asia/Colombo",
+      "wikiDataId": null,
+      "country_code": "LK",
+      "state_code": "71",
+      "state_id": 2816,
+      "country_id": 208
+    }
+  ]
 }

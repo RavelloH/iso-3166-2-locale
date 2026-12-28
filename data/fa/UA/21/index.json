@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,7 +57,7 @@
     "population": 1244476,
     "latitude": "48.29536640",
     "longitude": "23.44660920",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q170213",
     "country_code": "UA"
   },
@@ -725,6 +711,24 @@
       "country_id": 230
     },
     {
+      "id": 110040,
+      "name": "منطقه میژیریا",
+      "name_default": "Mizhhiria Raion",
+      "native": "Міжгірський район",
+      "type": "district",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "48.58333000",
+      "longitude": "23.50000000",
+      "timezone": "Europe/Kyiv",
+      "wikiDataId": "Q277170",
+      "country_code": "UA",
+      "state_code": "21",
+      "state_id": 4670,
+      "country_id": 230
+    },
+    {
       "id": 110039,
       "name": "میژیریا",
       "name_default": "Mizhhirya",
@@ -737,24 +741,6 @@
       "longitude": "23.50563000",
       "timezone": "Europe/Kyiv",
       "wikiDataId": "Q261418",
-      "country_code": "UA",
-      "state_code": "21",
-      "state_id": 4670,
-      "country_id": 230
-    },
-    {
-      "id": 110040,
-      "name": "منطقه میژیریا",
-      "name_default": "Mizhhirya Raion",
-      "native": "Міжгірський район",
-      "type": "district",
-      "level": null,
-      "parent_id": null,
-      "population": 9567,
-      "latitude": "48.58333000",
-      "longitude": "23.50000000",
-      "timezone": "Europe/Kyiv",
-      "wikiDataId": "Q277170",
       "country_code": "UA",
       "state_code": "21",
       "state_id": 4670,
@@ -1032,7 +1018,7 @@
     },
     {
       "id": 110334,
-      "name": "پایلیپت‌ها",
+      "name": "Pylypets",
       "name_default": "Pylypets",
       "native": "Пилипець",
       "type": "city",
@@ -1384,7 +1370,7 @@
       "latitude": "48.23187000",
       "longitude": "22.74591000",
       "timezone": "Europe/Kyiv",
-      "wikiDataId": null,
+      "wikiDataId": "Q831420",
       "country_code": "UA",
       "state_code": "21",
       "state_id": 4670,

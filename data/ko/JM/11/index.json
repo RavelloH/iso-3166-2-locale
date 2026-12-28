@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -85,7 +85,7 @@
       "latitude": "18.22985000",
       "longitude": "-77.74816000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q4672706",
       "country_code": "JM",
       "state_code": "11",
       "state_id": 3743,
@@ -365,7 +365,7 @@
       "id": 62534,
       "name": "엘더슬리",
       "name_default": "Elderslie",
-      "native": "EldersLie",
+      "native": "Elderslie",
       "type": "locality",
       "level": "2",
       "parent_id": null,
@@ -453,7 +453,7 @@
     },
     {
       "id": 62651,
-      "name": "네덜란드",
+      "name": "Holland",
       "name_default": "Holland",
       "native": "Holland",
       "type": "locality",
@@ -489,7 +489,7 @@
     },
     {
       "id": 62682,
-      "name": "접합",
+      "name": "Junction",
       "name_default": "Junction",
       "native": "Junction",
       "type": "town",
@@ -561,7 +561,7 @@
     },
     {
       "id": 62739,
-      "name": "구더기",
+      "name": "Maggotty",
       "name_default": "Maggotty",
       "native": "Maggotty",
       "type": "locality",
@@ -615,7 +615,7 @@
     },
     {
       "id": 62771,
-      "name": "중간 구역",
+      "name": "Middle Quarters",
       "name_default": "Middle Quarters",
       "native": "Middle Quarters",
       "type": "locality",
@@ -633,7 +633,7 @@
     },
     {
       "id": 62805,
-      "name": "산허리",
+      "name": "Mountainside",
       "name_default": "Mountainside",
       "native": "Mountainside",
       "type": "locality",
@@ -795,7 +795,7 @@
     },
     {
       "id": 62877,
-      "name": "후추",
+      "name": "Pepper",
       "name_default": "Pepper",
       "native": "Pepper",
       "type": "city",
@@ -831,7 +831,7 @@
     },
     {
       "id": 62889,
-      "name": "연못가",
+      "name": "Pondside",
       "name_default": "Pondside",
       "native": "Pondside",
       "type": "locality",
@@ -903,7 +903,7 @@
     },
     {
       "id": 62923,
-      "name": "퇴직",
+      "name": "Retirement",
       "name_default": "Retirement",
       "native": "Retirement",
       "type": "locality",

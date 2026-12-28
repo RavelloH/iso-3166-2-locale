@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -336,7 +301,7 @@
     },
     {
       "id": 16172,
-      "name": "سلسلة جبال أربتوس",
+      "name": "Arbutus Ridge",
       "name_default": "Arbutus Ridge",
       "native": "Arbutus Ridge",
       "type": "locality",
@@ -516,7 +481,7 @@
     },
     {
       "id": 16288,
-      "name": "الأرز",
+      "name": "Cedar",
       "name_default": "Cedar",
       "native": "Cedar",
       "type": "city",
@@ -580,7 +545,7 @@
       "latitude": "48.91633000",
       "longitude": "-123.71937000",
       "timezone": "America/Vancouver",
-      "wikiDataId": null,
+      "wikiDataId": "Q988668",
       "country_code": "CA",
       "state_code": "BC",
       "state_id": 875,
@@ -706,7 +671,7 @@
       "latitude": "48.73366000",
       "longitude": "-123.61739000",
       "timezone": "America/Vancouver",
-      "wikiDataId": null,
+      "wikiDataId": "Q22702484",
       "country_code": "CA",
       "state_code": "BC",
       "state_id": 875,
@@ -948,7 +913,7 @@
     },
     {
       "id": 16414,
-      "name": "رياح عادلة",
+      "name": "Fairwinds",
       "name_default": "Fairwinds",
       "native": "Fairwinds",
       "type": "city",
@@ -1038,7 +1003,7 @@
     },
     {
       "id": 16442,
-      "name": "الخور الفرنسي",
+      "name": "French Creek",
       "name_default": "French Creek",
       "native": "French Creek",
       "type": "city",
@@ -1542,7 +1507,7 @@
     },
     {
       "id": 16696,
-      "name": "مهمة",
+      "name": "ميشن",
       "name_default": "Mission",
       "native": "Mission",
       "type": "city",
@@ -2208,7 +2173,7 @@
     },
     {
       "id": 17017,
-      "name": "ذراع السلمون",
+      "name": "Salmon Arm",
       "name_default": "Salmon Arm",
       "native": "Salmon Arm",
       "type": "city",
@@ -2298,7 +2263,7 @@
     },
     {
       "id": 17047,
-      "name": "ستة أميال",
+      "name": "Six Mile",
       "name_default": "Six Mile",
       "native": "Six Mile",
       "type": "city",
@@ -2370,7 +2335,7 @@
     },
     {
       "id": 17060,
-      "name": "خشب السبار",
+      "name": "Sparwood",
       "name_default": "Sparwood",
       "native": "Sparwood",
       "type": "city",
@@ -2604,7 +2569,7 @@
     },
     {
       "id": 17168,
-      "name": "بستان الجوز",
+      "name": "Walnut Grove",
       "name_default": "Walnut Grove",
       "native": "Walnut Grove",
       "type": "city",

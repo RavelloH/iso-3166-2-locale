@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -216,9 +216,9 @@
     "iso2": "CU",
     "iso3166_2": "RU-CU",
     "fips_code": "16",
-    "name": "چوواشی",
-    "name_default": "Chuvash",
-    "native": "чувашский",
+    "name": "چواشستان",
+    "name_default": "Chuvashia",
+    "native": "Чувашия",
     "type": "republic",
     "level": "1",
     "parent_id": null,
@@ -278,7 +278,7 @@
       "latitude": "56.01235000",
       "longitude": "47.55615000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q31892861",
+      "wikiDataId": "Q13203277",
       "country_code": "RU",
       "state_code": "CU",
       "state_id": 1914,
@@ -322,8 +322,8 @@
     },
     {
       "id": 98127,
-      "name": "Cheboksarskiy Rayon",
-      "name_default": "Cheboksarskiy Rayon",
+      "name": "Cheboksarsky District",
+      "name_default": "Cheboksarsky District",
       "native": "Чебоксарский район",
       "type": "county",
       "level": null,
@@ -414,7 +414,7 @@
       "id": 99076,
       "name": "کیریا",
       "name_default": "Kirya",
-      "native": "Кирья",
+      "native": "Киря",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -422,7 +422,7 @@
       "latitude": "55.08102000",
       "longitude": "46.86091000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q35696602",
+      "wikiDataId": "Q4221940",
       "country_code": "RU",
       "state_code": "CU",
       "state_id": 1914,
@@ -548,7 +548,7 @@
       "latitude": "55.96430000",
       "longitude": "46.77430000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q35733769",
+      "wikiDataId": "Q2038484",
       "country_code": "RU",
       "state_code": "CU",
       "state_id": 1914,
@@ -620,7 +620,7 @@
       "latitude": "54.88663000",
       "longitude": "47.51893000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q37957790",
+      "wikiDataId": "Q2038936",
       "country_code": "RU",
       "state_code": "CU",
       "state_id": 1914,
@@ -647,7 +647,7 @@
     {
       "id": 101346,
       "name": "شهرستان شومرلینسکی",
-      "name_default": "Shumerlinskiy Rayon",
+      "name_default": "Shumerlinsky District",
       "native": "Шумерлинский район",
       "type": "city",
       "level": null,
@@ -700,8 +700,8 @@
     },
     {
       "id": 102081,
-      "name": "Urmarskiy Rayon",
-      "name_default": "Urmarskiy Rayon",
+      "name": "Urmarsky District",
+      "name_default": "Urmarsky District",
       "native": "Урмарский район",
       "type": "city",
       "level": null,
@@ -772,8 +772,8 @@
     },
     {
       "id": 102460,
-      "name": "Yadrinskiy Rayon",
-      "name_default": "Yadrinskiy Rayon",
+      "name": "Yadrinsky District",
+      "name_default": "Yadrinsky District",
       "native": "Ядринский район",
       "type": "city",
       "level": null,
@@ -826,8 +826,8 @@
     },
     {
       "id": 102488,
-      "name": "Yantikovskiy Rayon",
-      "name_default": "Yantikovskiy Rayon",
+      "name": "Yantikovsky District",
+      "name_default": "Yantikovsky District",
       "native": "Янтиковский район",
       "type": "county",
       "level": null,

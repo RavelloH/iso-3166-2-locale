@@ -12,7 +12,7 @@
     "phonecode": "994",
     "currency": "AZN",
     "currency_name": "Azerbaijani manat",
-    "currency_symbol": "m",
+    "currency_symbol": "₼",
     "tld": ".az",
     "population": 10241722,
     "gdp": 78870,
@@ -43,7 +43,7 @@
     "fips_code": "70",
     "name": "Kengerli",
     "name_default": "Kangarli",
-    "native": "Kangarli",
+    "native": "Kəngərli",
     "type": "district",
     "level": "2",
     "parent_id": "562",
@@ -54,5 +54,42 @@
     "wikiDataId": "Q734030",
     "country_code": "AZ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 8206,
+      "name": "Çalxanqala",
+      "name_default": "Çalxanqala",
+      "native": "Çalxanqala",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 2140,
+      "latitude": "39.44167000",
+      "longitude": "45.28333000",
+      "timezone": "Asia/Baku",
+      "wikiDataId": "Q4739286",
+      "country_code": "AZ",
+      "state_code": "KAN",
+      "state_id": 567,
+      "country_id": 16
+    },
+    {
+      "id": 8157,
+      "name": "Kıvrak",
+      "name_default": "Givrag",
+      "native": "Qıvraq",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "39.39939000",
+      "longitude": "45.11513000",
+      "timezone": "Asia/Baku",
+      "wikiDataId": "Q1849093",
+      "country_code": "AZ",
+      "state_code": "KAN",
+      "state_id": 567,
+      "country_id": 16
+    }
+  ]
 }

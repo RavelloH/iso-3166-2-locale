@@ -51,7 +51,7 @@
     "latitude": "57.14971700",
     "longitude": "-2.09427800",
     "timezone": "Europe/London",
-    "wikiDataId": "Q36405",
+    "wikiDataId": "Q62274582",
     "country_code": "GB"
   },
   "cities": [
@@ -75,7 +75,7 @@
     },
     {
       "id": 49125,
-      "name": "Бухта",
+      "name": "Cove",
       "name_default": "Cove",
       "native": "Cove",
       "type": "city",
@@ -158,24 +158,6 @@
       "longitude": "-2.24099000",
       "timezone": "Europe/London",
       "wikiDataId": "Q1755428",
-      "country_code": "GB",
-      "state_code": "ABE",
-      "state_id": 2463,
-      "country_id": 232
-    },
-    {
-      "id": 50716,
-      "name": "Ньюмачер",
-      "name_default": "Newmacher",
-      "native": "Newmacher",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 2510,
-      "latitude": "57.26667000",
-      "longitude": "-2.18333000",
-      "timezone": "Europe/London",
-      "wikiDataId": "Q1009979",
       "country_code": "GB",
       "state_code": "ABE",
       "state_id": 2463,

@@ -43,7 +43,7 @@
     "fips_code": "07",
     "name": "Noord-Savo",
     "name_default": "Northern Savonia",
-    "native": "Pohjois -Savonia",
+    "native": "Pohjois-Savo",
     "type": "region",
     "level": "1",
     "parent_id": null,
@@ -55,6 +55,24 @@
     "country_code": "FI"
   },
   "cities": [
+    {
+      "id": 38800,
+      "name": "Joroinen",
+      "name_default": "Joroinen",
+      "native": "Joroinen",
+      "type": "adm3",
+      "level": null,
+      "parent_id": null,
+      "population": 4590,
+      "latitude": "62.17823000",
+      "longitude": "27.83165000",
+      "timezone": "Europe/Helsinki",
+      "wikiDataId": "Q1641672",
+      "country_code": "FI",
+      "state_code": "15",
+      "state_id": 1503,
+      "country_id": 74
+    },
     {
       "id": 164713,
       "name": "Kuopio",

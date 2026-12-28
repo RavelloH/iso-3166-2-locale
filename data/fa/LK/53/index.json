@@ -7,7 +7,7 @@
     "numeric_code": "144",
     "name": "سری‌لانکا",
     "name_default": "Sri Lanka",
-    "native": "śrī laṃkāva",
+    "native": "ශ්‍රී ලංකාව",
     "capital": "Colombo",
     "phonecode": "94",
     "currency": "LKR",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q1493318",
     "country_code": "LK"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66534,
+      "name": "ینکومالی",
+      "name_default": "Trincomalee",
+      "native": "ත්රිකුණාමලය",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 99135,
+      "latitude": "8.57780000",
+      "longitude": "81.22890000",
+      "timezone": "Asia/Colombo",
+      "wikiDataId": "Q323873",
+      "country_code": "LK",
+      "state_code": "53",
+      "state_id": 2795,
+      "country_id": 208
+    }
+  ]
 }

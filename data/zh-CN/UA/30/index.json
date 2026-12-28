@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,7 +57,7 @@
     "population": null,
     "latitude": "50.45010000",
     "longitude": "30.52340000",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q1899",
     "country_code": "UA"
   },
@@ -97,7 +83,7 @@
     {
       "id": 109541,
       "name": "德斯尼亚斯基区",
-      "name_default": "Desnyans’kyy Rayon",
+      "name_default": "Desnianskyi District",
       "native": "Деснянський район",
       "type": "section",
       "level": null,
@@ -115,7 +101,7 @@
     {
       "id": 109550,
       "name": "第聂伯区",
-      "name_default": "Dnipro Raion",
+      "name_default": "Dniprovskyi District",
       "native": "Дніпровський район",
       "type": "district",
       "level": null,
@@ -187,7 +173,7 @@
     {
       "id": 110286,
       "name": "波迪尔斯基区",
-      "name_default": "Podil’s’kyy Rayon",
+      "name_default": "Podilskyi District",
       "native": "Подільський район",
       "type": "historical",
       "level": null,
@@ -205,7 +191,7 @@
     {
       "id": 110442,
       "name": "舍甫琴基夫斯基区",
-      "name_default": "Shevchenkivs’kyy Rayon",
+      "name_default": "Shevchenkivskyi District",
       "native": "Шевченківський район",
       "type": "city",
       "level": null,
@@ -223,7 +209,7 @@
     {
       "id": 110507,
       "name": "索洛米扬卡·拉永",
-      "name_default": "Solomianka Rayon",
+      "name_default": "Solomianskyi District",
       "native": "Солом'янський район",
       "type": "city",
       "level": null,
@@ -240,8 +226,8 @@
     },
     {
       "id": 110580,
-      "name": "圣地",
-      "name_default": "Svyatoshyns’kyy Rayon",
+      "name": "斯维亚托申区",
+      "name_default": "Sviatoshynskyi District",
       "native": "Святошинський район",
       "type": "city",
       "level": null,

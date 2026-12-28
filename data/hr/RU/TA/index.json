@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -251,7 +251,7 @@
     {
       "id": 97523,
       "name": "Agryzskiy Rayon",
-      "name_default": "Agryzskiy Rayon",
+      "name_default": "Agryzsky District",
       "native": "Агрызский район",
       "type": "county",
       "level": null,
@@ -287,7 +287,7 @@
     {
       "id": 97545,
       "name": "Aksubajevski rajon",
-      "name_default": "Aksubayevskiy Rayon",
+      "name_default": "Aksubayevsky District",
       "native": "Аксубаевский район",
       "type": "city",
       "level": null,
@@ -323,7 +323,7 @@
     {
       "id": 97547,
       "name": "Aktanyški rajon",
-      "name_default": "Aktanyshskiy Rayon",
+      "name_default": "Aktanyshsky District",
       "native": "Актанышский район",
       "type": "city",
       "level": null,
@@ -357,24 +357,6 @@
       "country_id": 182
     },
     {
-      "id": 97607,
-      "name": "Al'keyevskiy Rayon",
-      "name_default": "Al’keyevskiy Rayon",
-      "native": "Алькеевский район",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": null,
-      "latitude": "54.91667000",
-      "longitude": "50.00000000",
-      "timezone": "Europe/Moscow",
-      "wikiDataId": "Q2988077",
-      "country_code": "RU",
-      "state_code": "TA",
-      "state_id": 1861,
-      "country_id": 182
-    },
-    {
       "id": 97608,
       "name": "Al’met’yevsk",
       "name_default": "Al’met’yevsk",
@@ -393,18 +375,18 @@
       "country_id": 182
     },
     {
-      "id": 97609,
-      "name": "Al'met'jevski rajon",
-      "name_default": "Al’met’yevskiy Rayon",
-      "native": "Альметьевский район",
-      "type": "city",
+      "id": 97582,
+      "name": "Alekseyevskoye",
+      "name_default": "Alekseyevskoye",
+      "native": "Алексеевское",
+      "type": "adm2",
       "level": null,
       "parent_id": null,
-      "population": null,
-      "latitude": "54.91667000",
-      "longitude": "52.41667000",
+      "population": 1,
+      "latitude": "55.30706000",
+      "longitude": "50.11353000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q2723449",
+      "wikiDataId": "Q287401",
       "country_code": "RU",
       "state_code": "TA",
       "state_id": 1861,
@@ -413,7 +395,7 @@
     {
       "id": 97581,
       "name": "Aleksejevski rajon",
-      "name_default": "Alekseyevskiy Rayon",
+      "name_default": "Alexeyevsky District",
       "native": "Алексеевский район",
       "type": "city",
       "level": null,
@@ -429,18 +411,36 @@
       "country_id": 182
     },
     {
-      "id": 97582,
-      "name": "Alekseyevskoye",
-      "name_default": "Alekseyevskoye",
-      "native": "Алексеевское",
-      "type": "adm2",
+      "id": 97607,
+      "name": "Al'keyevskiy Rayon",
+      "name_default": "Alkeyevsky District",
+      "native": "Алькеевский район",
+      "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 1,
-      "latitude": "55.30706000",
-      "longitude": "50.11353000",
+      "population": null,
+      "latitude": "54.91667000",
+      "longitude": "50.00000000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q287401",
+      "wikiDataId": "Q2988077",
+      "country_code": "RU",
+      "state_code": "TA",
+      "state_id": 1861,
+      "country_id": 182
+    },
+    {
+      "id": 97609,
+      "name": "Al'met'jevski rajon",
+      "name_default": "Almetyevsky District",
+      "native": "Альметьевский район",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "54.91667000",
+      "longitude": "52.41667000",
+      "timezone": "Europe/Moscow",
+      "wikiDataId": "Q2723449",
       "country_code": "RU",
       "state_code": "TA",
       "state_id": 1861,
@@ -467,7 +467,7 @@
     {
       "id": 97648,
       "name": "Apastovskiy Rayon",
-      "name_default": "Apastovskiy Rayon",
+      "name_default": "Apastovsky District",
       "native": "Апастовский район",
       "type": "city",
       "level": null,
@@ -503,7 +503,7 @@
     {
       "id": 97682,
       "name": "Arskiy Rayon",
-      "name_default": "Arskiy Rayon",
+      "name_default": "Arsky District",
       "native": "Арский район",
       "type": "city",
       "level": null,
@@ -521,7 +521,7 @@
     {
       "id": 97716,
       "name": "Atninskiy Rayon",
-      "name_default": "Atninskiy Rayon",
+      "name_default": "Atninsky District",
       "native": "Атнинский район",
       "type": "area",
       "level": null,
@@ -575,7 +575,7 @@
     {
       "id": 97733,
       "name": "Aznakajevski rajon",
-      "name_default": "Aznakayevskiy Rayon",
+      "name_default": "Aznakayevsky District",
       "native": "Азнакаевский район",
       "type": "city",
       "level": null,
@@ -611,7 +611,7 @@
     {
       "id": 97781,
       "name": "Baltasinskiy Rayon",
-      "name_default": "Baltasinskiy Rayon",
+      "name_default": "Baltasinsky District",
       "native": "Балтасинский район",
       "type": "city",
       "level": null,
@@ -629,7 +629,7 @@
     {
       "id": 97818,
       "name": "Bavlinskiy Rayon",
-      "name_default": "Bavlinskiy Rayon",
+      "name_default": "Bavlinsky District",
       "native": "Бавлинский район",
       "type": "area",
       "level": null,
@@ -720,7 +720,7 @@
       "id": 165489,
       "name": "Bol’shaya Atnya",
       "name_default": "Bol’shaya Atnya",
-      "native": "Олы Әтнә",
+      "native": "Большая Атня",
       "type": "adm2",
       "level": null,
       "parent_id": null,
@@ -773,7 +773,7 @@
     {
       "id": 98068,
       "name": "Bugulminski rajon",
-      "name_default": "Bugul’minskiy Rayon",
+      "name_default": "Bugulminsky District",
       "native": "Бугульминский район",
       "type": "city",
       "level": null,
@@ -809,7 +809,7 @@
     {
       "id": 98072,
       "name": "Buinski rajon",
-      "name_default": "Buinskiy Rayon",
+      "name_default": "Buinsky District",
       "native": "Буинский район",
       "type": "city",
       "level": null,
@@ -845,7 +845,7 @@
     {
       "id": 98152,
       "name": "Čeremšanski rajon",
-      "name_default": "Cheremshanskiy Rayon",
+      "name_default": "Cheremshansky District",
       "native": "Черемшанский район",
       "type": "city",
       "level": null,
@@ -881,7 +881,7 @@
     {
       "id": 98201,
       "name": "Čistopoljski rajon",
-      "name_default": "Chistopol’skiy Rayon",
+      "name_default": "Chistopolsky District",
       "native": "Чистопольский район",
       "type": "city",
       "level": null,
@@ -899,7 +899,7 @@
     {
       "id": 98327,
       "name": "Drozhzhanovskiy Rayon",
-      "name_default": "Drozhzhanovskiy Rayon",
+      "name_default": "Drozhzhanovsky District",
       "native": "Дрожжановский район",
       "type": "city",
       "level": null,
@@ -1034,7 +1034,7 @@
       "latitude": "55.83333000",
       "longitude": "48.50000000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q21639766",
+      "wikiDataId": "Q128478529",
       "country_code": "RU",
       "state_code": "TA",
       "state_id": 1861,
@@ -1043,7 +1043,7 @@
     {
       "id": 98827,
       "name": "Kamsko-Ustinski rajon",
-      "name_default": "Kamsko-Ust’inskiy Rayon",
+      "name_default": "Kamsko-Ustyinsky District",
       "native": "Камско-Устьинский район",
       "type": "city",
       "level": null,
@@ -1079,7 +1079,7 @@
     {
       "id": 98918,
       "name": "Kajbitski rajon",
-      "name_default": "Kaybitskiy Rayon",
+      "name_default": "Kaybitsky District",
       "native": "Кайбицкий район",
       "type": "city",
       "level": null,
@@ -1133,7 +1133,7 @@
     {
       "id": 99426,
       "name": "Kukmorski rajon",
-      "name_default": "Kukmorskiy Rayon",
+      "name_default": "Kukmorsky District",
       "native": "Кукморский район",
       "type": "city",
       "level": null,
@@ -1187,7 +1187,7 @@
     {
       "id": 99536,
       "name": "Laiševski rajon",
-      "name_default": "Laishevskiy Rayon",
+      "name_default": "Laishevsky District",
       "native": "Лаишевский район",
       "type": "city",
       "level": null,
@@ -1223,7 +1223,7 @@
     {
       "id": 99567,
       "name": "Lenjinogorski rajon",
-      "name_default": "Leninogorskiy Rayon",
+      "name_default": "Leninogorsky District",
       "native": "Лениногорский район",
       "type": "city",
       "level": null,
@@ -1277,7 +1277,7 @@
     {
       "id": 99775,
       "name": "Mamadyški rajon",
-      "name_default": "Mamadyshskiy Rayon",
+      "name_default": "Mamadyshsky District",
       "native": "Мамадышский район",
       "type": "city",
       "level": null,
@@ -1313,7 +1313,7 @@
     {
       "id": 99865,
       "name": "Mendeleyevskiy Rayon",
-      "name_default": "Mendeleyevskiy Rayon",
+      "name_default": "Mendeleyevsky District",
       "native": "Менделеевский район",
       "type": "city",
       "level": null,
@@ -1349,7 +1349,7 @@
     {
       "id": 99867,
       "name": "Menzelinski rajon",
-      "name_default": "Menzelinskiy Rayon",
+      "name_default": "Menzelinsky District",
       "native": "Мензелинский район",
       "type": "city",
       "level": null,
@@ -1385,7 +1385,7 @@
     {
       "id": 100021,
       "name": "Musljumovski rajon",
-      "name_default": "Muslyumovskiy Rayon",
+      "name_default": "Muslyumovsky District",
       "native": "Муслюмовский район",
       "type": "city",
       "level": null,
@@ -1439,7 +1439,7 @@
     {
       "id": 100156,
       "name": "Nižnjekamski rajon",
-      "name_default": "Nizhnekamskiy Rayon",
+      "name_default": "Nizhnekamsky District",
       "native": "Нижнекамский район",
       "type": "city",
       "level": null,
@@ -1511,7 +1511,7 @@
     {
       "id": 100301,
       "name": "Novosheshminskiy Rayon",
-      "name_default": "Novosheshminskiy Rayon",
+      "name_default": "Novosheshminsky District",
       "native": "Новошешминский район",
       "type": "area",
       "level": null,
@@ -1547,7 +1547,7 @@
     {
       "id": 100371,
       "name": "Nurlatski rajon",
-      "name_default": "Nurlatskiy rayon",
+      "name_default": "Nurlatsky District",
       "native": "Нурлатский район",
       "type": "city",
       "level": null,
@@ -1583,7 +1583,7 @@
     {
       "id": 100641,
       "name": "Pestrečinski rajon",
-      "name_default": "Pestrechinskiy Rayon",
+      "name_default": "Pestrechinsky District",
       "native": "Пестречинский район",
       "type": "city",
       "level": null,
@@ -1655,8 +1655,8 @@
     {
       "id": 101051,
       "name": "Ribno-Slobodski rajon",
-      "name_default": "Rybno-Slobodskiy Rayon",
-      "native": "Рыбно-Слободской район",
+      "name_default": "Rybno-Slobodsky District",
+      "native": "Рыбно-Слободский район",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -1673,7 +1673,7 @@
     {
       "id": 101061,
       "name": "Sabinskiy Rayon",
-      "name_default": "Sabinskiy Rayon",
+      "name_default": "Sabinsky District",
       "native": "Сабинский район",
       "type": "city",
       "level": null,
@@ -1709,7 +1709,7 @@
     {
       "id": 101121,
       "name": "Sarmanovskiy Rayon",
-      "name_default": "Sarmanovskiy Rayon",
+      "name_default": "Sarmanovsky District",
       "native": "Сармановский район",
       "type": "city",
       "level": null,
@@ -1763,7 +1763,7 @@
     {
       "id": 101531,
       "name": "Spaski rajon",
-      "name_default": "Spasskiy Rayon",
+      "name_default": "Spassky District",
       "native": "Спасский район",
       "type": "city",
       "level": null,
@@ -1871,7 +1871,7 @@
     {
       "id": 101843,
       "name": "Tetyushskiy Rayon",
-      "name_default": "Tetyushskiy Rayon",
+      "name_default": "Tetyushsky District",
       "native": "Тетюшский район",
       "type": "city",
       "level": null,
@@ -1889,7 +1889,7 @@
     {
       "id": 101965,
       "name": "Tukajevski rajon",
-      "name_default": "Tukayevskiy Rayon",
+      "name_default": "Tukayevsky District",
       "native": "Тукаевский район",
       "type": "city",
       "level": null,
@@ -1925,7 +1925,7 @@
     {
       "id": 102003,
       "name": "Tjuljačinski rajon",
-      "name_default": "Tyulyachinskiy Rayon",
+      "name_default": "Tyulyachinsky District",
       "native": "Тюлячинский район",
       "type": "city",
       "level": null,
@@ -1979,7 +1979,7 @@
     {
       "id": 102243,
       "name": "Verkhneuslonski rajon",
-      "name_default": "Verkhneuslonskiy Rayon",
+      "name_default": "Verkhneuslonsky District",
       "native": "Верхнеуслонский район",
       "type": "city",
       "level": null,
@@ -2033,7 +2033,7 @@
     {
       "id": 102448,
       "name": "Visokogorski rajon",
-      "name_default": "Vysokogorskiy Rayon",
+      "name_default": "Vysokogorsky District",
       "native": "Высокогорский район",
       "type": "city",
       "level": null,
@@ -2069,7 +2069,7 @@
     {
       "id": 102533,
       "name": "Jelabuški rajon",
-      "name_default": "Yelabuzhskiy Rayon",
+      "name_default": "Yelabuzhsky District",
       "native": "Елабужский район",
       "type": "city",
       "level": null,
@@ -2087,7 +2087,7 @@
     {
       "id": 102610,
       "name": "Jutazinski rajon",
-      "name_default": "Yutazinskiy Rayon",
+      "name_default": "Yutazinsky District",
       "native": "Ютазинский район",
       "type": "city",
       "level": null,
@@ -2123,7 +2123,7 @@
     {
       "id": 102632,
       "name": "Zainski rajon",
-      "name_default": "Zainskiy Rayon",
+      "name_default": "Zainsky District",
       "native": "Заинский район",
       "type": "adm2",
       "level": null,
@@ -2133,24 +2133,6 @@
       "longitude": "52.00000000",
       "timezone": "Europe/Moscow",
       "wikiDataId": "Q2719249",
-      "country_code": "RU",
-      "state_code": "TA",
-      "state_id": 1861,
-      "country_id": 182
-    },
-    {
-      "id": 102694,
-      "name": "Zelenodolski rajon",
-      "name_default": "Zelenodol’skiy Rayon",
-      "native": "Зеленодольский район",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": null,
-      "latitude": "55.91667000",
-      "longitude": "48.75000000",
-      "timezone": "Europe/Moscow",
-      "wikiDataId": "Q2220520",
       "country_code": "RU",
       "state_code": "TA",
       "state_id": 1861,
@@ -2169,6 +2151,24 @@
       "longitude": "48.51784000",
       "timezone": "Europe/Moscow",
       "wikiDataId": "Q139743",
+      "country_code": "RU",
+      "state_code": "TA",
+      "state_id": 1861,
+      "country_id": 182
+    },
+    {
+      "id": 102694,
+      "name": "Zelenodolski rajon",
+      "name_default": "Zelenodolsky District",
+      "native": "Зеленодольский район",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "55.91667000",
+      "longitude": "48.75000000",
+      "timezone": "Europe/Moscow",
+      "wikiDataId": "Q2220520",
       "country_code": "RU",
       "state_code": "TA",
       "state_id": 1861,

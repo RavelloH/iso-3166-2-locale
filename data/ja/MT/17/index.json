@@ -54,5 +54,24 @@
     "wikiDataId": "Q426385",
     "country_code": "MT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67770,
+      "name": "アーシャ",
+      "name_default": "Ħal Għaxaq",
+      "native": "Ħal Għaxaq",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 4860,
+      "latitude": "35.84889000",
+      "longitude": "14.51667000",
+      "timezone": "Europe/Malta",
+      "wikiDataId": "Q426385",
+      "country_code": "MT",
+      "state_code": "17",
+      "state_id": 124,
+      "country_id": 135
+    }
+  ]
 }

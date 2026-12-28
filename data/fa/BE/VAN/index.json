@@ -326,6 +326,24 @@
       "country_id": 22
     },
     {
+      "id": 8730,
+      "name": "دیورن",
+      "name_default": "Deurne",
+      "native": "Deurne",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 85283,
+      "latitude": "51.22134000",
+      "longitude": "4.46595000",
+      "timezone": "Europe/Brussels",
+      "wikiDataId": null,
+      "country_code": "BE",
+      "state_code": "VAN",
+      "state_id": 1381,
+      "country_id": 22
+    },
+    {
       "id": 8742,
       "name": "دافل",
       "name_default": "Duffel",
@@ -471,7 +489,7 @@
     },
     {
       "id": 8815,
-      "name": "اینجاتوت",
+      "name": "Herenthout",
       "name_default": "Herenthout",
       "native": "Herenthout",
       "type": "municipality",
@@ -499,7 +517,7 @@
       "latitude": "51.05159000",
       "longitude": "4.88231000",
       "timezone": "Europe/Brussels",
-      "wikiDataId": "Q21767799",
+      "wikiDataId": "Q280182",
       "country_code": "BE",
       "state_code": "VAN",
       "state_id": 1381,
@@ -903,7 +921,7 @@
     },
     {
       "id": 9008,
-      "name": "پورها",
+      "name": "Puurs",
       "name_default": "Puurs",
       "native": "Puurs",
       "type": "city",

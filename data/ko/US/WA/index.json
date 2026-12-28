@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -937,7 +937,7 @@
     },
     {
       "id": 112782,
-      "name": "질레",
+      "name": "Brier",
       "name_default": "Brier",
       "native": "Brier",
       "type": "city",
@@ -1819,7 +1819,7 @@
     },
     {
       "id": 115060,
-      "name": "대형 소파",
+      "name": "Davenport",
       "name_default": "Davenport",
       "native": "Davenport",
       "type": "city",
@@ -2791,7 +2791,7 @@
     },
     {
       "id": 117339,
-      "name": "금괴",
+      "name": "Gold Bar",
       "name_default": "Gold Bar",
       "native": "Gold Bar",
       "type": "city",
@@ -2899,7 +2899,7 @@
     },
     {
       "id": 117489,
-      "name": "농군",
+      "name": "Granger",
       "name_default": "Granger",
       "native": "Granger",
       "type": "city",
@@ -2971,7 +2971,7 @@
     },
     {
       "id": 118399,
-      "name": "고지",
+      "name": "Highland",
       "name_default": "Highland",
       "native": "Highland",
       "type": "locality",
@@ -3025,7 +3025,7 @@
     },
     {
       "id": 118585,
-      "name": "집",
+      "name": "Home",
       "name_default": "Home",
       "native": "Home",
       "type": "locality",
@@ -3485,7 +3485,7 @@
       "latitude": "47.87655000",
       "longitude": "-122.26214000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": "Q1503863",
+      "wikiDataId": "Q5969560",
       "country_code": "US",
       "state_code": "WA",
       "state_id": 1462,
@@ -3565,7 +3565,7 @@
     },
     {
       "id": 120140,
-      "name": "낙엽송 길",
+      "name": "Larch Way",
       "name_default": "Larch Way",
       "native": "Larch Way",
       "type": "locality",
@@ -3711,7 +3711,7 @@
       "id": 120752,
       "name": "롱브랜치",
       "name_default": "Longbranch",
-      "native": "LongBranch",
+      "native": "Longbranch",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -3935,7 +3935,7 @@
       "latitude": "47.40176000",
       "longitude": "-122.55707000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": "Q6754097",
+      "wikiDataId": "Q5995075",
       "country_code": "US",
       "state_code": "WA",
       "state_id": 1462,
@@ -4087,7 +4087,7 @@
     },
     {
       "id": 121553,
-      "name": "벌꿀 술",
+      "name": "Mead",
       "name_default": "Mead",
       "native": "Mead",
       "type": "locality",
@@ -4195,7 +4195,7 @@
     },
     {
       "id": 121801,
-      "name": "중부 방언",
+      "name": "Midland",
       "name_default": "Midland",
       "native": "Midland",
       "type": "locality",
@@ -4825,7 +4825,7 @@
     },
     {
       "id": 123499,
-      "name": "기회",
+      "name": "Opportunity",
       "name_default": "Opportunity",
       "native": "Opportunity",
       "type": "section",
@@ -4843,7 +4843,7 @@
     },
     {
       "id": 123539,
-      "name": "과수원",
+      "name": "Orchards",
       "name_default": "Orchards",
       "native": "Orchards",
       "type": "locality",
@@ -4933,7 +4933,7 @@
     },
     {
       "id": 123707,
-      "name": "태평양",
+      "name": "Pacific",
       "name_default": "Pacific",
       "native": "Pacific",
       "type": "city",
@@ -5455,7 +5455,7 @@
     },
     {
       "id": 125032,
-      "name": "공화국",
+      "name": "Republic",
       "name_default": "Republic",
       "native": "Republic",
       "type": "city",
@@ -5815,7 +5815,7 @@
     },
     {
       "id": 126424,
-      "name": "은전나무",
+      "name": "Silver Firs",
       "name_default": "Silver Firs",
       "native": "Silver Firs",
       "type": "locality",
@@ -6005,7 +6005,7 @@
       "latitude": "47.51204000",
       "longitude": "-122.50180000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": "Q7571501",
+      "wikiDataId": "Q5405695",
       "country_code": "US",
       "state_code": "WA",
       "state_id": 1462,
@@ -6175,7 +6175,7 @@
     },
     {
       "id": 127215,
-      "name": "정상 회담",
+      "name": "Summit",
       "name_default": "Summit",
       "native": "Summit",
       "type": "locality",
@@ -6193,7 +6193,7 @@
     },
     {
       "id": 127220,
-      "name": "정상 전망",
+      "name": "Summit View",
       "name_default": "Summit View",
       "native": "Summit View",
       "type": "locality",
@@ -6311,7 +6311,7 @@
       "latitude": "47.05150000",
       "longitude": "-122.78241000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": "Q504312",
+      "wikiDataId": null,
       "country_code": "US",
       "state_code": "WA",
       "state_id": 1462,
@@ -6823,7 +6823,7 @@
     },
     {
       "id": 128460,
-      "name": "파수꾼",
+      "name": "Warden",
       "name_default": "Warden",
       "native": "Warden",
       "type": "city",
@@ -7129,7 +7129,7 @@
     },
     {
       "id": 129159,
-      "name": "흰 연어",
+      "name": "White Salmon",
       "name_default": "White Salmon",
       "native": "White Salmon",
       "type": "city",

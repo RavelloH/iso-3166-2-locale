@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 62296,
-      "name": "قلعة هوائية",
+      "name": "Airy Castle",
       "name_default": "Airy Castle",
       "native": "Airy Castle",
       "type": "locality",
@@ -93,7 +93,7 @@
     },
     {
       "id": 62311,
-      "name": "قاعة أميتي",
+      "name": "Amity Hall",
       "name_default": "Amity Hall",
       "native": "Amity Hall",
       "type": "locality",
@@ -129,7 +129,7 @@
     },
     {
       "id": 62332,
-      "name": "المعمداني",
+      "name": "Baptist",
       "name_default": "Baptist",
       "native": "Baptist",
       "type": "locality",
@@ -147,7 +147,7 @@
     },
     {
       "id": 62335,
-      "name": "نزل باركينج",
+      "name": "Barking Lodge",
       "name_default": "Barking Lodge",
       "native": "Barking Lodge",
       "type": "locality",
@@ -157,7 +157,7 @@
       "latitude": "17.89279000",
       "longitude": "-76.28922000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q15196775",
       "country_code": "JM",
       "state_code": "03",
       "state_id": 3750,
@@ -219,7 +219,7 @@
     },
     {
       "id": 62455,
-      "name": "ركن الكنيسة",
+      "name": "Church Corner",
       "name_default": "Church Corner",
       "native": "Church Corner",
       "type": "locality",
@@ -247,7 +247,7 @@
       "latitude": "17.90241000",
       "longitude": "-76.25001000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q5211762",
       "country_code": "JM",
       "state_code": "03",
       "state_id": 3750,
@@ -255,7 +255,7 @@
     },
     {
       "id": 62502,
-      "name": "قلم دانفرز",
+      "name": "Danvers Pen",
       "name_default": "Danvers Pen",
       "native": "Danvers Pen",
       "type": "locality",
@@ -291,7 +291,7 @@
     },
     {
       "id": 62524,
-      "name": "قلم دوهاني",
+      "name": "Duhaney Pen",
       "name_default": "Duhaney Pen",
       "native": "Duhaney Pen",
       "type": "locality",
@@ -327,7 +327,7 @@
     },
     {
       "id": 62535,
-      "name": "أحد عشر ميلاً",
+      "name": "Eleven Miles",
       "name_default": "Eleven Miles",
       "native": "Eleven Miles",
       "type": "locality",
@@ -351,7 +351,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2895,
+      "population": null,
       "latitude": "17.94055000",
       "longitude": "-76.51169000",
       "timezone": "America/Jamaica",
@@ -417,7 +417,7 @@
     },
     {
       "id": 62639,
-      "name": "حقل القش",
+      "name": "Hayfield",
       "name_default": "Hayfield",
       "native": "Hayfield",
       "type": "locality",
@@ -435,7 +435,7 @@
     },
     {
       "id": 62649,
-      "name": "التل",
+      "name": "Hillside",
       "name_default": "Hillside",
       "native": "Hillside",
       "type": "locality",
@@ -489,7 +489,7 @@
     },
     {
       "id": 62680,
-      "name": "قلم جونز",
+      "name": "Jones Pen",
       "name_default": "Jones Pen",
       "native": "Jones Pen",
       "type": "locality",
@@ -507,7 +507,7 @@
     },
     {
       "id": 62706,
-      "name": "قاعة ليث",
+      "name": "Leith Hall",
       "name_default": "Leith Hall",
       "native": "Leith Hall",
       "type": "locality",
@@ -651,13 +651,13 @@
     },
     {
       "id": 62850,
-      "name": "كتيب",
+      "name": "Pamphret",
       "name_default": "Pamphret",
       "native": "Pamphret",
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2895,
+      "population": null,
       "latitude": "17.87570000",
       "longitude": "-76.51736000",
       "timezone": "America/Jamaica",
@@ -669,7 +669,7 @@
     },
     {
       "id": 62869,
-      "name": "شجرة الكمثرى",
+      "name": "Pear Tree",
       "name_default": "Pear Tree",
       "native": "Pear Tree",
       "type": "city",
@@ -687,13 +687,13 @@
     },
     {
       "id": 62891,
-      "name": "ركن الفقراء",
+      "name": "Poormans Corner",
       "name_default": "Poormans Corner",
       "native": "Poormans Corner",
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2634,
+      "population": null,
       "latitude": "17.89152000",
       "longitude": "-76.58351000",
       "timezone": "America/Jamaica",
@@ -723,7 +723,7 @@
     },
     {
       "id": 62907,
-      "name": "احتمال",
+      "name": "Prospect",
       "name_default": "Prospect",
       "native": "Prospect",
       "type": "locality",
@@ -741,7 +741,7 @@
     },
     {
       "id": 62912,
-      "name": "نزهة",
+      "name": "Ramble",
       "name_default": "Ramble",
       "native": "Ramble",
       "type": "city",
@@ -759,7 +759,7 @@
     },
     {
       "id": 62925,
-      "name": "تراجع",
+      "name": "Retreat",
       "name_default": "Retreat",
       "native": "Retreat",
       "type": "locality",
@@ -795,7 +795,7 @@
     },
     {
       "id": 62936,
-      "name": "رأس النهر",
+      "name": "River Head",
       "name_default": "River Head",
       "native": "River Head",
       "type": "locality",
@@ -957,7 +957,7 @@
     },
     {
       "id": 63099,
-      "name": "القاعة البيضاء",
+      "name": "White Hall",
       "name_default": "White Hall",
       "native": "White Hall",
       "type": "locality",
@@ -975,7 +975,7 @@
     },
     {
       "id": 63101,
-      "name": "الخيول البيضاء",
+      "name": "White Horses",
       "name_default": "White Horses",
       "native": "White Horses",
       "type": "locality",

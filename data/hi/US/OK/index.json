@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -239,7 +239,7 @@
     "fips_code": "40",
     "name": "ओकलाहोमा",
     "name_default": "Oklahoma",
-    "native": "Oklahola",
+    "native": "Oklahoma",
     "type": "state",
     "level": "1",
     "parent_id": null,
@@ -343,7 +343,7 @@
     },
     {
       "id": 111374,
-      "name": "सींग",
+      "name": "Antlers",
       "name_default": "Antlers",
       "native": "Antlers",
       "type": "city",
@@ -505,7 +505,7 @@
     },
     {
       "id": 111994,
-      "name": "ऊदबिलाव",
+      "name": "Beaver",
       "name_default": "Beaver",
       "native": "Beaver",
       "type": "town",
@@ -523,7 +523,7 @@
     },
     {
       "id": 112045,
-      "name": "भीख मांगना",
+      "name": "Beggs",
       "name_default": "Beggs",
       "native": "Beggs",
       "type": "city",
@@ -667,7 +667,7 @@
     },
     {
       "id": 112702,
-      "name": "चूर करना",
+      "name": "Bray",
       "name_default": "Bray",
       "native": "Bray",
       "type": "town",
@@ -721,7 +721,7 @@
     },
     {
       "id": 112842,
-      "name": "टूटा हुआ धनुष",
+      "name": "Broken Bow",
       "name_default": "Broken Bow",
       "native": "Broken Bow",
       "type": "city",
@@ -739,7 +739,7 @@
     },
     {
       "id": 113008,
-      "name": "भैंस",
+      "name": "Buffalo",
       "name_default": "Buffalo",
       "native": "Buffalo",
       "type": "town",
@@ -919,7 +919,7 @@
     },
     {
       "id": 113729,
-      "name": "दुकानदार",
+      "name": "Chandler",
       "name_default": "Chandler",
       "native": "Chandler",
       "type": "city",
@@ -991,7 +991,7 @@
     },
     {
       "id": 113925,
-      "name": "Cheyenne",
+      "name": "शायन",
       "name_default": "Cheyenne",
       "native": "Cheyenne",
       "type": "town",
@@ -1207,7 +1207,7 @@
     },
     {
       "id": 114523,
-      "name": "व्यापार",
+      "name": "Commerce",
       "name_default": "Commerce",
       "native": "Commerce",
       "type": "city",
@@ -1783,7 +1783,7 @@
     },
     {
       "id": 117392,
-      "name": "अच्छी ठीक है",
+      "name": "Goodwell",
       "name_default": "Goodwell",
       "native": "Goodwell",
       "type": "town",
@@ -1819,7 +1819,7 @@
     },
     {
       "id": 117754,
-      "name": "कुंज",
+      "name": "Grove",
       "name_default": "Grove",
       "native": "Grove",
       "type": "city",
@@ -2125,7 +2125,7 @@
     },
     {
       "id": 118628,
-      "name": "पतुरिया",
+      "name": "Hooker",
       "name_default": "Hooker",
       "native": "Hooker",
       "type": "city",
@@ -2197,7 +2197,7 @@
     },
     {
       "id": 119153,
-      "name": "नीलकंठ",
+      "name": "Jay",
       "name_default": "Jay",
       "native": "Jay",
       "type": "city",
@@ -2251,7 +2251,7 @@
     },
     {
       "id": 119344,
-      "name": "न्याय",
+      "name": "Justice",
       "name_default": "Justice",
       "native": "Justice",
       "type": "locality",
@@ -2341,7 +2341,7 @@
     },
     {
       "id": 119622,
-      "name": "किन्टाल",
+      "name": "Kingston",
       "name_default": "Kingston",
       "native": "Kingston",
       "type": "town",
@@ -2773,7 +2773,7 @@
     },
     {
       "id": 121691,
-      "name": "मध्याह्न",
+      "name": "Meridian",
       "name_default": "Meridian",
       "native": "Meridian",
       "type": "city",
@@ -2899,7 +2899,7 @@
     },
     {
       "id": 122325,
-      "name": "टीले",
+      "name": "Mounds",
       "name_default": "Mounds",
       "native": "Mounds",
       "type": "town",
@@ -2953,7 +2953,7 @@
     },
     {
       "id": 122515,
-      "name": "अमेरिका देश का जंगली घोड़ा",
+      "name": "Mustang",
       "name_default": "Mustang",
       "native": "Mustang",
       "type": "city",
@@ -3061,7 +3061,7 @@
     },
     {
       "id": 122916,
-      "name": "महान",
+      "name": "Noble",
       "name_default": "Noble",
       "native": "Noble",
       "type": "city",
@@ -3261,7 +3261,7 @@
       "id": 123492,
       "name": "ओलोगाह",
       "name_default": "Oologah",
-      "native": "OOLOGAH",
+      "native": "Oologah",
       "type": "town",
       "level": "3",
       "parent_id": null,
@@ -3367,7 +3367,7 @@
     },
     {
       "id": 123934,
-      "name": "जिस के पास बंधक रखा जाता है",
+      "name": "Pawnee",
       "name_default": "Pawnee",
       "native": "Pawnee",
       "type": "city",
@@ -3439,7 +3439,7 @@
     },
     {
       "id": 124270,
-      "name": "गुलाबी",
+      "name": "पिंक",
       "name_default": "Pink",
       "native": "Pink",
       "type": "town",
@@ -3835,7 +3835,7 @@
     },
     {
       "id": 126822,
-      "name": "विग",
+      "name": "Spencer",
       "name_default": "Spencer",
       "native": "Spencer",
       "type": "city",
@@ -4285,7 +4285,7 @@
     },
     {
       "id": 128329,
-      "name": "ट्राम-द्राइवर",
+      "name": "Wagoner",
       "name_default": "Wagoner",
       "native": "Wagoner",
       "type": "city",

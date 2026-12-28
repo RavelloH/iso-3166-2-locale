@@ -43,16 +43,53 @@
     "fips_code": "52",
     "name": "음바라라",
     "name_default": "Mbarara",
-    "native": "Robbery",
+    "native": "Mbarara",
     "type": "district",
     "level": "1",
     "parent_id": "370",
-    "population": null,
-    "latitude": "-0.60715960",
-    "longitude": "30.65450220",
+    "population": 174039,
+    "latitude": "-0.55000000",
+    "longitude": "30.55000000",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1091595",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110889,
+      "name": "브위지브웨라",
+      "name_default": "Bwizibwera",
+      "native": "Bwizibwera",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 79157,
+      "latitude": "-0.59167000",
+      "longitude": "30.62861000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q5003690",
+      "country_code": "UG",
+      "state_code": "410",
+      "state_id": 415,
+      "country_id": 229
+    },
+    {
+      "id": 110935,
+      "name": "음바라라",
+      "name_default": "Mbarara",
+      "native": "Mbarara",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 264425,
+      "latitude": "-0.60467000",
+      "longitude": "30.64851000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q731039",
+      "country_code": "UG",
+      "state_code": "410",
+      "state_id": 415,
+      "country_id": 229
+    }
+  ]
 }

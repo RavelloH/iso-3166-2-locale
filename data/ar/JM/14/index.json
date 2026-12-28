@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 62292,
-      "name": "فوق الصخور",
+      "name": "Above Rocks",
       "name_default": "Above Rocks",
       "native": "Above Rocks",
       "type": "locality",
@@ -67,7 +67,7 @@
       "latitude": "18.11432000",
       "longitude": "-76.87590000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q323163",
       "country_code": "JM",
       "state_code": "14",
       "state_id": 3746,
@@ -93,13 +93,13 @@
     },
     {
       "id": 62348,
-      "name": "بوابة بيلاس",
+      "name": "Bellas Gate",
       "name_default": "Bellas Gate",
       "native": "Bellas Gate",
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 3163,
+      "population": null,
       "latitude": "18.04715000",
       "longitude": "-77.14906000",
       "timezone": "America/Jamaica",
@@ -111,7 +111,7 @@
     },
     {
       "id": 62369,
-      "name": "المشي في المستنقع",
+      "name": "Bog Walk",
       "name_default": "Bog Walk",
       "native": "Bog Walk",
       "type": "town",
@@ -135,7 +135,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 102861,
+      "population": null,
       "latitude": "17.94174000",
       "longitude": "-76.88635000",
       "timezone": "America/Jamaica",
@@ -219,7 +219,7 @@
     },
     {
       "id": 62488,
-      "name": "الهلال",
+      "name": "Crescent",
       "name_default": "Crescent",
       "native": "Crescent",
       "type": "city",
@@ -261,7 +261,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 102861,
+      "population": null,
       "latitude": "17.97650000",
       "longitude": "-76.88208000",
       "timezone": "America/Jamaica",
@@ -423,7 +423,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 102861,
+      "population": null,
       "latitude": "17.99490000",
       "longitude": "-76.88302000",
       "timezone": "America/Jamaica",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62632,
-      "name": "قاعة هاركرز",
+      "name": "Harkers Hall",
       "name_default": "Harkers Hall",
       "native": "Harkers Hall",
       "type": "locality",
@@ -597,13 +597,13 @@
     },
     {
       "id": 62808,
-      "name": "رأس ناجو",
+      "name": "Naggo Head",
       "name_default": "Naggo Head",
       "native": "Naggo head",
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 102861,
+      "population": null,
       "latitude": "17.96415000",
       "longitude": "-76.88820000",
       "timezone": "America/Jamaica",
@@ -741,7 +741,7 @@
     },
     {
       "id": 62870,
-      "name": "بستان شجرة الكمثرى",
+      "name": "Pear Tree Grove",
       "name_default": "Pear Tree Grove",
       "native": "Pear Tree Grove",
       "type": "locality",
@@ -795,7 +795,7 @@
     },
     {
       "id": 62920,
-      "name": "الخشب الأحمر",
+      "name": "Redwood",
       "name_default": "Redwood",
       "native": "Redwood",
       "type": "locality",
@@ -867,7 +867,7 @@
     },
     {
       "id": 63008,
-      "name": "وسط المدينة الاسبانية",
+      "name": "Spanish Town Central",
       "name_default": "Spanish Town Central",
       "native": "Spanish Town Central",
       "type": "city",
@@ -957,7 +957,7 @@
     },
     {
       "id": 63091,
-      "name": "جبل الماء",
+      "name": "Watermount",
       "name_default": "Watermount",
       "native": "Watermount",
       "type": "locality",

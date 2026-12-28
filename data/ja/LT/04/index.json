@@ -54,5 +54,24 @@
     "wikiDataId": "Q2089772",
     "country_code": "LT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66582,
+      "name": "アニークシチャイ",
+      "name_default": "Anykščiai",
+      "native": "Anyksciai",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 8638,
+      "latitude": "55.52557000",
+      "longitude": "25.10264000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": "Q505416",
+      "country_code": "LT",
+      "state_code": "04",
+      "state_id": 5346,
+      "country_id": 126
+    }
+  ]
 }

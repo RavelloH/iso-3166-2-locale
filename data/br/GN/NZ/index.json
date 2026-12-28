@@ -43,7 +43,7 @@
     "fips_code": "24",
     "name": "Nzérékoré",
     "name_default": "Nzérékoré",
-    "native": "Nzérékor",
+    "native": "Nzérékoré",
     "type": "prefecture",
     "level": "2",
     "parent_id": "2684",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q1471203",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52359,
+      "name": "Nzérékoré",
+      "name_default": "Nzérékoré",
+      "native": "Nzérékoré",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 280256,
+      "latitude": "7.75624000",
+      "longitude": "-8.81790000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q1002799",
+      "country_code": "GN",
+      "state_code": "NZ",
+      "state_id": 2678,
+      "country_id": 92
+    }
+  ]
 }

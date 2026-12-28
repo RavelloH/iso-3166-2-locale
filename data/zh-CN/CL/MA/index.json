@@ -62,7 +62,7 @@
     "iso2": "MA",
     "iso3166_2": "CL-MA",
     "fips_code": "10",
-    "name": "智利南极洲的麦哲伦群岛",
+    "name": "麦哲伦-智利南极",
     "name_default": "Magallanes y de la Antártica Chilena",
     "native": "Magallanes y de la Antártica Chilena",
     "type": "region",
@@ -78,9 +78,9 @@
   "cities": [
     {
       "id": 19029,
-      "name": "南极洲",
+      "name": "南极市镇",
       "name_default": "Antártica",
-      "native": "Antártida",
+      "native": "Antártica",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -168,7 +168,7 @@
     },
     {
       "id": 148407,
-      "name": "春天",
+      "name": "普里马韦拉",
       "name_default": "Primavera",
       "native": "Primavera",
       "type": "city",

@@ -5,7 +5,7 @@
     "code": "AX",
     "iso3": "ALA",
     "numeric_code": "248",
-    "name": "Åland Adalari",
+    "name": "Åland Adaları",
     "name_default": "Aland Islands",
     "native": "Åland",
     "capital": "Mariehamn",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q176186",
     "country_code": "AX"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 160433,
+      "name": "Lemland",
+      "name_default": "Lemland",
+      "native": null,
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1829,
+      "latitude": "60.07178000",
+      "longitude": "20.08472000",
+      "timezone": "Europe/Mariehamn",
+      "wikiDataId": null,
+      "country_code": "AX",
+      "state_code": "04",
+      "state_id": 5290,
+      "country_id": 2
+    }
+  ]
 }

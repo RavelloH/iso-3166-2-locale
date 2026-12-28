@@ -712,7 +712,7 @@
     },
     {
       "id": 157721,
-      "name": "Fengfeng Mining District",
+      "name": "펑펑쾅",
       "name_default": "Fengfeng Mining",
       "native": "峰峰矿区",
       "type": "district",
@@ -826,7 +826,7 @@
       "type": "section",
       "level": "3",
       "parent_id": "20029",
-      "population": 33754,
+      "population": null,
       "latitude": "39.88450000",
       "longitude": "119.23228000",
       "timezone": "Asia/Shanghai",
@@ -1342,7 +1342,7 @@
     },
     {
       "id": 157678,
-      "name": "Jingxing Mining District",
+      "name": "징싱 광구",
       "name_default": "Jingxing Mining",
       "native": "井陉矿区",
       "type": "district",
@@ -3358,7 +3358,7 @@
     },
     {
       "id": 157794,
-      "name": "Yingshouyingzi Mining District",
+      "name": "잉슈잉지광",
       "name_default": "Yingshouyingzi Mining",
       "native": "鹰手营子矿区",
       "type": "section",
@@ -3610,7 +3610,7 @@
     },
     {
       "id": 20424,
-      "name": "장자커우 시 Xuanhua Qu",
+      "name": "Zhangjiakou Shi Xuanhua Qu",
       "name_default": "Zhangjiakou Shi Xuanhua Qu",
       "native": "张家口市宣化区",
       "type": "section",

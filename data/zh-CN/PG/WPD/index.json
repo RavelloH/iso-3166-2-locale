@@ -27,7 +27,7 @@
         "gmtOffset": 39600,
         "gmtOffsetName": "UTC+11:00",
         "abbreviation": "BST",
-        "tzName": "Bougainville Standard Time[6"
+        "tzName": "Bougainville Standard Time"
       },
       {
         "zoneName": "Pacific/Port_Moresby",
@@ -48,7 +48,7 @@
     "iso2": "WPD",
     "iso3166_2": "PG-WPD",
     "fips_code": "06",
-    "name": "西",
+    "name": "西部省",
     "name_default": "Western",
     "native": "Western",
     "type": "province",
@@ -100,7 +100,7 @@
     },
     {
       "id": 81083,
-      "name": "中飞",
+      "name": "中弗莱县",
       "name_default": "Middle Fly",
       "native": "Middle Fly",
       "type": "area",

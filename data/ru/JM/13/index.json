@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -273,7 +273,7 @@
     },
     {
       "id": 62449,
-      "name": "Замок",
+      "name": "Chateau",
       "name_default": "Chateau",
       "native": "Chateau",
       "type": "locality",
@@ -291,7 +291,7 @@
     },
     {
       "id": 62462,
-      "name": "Кабина пилота",
+      "name": "Cockpit",
       "name_default": "Cockpit",
       "native": "Cockpit",
       "type": "locality",
@@ -309,7 +309,7 @@
     },
     {
       "id": 62463,
-      "name": "Кусочек кофе",
+      "name": "Coffee Piece",
       "name_default": "Coffee Piece",
       "native": "Coffee Piece",
       "type": "locality",
@@ -327,7 +327,7 @@
     },
     {
       "id": 62466,
-      "name": "Полковник Ридж",
+      "name": "Colonels Ridge",
       "name_default": "Colonels Ridge",
       "native": "Colonels Ridge",
       "type": "locality",
@@ -345,7 +345,7 @@
     },
     {
       "id": 62485,
-      "name": "Рулевой",
+      "name": "Coxswain",
       "name_default": "Coxswain",
       "native": "Coxswain",
       "type": "locality",
@@ -423,7 +423,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 44755,
+      "population": null,
       "latitude": "17.93982000",
       "longitude": "-77.24836000",
       "timezone": "America/Jamaica",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62565,
-      "name": "Четыре пути",
+      "name": "Four Paths",
       "name_default": "Four Paths",
       "native": "Four Paths",
       "type": "locality",
@@ -525,7 +525,7 @@
     },
     {
       "id": 62585,
-      "name": "Дай мне немного",
+      "name": "Gimme-me-bit",
       "name_default": "Gimme-me-bit",
       "native": "Gimme-me-bit",
       "type": "locality",
@@ -615,7 +615,7 @@
     },
     {
       "id": 62640,
-      "name": "Опасность",
+      "name": "Hazard",
       "name_default": "Hazard",
       "native": "Hazard",
       "type": "locality",
@@ -705,7 +705,7 @@
     },
     {
       "id": 62712,
-      "name": "Предел",
+      "name": "Limit",
       "name_default": "Limit",
       "native": "Limit",
       "type": "city",
@@ -837,7 +837,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 9701,
+      "population": null,
       "latitude": "17.94183000",
       "longitude": "-77.23276000",
       "timezone": "America/Jamaica",
@@ -1011,7 +1011,7 @@
     },
     {
       "id": 62847,
-      "name": "Магазин Осборн",
+      "name": "Osbourne Store",
       "name_default": "Osbourne Store",
       "native": "Osbourne Store",
       "type": "locality",
@@ -1065,7 +1065,7 @@
     },
     {
       "id": 62858,
-      "name": "Часть банановой земли",
+      "name": "Part of Banana Ground",
       "name_default": "Part of Banana Ground",
       "native": "Part of Banana Ground",
       "type": "city",
@@ -1137,7 +1137,7 @@
     },
     {
       "id": 62875,
-      "name": "Вымпелы",
+      "name": "Pennants",
       "name_default": "Pennants",
       "native": "Pennants",
       "type": "locality",
@@ -1191,7 +1191,7 @@
     },
     {
       "id": 62910,
-      "name": "Ипподром",
+      "name": "Race Course",
       "name_default": "Race Course",
       "native": "Race Course",
       "type": "locality",
@@ -1245,7 +1245,7 @@
     },
     {
       "id": 62942,
-      "name": "Камень",
+      "name": "Rock",
       "name_default": "Rock",
       "native": "Rock",
       "type": "locality",
@@ -1291,7 +1291,7 @@
       "latitude": "17.77695000",
       "longitude": "-77.24816000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q7355961",
       "country_code": "JM",
       "state_code": "13",
       "state_id": 3753,
@@ -1353,7 +1353,7 @@
     },
     {
       "id": 62984,
-      "name": "Осокорский пруд",
+      "name": "Sedgepond",
       "name_default": "Sedgepond",
       "native": "Sedgepond",
       "type": "city",
@@ -1461,7 +1461,7 @@
     },
     {
       "id": 63053,
-      "name": "Застава",
+      "name": "Tollgate",
       "name_default": "Tollgate",
       "native": "Tollgate",
       "type": "locality",
@@ -1479,7 +1479,7 @@
     },
     {
       "id": 63061,
-      "name": "фара",
+      "name": "Treadlight",
       "name_default": "Treadlight",
       "native": "Treadlight",
       "type": "locality",

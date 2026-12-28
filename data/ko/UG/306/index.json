@@ -43,16 +43,35 @@
     "fips_code": "45",
     "name": "코티도",
     "name_default": "Kotido",
-    "native": "Cotido",
+    "native": "Kotido",
     "type": "district",
     "level": "1",
     "parent_id": "332",
-    "population": 53888,
+    "population": 219734,
     "latitude": "2.99518390",
     "longitude": "34.03421280",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1318843",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110921,
+      "name": "코티도",
+      "name_default": "Kotido",
+      "native": "Kotido",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 75700,
+      "latitude": "2.98056000",
+      "longitude": "34.13306000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q2505963",
+      "country_code": "UG",
+      "state_code": "306",
+      "state_id": 443,
+      "country_id": 229
+    }
+  ]
 }

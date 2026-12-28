@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -289,7 +289,7 @@
     },
     {
       "id": 111170,
-      "name": "قصر الحمراء",
+      "name": "Alhambra",
       "name_default": "Alhambra",
       "native": "Alhambra",
       "type": "section",
@@ -299,7 +299,7 @@
       "latitude": "33.49838000",
       "longitude": "-112.13432000",
       "timezone": "America/Phoenix",
-      "wikiDataId": null,
+      "wikiDataId": "Q2836049",
       "country_code": "US",
       "state_code": "AZ",
       "state_id": 1434,
@@ -451,7 +451,7 @@
     },
     {
       "id": 112002,
-      "name": "سد بيفر",
+      "name": "Beaver Dam",
       "name_default": "Beaver Dam",
       "native": "Beaver Dam",
       "type": "locality",
@@ -595,7 +595,7 @@
     },
     {
       "id": 113158,
-      "name": "صبار مسطح",
+      "name": "Cactus Flat",
       "name_default": "Cactus Flat",
       "native": "Cactus Flat",
       "type": "locality",
@@ -1207,7 +1207,7 @@
     },
     {
       "id": 115402,
-      "name": "عقارات دونوفان",
+      "name": "Donovan Estates",
       "name_default": "Donovan Estates",
       "native": "Donovan Estates",
       "type": "locality",
@@ -1487,7 +1487,7 @@
       "latitude": "33.61171000",
       "longitude": "-111.71736000",
       "timezone": "America/Phoenix",
-      "wikiDataId": "Q828717",
+      "wikiDataId": "Q31820343",
       "country_code": "US",
       "state_code": "AZ",
       "state_id": 1434,
@@ -1603,7 +1603,7 @@
     },
     {
       "id": 117341,
-      "name": "معسكر الذهب",
+      "name": "Gold Camp",
       "name_default": "Gold Camp",
       "native": "Gold Camp",
       "type": "locality",
@@ -1621,7 +1621,7 @@
     },
     {
       "id": 117342,
-      "name": "وادي الذهب",
+      "name": "Gold Canyon",
       "name_default": "Gold Canyon",
       "native": "Gold Canyon",
       "type": "locality",
@@ -1639,7 +1639,7 @@
     },
     {
       "id": 117353,
-      "name": "الشواطئ الذهبية",
+      "name": "Golden Shores",
       "name_default": "Golden Shores",
       "native": "Golden Shores",
       "type": "locality",
@@ -2017,7 +2017,7 @@
     },
     {
       "id": 120565,
-      "name": "الزيزفون",
+      "name": "Linden",
       "name_default": "Linden",
       "native": "Linden",
       "type": "locality",
@@ -2089,7 +2089,7 @@
     },
     {
       "id": 121164,
-      "name": "العديد من المزارع",
+      "name": "Many Farms",
       "name_default": "Many Farms",
       "native": "Many Farms",
       "type": "locality",
@@ -2307,7 +2307,7 @@
       "id": 122531,
       "name": "ناكو",
       "name_default": "Naco",
-      "native": "NACO",
+      "native": "Naco",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -2485,7 +2485,7 @@
     },
     {
       "id": 123873,
-      "name": "الحدائق",
+      "name": "Parks",
       "name_default": "Parks",
       "native": "Parks",
       "type": "locality",
@@ -3025,7 +3025,7 @@
     },
     {
       "id": 125999,
-      "name": "المناظر الطبيعية الخلابة",
+      "name": "Scenic",
       "name_default": "Scenic",
       "native": "Scenic",
       "type": "locality",
@@ -3485,7 +3485,7 @@
       "latitude": "33.41421000",
       "longitude": "-111.94348000",
       "timezone": "America/Phoenix",
-      "wikiDataId": "Q51685",
+      "wikiDataId": "Q49368928",
       "country_code": "US",
       "state_code": "AZ",
       "state_id": 1434,
@@ -3763,7 +3763,7 @@
     },
     {
       "id": 112327,
-      "name": "الحديقة الكبيرة",
+      "name": "Village of Oak Creek (Big Park)",
       "name_default": "Village of Oak Creek (Big Park)",
       "native": "Village of Oak Creek (Big Park)",
       "type": "locality",
@@ -3817,15 +3817,15 @@
     },
     {
       "id": 129122,
-      "name": "حجر الشحذ",
+      "name": "Whetstone",
       "name_default": "Whetstone",
       "native": "Whetstone",
       "type": "city",
       "level": null,
       "parent_id": null,
       "population": null,
-      "latitude": "31.95731000",
-      "longitude": "-110.34202000",
+      "latitude": "31.70390000",
+      "longitude": "-110.34800000",
       "timezone": "America/Phoenix",
       "wikiDataId": "Q2097306",
       "country_code": "US",

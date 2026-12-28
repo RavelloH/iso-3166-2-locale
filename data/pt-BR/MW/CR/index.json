@@ -43,7 +43,7 @@
     "fips_code": "03",
     "name": "Chiradzulu",
     "name_default": "Chiradzulu",
-    "native": "Shael",
+    "native": "Chiradzulu",
     "type": "district",
     "level": "1",
     "parent_id": "3106",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q722501",
     "country_code": "MW"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67951,
+      "name": "Chiradzulu",
+      "name_default": "Chiradzulu",
+      "native": "Chiradzulu",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 1580,
+      "latitude": "-15.67461000",
+      "longitude": "35.14071000",
+      "timezone": "Africa/Blantyre",
+      "wikiDataId": "Q1022529",
+      "country_code": "MW",
+      "state_code": "CR",
+      "state_id": 3109,
+      "country_id": 131
+    }
+  ]
 }

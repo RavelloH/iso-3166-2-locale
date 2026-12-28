@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 9182,
+      "name": "काया",
+      "name_default": "Kaya",
+      "native": "Kaya",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": 122949,
+      "latitude": "13.09167000",
+      "longitude": "-1.08444000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q766464",
+      "country_code": "BF",
+      "state_code": "SMT",
+      "state_id": 3126,
+      "country_id": 35
+    },
+    {
       "id": 164499,
       "name": "Pissila",
       "name_default": "Pissila",

@@ -54,5 +54,24 @@
     "wikiDataId": "Q385973",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9170,
+      "name": "ジボ",
+      "name_default": "Djibo",
+      "native": "Djibo",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 61462,
+      "latitude": "14.09940000",
+      "longitude": "-1.62554000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": null,
+      "country_code": "BF",
+      "state_code": "SOM",
+      "state_id": 3166,
+      "country_id": 35
+    }
+  ]
 }

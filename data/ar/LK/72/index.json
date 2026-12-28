@@ -7,7 +7,7 @@
     "numeric_code": "144",
     "name": "سري لانكا",
     "name_default": "Sri Lanka",
-    "native": "śrī laṃkāva",
+    "native": "ශ්‍රී ලංකාව",
     "capital": "Colombo",
     "phonecode": "94",
     "currency": "LKR",
@@ -43,7 +43,7 @@
     "fips_code": "18",
     "name": "بولوناروا",
     "name_default": "Polonnaruwa",
-    "native": "පොලොන්නරුව",
+    "native": "පොළොන්නරුව",
     "type": "district",
     "level": "2",
     "parent_id": "2800",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q931057",
     "country_code": "LK"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66523,
+      "name": "بلناروة",
+      "name_default": "Polonnaruwa",
+      "native": "පොලොන්නරුව",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 13900,
+      "latitude": "7.93965000",
+      "longitude": "81.00274000",
+      "timezone": "Asia/Colombo",
+      "wikiDataId": "Q394443",
+      "country_code": "LK",
+      "state_code": "72",
+      "state_id": 2812,
+      "country_id": 208
+    }
+  ]
 }

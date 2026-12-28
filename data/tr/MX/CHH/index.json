@@ -8,7 +8,7 @@
     "name": "Meksika",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -136,7 +136,7 @@
       "id": 68018,
       "name": "Abdenago C. García",
       "name_default": "Abdenago C. García",
-      "native": "Abednego C. García",
+      "native": "Abdenago C. García",
       "type": "locality",
       "level": "3",
       "parent_id": "70511",
@@ -278,7 +278,7 @@
     },
     {
       "id": 68379,
-      "name": "Yükseliş",
+      "name": "Ascensión",
       "name_default": "Ascensión",
       "native": "Ascensión",
       "type": "municipality",
@@ -482,7 +482,7 @@
       "type": "locality",
       "level": "3",
       "parent_id": "168930",
-      "population": 6138,
+      "population": null,
       "latitude": "29.74624000",
       "longitude": "-107.93966000",
       "timezone": "America/Chihuahua",
@@ -566,7 +566,7 @@
     },
     {
       "id": 68667,
-      "name": "İyi akşamlar",
+      "name": "Buenaventura",
       "name_default": "Buenaventura",
       "native": "Buenaventura",
       "type": "municipality",
@@ -1070,7 +1070,7 @@
     },
     {
       "id": 168923,
-      "name": "Cuauhtémoc (belediye), Chihuahua",
+      "name": "Cuauhtémoc",
       "name_default": "Cuauhtémoc",
       "native": "Cuauhtémoc",
       "type": "municipality",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": 168927,
-      "name": "Gómez Farías (belediye), Chihuahua",
+      "name": "Gómez Farías",
       "name_default": "Gómez Farías",
       "native": "Gómez Farías",
       "type": "municipality",
@@ -1394,7 +1394,7 @@
     },
     {
       "id": 70560,
-      "name": "Büyük Morelos",
+      "name": "Gran Morelos",
       "name_default": "Gran Morelos",
       "native": "Gran Morelos",
       "type": "municipality",
@@ -1574,7 +1574,7 @@
     },
     {
       "id": 70631,
-      "name": "Savaşçı",
+      "name": "Guerrero",
       "name_default": "Guerrero",
       "native": "Guerrero",
       "type": "municipality",
@@ -1700,7 +1700,7 @@
     },
     {
       "id": 70870,
-      "name": "Bağımsızlık",
+      "name": "Independencia",
       "name_default": "Independencia",
       "native": "Independencia",
       "type": "locality",
@@ -1754,7 +1754,7 @@
     },
     {
       "id": 168932,
-      "name": "Jiménez (belediye), Chihuahua",
+      "name": "Jiménez",
       "name_default": "Jiménez",
       "native": "Jiménez",
       "type": "municipality",
@@ -1854,7 +1854,7 @@
       "latitude": "31.72024000",
       "longitude": "-106.46084000",
       "timezone": "America/Ciudad_Juarez",
-      "wikiDataId": "Q26590",
+      "wikiDataId": "Q2557122",
       "country_code": "MX",
       "state_code": "CHH",
       "state_id": 3447,
@@ -1872,7 +1872,7 @@
       "latitude": "28.42376000",
       "longitude": "-105.42727000",
       "timezone": "America/Chihuahua",
-      "wikiDataId": "Q20214043",
+      "wikiDataId": "Q2656539",
       "country_code": "MX",
       "state_code": "CHH",
       "state_id": 3447,
@@ -1898,7 +1898,7 @@
     },
     {
       "id": 71244,
-      "name": "Anayasa",
+      "name": "La Constitución",
       "name_default": "La Constitución",
       "native": "La Constitución",
       "type": "city",
@@ -2240,7 +2240,7 @@
     },
     {
       "id": 168936,
-      "name": "Matamoros (belediye), Chihuahua",
+      "name": "Matamoros",
       "name_default": "Matamoros",
       "native": "Matamoros",
       "type": "municipality",
@@ -2420,7 +2420,7 @@
     },
     {
       "id": 168938,
-      "name": "Morelos (belediye), Chihuahua",
+      "name": "Morelos",
       "name_default": "Morelos",
       "native": "Morelos",
       "type": "municipality",
@@ -2636,7 +2636,7 @@
     },
     {
       "id": 168942,
-      "name": "Ocampo (belediye), Chihuahua",
+      "name": "Ocampo",
       "name_default": "Ocampo",
       "native": "Ocampo",
       "type": "municipality",
@@ -3596,7 +3596,7 @@
       "type": "locality",
       "level": "3",
       "parent_id": "70560",
-      "population": 5330,
+      "population": null,
       "latitude": "28.21667000",
       "longitude": "-106.58333000",
       "timezone": "America/Chihuahua",

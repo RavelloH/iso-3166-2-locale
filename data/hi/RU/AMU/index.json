@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -250,8 +250,8 @@
     },
     {
       "id": 97667,
-      "name": "अर्खारिन्स्की रेयन",
-      "name_default": "Arkharinskiy Rayon",
+      "name": "अर्खारिन्स्की जिला",
+      "name_default": "Arkharinsky District",
       "native": "Архаринский район",
       "type": "city",
       "level": null,
@@ -274,7 +274,7 @@
       "type": "city",
       "level": "3",
       "parent_id": null,
-      "population": 2287,
+      "population": 67216,
       "latitude": "50.91644000",
       "longitude": "128.47726000",
       "timezone": "Asia/Yakutsk",
@@ -286,8 +286,8 @@
     },
     {
       "id": 97854,
-      "name": "बेलोगोर्स्की रेयन",
-      "name_default": "Belogorskiy Rayon",
+      "name": "बेलोगोर्स्की जिला",
+      "name_default": "Belogorsky District",
       "native": "Белогорский район",
       "type": "adm2",
       "level": null,
@@ -323,7 +323,7 @@
     {
       "id": 97950,
       "name": "ब्लागोवेशचेन्स्की रेयोन",
-      "name_default": "Blagoveshchenskiy Rayon",
+      "name_default": "Blagoveshchensky District",
       "native": "Благовещенский район",
       "type": "city",
       "level": null,
@@ -358,8 +358,8 @@
     },
     {
       "id": 98080,
-      "name": "बुरेस्की रेयन",
-      "name_default": "Bureyskiy Rayon",
+      "name": "बुरेस्की जिला",
+      "name_default": "Bureysky District",
       "native": "Бурейский район",
       "type": "city",
       "level": null,
@@ -466,8 +466,8 @@
     },
     {
       "id": 99193,
-      "name": "कोंस्टेंटिनोवस्की रेयन",
-      "name_default": "Konstantinovskiy Rayon",
+      "name": "कोन्स्तान्तिनोव्स्की जिला",
+      "name_default": "Konstantinovsky District",
       "native": "Константиновский район",
       "type": "city",
       "level": null,
@@ -503,7 +503,7 @@
     {
       "id": 99736,
       "name": "मैग्डागाचिंस्की रेयोन",
-      "name_default": "Magdagachinskiy Rayon",
+      "name_default": "Magdagachinsky District",
       "native": "Магдагачинский район",
       "type": "city",
       "level": null,
@@ -682,8 +682,8 @@
     },
     {
       "id": 101150,
-      "name": "सेलेम्झिन्स्की रेयन",
-      "name_default": "Selemdzhinskiy Rayon",
+      "name": "सेलेम्जिन्स्की जिला",
+      "name_default": "Selemdzhinsky District",
       "native": "Селемджинский район",
       "type": "city",
       "level": null,
@@ -718,8 +718,8 @@
     },
     {
       "id": 101195,
-      "name": "सेरिशेव्स्की रेयन",
-      "name_default": "Seryshevskiy Rayon",
+      "name": "सेरिशेव्स्की जिला",
+      "name_default": "Seryshevsky District",
       "native": "Серышевский район",
       "type": "city",
       "level": null,
@@ -754,8 +754,8 @@
     },
     {
       "id": 101319,
-      "name": "शिमानोव्स्की रेयान",
-      "name_default": "Shimanovskiy Rayon",
+      "name": "शिमानोव्स्की जिला",
+      "name_default": "Shimanovsky District",
       "native": "Шимановский район",
       "type": "city",
       "level": null,
@@ -863,7 +863,7 @@
     {
       "id": 101712,
       "name": "स्वोबोडनेंस्की रेयोन",
-      "name_default": "Svobodnenskiy Rayon",
+      "name_default": "Svobodnensky District",
       "native": "Свободненский район",
       "type": "city",
       "level": null,
@@ -1042,8 +1042,8 @@
     },
     {
       "id": 101994,
-      "name": "टिंडिंस्की रेयन",
-      "name_default": "Tyndinskiy Rayon",
+      "name": "टिंडिंस्की जिला",
+      "name_default": "Tyndinsky District",
       "native": "Тындинский район",
       "type": "city",
       "level": null,
@@ -1187,7 +1187,7 @@
     {
       "id": 102709,
       "name": "ज़ेस्की रेयोन",
-      "name_default": "Zeyskiy Rayon",
+      "name_default": "Zeysky District",
       "native": "Зейский район",
       "type": "city",
       "level": null,

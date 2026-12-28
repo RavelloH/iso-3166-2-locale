@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -461,7 +461,7 @@
       "latitude": "39.34857000",
       "longitude": "-76.68324000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q4792243",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -479,7 +479,7 @@
       "latitude": "39.30177400",
       "longitude": "-76.54940910",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q4793596",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -721,7 +721,7 @@
     },
     {
       "id": 112179,
-      "name": "Bennsville में",
+      "name": "Bennsville",
       "name_default": "Bennsville",
       "native": "Bennsville",
       "type": "locality",
@@ -1091,7 +1091,7 @@
       "latitude": "39.28955000",
       "longitude": "-76.58830000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q5002463",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -1333,7 +1333,7 @@
     },
     {
       "id": 113771,
-      "name": "Charlestown",
+      "name": "चार्ल्सटाउन",
       "name_default": "Charlestown",
       "native": "Charlestown",
       "type": "town",
@@ -1469,7 +1469,7 @@
       "latitude": "39.36399530",
       "longitude": "-76.68913780",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q5094038",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -1555,7 +1555,7 @@
       "type": "section",
       "level": null,
       "parent_id": null,
-      "population": 5497,
+      "population": null,
       "latitude": "39.29720160",
       "longitude": "-76.61504790",
       "timezone": "America/New_York",
@@ -2215,7 +2215,7 @@
     },
     {
       "id": 115880,
-      "name": "एडमॉनस्टन के शरीर",
+      "name": "Edmonston",
       "name_default": "Edmonston",
       "native": "Edmonston",
       "type": "town",
@@ -2441,7 +2441,7 @@
       "latitude": "39.28260720",
       "longitude": "-76.59329950",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q764664",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -2611,7 +2611,7 @@
     },
     {
       "id": 116787,
-      "name": "चार कोने",
+      "name": "Four Corners",
       "name_default": "Four Corners",
       "native": "Four Corners",
       "type": "locality",
@@ -3071,7 +3071,7 @@
       "latitude": "39.33482900",
       "longitude": "-76.61802340",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q5615899",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3295,7 +3295,7 @@
     },
     {
       "id": 118395,
-      "name": "अधित्यका",
+      "name": "Highland",
       "name_default": "Highland",
       "native": "Highland",
       "type": "locality",
@@ -3395,7 +3395,7 @@
       "latitude": "39.35816230",
       "longitude": "-76.62441290",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q5889472",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3485,7 +3485,7 @@
       "latitude": "38.62095000",
       "longitude": "-76.61607000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q754761",
+      "wikiDataId": "Q49354228",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3565,7 +3565,7 @@
     },
     {
       "id": 118903,
-      "name": "भारतीय प्रमुख",
+      "name": "Indian Head",
       "name_default": "Indian Head",
       "native": "Indian Head",
       "type": "town",
@@ -3593,7 +3593,7 @@
       "latitude": "39.28288000",
       "longitude": "-76.68608000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6074885",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3863,7 +3863,7 @@
       "latitude": "39.25816260",
       "longitude": "-76.65080160",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6478748",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -4033,7 +4033,7 @@
     },
     {
       "id": 120345,
-      "name": "अवकाश की दुनिया",
+      "name": "Leisure World",
       "name_default": "Leisure World",
       "native": "Leisure World",
       "type": "locality",
@@ -4123,7 +4123,7 @@
     },
     {
       "id": 120671,
-      "name": "Lochearn में",
+      "name": "Lochearn",
       "name_default": "Lochearn",
       "native": "Lochearn",
       "type": "locality",
@@ -4547,7 +4547,7 @@
       "latitude": "39.26455130",
       "longitude": "-76.66080210",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6913495",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -4645,7 +4645,7 @@
     },
     {
       "id": 122592,
-      "name": "राष्ट्रीय बंदरगाह",
+      "name": "National Harbor",
       "name_default": "National Harbor",
       "native": "National Harbor",
       "type": "locality",
@@ -4663,7 +4663,7 @@
     },
     {
       "id": 122599,
-      "name": "नौसैनिक अकादमी",
+      "name": "Naval Academy",
       "name_default": "Naval Academy",
       "native": "Naval Academy",
       "type": "locality",
@@ -4741,7 +4741,7 @@
       "type": "section",
       "level": "4",
       "parent_id": "112046",
-      "population": 33925,
+      "population": null,
       "latitude": "39.53983000",
       "longitude": "-76.35496000",
       "timezone": "America/New_York",
@@ -4771,7 +4771,7 @@
     },
     {
       "id": 123017,
-      "name": "ईशान कोण",
+      "name": "North East",
       "name_default": "North East",
       "native": "North East",
       "type": "town",
@@ -4879,7 +4879,7 @@
     },
     {
       "id": 123333,
-      "name": "महासागर पाइंस",
+      "name": "Ocean Pines",
       "name_default": "Ocean Pines",
       "native": "Ocean Pines",
       "type": "locality",
@@ -5347,7 +5347,7 @@
     },
     {
       "id": 124679,
-      "name": "राजकुमारी ऐनी",
+      "name": "Princess Anne",
       "name_default": "Princess Anne",
       "native": "Princess Anne",
       "type": "town",
@@ -5383,7 +5383,7 @@
     },
     {
       "id": 124785,
-      "name": "रानी ऐनी",
+      "name": "Queen Anne",
       "name_default": "Queen Anne",
       "native": "Queen Anne",
       "type": "locality",
@@ -5491,7 +5491,7 @@
     },
     {
       "id": 125170,
-      "name": "उगता सूरज",
+      "name": "Rising Sun",
       "name_default": "Rising Sun",
       "native": "Rising Sun",
       "type": "town",
@@ -5905,7 +5905,7 @@
     },
     {
       "id": 126207,
-      "name": "छायादार पक्ष",
+      "name": "Shady Side",
       "name_default": "Shady Side",
       "native": "Shady Side",
       "type": "locality",
@@ -6013,7 +6013,7 @@
     },
     {
       "id": 126579,
-      "name": "उलट-फेर",
+      "name": "Somerset",
       "name_default": "Somerset",
       "native": "Somerset",
       "type": "town",
@@ -6037,7 +6037,7 @@
       "type": "section",
       "level": "4",
       "parent_id": "112046",
-      "population": 48828,
+      "population": null,
       "latitude": "39.53316000",
       "longitude": "-76.33746000",
       "timezone": "America/New_York",
@@ -6473,7 +6473,7 @@
       "latitude": "39.30899560",
       "longitude": "-76.67135870",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q7961310",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -6545,7 +6545,7 @@
       "latitude": "39.34649590",
       "longitude": "-76.56274360",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q7966687",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,

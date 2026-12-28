@@ -54,5 +54,24 @@
     "wikiDataId": "Q1032233",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110930,
+      "name": "ماساكا",
+      "name_default": "Masaka",
+      "native": "Masaka",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 116600,
+      "latitude": "-0.33379000",
+      "longitude": "31.73409000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q956659",
+      "country_code": "UG",
+      "state_code": "105",
+      "state_id": 356,
+      "country_id": 229
+    }
+  ]
 }

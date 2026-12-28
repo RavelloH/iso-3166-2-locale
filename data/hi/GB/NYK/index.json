@@ -92,6 +92,24 @@
       "country_id": 232
     },
     {
+      "id": 48510,
+      "name": "बिल्सडेल",
+      "name_default": "Bilsdale",
+      "native": "Bilsdale",
+      "type": "locality",
+      "level": null,
+      "parent_id": null,
+      "population": 1841,
+      "latitude": "54.37356000",
+      "longitude": "-1.11923000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "NYK",
+      "state_id": 2522,
+      "country_id": 232
+    },
+    {
       "id": 48611,
       "name": "बरोब्रिज",
       "name_default": "Boroughbridge",
@@ -668,6 +686,24 @@
       "country_id": 232
     },
     {
+      "id": 50314,
+      "name": "लिंटन अपॉन ओउस",
+      "name_default": "Linton upon Ouse",
+      "native": "Linton upon Ouse",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1008,
+      "latitude": "54.04639000",
+      "longitude": "-1.24920000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q2953094",
+      "country_code": "GB",
+      "state_code": "NYK",
+      "state_id": 2522,
+      "country_id": 232
+    },
+    {
       "id": 50421,
       "name": "लो ब्रैडली",
       "name_default": "Low Bradley",
@@ -975,7 +1011,7 @@
     },
     {
       "id": 51238,
-      "name": "निपटारा करना",
+      "name": "सेटल",
       "name_default": "Settle",
       "native": "Settle",
       "type": "town",

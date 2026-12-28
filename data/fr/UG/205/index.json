@@ -5,7 +5,7 @@
     "code": "UG",
     "iso3": "UGA",
     "numeric_code": "800",
-    "name": "Uganda",
+    "name": "Ouganda",
     "name_default": "Uganda",
     "native": "Uganda",
     "capital": "Kampala",
@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "372",
-    "population": 76758,
+    "population": 540252,
     "latitude": "0.94224740",
     "longitude": "33.12630040",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q164474",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110905,
+      "name": "Kamuli",
+      "name_default": "Kamuli",
+      "native": "Kamuli",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 67800,
+      "latitude": "0.94722000",
+      "longitude": "33.11972000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q3088116",
+      "country_code": "UG",
+      "state_code": "205",
+      "state_id": 334,
+      "country_id": 229
+    }
+  ]
 }

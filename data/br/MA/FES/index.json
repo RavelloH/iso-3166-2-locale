@@ -5,7 +5,7 @@
     "code": "MA",
     "iso3": "MAR",
     "numeric_code": "504",
-    "name": "Morocco",
+    "name": "Maroko",
     "name_default": "Morocco",
     "native": "المغرب",
     "capital": "Rabat",
@@ -58,8 +58,27 @@
     "latitude": "34.02619510",
     "longitude": "-5.02318490",
     "timezone": "Africa/Casablanca",
-    "wikiDataId": "Q80985",
+    "wikiDataId": "Q1479285",
     "country_code": "MA"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67189,
+      "name": "Oulad Tayeb",
+      "name_default": "Oulad Tayeb",
+      "native": "أولاد الطيب",
+      "type": "adm3",
+      "level": null,
+      "parent_id": null,
+      "population": 15491,
+      "latitude": "33.94633000",
+      "longitude": "-4.99509000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": null,
+      "country_code": "MA",
+      "state_code": "FES",
+      "state_id": 4932,
+      "country_id": 149
+    }
+  ]
 }

@@ -43,7 +43,7 @@
     "fips_code": "01",
     "name": "베일라",
     "name_default": "Beyla",
-    "native": "Wedla",
+    "native": "Beyla",
     "type": "prefecture",
     "level": "2",
     "parent_id": "2684",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q853169",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52321,
+      "name": "베일라",
+      "name_default": "Beyla",
+      "native": "Beyla",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 19848,
+      "latitude": "8.69011000",
+      "longitude": "-8.64869000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q1076707",
+      "country_code": "GN",
+      "state_code": "BE",
+      "state_id": 2672,
+      "country_id": 92
+    }
+  ]
 }

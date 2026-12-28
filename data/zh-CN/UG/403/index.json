@@ -47,12 +47,49 @@
     "type": "district",
     "level": "1",
     "parent_id": "370",
-    "population": 143304,
+    "population": 257544,
     "latitude": "1.56619270",
     "longitude": "31.14809680",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1186535",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110895,
+      "name": "霍伊玛",
+      "name_default": "Hoima",
+      "native": "Hoima",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 122700,
+      "latitude": "1.43314000",
+      "longitude": "31.35241000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q1624192",
+      "country_code": "UG",
+      "state_code": "403",
+      "state_id": 5358,
+      "country_id": 229
+    },
+    {
+      "id": 110915,
+      "name": "基戈罗比亚",
+      "name_default": "Kigorobya",
+      "native": "Kigorobya",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 5420,
+      "latitude": "1.61620000",
+      "longitude": "31.30890000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "403",
+      "state_id": 5358,
+      "country_id": 229
+    }
+  ]
 }

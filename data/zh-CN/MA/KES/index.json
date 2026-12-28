@@ -48,7 +48,7 @@
     "iso2": "KES",
     "iso3166_2": "MA-KES",
     "fips_code": "07",
-    "name": "萨拉格纳城堡",
+    "name": "克拉德斯拉格纳",
     "name_default": "El Kelâa des Sraghna",
     "native": "قلعة السراغنة",
     "type": "province",
@@ -62,6 +62,24 @@
     "country_code": "MA"
   },
   "cities": [
+    {
+      "id": 67144,
+      "name": "克拉-德斯-斯拉格纳",
+      "name_default": "Kelaa-Des-Sraghna",
+      "native": "قلعة السراغنة",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "32.05000000",
+      "longitude": "-7.40000000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": "Q3985724",
+      "country_code": "MA",
+      "state_code": "KES",
+      "state_id": 3309,
+      "country_id": 149
+    },
     {
       "id": 67212,
       "name": "西迪·拉哈尔",

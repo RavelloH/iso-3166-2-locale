@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "372",
-    "population": 31819,
+    "population": 480345,
     "latitude": "0.52072100",
     "longitude": "33.77506980",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1229798",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110879,
+      "name": "Bugiri",
+      "name_default": "Bugiri",
+      "native": "Bugiri",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 36000,
+      "latitude": "0.57139000",
+      "longitude": "33.74167000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q4363229",
+      "country_code": "UG",
+      "state_code": "201",
+      "state_id": 387,
+      "country_id": 229
+    }
+  ]
 }

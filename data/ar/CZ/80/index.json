@@ -41,7 +41,7 @@
     "iso2": "80",
     "iso3166_2": "CZ-80",
     "fips_code": "85",
-    "name": "Moravskoslezský kraj",
+    "name": "إقليم مورافيا-سيليزيا",
     "name_default": "Moravskoslezský kraj",
     "native": "Moravskoslezský kraj",
     "type": "region",
@@ -54,24 +54,5 @@
     "wikiDataId": "Q190550",
     "country_code": "CZ"
   },
-  "cities": [
-    {
-      "id": 22359,
-      "name": "هنوجنيك",
-      "name_default": "Hnojník",
-      "native": "HNOJNÍK",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 1492,
-      "latitude": "49.68250000",
-      "longitude": "18.54143000",
-      "timezone": "Europe/Prague",
-      "wikiDataId": null,
-      "country_code": "CZ",
-      "state_code": "80",
-      "state_id": 4600,
-      "country_id": 58
-    }
-  ]
+  "cities": []
 }

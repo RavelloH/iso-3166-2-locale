@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1153,7 +1153,7 @@
     },
     {
       "id": 113663,
-      "name": "中央",
+      "name": "Central",
       "name_default": "Central",
       "native": "Central",
       "type": "city",
@@ -1351,7 +1351,7 @@
     },
     {
       "id": 114577,
-      "name": "修道院",
+      "name": "Convent",
       "name_default": "Convent",
       "native": "Convent",
       "type": "locality",
@@ -1945,7 +1945,7 @@
     },
     {
       "id": 116932,
-      "name": "フランス人の入植地",
+      "name": "French Settlement",
       "name_default": "French Settlement",
       "native": "French Settlement",
       "type": "village",
@@ -2431,7 +2431,7 @@
     },
     {
       "id": 118891,
-      "name": "独立",
+      "name": "Independence",
       "name_default": "Independence",
       "native": "Independence",
       "type": "town",
@@ -2863,7 +2863,7 @@
     },
     {
       "id": 120028,
-      "name": "湖岸",
+      "name": "Lakeshore",
       "name_default": "Lakeshore",
       "native": "Lakeshore",
       "type": "locality",
@@ -3395,7 +3395,7 @@
       "latitude": "29.97854000",
       "longitude": "-90.16396000",
       "timezone": "America/Chicago",
-      "wikiDataId": "Q126661",
+      "wikiDataId": "Q35728355",
       "country_code": "US",
       "state_code": "LA",
       "state_id": 1457,
@@ -4753,7 +4753,7 @@
     },
     {
       "id": 127283,
-      "name": "最高",
+      "name": "Supreme",
       "name_default": "Supreme",
       "native": "Supreme",
       "type": "locality",

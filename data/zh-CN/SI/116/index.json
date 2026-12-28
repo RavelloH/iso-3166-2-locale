@@ -41,18 +41,37 @@
     "iso2": "116",
     "iso3166_2": "SI-116",
     "fips_code": "O3",
-    "name": "Sveti Jurij ob Ščavnici",
+    "name": "什查夫尼察河畔圣尤里",
     "name_default": "Sveti Jurij ob Ščavnici",
     "native": "Sveti Jurij ob Ščavnici",
     "type": "municipality",
     "level": "1",
     "parent_id": null,
-    "population": 209,
+    "population": 2789,
     "latitude": "46.56874520",
     "longitude": "16.02225280",
     "timezone": "Europe/Ljubljana",
     "wikiDataId": "Q920353",
     "country_code": "SI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 104291,
+      "name": "什查夫尼察河畔圣尤里",
+      "name_default": "Sveti Jurij ob Ščavnici",
+      "native": "Sveti Jurij ob Ščavnici",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "46.56950000",
+      "longitude": "16.02347000",
+      "timezone": "Europe/Ljubljana",
+      "wikiDataId": "Q3443710",
+      "country_code": "SI",
+      "state_code": "116",
+      "state_id": 4255,
+      "country_id": 201
+    }
+  ]
 }

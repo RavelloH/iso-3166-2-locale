@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "332",
-    "population": null,
+    "population": 242216,
     "latitude": "2.24569180",
     "longitude": "32.89624400",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q206519",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110925,
+      "name": "ليرا",
+      "name_default": "Lira",
+      "native": "Lira",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 116500,
+      "latitude": "2.24990000",
+      "longitude": "32.89985000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q1015699",
+      "country_code": "UG",
+      "state_code": "307",
+      "state_id": 342,
+      "country_id": 229
+    }
+  ]
 }

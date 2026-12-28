@@ -27,7 +27,7 @@
         "gmtOffset": 39600,
         "gmtOffsetName": "UTC+11:00",
         "abbreviation": "BST",
-        "tzName": "Bougainville Standard Time[6"
+        "tzName": "Bougainville Standard Time"
       },
       {
         "zoneName": "Pacific/Port_Moresby",
@@ -64,7 +64,7 @@
   "cities": [
     {
       "id": 81035,
-      "name": "ريف دارو",
+      "name": "Daru",
       "name_default": "Daru",
       "native": "Daru",
       "type": "adm1",
@@ -100,7 +100,7 @@
     },
     {
       "id": 81083,
-      "name": "الذبابة الوسطى",
+      "name": "Middle Fly",
       "name_default": "Middle Fly",
       "native": "Middle Fly",
       "type": "area",
@@ -136,7 +136,7 @@
     },
     {
       "id": 81092,
-      "name": "ذبابة الشمال",
+      "name": "North Fly",
       "name_default": "North Fly",
       "native": "North Fly",
       "type": "city",
@@ -154,7 +154,7 @@
     },
     {
       "id": 81110,
-      "name": "ذبابة الجنوب",
+      "name": "South Fly",
       "name_default": "South Fly",
       "native": "South Fly",
       "type": "area",

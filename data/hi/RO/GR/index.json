@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 89885,
-      "name": "Adunații-Copăceni",
+      "name": "अदुनाशी-कोपाचेनी",
       "name_default": "Adunații-Copăceni",
       "native": "Adunații-Copăceni",
       "type": "village",
@@ -194,6 +194,24 @@
       "longitude": "25.75778000",
       "timezone": "Europe/Bucharest",
       "wikiDataId": null,
+      "country_code": "RO",
+      "state_code": "GR",
+      "state_id": 4726,
+      "country_id": 181
+    },
+    {
+      "id": 95466,
+      "name": "ओरास बोलिंटिन-वेले",
+      "name_default": "Bolintin-Vale",
+      "native": "Oraș Bolintin-Vale",
+      "type": "town",
+      "level": "2",
+      "parent_id": null,
+      "population": 12806,
+      "latitude": "44.44356000",
+      "longitude": "25.73930000",
+      "timezone": "Europe/Bucharest",
+      "wikiDataId": "Q834101",
       "country_code": "RO",
       "state_code": "GR",
       "state_id": 4726,
@@ -1838,24 +1856,6 @@
       "country_id": 181
     },
     {
-      "id": 95466,
-      "name": "ओरास बोलिंटिन-वेले",
-      "name_default": "Oraș Bolintin-Vale",
-      "native": "Oraș Bolintin-Vale",
-      "type": "town",
-      "level": "2",
-      "parent_id": null,
-      "population": 12806,
-      "latitude": "44.44356000",
-      "longitude": "25.73930000",
-      "timezone": "Europe/Bucharest",
-      "wikiDataId": "Q834101",
-      "country_code": "RO",
-      "state_code": "GR",
-      "state_id": 4726,
-      "country_id": 181
-    },
-    {
       "id": 96009,
       "name": "Padureni",
       "name_default": "Pădureni",
@@ -2595,7 +2595,7 @@
     },
     {
       "id": 96935,
-      "name": "Vânătorii Mici",
+      "name": "वेनातोरी मिची",
       "name_default": "Vânătorii Mici",
       "native": "Vânătorii Mici",
       "type": "village",
@@ -2703,7 +2703,7 @@
     },
     {
       "id": 96856,
-      "name": "व्लाद Țepeș",
+      "name": "Vlad Țepeș",
       "name_default": "Vlad Țepeș",
       "native": "Vlad Țepeș",
       "type": "village",

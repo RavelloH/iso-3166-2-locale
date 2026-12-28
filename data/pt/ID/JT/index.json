@@ -221,6 +221,24 @@
       "country_id": 102
     },
     {
+      "id": 56346,
+      "name": "Kabupaten Batang",
+      "name_default": "Batang Regency",
+      "native": "Kabupaten Batang",
+      "type": "regency",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-7.03333000",
+      "longitude": "109.88333000",
+      "timezone": "Asia/Jakarta",
+      "wikiDataId": "Q10607",
+      "country_code": "ID",
+      "state_code": "JT",
+      "state_id": 1802,
+      "country_id": 102
+    },
+    {
       "id": 56211,
       "name": "Baturaden",
       "name_default": "Baturaden",
@@ -689,24 +707,6 @@
       "country_id": 102
     },
     {
-      "id": 56346,
-      "name": "Kabupaten Batang",
-      "name_default": "Kabupaten Batang",
-      "native": "Kabupaten Batang",
-      "type": "regency",
-      "level": null,
-      "parent_id": null,
-      "population": null,
-      "latitude": "-7.03333000",
-      "longitude": "109.88333000",
-      "timezone": "Asia/Jakarta",
-      "wikiDataId": "Q10607",
-      "country_code": "ID",
-      "state_code": "JT",
-      "state_id": 1802,
-      "country_id": 102
-    },
-    {
       "id": 166792,
       "name": "Kajen",
       "name_default": "Kajen",
@@ -772,7 +772,7 @@
       "latitude": "-7.55194000",
       "longitude": "110.73778000",
       "timezone": "Asia/Jakarta",
-      "wikiDataId": "Q25080317",
+      "wikiDataId": "Q11242179",
       "country_code": "ID",
       "state_code": "JT",
       "state_id": 1802,

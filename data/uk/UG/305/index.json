@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "332",
-    "population": 50166,
+    "population": 239655,
     "latitude": "3.44388450",
     "longitude": "33.48411720",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q500162",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110920,
+      "name": "Кітгум",
+      "name_default": "Kitgum",
+      "native": "Kitgum",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 56891,
+      "latitude": "3.27833000",
+      "longitude": "32.88667000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "305",
+      "state_id": 348,
+      "country_id": 229
+    }
+  ]
 }

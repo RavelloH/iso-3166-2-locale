@@ -26,8 +26,8 @@
         "zoneName": "America/Asuncion",
         "gmtOffset": -10800,
         "gmtOffsetName": "UTC-03:00",
-        "abbreviation": "PYST",
-        "tzName": "Paraguay Summer Time"
+        "abbreviation": "PYT",
+        "tzName": "Paraguay Time"
       }
     ],
     "latitude": "-23.00000000",
@@ -67,7 +67,7 @@
       "latitude": "-26.48333000",
       "longitude": "-55.25000000",
       "timezone": "America/Asuncion",
-      "wikiDataId": null,
+      "wikiDataId": "Q49344577",
       "country_code": "PY",
       "state_code": "7",
       "state_id": 2778,
@@ -219,7 +219,7 @@
     },
     {
       "id": 89769,
-      "name": "아르티가스 장군",
+      "name": "General Artigas",
       "name_default": "General Artigas",
       "native": "General Artigas",
       "type": "city",
@@ -237,7 +237,7 @@
     },
     {
       "id": 89770,
-      "name": "델가도 장군",
+      "name": "General Delgado",
       "name_default": "General Delgado",
       "native": "General Delgado",
       "type": "city",
@@ -265,7 +265,7 @@
       "latitude": "-27.07315000",
       "longitude": "-55.64247000",
       "timezone": "America/Asuncion",
-      "wikiDataId": null,
+      "wikiDataId": "Q1984240",
       "country_code": "PY",
       "state_code": "7",
       "state_id": 2778,
@@ -273,7 +273,7 @@
     },
     {
       "id": 89787,
-      "name": "예수",
+      "name": "Jesús",
       "name_default": "Jesús",
       "native": "Jesús",
       "type": "city",
@@ -309,7 +309,7 @@
     },
     {
       "id": 89805,
-      "name": "의무적",
+      "name": "Obligado",
       "name_default": "Obligado",
       "native": "Obligado",
       "type": "city",

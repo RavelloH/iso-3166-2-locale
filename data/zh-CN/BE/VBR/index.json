@@ -164,6 +164,24 @@
       "country_id": 22
     },
     {
+      "id": 8662,
+      "name": "贝弗",
+      "name_default": "Bever",
+      "native": "Bever",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 2204,
+      "latitude": "50.71666667",
+      "longitude": "3.93333333",
+      "timezone": "Europe/Brussels",
+      "wikiDataId": "Q839017",
+      "country_code": "BE",
+      "state_code": "VBR",
+      "state_id": 1374,
+      "country_id": 22
+    },
+    {
       "id": 8665,
       "name": "比尔贝克",
       "name_default": "Bierbeek",
@@ -1011,7 +1029,7 @@
     },
     {
       "id": 9088,
-      "name": "颤音",
+      "name": "Tremelo",
       "name_default": "Tremelo",
       "native": "Tremelo",
       "type": "municipality",

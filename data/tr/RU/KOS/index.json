@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -222,7 +222,7 @@
     "type": "administrative region",
     "level": "1",
     "parent_id": null,
-    "population": 268742,
+    "population": 654390,
     "latitude": "58.60443270",
     "longitude": "41.58893820",
     "timezone": "Europe/Moscow",
@@ -287,7 +287,7 @@
     {
       "id": 98093,
       "name": "Buyskiy Rayonu",
-      "name_default": "Buyskiy Rayon",
+      "name_default": "Buysky District",
       "native": "Буйский район",
       "type": "city",
       "level": null,
@@ -359,7 +359,7 @@
     {
       "id": 98451,
       "name": "Galiçskiy Rayonu",
-      "name_default": "Galichskiy Rayon",
+      "name_default": "Galichsky District",
       "native": "Галичский район",
       "type": "city",
       "level": null,
@@ -440,7 +440,7 @@
       "latitude": "57.58183000",
       "longitude": "40.76434000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q35700332",
+      "wikiDataId": "Q4235088",
       "country_code": "RU",
       "state_code": "KOS",
       "state_id": 1910,
@@ -467,7 +467,7 @@
     {
       "id": 99242,
       "name": "Kostromskoy Rayonu",
-      "name_default": "Kostromskoy Rayon",
+      "name_default": "Kostromskoy District",
       "native": "Костромской район",
       "type": "city",
       "level": null,
@@ -539,7 +539,7 @@
     {
       "id": 99786,
       "name": "Manturovskiy Rayonu",
-      "name_default": "Manturovskiy Rayon",
+      "name_default": "Manturovsky District",
       "native": "Мантуровский район",
       "type": "city",
       "level": null,
@@ -548,7 +548,7 @@
       "latitude": "58.25000000",
       "longitude": "44.75000000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q2629610",
+      "wikiDataId": "Q1653098",
       "country_code": "RU",
       "state_code": "KOS",
       "state_id": 1910,
@@ -575,7 +575,7 @@
     {
       "id": 100108,
       "name": "Nerekhtskiy Rayonu",
-      "name_default": "Nerekhtskiy Rayon",
+      "name_default": "Nerekhtsky District",
       "native": "Нерехтский район",
       "type": "city",
       "level": null,
@@ -699,24 +699,6 @@
       "country_id": 182
     },
     {
-      "id": 101265,
-      "name": "Shar'inskiy Rayonu",
-      "name_default": "Shar’inskiy Rayon",
-      "native": "Шарьинский район",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": null,
-      "latitude": "58.50000000",
-      "longitude": "45.58333000",
-      "timezone": "Europe/Moscow",
-      "wikiDataId": "Q4025695",
-      "country_code": "RU",
-      "state_code": "KOS",
-      "state_id": 1910,
-      "country_id": 182
-    },
-    {
       "id": 101266,
       "name": "Shar’ya",
       "name_default": "Shar’ya",
@@ -729,6 +711,24 @@
       "longitude": "45.51558000",
       "timezone": "Europe/Moscow",
       "wikiDataId": "Q198182",
+      "country_code": "RU",
+      "state_code": "KOS",
+      "state_id": 1910,
+      "country_id": 182
+    },
+    {
+      "id": 101265,
+      "name": "Shar'inskiy Rayonu",
+      "name_default": "Sharyinsky District",
+      "native": "Шарьинский район",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "58.50000000",
+      "longitude": "45.58333000",
+      "timezone": "Europe/Moscow",
+      "wikiDataId": "Q4025695",
       "country_code": "RU",
       "state_code": "KOS",
       "state_id": 1910,

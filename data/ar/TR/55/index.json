@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -201,7 +201,7 @@
     },
     {
       "id": 107809,
-      "name": "حفصة",
+      "name": "حوضة",
       "name_default": "Havza",
       "native": "Havza",
       "type": "municipality",
@@ -337,7 +337,7 @@
       "latitude": "41.14361000",
       "longitude": "35.45472000",
       "timezone": "Europe/Istanbul",
-      "wikiDataId": "Q7924250",
+      "wikiDataId": null,
       "country_code": "TR",
       "state_code": "55",
       "state_id": 2220,

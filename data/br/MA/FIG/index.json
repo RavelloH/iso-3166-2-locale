@@ -5,7 +5,7 @@
     "code": "MA",
     "iso3": "MAR",
     "numeric_code": "504",
-    "name": "Morocco",
+    "name": "Maroko",
     "name_default": "Morocco",
     "native": "المغرب",
     "capital": "Rabat",
@@ -54,12 +54,49 @@
     "type": "province",
     "level": "2",
     "parent_id": "3271",
-    "population": 10872,
+    "population": 144451,
     "latitude": "32.10926130",
     "longitude": "-1.22980600",
     "timezone": "Africa/Casablanca",
     "wikiDataId": "Q1412034",
     "country_code": "MA"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67087,
+      "name": "Bouarfa",
+      "name_default": "Bouarfa",
+      "native": "بوعرفة",
+      "type": "adm3",
+      "level": null,
+      "parent_id": null,
+      "population": 30068,
+      "latitude": "32.53379000",
+      "longitude": "-1.96209000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": null,
+      "country_code": "MA",
+      "state_code": "FIG",
+      "state_id": 3301,
+      "country_id": 149
+    },
+    {
+      "id": 67119,
+      "name": "Figuig",
+      "name_default": "Figuig",
+      "native": "فجيج",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 10449,
+      "latitude": "32.11666667",
+      "longitude": "-1.22694444",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": "Q425646",
+      "country_code": "MA",
+      "state_code": "FIG",
+      "state_id": 3301,
+      "country_id": 149
+    }
+  ]
 }

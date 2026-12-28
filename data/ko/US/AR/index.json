@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -239,7 +239,7 @@
     "fips_code": "05",
     "name": "아칸소",
     "name_default": "Arkansas",
-    "native": "Arkansa",
+    "native": "Arkansas",
     "type": "state",
     "level": "1",
     "parent_id": null,
@@ -1333,7 +1333,7 @@
     },
     {
       "id": 116128,
-      "name": "영국",
+      "name": "England",
       "name_default": "England",
       "native": "England",
       "type": "city",
@@ -1531,7 +1531,7 @@
     },
     {
       "id": 117150,
-      "name": "상류 사회",
+      "name": "Gentry",
       "name_default": "Gentry",
       "native": "Gentry",
       "type": "city",
@@ -1621,7 +1621,7 @@
     },
     {
       "id": 117546,
-      "name": "자갈 능선",
+      "name": "Gravel Ridge",
       "name_default": "Gravel Ridge",
       "native": "Gravel Ridge",
       "type": "section",
@@ -1909,7 +1909,7 @@
     },
     {
       "id": 118392,
-      "name": "고지",
+      "name": "Highland",
       "name_default": "Highland",
       "native": "Highland",
       "type": "city",
@@ -2287,7 +2287,7 @@
     },
     {
       "id": 120101,
-      "name": "경계표",
+      "name": "Landmark",
       "name_default": "Landmark",
       "native": "Landmark",
       "type": "locality",
@@ -2629,7 +2629,7 @@
     },
     {
       "id": 121267,
-      "name": "표시된 나무",
+      "name": "Marked Tree",
       "name_default": "Marked Tree",
       "native": "Marked Tree",
       "type": "city",
@@ -2971,7 +2971,7 @@
     },
     {
       "id": 122452,
-      "name": "짙은 적자색",
+      "name": "Mulberry",
       "name_default": "Mulberry",
       "native": "Mulberry",
       "type": "city",
@@ -3655,7 +3655,7 @@
     },
     {
       "id": 126946,
-      "name": "우표",
+      "name": "Stamps",
       "name_default": "Stamps",
       "native": "Stamps",
       "type": "city",

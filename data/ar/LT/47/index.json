@@ -47,12 +47,31 @@
     "type": "district municipality",
     "level": "2",
     "parent_id": "1601",
-    "population": 6790,
+    "population": 14432,
     "latitude": "55.04310200",
     "longitude": "24.95698100",
     "timezone": "Europe/Vilnius",
     "wikiDataId": "Q58882",
     "country_code": "LT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66679,
+      "name": "سيرفينتوس",
+      "name_default": "Sirvintos",
+      "native": "Sirvintai",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 5802,
+      "latitude": "55.05000000",
+      "longitude": "24.95000000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": "Q391764",
+      "country_code": "LT",
+      "state_code": "47",
+      "state_id": 1594,
+      "country_id": 126
+    }
+  ]
 }

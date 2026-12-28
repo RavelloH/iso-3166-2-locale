@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -1254,7 +1219,7 @@
     },
     {
       "id": 16602,
-      "name": "飞燕草",
+      "name": "拉克斯珀",
       "name_default": "Larkspur",
       "native": "Larkspur",
       "type": "locality",
@@ -1272,7 +1237,7 @@
     },
     {
       "id": 16603,
-      "name": "月桂树",
+      "name": "Laurel",
       "name_default": "Laurel",
       "native": "Laurel",
       "type": "locality",
@@ -1470,7 +1435,7 @@
     },
     {
       "id": 16691,
-      "name": "粟",
+      "name": "Millet",
       "name_default": "Millet",
       "native": "Millet",
       "type": "town",
@@ -1650,7 +1615,7 @@
     },
     {
       "id": 16861,
-      "name": "教务长",
+      "name": "Provost",
       "name_default": "Provost",
       "native": "Provost",
       "type": "town",
@@ -1794,7 +1759,7 @@
     },
     {
       "id": 17044,
-      "name": "银莓",
+      "name": "希尔芙贝里",
       "name_default": "Silver Berry",
       "native": "Silver Berry",
       "type": "locality",
@@ -1812,7 +1777,7 @@
     },
     {
       "id": 17049,
-      "name": "奴湖村",
+      "name": "Slave Lake",
       "name_default": "Slave Lake",
       "native": "Slave Lake",
       "type": "town",
@@ -1866,7 +1831,7 @@
     },
     {
       "id": 17062,
-      "name": "春溪",
+      "name": "Springbrook",
       "name_default": "Springbrook",
       "native": "Springbrook",
       "type": "city",
@@ -2046,7 +2011,7 @@
     },
     {
       "id": 17099,
-      "name": "落叶松",
+      "name": "塔玛拉克",
       "name_default": "Tamarack",
       "native": "Tamarack",
       "type": "locality",
@@ -2154,7 +2119,7 @@
     },
     {
       "id": 17154,
-      "name": "朱红",
+      "name": "Vermilion",
       "name_default": "Vermilion",
       "native": "Vermilion",
       "type": "town",
@@ -2172,7 +2137,7 @@
     },
     {
       "id": 17158,
-      "name": "维京人",
+      "name": "Viking",
       "name_default": "Viking",
       "native": "Viking",
       "type": "city",
@@ -2298,7 +2263,7 @@
     },
     {
       "id": 17203,
-      "name": "白宫",
+      "name": "怀特考特",
       "name_default": "Whitecourt",
       "native": "Whitecourt",
       "type": "town",
@@ -2316,7 +2281,7 @@
     },
     {
       "id": 17205,
-      "name": "野玫瑰",
+      "name": "威尔德罗斯",
       "name_default": "Wild Rose",
       "native": "Wild Rose",
       "type": "locality",
@@ -2326,7 +2291,7 @@
       "latitude": "53.47080000",
       "longitude": "-113.38119000",
       "timezone": "America/Edmonton",
-      "wikiDataId": "Q2058",
+      "wikiDataId": "Q8000780",
       "country_code": "CA",
       "state_code": "AB",
       "state_id": 872,

@@ -8,7 +8,7 @@
     "name": "Мексика",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -134,7 +134,7 @@
   "cities": [
     {
       "id": 68022,
-      "name": "Акачапан і Кольмена 3ра. Sección",
+      "name": "Acachapan y Colmena 3ra. Sección",
       "name_default": "Acachapan y Colmena 3ra. Sección",
       "native": "Acachapan y Colmena 3ra. Sección",
       "type": "locality",
@@ -206,7 +206,7 @@
     },
     {
       "id": 68265,
-      "name": "Анаклето Канабаль 2da. Sección",
+      "name": "Anacleto Canabal 2da. Sección",
       "name_default": "Anacleto Canabal 2da. Sección",
       "native": "Anacleto Canabal 2DA. Sección",
       "type": "locality",
@@ -224,7 +224,7 @@
     },
     {
       "id": 68266,
-      "name": "Анаклето Канабал 3ра. Sección",
+      "name": "Anacleto Canabal 3ra. Sección",
       "name_default": "Anacleto Canabal 3ra. Sección",
       "native": "Anacleto Canabal 3ra. Sección",
       "type": "locality",
@@ -368,7 +368,7 @@
     },
     {
       "id": 68344,
-      "name": "Арена 6та. Sección (La Bolsa)",
+      "name": "Arena 6ta. Sección (La Bolsa)",
       "name_default": "Arena 6ta. Sección (La Bolsa)",
       "native": "Arena 6ta. Sección (La Bolsa)",
       "type": "locality",
@@ -638,7 +638,7 @@
     },
     {
       "id": 68618,
-      "name": "Blasillo 1ra. Sección (Ніколас Браво)",
+      "name": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "name_default": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "native": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "type": "locality",
@@ -1142,7 +1142,7 @@
     },
     {
       "id": 69609,
-      "name": "Перший розділ Кукуюлапи",
+      "name": "Cucuyulapa Primera Sección",
       "name_default": "Cucuyulapa Primera Sección",
       "native": "Cucuyulapa Primera Sección",
       "type": "city",
@@ -1160,7 +1160,7 @@
     },
     {
       "id": 69663,
-      "name": "Куліко 2-й день. Розділ",
+      "name": "Cúlico 2da. Sección",
       "name_default": "Cúlico 2da. Sección",
       "native": "Cúlico 2da. Sección",
       "type": "locality",
@@ -1304,7 +1304,7 @@
     },
     {
       "id": 69844,
-      "name": "El Bellote (Мігель де ла Мадрид)",
+      "name": "El Bellote (Miguel de la Madrid)",
       "name_default": "El Bellote (Miguel de la Madrid)",
       "native": "El Bellote (Miguel de la Madrid)",
       "type": "locality",
@@ -1436,7 +1436,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 12,
+      "population": null,
       "latitude": "18.31413000",
       "longitude": "-93.28499000",
       "timezone": "America/Mexico_City",
@@ -1494,7 +1494,7 @@
       "latitude": "17.74058000",
       "longitude": "-91.76635000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q10758396",
+      "wikiDataId": "Q6330764",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -1862,7 +1862,7 @@
     },
     {
       "id": 70736,
-      "name": "Huapacal 2da. Сексьон (Пунта-Брава)",
+      "name": "Huapacal 2da. Sección (Punta Brava)",
       "name_default": "Huapacal 2da. Sección (Punta Brava)",
       "native": "Huapacal 2da. Sección (Punta Brava)",
       "type": "locality",
@@ -1908,7 +1908,7 @@
       "latitude": "17.83366000",
       "longitude": "-93.38926000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20146492",
+      "wikiDataId": "Q1962816",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -1970,7 +1970,7 @@
     },
     {
       "id": 70859,
-      "name": "Ігнасіо Сарагоса 1ра. Sección",
+      "name": "Ignacio Zaragoza 1ra. Sección",
       "name_default": "Ignacio Zaragoza 1ra. Sección",
       "native": "Ignacio Zaragoza 1ra. Sección",
       "type": "locality",
@@ -2098,7 +2098,7 @@
       "id": 70994,
       "name": "Халупа",
       "name_default": "Jalupa",
-      "native": "Pie",
+      "native": "Jalupa",
       "type": "locality",
       "level": "3",
       "parent_id": "70977",
@@ -2132,7 +2132,7 @@
     },
     {
       "id": 71072,
-      "name": "Джолочеро, 2-й день. Розділ",
+      "name": "Jolochero 2da. Sección",
       "name_default": "Jolochero 2da. Sección",
       "native": "Jolochero 2da. Sección",
       "type": "locality",
@@ -2160,7 +2160,7 @@
       "latitude": "18.08984000",
       "longitude": "-92.13807000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20149648",
+      "wikiDataId": "Q2669544",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -2312,7 +2312,7 @@
     },
     {
       "id": 71388,
-      "name": "Ла Манга 2da. Sección (El Jobal)",
+      "name": "La Manga 2da. Sección (El Jobal)",
       "name_default": "La Manga 2da. Sección (El Jobal)",
       "native": "La Manga 2da. Sección (El Jobal)",
       "type": "locality",
@@ -2708,7 +2708,7 @@
     },
     {
       "id": 72060,
-      "name": "Mecoacán 2da. Sección (Сан-Лоренцо)",
+      "name": "Mecoacán 2da. Sección (San Lorenzo)",
       "name_default": "Mecoacán 2da. Sección (San Lorenzo)",
       "native": "Mecoacán 2da. Sección (San Lorenzo)",
       "type": "locality",
@@ -3014,7 +3014,7 @@
     },
     {
       "id": 72363,
-      "name": "Nueva Division del Bayo (Гватемала)",
+      "name": "Nueva División del Bayo (Guatemala)",
       "name_default": "Nueva División del Bayo (Guatemala)",
       "native": "Nueva División del Bayo (Guatemala)",
       "type": "locality",
@@ -3140,7 +3140,7 @@
     },
     {
       "id": 72522,
-      "name": "Oriente 1ra. Сексьйон (Санто-Домінго)",
+      "name": "Oriente 1ra. Sección (Santo Domingo)",
       "name_default": "Oriente 1ra. Sección (Santo Domingo)",
       "native": "Oriente 1ra. Sección (Santo Domingo)",
       "type": "locality",
@@ -3301,24 +3301,6 @@
       "country_id": 142
     },
     {
-      "id": 72642,
-      "name": "Параїзо",
-      "name_default": "Paraiso",
-      "native": "Paraíso",
-      "type": "locality",
-      "level": "3",
-      "parent_id": "170136",
-      "population": 25555,
-      "latitude": "18.40116000",
-      "longitude": "-93.21406000",
-      "timezone": "America/Mexico_City",
-      "wikiDataId": "Q2072540",
-      "country_code": "MX",
-      "state_code": "TAB",
-      "state_id": 3454,
-      "country_id": 142
-    },
-    {
       "id": 170136,
       "name": "Paraíso",
       "name_default": "Paraíso",
@@ -3337,10 +3319,28 @@
       "country_id": 142
     },
     {
+      "id": 72642,
+      "name": "Параїзо",
+      "name_default": "Paraiso",
+      "native": "Paraíso",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "170136",
+      "population": 25555,
+      "latitude": "18.40116000",
+      "longitude": "-93.21406000",
+      "timezone": "America/Mexico_City",
+      "wikiDataId": "Q2072540",
+      "country_code": "MX",
+      "state_code": "TAB",
+      "state_id": 3454,
+      "country_id": 142
+    },
+    {
       "id": 72656,
       "name": "Парілла",
       "name_default": "Parilla",
-      "native": "En la pareja",
+      "native": "Parilla",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -3878,7 +3878,7 @@
     },
     {
       "id": 74864,
-      "name": "Santana 2da. Секція B (Ла-Пальма)",
+      "name": "Santana 2da. Sección B (La Palma)",
       "name_default": "Santana 2da. Sección B (La Palma)",
       "native": "Santana 2da. Sección B (La Palma)",
       "type": "locality",
@@ -4094,7 +4094,7 @@
     },
     {
       "id": 75278,
-      "name": "Теколута 2-й день. Секція",
+      "name": "Tecoluta 2da. Sección",
       "name_default": "Tecoluta 2da. Sección",
       "native": "Tecoluta 2da. Sección",
       "type": "locality",
@@ -4202,7 +4202,7 @@
     },
     {
       "id": 75460,
-      "name": "Текіла 1ра. Sección (La Aurora)",
+      "name": "Tequila 1ra. Sección (La Aurora)",
       "name_default": "Tequila 1ra. Sección (La Aurora)",
       "native": "Tequila 1ra. Sección (La Aurora)",
       "type": "locality",

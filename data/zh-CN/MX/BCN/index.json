@@ -8,7 +8,7 @@
     "name": "墨西哥",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -134,7 +134,7 @@
   "cities": [
     {
       "id": 68194,
-      "name": "阿方索·加尔松 [Granjas Familiares]",
+      "name": "阿方索·加尔松",
       "name_default": "Alfonso Garzón [Granjas Familiares]",
       "native": "Alfonso Garzón [Granjas Familiares]",
       "type": "city",
@@ -332,7 +332,7 @@
     },
     {
       "id": 69323,
-      "name": "圣拉蒙殖民地 (Triquis)",
+      "name": "Colonia Lomas de San Ramón (Triquis)",
       "name_default": "Colonia Lomas de San Ramón (Triquis)",
       "native": "Colonia Lomas de San Ramón (Triquis)",
       "type": "locality",
@@ -404,7 +404,7 @@
     },
     {
       "id": 69691,
-      "name": "阿尔贝托·奥维多·莫塔医生",
+      "name": "多克托尔·阿尔韦托·奥维耶多·莫塔",
       "name_default": "Doctor Alberto Oviedo Mota",
       "native": "Doctor Alberto Oviedo Mota",
       "type": "city",
@@ -440,7 +440,7 @@
     },
     {
       "id": 69762,
-      "name": "Ejido 阿尔贝托·奥维耶多·莫塔医生 (El Indiviso)",
+      "name": "Ejido Doctor Alberto Oviedo Mota (El Indiviso)",
       "name_default": "Ejido Doctor Alberto Oviedo Mota (El Indiviso)",
       "native": "Ejido Doctor Alberto Oviedo Mota (El Indiviso)",
       "type": "locality",
@@ -764,7 +764,7 @@
     },
     {
       "id": 70066,
-      "name": "厄尔尼诺现象",
+      "name": "El Niño",
       "name_default": "El Niño",
       "native": "El Niño",
       "type": "city",
@@ -864,7 +864,7 @@
       "latitude": "31.80894400",
       "longitude": "-116.59513400",
       "timezone": "America/Tijuana",
-      "wikiDataId": null,
+      "wikiDataId": "Q656189",
       "country_code": "MX",
       "state_code": "BCN",
       "state_id": 3457,
@@ -908,7 +908,7 @@
     },
     {
       "id": 70449,
-      "name": "瓦莱分部",
+      "name": "Fraccionamiento del Valle",
       "name_default": "Fraccionamiento del Valle",
       "native": "Fraccionamiento del Valle",
       "type": "locality",
@@ -980,7 +980,7 @@
     },
     {
       "id": 70888,
-      "name": "农业群岛 A 组",
+      "name": "Islas Agrarias Grupo A",
       "name_default": "Islas Agrarias Grupo A",
       "native": "Islas Agrarias Grupo A",
       "type": "city",
@@ -998,7 +998,7 @@
     },
     {
       "id": 70889,
-      "name": "农业群岛 B 组",
+      "name": "Islas Agrarias Grupo B",
       "name_default": "Islas Agrarias Grupo B",
       "native": "Islas Agrarias Grupo B",
       "type": "locality",
@@ -1756,7 +1756,7 @@
       "id": 75276,
       "name": "特科洛茨人",
       "name_default": "Tecolotes",
-      "native": "Tecolots",
+      "native": "Tecolotes",
       "type": "locality",
       "level": "3",
       "parent_id": "72099",
@@ -1772,7 +1772,7 @@
     },
     {
       "id": 75469,
-      "name": "瓦莱露台",
+      "name": "Terrazas del Valle",
       "name_default": "Terrazas del Valle",
       "native": "Terrazas del Valle",
       "type": "city",
@@ -1844,7 +1844,7 @@
     },
     {
       "id": 76072,
-      "name": "坎波别墅",
+      "name": "坎波镇",
       "name_default": "Villa del Campo",
       "native": "Villa del Campo",
       "type": "locality",
@@ -1862,7 +1862,7 @@
     },
     {
       "id": 76074,
-      "name": "普拉多别墅 2da Sección",
+      "name": "Villa del Prado 2da Sección",
       "name_default": "Villa del Prado 2da Sección",
       "native": "Villa del Prado 2da Sección",
       "type": "city",

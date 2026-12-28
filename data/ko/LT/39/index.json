@@ -47,12 +47,31 @@
     "type": "municipality",
     "level": "2",
     "parent_id": "1569",
-    "population": 3234,
+    "population": 6981,
     "latitude": "55.72294080",
     "longitude": "21.92708040",
     "timezone": "Europe/Vilnius",
     "wikiDataId": "Q712011",
     "country_code": "LT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66668,
+      "name": "리에타바스",
+      "name_default": "Rietavas",
+      "native": "Rietavas",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 3253,
+      "latitude": "55.72375000",
+      "longitude": "21.93266000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": "Q712011",
+      "country_code": "LT",
+      "state_code": "39",
+      "state_id": 1590,
+      "country_id": 126
+    }
+  ]
 }

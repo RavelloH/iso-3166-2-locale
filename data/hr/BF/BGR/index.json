@@ -54,5 +54,24 @@
     "wikiDataId": "Q676641",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9169,
+      "name": "Diébougou",
+      "name_default": "Diébougou",
+      "native": "Diébougou",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 25688,
+      "latitude": "10.96209000",
+      "longitude": "-3.24967000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q578567",
+      "country_code": "BF",
+      "state_code": "BGR",
+      "state_id": 3121,
+      "country_id": 35
+    }
+  ]
 }

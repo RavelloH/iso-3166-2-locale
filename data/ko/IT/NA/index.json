@@ -761,7 +761,7 @@
       "id": 138114,
       "name": "컨트리 파크",
       "name_default": "Country Park",
-      "native": "Parco di campagna",
+      "native": "Country Park",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -1299,7 +1299,7 @@
     },
     {
       "id": 140697,
-      "name": "음악",
+      "name": "Musci",
       "name_default": "Musci",
       "native": "Musci",
       "type": "locality",
@@ -1425,7 +1425,7 @@
     },
     {
       "id": 58536,
-      "name": "피아노요",
+      "name": "Pianillo",
       "name_default": "Pianillo",
       "native": "Pianillo",
       "type": "locality",
@@ -2613,9 +2613,9 @@
     },
     {
       "id": 62272,
-      "name": "산업지구",
+      "name": "Zona Industriale",
       "name_default": "Zona Industriale",
-      "native": "Area industriale",
+      "native": "Zona Industriale",
       "type": "section",
       "level": "5",
       "parent_id": null,

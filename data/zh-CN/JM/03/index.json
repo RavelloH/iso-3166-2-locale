@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 62296,
-      "name": "艾里城堡",
+      "name": "艾里卡斯尔",
       "name_default": "Airy Castle",
       "native": "Airy Castle",
       "type": "locality",
@@ -93,7 +93,7 @@
     },
     {
       "id": 62311,
-      "name": "阿米蒂厅",
+      "name": "阿米蒂霍尔",
       "name_default": "Amity Hall",
       "native": "Amity Hall",
       "type": "locality",
@@ -129,7 +129,7 @@
     },
     {
       "id": 62332,
-      "name": "浸信会",
+      "name": "Baptist",
       "name_default": "Baptist",
       "native": "Baptist",
       "type": "locality",
@@ -157,7 +157,7 @@
       "latitude": "17.89279000",
       "longitude": "-76.28922000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q15196775",
       "country_code": "JM",
       "state_code": "03",
       "state_id": 3750,
@@ -165,7 +165,7 @@
     },
     {
       "id": 62339,
-      "name": "洗澡",
+      "name": "Bath",
       "name_default": "Bath",
       "native": "Bath",
       "type": "town",
@@ -247,7 +247,7 @@
       "latitude": "17.90241000",
       "longitude": "-76.25001000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q5211762",
       "country_code": "JM",
       "state_code": "03",
       "state_id": 3750,
@@ -327,7 +327,7 @@
     },
     {
       "id": 62535,
-      "name": "十一英里",
+      "name": "Eleven Miles",
       "name_default": "Eleven Miles",
       "native": "Eleven Miles",
       "type": "locality",
@@ -351,7 +351,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2895,
+      "population": null,
       "latitude": "17.94055000",
       "longitude": "-76.51169000",
       "timezone": "America/Jamaica",
@@ -435,7 +435,7 @@
     },
     {
       "id": 62649,
-      "name": "山坡",
+      "name": "Hillside",
       "name_default": "Hillside",
       "native": "Hillside",
       "type": "locality",
@@ -651,13 +651,13 @@
     },
     {
       "id": 62850,
-      "name": "小册子",
+      "name": "Pamphret",
       "name_default": "Pamphret",
       "native": "Pamphret",
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2895,
+      "population": null,
       "latitude": "17.87570000",
       "longitude": "-76.51736000",
       "timezone": "America/Jamaica",
@@ -669,7 +669,7 @@
     },
     {
       "id": 62869,
-      "name": "梨树",
+      "name": "Pear Tree",
       "name_default": "Pear Tree",
       "native": "Pear Tree",
       "type": "city",
@@ -693,7 +693,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2634,
+      "population": null,
       "latitude": "17.89152000",
       "longitude": "-76.58351000",
       "timezone": "America/Jamaica",
@@ -723,7 +723,7 @@
     },
     {
       "id": 62907,
-      "name": "前景",
+      "name": "Prospect",
       "name_default": "Prospect",
       "native": "Prospect",
       "type": "locality",
@@ -741,7 +741,7 @@
     },
     {
       "id": 62912,
-      "name": "漫谈",
+      "name": "Ramble",
       "name_default": "Ramble",
       "native": "Ramble",
       "type": "city",
@@ -759,7 +759,7 @@
     },
     {
       "id": 62925,
-      "name": "撤退",
+      "name": "Retreat",
       "name_default": "Retreat",
       "native": "Retreat",
       "type": "locality",

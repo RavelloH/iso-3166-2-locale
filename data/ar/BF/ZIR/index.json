@@ -43,7 +43,7 @@
     "fips_code": "77",
     "name": "زيرو",
     "name_default": "Ziro",
-    "native": "Zéro",
+    "native": "Ziro",
     "type": "province",
     "level": "2",
     "parent_id": "3115",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q206019",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9240,
+      "name": "سابوي",
+      "name_default": "Sapouy",
+      "native": "Sapouy",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 26345,
+      "latitude": "11.55444000",
+      "longitude": "-1.77361000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q2183729",
+      "country_code": "BF",
+      "state_code": "ZIR",
+      "state_id": 3145,
+      "country_id": 35
+    }
+  ]
 }

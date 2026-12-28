@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -255,7 +255,7 @@
       "id": 110992,
       "name": "아칼라네스 릿지",
       "name_default": "Acalanes Ridge",
-      "native": "ACALANES RIDGE",
+      "native": "Acalanes Ridge",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -757,7 +757,7 @@
     },
     {
       "id": 111364,
-      "name": "영양",
+      "name": "Antelope",
       "name_default": "Antelope",
       "native": "Antelope",
       "type": "locality",
@@ -1171,7 +1171,7 @@
     },
     {
       "id": 111644,
-      "name": "팔월",
+      "name": "August",
       "name_default": "August",
       "native": "August",
       "type": "locality",
@@ -1361,7 +1361,7 @@
       "latitude": "34.86971000",
       "longitude": "-117.05615000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q49345465",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -1567,7 +1567,7 @@
     },
     {
       "id": 112153,
-      "name": "전망대",
+      "name": "Belvedere",
       "name_default": "Belvedere",
       "native": "Belvedere",
       "type": "city",
@@ -2089,7 +2089,7 @@
     },
     {
       "id": 112578,
-      "name": "붕소",
+      "name": "Boron",
       "name_default": "Boron",
       "native": "Boron",
       "type": "locality",
@@ -3565,7 +3565,7 @@
     },
     {
       "id": 114034,
-      "name": "감귤류",
+      "name": "Citrus",
       "name_default": "Citrus",
       "native": "Citrus",
       "type": "locality",
@@ -4033,7 +4033,7 @@
     },
     {
       "id": 114596,
-      "name": "시원한",
+      "name": "Cool",
       "name_default": "Cool",
       "native": "Cool",
       "type": "city",
@@ -4321,7 +4321,7 @@
     },
     {
       "id": 114802,
-      "name": "문장",
+      "name": "Crest",
       "name_default": "Crest",
       "native": "Crest",
       "type": "locality",
@@ -4429,7 +4429,7 @@
     },
     {
       "id": 114947,
-      "name": "칼 장수",
+      "name": "Cutler",
       "name_default": "Cutler",
       "native": "Cutler",
       "type": "locality",
@@ -4573,7 +4573,7 @@
     },
     {
       "id": 115178,
-      "name": "사슴 사냥터",
+      "name": "Deer Park",
       "name_default": "Deer Park",
       "native": "Deer Park",
       "type": "locality",
@@ -4789,7 +4789,7 @@
     },
     {
       "id": 115280,
-      "name": "사막 가장자리",
+      "name": "Desert Edge",
       "name_default": "Desert Edge",
       "native": "Desert Edge",
       "type": "locality",
@@ -4825,7 +4825,7 @@
     },
     {
       "id": 115283,
-      "name": "사막 해안",
+      "name": "Desert Shores",
       "name_default": "Desert Shores",
       "native": "Desert Shores",
       "type": "locality",
@@ -5797,7 +5797,7 @@
     },
     {
       "id": 116110,
-      "name": "제국",
+      "name": "Empire",
       "name_default": "Empire",
       "native": "Empire",
       "type": "locality",
@@ -6535,7 +6535,7 @@
     },
     {
       "id": 116903,
-      "name": "자유",
+      "name": "Freedom",
       "name_default": "Freedom",
       "native": "Freedom",
       "type": "locality",
@@ -6715,7 +6715,7 @@
     },
     {
       "id": 117094,
-      "name": "석류석",
+      "name": "Garnet",
       "name_default": "Garnet",
       "native": "Garnet",
       "type": "locality",
@@ -6913,7 +6913,7 @@
     },
     {
       "id": 117378,
-      "name": "좋은 희망",
+      "name": "Good Hope",
       "name_default": "Good Hope",
       "native": "Good Hope",
       "type": "locality",
@@ -7777,7 +7777,7 @@
     },
     {
       "id": 118590,
-      "name": "고향",
+      "name": "Homeland",
       "name_default": "Homeland",
       "native": "Homeland",
       "type": "locality",
@@ -7939,7 +7939,7 @@
     },
     {
       "id": 118883,
-      "name": "장엄한",
+      "name": "Imperial",
       "name_default": "Imperial",
       "native": "Imperial",
       "type": "city",
@@ -9199,7 +9199,7 @@
     },
     {
       "id": 120032,
-      "name": "호숫가",
+      "name": "Lakeside",
       "name_default": "Lakeside",
       "native": "Lakeside",
       "type": "locality",
@@ -9703,7 +9703,7 @@
     },
     {
       "id": 120640,
-      "name": "참나무 속의 수목",
+      "name": "Live Oak",
       "name_default": "Live Oak",
       "native": "Live Oak",
       "type": "locality",
@@ -11575,7 +11575,7 @@
     },
     {
       "id": 122425,
-      "name": "산악 목장",
+      "name": "Mountain Ranch",
       "name_default": "Mountain Ranch",
       "native": "Mountain Ranch",
       "type": "locality",
@@ -11863,7 +11863,7 @@
     },
     {
       "id": 122885,
-      "name": "멋진",
+      "name": "Nice",
       "name_default": "Nice",
       "native": "Nice",
       "type": "locality",
@@ -12053,7 +12053,7 @@
       "latitude": "34.23639000",
       "longitude": "-118.48472000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7055628",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -12349,7 +12349,7 @@
     },
     {
       "id": 123321,
-      "name": "서양인",
+      "name": "Occidental",
       "name_default": "Occidental",
       "native": "Occidental",
       "type": "locality",
@@ -12549,7 +12549,7 @@
       "id": 123530,
       "name": "오렌지베일",
       "name_default": "Orangevale",
-      "native": "OrangeVale",
+      "native": "Orangevale",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -12943,7 +12943,7 @@
     },
     {
       "id": 123881,
-      "name": "공원 도로",
+      "name": "Parkway",
       "name_default": "Parkway",
       "native": "Parkway",
       "type": "locality",
@@ -13249,7 +13249,7 @@
     },
     {
       "id": 124222,
-      "name": "소나무 숲",
+      "name": "Pine Grove",
       "name_default": "Pine Grove",
       "native": "Pine Grove",
       "type": "locality",
@@ -13357,7 +13357,7 @@
     },
     {
       "id": 124274,
-      "name": "개척자",
+      "name": "Pioneer",
       "name_default": "Pioneer",
       "native": "Pioneer",
       "type": "locality",
@@ -13555,7 +13555,7 @@
     },
     {
       "id": 124453,
-      "name": "폴록 소나무",
+      "name": "Pollock Pines",
       "name_default": "Pollock Pines",
       "native": "Pollock Pines",
       "type": "locality",
@@ -14383,7 +14383,7 @@
     },
     {
       "id": 125190,
-      "name": "강둑",
+      "name": "Riverbank",
       "name_default": "Riverbank",
       "native": "Riverbank",
       "type": "city",
@@ -15985,7 +15985,7 @@
     },
     {
       "id": 126176,
-      "name": "일곱 그루의 나무",
+      "name": "Seven Trees",
       "name_default": "Seven Trees",
       "native": "Seven Trees",
       "type": "section",
@@ -16031,7 +16031,7 @@
       "latitude": "34.26195000",
       "longitude": "-118.35175000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7460524",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16229,7 +16229,7 @@
       "latitude": "34.08668000",
       "longitude": "-118.27023000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q1143552",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16463,7 +16463,7 @@
       "latitude": "32.89991000",
       "longitude": "-117.19451000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7563690",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16867,7 +16867,7 @@
     },
     {
       "id": 127133,
-      "name": "딸기",
+      "name": "Strawberry",
       "name_default": "Strawberry",
       "native": "Strawberry",
       "type": "locality",
@@ -17425,7 +17425,7 @@
     },
     {
       "id": 127570,
-      "name": "열의",
+      "name": "Thermal",
       "name_default": "Thermal",
       "native": "Thermal",
       "type": "locality",
@@ -17515,7 +17515,7 @@
     },
     {
       "id": 127620,
-      "name": "세 개의 강",
+      "name": "Three Rivers",
       "name_default": "Three Rivers",
       "native": "Three Rivers",
       "type": "locality",
@@ -18271,7 +18271,7 @@
     },
     {
       "id": 128273,
-      "name": "포도원",
+      "name": "Vineyard",
       "name_default": "Vineyard",
       "native": "Vineyard",
       "type": "locality",
@@ -18317,7 +18317,7 @@
       "latitude": "37.71715000",
       "longitude": "-122.40433000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7936299",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -18919,7 +18919,7 @@
     },
     {
       "id": 129108,
-      "name": "밀밭",
+      "name": "Wheatland",
       "name_default": "Wheatland",
       "native": "Wheatland",
       "type": "city",
@@ -19081,7 +19081,7 @@
     },
     {
       "id": 129346,
-      "name": "윌턴 양탄자",
+      "name": "Wilton",
       "name_default": "Wilton",
       "native": "Wilton",
       "type": "locality",

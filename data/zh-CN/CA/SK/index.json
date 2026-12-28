@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -552,7 +517,7 @@
     },
     {
       "id": 16596,
-      "name": "朗廷酒店",
+      "name": "Langham",
       "name_default": "Langham",
       "native": "Langham",
       "type": "town",
@@ -634,7 +599,7 @@
       "latitude": "49.91678000",
       "longitude": "-109.48481000",
       "timezone": "America/Swift_Current",
-      "wikiDataId": null,
+      "wikiDataId": "Q1915371",
       "country_code": "CA",
       "state_code": "SK",
       "state_id": 870,
@@ -786,7 +751,7 @@
     },
     {
       "id": 16788,
-      "name": "前景",
+      "name": "Outlook",
       "name_default": "Outlook",
       "native": "Outlook",
       "type": "city",
@@ -804,7 +769,7 @@
     },
     {
       "id": 16790,
-      "name": "牛轭湖",
+      "name": "Oxbow",
       "name_default": "Oxbow",
       "native": "Oxbow",
       "type": "town",
@@ -822,7 +787,7 @@
     },
     {
       "id": 16807,
-      "name": "鹈鹕湾",
+      "name": "Pelican Narrows",
       "name_default": "Pelican Narrows",
       "native": "Pelican Narrows",
       "type": "city",
@@ -840,7 +805,7 @@
     },
     {
       "id": 16823,
-      "name": "飞行员山",
+      "name": "Pilot Butte",
       "name_default": "Pilot Butte",
       "native": "Pilot Butte",
       "type": "city",
@@ -1056,7 +1021,7 @@
     },
     {
       "id": 17134,
-      "name": "统一",
+      "name": "Unity",
       "name_default": "Unity",
       "native": "Unity",
       "type": "town",

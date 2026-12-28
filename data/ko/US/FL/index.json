@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -757,7 +757,7 @@
     },
     {
       "id": 111778,
-      "name": "향유",
+      "name": "Balm",
       "name_default": "Balm",
       "native": "Balm",
       "type": "locality",
@@ -1351,7 +1351,7 @@
     },
     {
       "id": 112627,
-      "name": "잔디 볼링장",
+      "name": "Bowling Green",
       "name_default": "Bowling Green",
       "native": "Bowling Green",
       "type": "city",
@@ -1811,7 +1811,7 @@
       "latitude": "30.60853000",
       "longitude": "-87.33998000",
       "timezone": "America/Chicago",
-      "wikiDataId": null,
+      "wikiDataId": "Q5034002",
       "country_code": "US",
       "state_code": "FL",
       "state_id": 1436,
@@ -1963,7 +1963,7 @@
     },
     {
       "id": 113629,
-      "name": "축하",
+      "name": "Celebration",
       "name_default": "Celebration",
       "native": "Celebration",
       "type": "locality",
@@ -1999,7 +1999,7 @@
     },
     {
       "id": 113697,
-      "name": "세기",
+      "name": "Century",
       "name_default": "Century",
       "native": "Century",
       "type": "town",
@@ -2755,7 +2755,7 @@
     },
     {
       "id": 114946,
-      "name": "칼 장수",
+      "name": "Cutler",
       "name_default": "Cutler",
       "native": "Cutler",
       "type": "section",
@@ -2801,7 +2801,7 @@
       "latitude": "25.58066000",
       "longitude": "-80.34672000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q1986600",
+      "wikiDataId": "Q17400769",
       "country_code": "US",
       "state_code": "FL",
       "state_id": 1436,
@@ -2917,7 +2917,7 @@
     },
     {
       "id": 115058,
-      "name": "대형 소파",
+      "name": "Davenport",
       "name_default": "Davenport",
       "native": "Davenport",
       "type": "city",
@@ -3169,7 +3169,7 @@
     },
     {
       "id": 115373,
-      "name": "필립스 박사",
+      "name": "Doctor Phillips",
       "name_default": "Doctor Phillips",
       "native": "Doctor Phillips",
       "type": "locality",
@@ -3539,7 +3539,7 @@
       "latitude": "30.46298000",
       "longitude": "-86.53940000",
       "timezone": "America/Chicago",
-      "wikiDataId": null,
+      "wikiDataId": "Q49349556",
       "country_code": "US",
       "state_code": "FL",
       "state_id": 1436,
@@ -3817,7 +3817,7 @@
     },
     {
       "id": 116525,
-      "name": "물고기 매",
+      "name": "Fish Hawk",
       "name_default": "Fish Hawk",
       "native": "Fish Hawk",
       "type": "locality",
@@ -3835,7 +3835,7 @@
     },
     {
       "id": 116540,
-      "name": "5가지 포인트",
+      "name": "Five Points",
       "name_default": "Five Points",
       "native": "Five Points",
       "type": "locality",
@@ -4213,7 +4213,7 @@
     },
     {
       "id": 116965,
-      "name": "서리 방지",
+      "name": "Frostproof",
       "name_default": "Frostproof",
       "native": "Frostproof",
       "type": "city",
@@ -4987,7 +4987,7 @@
     },
     {
       "id": 118224,
-      "name": "히드로 공항",
+      "name": "Heathrow",
       "name_default": "Heathrow",
       "native": "Heathrow",
       "type": "locality",
@@ -5275,7 +5275,7 @@
     },
     {
       "id": 118529,
-      "name": "휴일",
+      "name": "Holiday",
       "name_default": "Holiday",
       "native": "Holiday",
       "type": "locality",
@@ -5365,7 +5365,7 @@
     },
     {
       "id": 118601,
-      "name": "주택",
+      "name": "Homestead",
       "name_default": "Homestead",
       "native": "Homestead",
       "type": "city",
@@ -6229,7 +6229,7 @@
     },
     {
       "id": 119546,
-      "name": "요지",
+      "name": "Keystone",
       "name_default": "Keystone",
       "native": "Keystone",
       "type": "locality",
@@ -6787,7 +6787,7 @@
     },
     {
       "id": 120029,
-      "name": "호숫가",
+      "name": "Lakeside",
       "name_default": "Lakeside",
       "native": "Lakeside",
       "type": "locality",
@@ -6931,7 +6931,7 @@
     },
     {
       "id": 120188,
-      "name": "명예",
+      "name": "Laurel",
       "name_default": "Laurel",
       "native": "Laurel",
       "type": "locality",
@@ -7075,7 +7075,7 @@
     },
     {
       "id": 120480,
-      "name": "등대 포인트",
+      "name": "Lighthouse Point",
       "name_default": "Lighthouse Point",
       "native": "Lighthouse Point",
       "type": "city",
@@ -7111,7 +7111,7 @@
     },
     {
       "id": 120638,
-      "name": "참나무 속의 수목",
+      "name": "Live Oak",
       "name_default": "Live Oak",
       "native": "Live Oak",
       "type": "city",
@@ -7633,7 +7633,7 @@
     },
     {
       "id": 121442,
-      "name": "마요네즈",
+      "name": "Mayo",
       "name_default": "Mayo",
       "native": "Mayo",
       "type": "town",
@@ -7705,7 +7705,7 @@
     },
     {
       "id": 121609,
-      "name": "골수",
+      "name": "Medulla",
       "name_default": "Medulla",
       "native": "Medulla",
       "type": "locality",
@@ -8191,7 +8191,7 @@
     },
     {
       "id": 122453,
-      "name": "짙은 적자색",
+      "name": "Mulberry",
       "name_default": "Mulberry",
       "native": "Mulberry",
       "type": "city",
@@ -8479,7 +8479,7 @@
     },
     {
       "id": 122946,
-      "name": "북쪽 나라",
+      "name": "Norland",
       "name_default": "Norland",
       "native": "Norland",
       "type": "city",
@@ -9235,9 +9235,9 @@
     },
     {
       "id": 123613,
-      "name": "물수리",
+      "name": "Osprey",
       "name_default": "Osprey",
-      "native": "OSPREY",
+      "native": "Osprey",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -9271,7 +9271,7 @@
     },
     {
       "id": 123704,
-      "name": "속도",
+      "name": "Pace",
       "name_default": "Pace",
       "native": "Pace",
       "type": "locality",
@@ -9991,7 +9991,7 @@
     },
     {
       "id": 124264,
-      "name": "소나무",
+      "name": "Pinewood",
       "name_default": "Pinewood",
       "native": "Pinewood",
       "type": "locality",
@@ -10433,7 +10433,7 @@
       "latitude": "26.91756000",
       "longitude": "-82.07842000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q953543",
+      "wikiDataId": "Q49362787",
       "country_code": "US",
       "state_code": "FL",
       "state_id": 1436,
@@ -10459,7 +10459,7 @@
     },
     {
       "id": 124776,
-      "name": "메추라기 릿지",
+      "name": "Quail Ridge",
       "name_default": "Quail Ridge",
       "native": "Quail Ridge",
       "type": "locality",
@@ -10789,7 +10789,7 @@
       "type": "locality",
       "level": "3",
       "parent_id": null,
-      "population": 858,
+      "population": null,
       "latitude": "26.68173000",
       "longitude": "-80.12504000",
       "timezone": "America/New_York",
@@ -11323,7 +11323,7 @@
     },
     {
       "id": 126144,
-      "name": "세미놀족",
+      "name": "Seminole",
       "name_default": "Seminole",
       "native": "Seminole",
       "type": "city",
@@ -12079,7 +12079,7 @@
     },
     {
       "id": 127267,
-      "name": "해돋이",
+      "name": "선라이즈",
       "name_default": "Sunrise",
       "native": "Sunrise",
       "type": "city",
@@ -12277,7 +12277,7 @@
     },
     {
       "id": 127414,
-      "name": "귤",
+      "name": "Tangerine",
       "name_default": "Tangerine",
       "native": "Tangerine",
       "type": "locality",
@@ -12691,7 +12691,7 @@
     },
     {
       "id": 127790,
-      "name": "보물섬",
+      "name": "Treasure Island",
       "name_default": "Treasure Island",
       "native": "Treasure Island",
       "type": "city",
@@ -12727,7 +12727,7 @@
     },
     {
       "id": 127824,
-      "name": "삼위 일체",
+      "name": "Trinity",
       "name_default": "Trinity",
       "native": "Trinity",
       "type": "locality",
@@ -12817,7 +12817,7 @@
     },
     {
       "id": 128025,
-      "name": "대학교",
+      "name": "University",
       "name_default": "University",
       "native": "University",
       "type": "locality",
@@ -13105,7 +13105,7 @@
     },
     {
       "id": 128275,
-      "name": "포도원",
+      "name": "Vineyards",
       "name_default": "Vineyards",
       "native": "Vineyards",
       "type": "locality",
@@ -13897,7 +13897,7 @@
     },
     {
       "id": 129307,
-      "name": "버드나무 참나무",
+      "name": "Willow Oak",
       "name_default": "Willow Oak",
       "native": "Willow Oak",
       "type": "locality",

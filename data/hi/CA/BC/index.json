@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -516,7 +481,7 @@
     },
     {
       "id": 16288,
-      "name": "देवदार",
+      "name": "सीडर",
       "name_default": "Cedar",
       "native": "Cedar",
       "type": "city",
@@ -552,7 +517,7 @@
     },
     {
       "id": 16298,
-      "name": "पीछा करना",
+      "name": "Chase",
       "name_default": "Chase",
       "native": "Chase",
       "type": "village",
@@ -580,7 +545,7 @@
       "latitude": "48.91633000",
       "longitude": "-123.71937000",
       "timezone": "America/Vancouver",
-      "wikiDataId": null,
+      "wikiDataId": "Q988668",
       "country_code": "CA",
       "state_code": "BC",
       "state_id": 875,
@@ -706,7 +671,7 @@
       "latitude": "48.73366000",
       "longitude": "-123.61739000",
       "timezone": "America/Vancouver",
-      "wikiDataId": null,
+      "wikiDataId": "Q22702484",
       "country_code": "CA",
       "state_code": "BC",
       "state_id": 875,
@@ -948,7 +913,7 @@
     },
     {
       "id": 16414,
-      "name": "अच्छी हवा",
+      "name": "Fairwinds",
       "name_default": "Fairwinds",
       "native": "Fairwinds",
       "type": "city",
@@ -1092,7 +1057,7 @@
     },
     {
       "id": 16458,
-      "name": "सुनहरा",
+      "name": "Golden",
       "name_default": "Golden",
       "native": "Golden",
       "type": "town",
@@ -1146,7 +1111,7 @@
     },
     {
       "id": 16507,
-      "name": "आशा",
+      "name": "Hope",
       "name_default": "Hope",
       "native": "Hope",
       "type": "municipality",
@@ -1542,7 +1507,7 @@
     },
     {
       "id": 16696,
-      "name": "उद्देश्य",
+      "name": "मिशन",
       "name_default": "Mission",
       "native": "Mission",
       "type": "city",
@@ -2172,7 +2137,7 @@
     },
     {
       "id": 16908,
-      "name": "Royston",
+      "name": "रॉयस्टन",
       "name_default": "Royston",
       "native": "Royston",
       "type": "city",
@@ -2298,7 +2263,7 @@
     },
     {
       "id": 17047,
-      "name": "छह मील",
+      "name": "Six Mile",
       "name_default": "Six Mile",
       "native": "Six Mile",
       "type": "city",
@@ -2694,7 +2659,7 @@
     },
     {
       "id": 17200,
-      "name": "Whistler",
+      "name": "व्हिस्लर",
       "name_default": "Whistler",
       "native": "Whistler",
       "type": "city",

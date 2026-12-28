@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -85,7 +85,7 @@
       "latitude": "18.22985000",
       "longitude": "-77.74816000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q4672706",
       "country_code": "JM",
       "state_code": "11",
       "state_id": 3743,
@@ -129,7 +129,7 @@
     },
     {
       "id": 62333,
-      "name": "تالار بربری",
+      "name": "Barbary Hall",
       "name_default": "Barbary Hall",
       "native": "Barbary Hall",
       "type": "city",
@@ -165,7 +165,7 @@
     },
     {
       "id": 62363,
-      "name": "رود سیاه",
+      "name": "Black River",
       "name_default": "Black River",
       "native": "Black River",
       "type": "town",
@@ -291,7 +291,7 @@
     },
     {
       "id": 62405,
-      "name": "ساوانای سوخته",
+      "name": "Burnt Savannah",
       "name_default": "Burnt Savannah",
       "native": "Burnt Savannah",
       "type": "locality",
@@ -365,7 +365,7 @@
       "id": 62534,
       "name": "الدرزلی",
       "name_default": "Elderslie",
-      "native": "EldersLie",
+      "native": "Elderslie",
       "type": "locality",
       "level": "2",
       "parent_id": null,
@@ -615,7 +615,7 @@
     },
     {
       "id": 62771,
-      "name": "محله‌های میانی",
+      "name": "Middle Quarters",
       "name_default": "Middle Quarters",
       "native": "Middle Quarters",
       "type": "locality",
@@ -633,7 +633,7 @@
     },
     {
       "id": 62805,
-      "name": "دامنه کوهستان",
+      "name": "Mountainside",
       "name_default": "Mountainside",
       "native": "Mountainside",
       "type": "locality",
@@ -831,7 +831,7 @@
     },
     {
       "id": 62889,
-      "name": "کنار برکه",
+      "name": "Pondside",
       "name_default": "Pondside",
       "native": "Pondside",
       "type": "locality",
@@ -867,7 +867,7 @@
     },
     {
       "id": 62909,
-      "name": "گام سریع",
+      "name": "Quick Step",
       "name_default": "Quick Step",
       "native": "Quick Step",
       "type": "locality",
@@ -903,7 +903,7 @@
     },
     {
       "id": 62923,
-      "name": "بازنشستگی",
+      "name": "Retirement",
       "name_default": "Retirement",
       "native": "Retirement",
       "type": "locality",
@@ -921,7 +921,7 @@
     },
     {
       "id": 62951,
-      "name": "تالار رز",
+      "name": "Rose Hall",
       "name_default": "Rose Hall",
       "native": "Rose Hall",
       "type": "locality",
@@ -1119,7 +1119,7 @@
     },
     {
       "id": 63083,
-      "name": "وزیر جنگ",
+      "name": "Warminister",
       "name_default": "Warminister",
       "native": "Warminister",
       "type": "locality",

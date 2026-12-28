@@ -42,8 +42,8 @@
     "iso3166_2": "PR-BY",
     "fips_code": "233",
     "name": "Баямон",
-    "name_default": "Bayamon",
-    "native": "Bayamon",
+    "name_default": "Bayamón",
+    "native": "Bayamón",
     "type": "region",
     "level": "1",
     "parent_id": null,
@@ -51,7 +51,7 @@
     "latitude": "18.34495820",
     "longitude": "-66.16837400",
     "timezone": "America/Puerto_Rico",
-    "wikiDataId": null,
+    "wikiDataId": "Q739675",
     "country_code": "PR"
   },
   "cities": [
@@ -63,7 +63,7 @@
       "type": "adm1",
       "level": null,
       "parent_id": null,
-      "population": null,
+      "population": 185187,
       "latitude": "18.38939600",
       "longitude": "-66.16532240",
       "timezone": "America/Puerto_Rico",

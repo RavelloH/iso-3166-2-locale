@@ -54,5 +54,24 @@
     "wikiDataId": "Q614669",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52333,
+      "name": "گاوال",
+      "name_default": "Gaoual",
+      "native": "Gaoual",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 7461,
+      "latitude": "11.75409600",
+      "longitude": "-13.20033300",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": null,
+      "country_code": "GN",
+      "state_code": "GA",
+      "state_id": 2685,
+      "country_id": 92
+    }
+  ]
 }

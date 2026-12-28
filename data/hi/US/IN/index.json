@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1981,7 +1981,7 @@
     },
     {
       "id": 112785,
-      "name": "चमकदार",
+      "name": "Bright",
       "name_default": "Bright",
       "native": "Bright",
       "type": "locality",
@@ -3367,7 +3367,7 @@
     },
     {
       "id": 113728,
-      "name": "दुकानदार",
+      "name": "Chandler",
       "name_default": "Chandler",
       "native": "Chandler",
       "type": "town",
@@ -4393,7 +4393,7 @@
     },
     {
       "id": 114490,
-      "name": "COLUMBUS",
+      "name": "कोलम्बस",
       "name_default": "Columbus",
       "native": "Columbus",
       "type": "city",
@@ -4483,7 +4483,7 @@
     },
     {
       "id": 114579,
-      "name": "उलटा",
+      "name": "Converse",
       "name_default": "Converse",
       "native": "Converse",
       "type": "town",
@@ -4735,7 +4735,7 @@
     },
     {
       "id": 114979,
-      "name": "घाटी",
+      "name": "Dale",
       "name_default": "Dale",
       "native": "Dale",
       "type": "town",
@@ -5275,7 +5275,7 @@
     },
     {
       "id": 115586,
-      "name": "रंगरेज़",
+      "name": "Dyer",
       "name_default": "Dyer",
       "native": "Dyer",
       "type": "town",
@@ -5771,7 +5771,7 @@
       "latitude": "39.82861000",
       "longitude": "-86.38224000",
       "timezone": "America/Indiana/Indianapolis",
-      "wikiDataId": null,
+      "wikiDataId": "Q33435799",
       "country_code": "US",
       "state_code": "IN",
       "state_id": 1440,
@@ -5941,7 +5941,7 @@
     },
     {
       "id": 116425,
-      "name": "खेत",
+      "name": "Farmland",
       "name_default": "Farmland",
       "native": "Farmland",
       "type": "town",
@@ -6211,7 +6211,7 @@
     },
     {
       "id": 116794,
-      "name": "बहेलिया",
+      "name": "Fowler",
       "name_default": "Fowler",
       "native": "Fowler",
       "type": "town",
@@ -8875,7 +8875,7 @@
     },
     {
       "id": 118396,
-      "name": "अधित्यका",
+      "name": "हाइलैंड",
       "name_default": "Highland",
       "native": "Highland",
       "type": "town",
@@ -9055,7 +9055,7 @@
     },
     {
       "id": 118643,
-      "name": "आशा",
+      "name": "Hope",
       "name_default": "Hope",
       "native": "Hope",
       "type": "town",
@@ -11737,7 +11737,7 @@
     },
     {
       "id": 120133,
-      "name": "अंचल",
+      "name": "Lapel",
       "name_default": "Lapel",
       "native": "Lapel",
       "type": "town",
@@ -11899,7 +11899,7 @@
     },
     {
       "id": 120379,
-      "name": "लियो-Cedarville",
+      "name": "Leo-Cedarville",
       "name_default": "Leo-Cedarville",
       "native": "Leo-Cedarville",
       "type": "town",
@@ -14491,7 +14491,7 @@
     },
     {
       "id": 122455,
-      "name": "शहतूत",
+      "name": "Mulberry",
       "name_default": "Mulberry",
       "native": "Mulberry",
       "type": "town",
@@ -19657,7 +19657,7 @@
     },
     {
       "id": 126818,
-      "name": "शाहराह",
+      "name": "Speedway",
       "name_default": "Speedway",
       "native": "Speedway",
       "type": "town",
@@ -19675,7 +19675,7 @@
     },
     {
       "id": 126820,
-      "name": "विग",
+      "name": "Spencer",
       "name_default": "Spencer",
       "native": "Spencer",
       "type": "town",
@@ -21916,7 +21916,7 @@
       "population": 16378,
       "latitude": "38.67727000",
       "longitude": "-87.52863000",
-      "timezone": "America/Chicago",
+      "timezone": "America/Indiana/Vincennes",
       "wikiDataId": "Q585857",
       "country_code": "US",
       "state_code": "IN",

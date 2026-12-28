@@ -51,13 +51,6 @@
         "tzName": "Australian Central Standard Time"
       },
       {
-        "zoneName": "Australia/Currie",
-        "gmtOffset": 36000,
-        "gmtOffsetName": "UTC+10:00",
-        "abbreviation": "AEST",
-        "tzName": "Australian Eastern Standard Time"
-      },
-      {
         "zoneName": "Australia/Darwin",
         "gmtOffset": 34200,
         "gmtOffsetName": "UTC+09:30",
@@ -465,7 +458,7 @@
     },
     {
       "id": 4653,
-      "name": "中央高地",
+      "name": "Central Highlands",
       "name_default": "Central Highlands",
       "native": "Central Highlands",
       "type": "municipality",
@@ -501,7 +494,7 @@
     },
     {
       "id": 4707,
-      "name": "円形ヘッド",
+      "name": "サーキュラー・ヘッド",
       "name_default": "Circular Head",
       "native": "Circular Head",
       "type": "municipality",
@@ -2157,7 +2150,7 @@
     },
     {
       "id": 7194,
-      "name": "ミズナギドリ",
+      "name": "Shearwater",
       "name_default": "Shearwater",
       "native": "Shearwater",
       "type": "locality",
@@ -2229,7 +2222,7 @@
     },
     {
       "id": 7234,
-      "name": "ぴったり",
+      "name": "Snug",
       "name_default": "Snug",
       "native": "Snug",
       "type": "locality",
@@ -2272,8 +2265,8 @@
       "level": "2",
       "parent_id": null,
       "population": 16734,
-      "latitude": "-42.78908000",
-      "longitude": "147.69488000",
+      "latitude": "-42.78472200",
+      "longitude": "147.56194400",
       "timezone": "Australia/Hobart",
       "wikiDataId": "Q1848526",
       "country_code": "AU",

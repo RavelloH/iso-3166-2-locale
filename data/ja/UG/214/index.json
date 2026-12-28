@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "372",
-    "population": 17151,
+    "population": 577563,
     "latitude": "-0.20582930",
     "longitude": "33.58943760",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1364824",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110933,
+      "name": "マユゲ",
+      "name_default": "Mayuge",
+      "native": "Mayuge",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 20800,
+      "latitude": "0.45972000",
+      "longitude": "33.48028000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "214",
+      "state_id": 418,
+      "country_id": 229
+    }
+  ]
 }

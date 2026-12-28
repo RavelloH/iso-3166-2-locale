@@ -47,7 +47,7 @@
     "type": "province",
     "level": "1",
     "parent_id": null,
-    "population": 68477,
+    "population": 1866697,
     "latitude": "15.22742350",
     "longitude": "104.85894620",
     "timezone": "Asia/Bangkok",
@@ -55,24 +55,6 @@
     "country_code": "TH"
   },
   "cities": [
-    {
-      "id": 106202,
-      "name": "萨旺维拉翁县",
-      "name_default": "Amphoe Sawang Wirawong",
-      "native": "อำเภอสว่างวีระวงศ์",
-      "type": "district",
-      "level": null,
-      "parent_id": null,
-      "population": null,
-      "latitude": "15.23439000",
-      "longitude": "105.07600000",
-      "timezone": "Asia/Bangkok",
-      "wikiDataId": "Q476668",
-      "country_code": "TH",
-      "state_code": "34",
-      "state_id": 3512,
-      "country_id": 219
-    },
     {
       "id": 166961,
       "name": "Buntharik",
@@ -398,6 +380,24 @@
       "country_id": 219
     },
     {
+      "id": 106202,
+      "name": "萨旺维拉翁县",
+      "name_default": "Sawang Wirawong District",
+      "native": "อำเภอสว่างวีระวงศ์",
+      "type": "district",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "15.23439000",
+      "longitude": "105.07600000",
+      "timezone": "Asia/Bangkok",
+      "wikiDataId": "Q476668",
+      "country_code": "TH",
+      "state_code": "34",
+      "state_id": 3512,
+      "country_id": 219
+    },
+    {
       "id": 167206,
       "name": "Si Mueang Mai",
       "name_default": "Si Mueang Mai",
@@ -435,7 +435,7 @@
     },
     {
       "id": 106267,
-      "name": "Tan Sum区",
+      "name": "丹孙",
       "name_default": "Tan Sum",
       "native": "อำเภอตาลสุม",
       "type": "district",

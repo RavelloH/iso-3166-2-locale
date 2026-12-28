@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 89872,
-      "name": "8월 23일",
+      "name": "23 August",
       "name_default": "23 August",
       "native": "23 august",
       "type": "village",
@@ -855,7 +855,7 @@
       "type": "municipality",
       "level": "2",
       "parent_id": null,
-      "population": 766,
+      "population": null,
       "latitude": "44.10747000",
       "longitude": "28.51226000",
       "timezone": "Europe/Bucharest",
@@ -1587,7 +1587,7 @@
     },
     {
       "id": 94920,
-      "name": "마마이아-Sat",
+      "name": "Mamaia-Sat",
       "name_default": "Mamaia-Sat",
       "native": "Mamaia-Sat",
       "type": "locality",
@@ -2407,7 +2407,7 @@
       "latitude": "44.48866000",
       "longitude": "28.66382000",
       "timezone": "Europe/Bucharest",
-      "wikiDataId": "Q12725193",
+      "wikiDataId": "Q10812185",
       "country_code": "RO",
       "state_code": "CT",
       "state_id": 4737,

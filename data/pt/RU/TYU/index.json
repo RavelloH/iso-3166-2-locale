@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -222,7 +222,7 @@
     "type": "administrative region",
     "level": "1",
     "parent_id": null,
-    "population": 581907,
+    "population": 1429232,
     "latitude": "57.15353400",
     "longitude": "65.54227400",
     "timezone": "Asia/Yekaterinburg",
@@ -413,7 +413,7 @@
     {
       "id": 98513,
       "name": "Rayon de Golyshmanovskiy",
-      "name_default": "Golyshmanovskiy Rayon",
+      "name_default": "Golyshmanovsky District",
       "native": "Голышмановский район",
       "type": "city",
       "level": null,
@@ -437,10 +437,10 @@
       "level": null,
       "parent_id": null,
       "population": 4434,
-      "latitude": "58.33333000",
-      "longitude": "68.13333000",
+      "latitude": "58.28268900",
+      "longitude": "68.23948500",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q37808662",
+      "wikiDataId": "Q130611354",
       "country_code": "RU",
       "state_code": "TYU",
       "state_id": 1907,
@@ -485,7 +485,7 @@
     {
       "id": 98706,
       "name": "Ishimskiy Rayon",
-      "name_default": "Ishimskiy Rayon",
+      "name_default": "Ishimsky District",
       "native": "Ишимский район",
       "type": "city",
       "level": null,
@@ -530,7 +530,7 @@
       "latitude": "57.21065000",
       "longitude": "65.60774000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q35727789",
+      "wikiDataId": "Q127420407",
       "country_code": "RU",
       "state_code": "TYU",
       "state_id": 1907,
@@ -545,10 +545,10 @@
       "level": null,
       "parent_id": null,
       "population": 4270,
-      "latitude": "58.16667000",
-      "longitude": "68.30000000",
+      "latitude": "58.29309500",
+      "longitude": "68.32223100",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q35727887",
+      "wikiDataId": "Q130611486",
       "country_code": "RU",
       "state_code": "TYU",
       "state_id": 1907,
@@ -778,11 +778,11 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 3699,
+      "population": null,
       "latitude": "56.80158000",
       "longitude": "69.22702000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q37960690",
+      "wikiDataId": "Q108787458",
       "country_code": "RU",
       "state_code": "TYU",
       "state_id": 1907,

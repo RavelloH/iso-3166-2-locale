@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -41,7 +41,7 @@
     "iso2": "65",
     "iso3166_2": "TR-65",
     "fips_code": "65",
-    "name": "范",
+    "name": "凡省",
     "name_default": "Van",
     "native": "Van",
     "type": "province",
@@ -255,7 +255,7 @@
     },
     {
       "id": 108387,
-      "name": "凡城",
+      "name": "Saray",
       "name_default": "Saray",
       "native": "Saray",
       "type": "adm2",

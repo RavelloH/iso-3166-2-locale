@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 62292,
-      "name": "Над скалами",
+      "name": "Above Rocks",
       "name_default": "Above Rocks",
       "native": "Above Rocks",
       "type": "locality",
@@ -67,7 +67,7 @@
       "latitude": "18.11432000",
       "longitude": "-76.87590000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q323163",
       "country_code": "JM",
       "state_code": "14",
       "state_id": 3746,
@@ -99,7 +99,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 3163,
+      "population": null,
       "latitude": "18.04715000",
       "longitude": "-77.14906000",
       "timezone": "America/Jamaica",
@@ -111,7 +111,7 @@
     },
     {
       "id": 62369,
-      "name": "Прогулка по болоту",
+      "name": "Bog Walk",
       "name_default": "Bog Walk",
       "native": "Bog Walk",
       "type": "town",
@@ -135,7 +135,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 102861,
+      "population": null,
       "latitude": "17.94174000",
       "longitude": "-76.88635000",
       "timezone": "America/Jamaica",
@@ -261,7 +261,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 102861,
+      "population": null,
       "latitude": "17.97650000",
       "longitude": "-76.88208000",
       "timezone": "America/Jamaica",
@@ -423,7 +423,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 102861,
+      "population": null,
       "latitude": "17.99490000",
       "longitude": "-76.88302000",
       "timezone": "America/Jamaica",
@@ -603,7 +603,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 102861,
+      "population": null,
       "latitude": "17.96415000",
       "longitude": "-76.88820000",
       "timezone": "America/Jamaica",
@@ -669,7 +669,7 @@
     },
     {
       "id": 62860,
-      "name": "Часть Guys Hill",
+      "name": "Part of Guys Hill",
       "name_default": "Part of Guys Hill",
       "native": "Part of Guys Hill",
       "type": "city",
@@ -687,7 +687,7 @@
     },
     {
       "id": 62862,
-      "name": "Часть Keystone",
+      "name": "Part of Keystone",
       "name_default": "Part of Keystone",
       "native": "Part of Keystone",
       "type": "city",
@@ -741,7 +741,7 @@
     },
     {
       "id": 62870,
-      "name": "Грушевая роща",
+      "name": "Pear Tree Grove",
       "name_default": "Pear Tree Grove",
       "native": "Pear Tree Grove",
       "type": "locality",
@@ -867,7 +867,7 @@
     },
     {
       "id": 63008,
-      "name": "Центральный испанский город",
+      "name": "Spanish Town Central",
       "name_default": "Spanish Town Central",
       "native": "Spanish Town Central",
       "type": "city",

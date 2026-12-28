@@ -111,7 +111,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Moncton",
@@ -119,27 +119,6 @@
         "gmtOffsetName": "UTC-04:00",
         "abbreviation": "AST",
         "tzName": "Atlantic Standard Time"
-      },
-      {
-        "zoneName": "America/Nipigon",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Pangnirtung",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
-      },
-      {
-        "zoneName": "America/Rainy_River",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Rankin_Inlet",
@@ -177,13 +156,6 @@
         "tzName": "Central Standard Time (North America)"
       },
       {
-        "zoneName": "America/Thunder_Bay",
-        "gmtOffset": -18000,
-        "gmtOffsetName": "UTC-05:00",
-        "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America)"
-      },
-      {
         "zoneName": "America/Toronto",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
@@ -210,13 +182,6 @@
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
         "tzName": "Eastern Standard Time (North America)"
-      },
-      {
-        "zoneName": "America/Yellowknife",
-        "gmtOffset": -21600,
-        "gmtOffsetName": "UTC-06:00",
-        "abbreviation": "CST",
-        "tzName": "Central Standard Time (North America)"
       }
     ],
     "latitude": "60.00000000",
@@ -876,7 +841,7 @@
     },
     {
       "id": 16270,
-      "name": "帽聊天",
+      "name": "Cap-Chat",
       "name_default": "Cap-Chat",
       "native": "Cap-Chat",
       "type": "city",
@@ -912,7 +877,7 @@
     },
     {
       "id": 16273,
-      "name": "首都-国民",
+      "name": "首府地区",
       "name_default": "Capitale-Nationale",
       "native": "Capitale-Nationale",
       "type": "city",
@@ -984,7 +949,7 @@
     },
     {
       "id": 16290,
-      "name": "魁北克中心",
+      "name": "中魁北克地区",
       "name_default": "Centre-du-Québec",
       "native": "Centre-du-Québec",
       "type": "city",
@@ -2064,7 +2029,7 @@
     },
     {
       "id": 16561,
-      "name": "顿悟",
+      "name": "L'Épiphanie",
       "name_default": "L'Épiphanie",
       "native": "L'Épiphanie",
       "type": "city",
@@ -2190,7 +2155,7 @@
     },
     {
       "id": 16569,
-      "name": "莱珀妮",
+      "name": "La Prairie",
       "name_default": "La Prairie",
       "native": "La Prairie",
       "type": "city",
@@ -2478,7 +2443,7 @@
     },
     {
       "id": 17224,
-      "name": "高原",
+      "name": "le Plateau",
       "name_default": "le Plateau",
       "native": "le Plateau",
       "type": "locality",
@@ -2532,7 +2497,7 @@
     },
     {
       "id": 16612,
-      "name": "雪松",
+      "name": "色达斯",
       "name_default": "Les Cèdres",
       "native": "Les Cèdres",
       "type": "municipality",
@@ -3187,10 +3152,10 @@
       "level": "3",
       "parent_id": null,
       "population": 1800055,
-      "latitude": "45.50008000",
-      "longitude": "-73.68248000",
+      "latitude": "45.50884000",
+      "longitude": "-73.58781000",
       "timezone": "America/Toronto",
-      "wikiDataId": "Q2826806",
+      "wikiDataId": "Q340",
       "country_code": "CA",
       "state_code": "QC",
       "state_id": 873,
@@ -3378,7 +3343,7 @@
     },
     {
       "id": 16764,
-      "name": "圣母圣恩堂",
+      "name": "Notre-Dame-de-Grâce",
       "name_default": "Notre-Dame-de-Grâce",
       "native": "Notre-Dame-de-Grâce",
       "type": "section",
@@ -3396,7 +3361,7 @@
     },
     {
       "id": 16765,
-      "name": "佩罗岛圣母院",
+      "name": "Notre-Dame-de-l'Île-Perrot",
       "name_default": "Notre-Dame-de-l'Île-Perrot",
       "native": "Notre-Dame-de-l'île-Perrot",
       "type": "city",
@@ -3414,7 +3379,7 @@
     },
     {
       "id": 16766,
-      "name": "草原圣母院",
+      "name": "Notre-Dame-des-Prairies",
       "name_default": "Notre-Dame-des-Prairies",
       "native": "Notre-Dame-des-Prairies",
       "type": "city",
@@ -3432,7 +3397,7 @@
     },
     {
       "id": 16767,
-      "name": "湖畔圣母院",
+      "name": "Notre-Dame-du-Lac",
       "name_default": "Notre-Dame-du-Lac",
       "native": "Notre-Dame-du-Lac",
       "type": "city",
@@ -3522,7 +3487,7 @@
     },
     {
       "id": 16787,
-      "name": "渥太华",
+      "name": "乌塔韦区",
       "name_default": "Outaouais",
       "native": "Outaouais",
       "type": "city",
@@ -3708,7 +3673,7 @@
       "type": "locality",
       "level": "4",
       "parent_id": "16947",
-      "population": 7104,
+      "population": null,
       "latitude": "48.50009000",
       "longitude": "-71.78241000",
       "timezone": "America/Toronto",
@@ -3720,7 +3685,7 @@
     },
     {
       "id": 16835,
-      "name": "红桥",
+      "name": "Pont Rouge",
       "name_default": "Pont Rouge",
       "native": "Pont Rouge",
       "type": "city",
@@ -3990,7 +3955,7 @@
     },
     {
       "id": 16899,
-      "name": "石林",
+      "name": "Rock Forest",
       "name_default": "Rock Forest",
       "native": "Rock Forest",
       "type": "section",
@@ -4062,7 +4027,7 @@
     },
     {
       "id": 16911,
-      "name": "圣心大教堂",
+      "name": "Sacré-Coeur",
       "name_default": "Sacré-Coeur",
       "native": "Sacré-Coeur",
       "type": "municipality",
@@ -5772,7 +5737,7 @@
     },
     {
       "id": 17009,
-      "name": "圣索菲亚大教堂",
+      "name": "Sainte-Sophie",
       "name_default": "Sainte-Sophie",
       "native": "Sainte-Sophie",
       "type": "municipality",

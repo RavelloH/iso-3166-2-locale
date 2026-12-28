@@ -48,13 +48,31 @@
     "level": "2",
     "parent_id": "1556",
     "population": null,
-    "latitude": "54.89821390",
-    "longitude": "23.90448170",
+    "latitude": "55.00000000",
+    "longitude": "23.83333333",
     "timezone": "Europe/Vilnius",
     "wikiDataId": "Q1351722",
     "country_code": "LT"
   },
   "cities": [
+    {
+      "id": 66576,
+      "name": "Академія (Каунас)",
+      "name_default": "Akademija (Kaunas)",
+      "native": "Akademija (Kaunas)",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 2807,
+      "latitude": "54.89640000",
+      "longitude": "23.82411000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": "Q2869148",
+      "country_code": "LT",
+      "state_code": "16",
+      "state_id": 5723,
+      "country_id": 126
+    },
     {
       "id": 66598,
       "name": "Эжерелис",

@@ -182,6 +182,24 @@
       "country_id": 232
     },
     {
+      "id": 48764,
+      "name": "Бурс Сент-Мэри",
+      "name_default": "Bures Saint Mary",
+      "native": "Bures Saint Mary",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1433,
+      "latitude": "51.97240000",
+      "longitude": "0.77488000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q2315726",
+      "country_code": "GB",
+      "state_code": "SFK",
+      "state_id": 2467,
+      "country_id": 232
+    },
+    {
       "id": 48799,
       "name": "Бери-Сент-Эдмундс",
       "name_default": "Bury St Edmunds",
@@ -201,7 +219,7 @@
     },
     {
       "id": 48850,
-      "name": "Капелла Святой Марии",
+      "name": "Capel Saint Mary",
       "name_default": "Capel Saint Mary",
       "native": "Capel Saint Mary",
       "type": "village",
@@ -993,7 +1011,7 @@
     },
     {
       "id": 51894,
-      "name": "Рынок Уикхема",
+      "name": "Wickham Market",
       "name_default": "Wickham Market",
       "native": "Wickham Market",
       "type": "village",

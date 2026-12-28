@@ -54,5 +54,24 @@
     "wikiDataId": "Q1087776",
     "country_code": "MT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 67807,
+      "name": "산타 루이지아",
+      "name_default": "Santa Luċija",
+      "native": "Santa Luċija",
+      "type": "section",
+      "level": null,
+      "parent_id": null,
+      "population": 2954,
+      "latitude": "35.86278000",
+      "longitude": "14.50750000",
+      "timezone": "Europe/Malta",
+      "wikiDataId": "Q1087776",
+      "country_code": "MT",
+      "state_code": "53",
+      "state_id": 94,
+      "country_id": 135
+    }
+  ]
 }

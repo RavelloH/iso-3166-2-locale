@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1351,7 +1351,7 @@
     },
     {
       "id": 113674,
-      "name": "中央駐車場",
+      "name": "Central Garage",
       "name_default": "Central Garage",
       "native": "Central Garage",
       "type": "locality",
@@ -3421,7 +3421,7 @@
     },
     {
       "id": 117753,
-      "name": "洞窟",
+      "name": "Grottoes",
       "name_default": "Grottoes",
       "native": "Grottoes",
       "type": "town",
@@ -3763,7 +3763,7 @@
     },
     {
       "id": 118671,
-      "name": "馬の牧草地",
+      "name": "Horse Pasture",
       "name_default": "Horse Pasture",
       "native": "Horse Pasture",
       "type": "locality",
@@ -3799,7 +3799,7 @@
     },
     {
       "id": 118832,
-      "name": "傷つく",
+      "name": "Hurt",
       "name_default": "Hurt",
       "native": "Hurt",
       "type": "town",
@@ -4141,7 +4141,7 @@
     },
     {
       "id": 120031,
-      "name": "湖畔",
+      "name": "Lakeside",
       "name_default": "Lakeside",
       "native": "Lakeside",
       "type": "locality",
@@ -5033,7 +5033,7 @@
       "latitude": "36.75958000",
       "longitude": "-78.98696000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q6925208",
+      "wikiDataId": "Q6024970",
       "country_code": "US",
       "state_code": "VA",
       "state_id": 1427,
@@ -5311,7 +5311,7 @@
     },
     {
       "id": 123305,
-      "name": "フェアファックス郡",
+      "name": "Oakton",
       "name_default": "Oakton",
       "native": "Oakton",
       "type": "locality",
@@ -5623,7 +5623,7 @@
       "type": "section",
       "level": "4",
       "parent_id": "124569",
-      "population": 99049,
+      "population": null,
       "latitude": "36.82098000",
       "longitude": "-76.36883000",
       "timezone": "America/New_York",
@@ -5671,7 +5671,7 @@
     },
     {
       "id": 124665,
-      "name": "価格フォーク",
+      "name": "Prices Fork",
       "name_default": "Prices Fork",
       "native": "Prices Fork",
       "type": "locality",
@@ -5743,7 +5743,7 @@
     },
     {
       "id": 124780,
-      "name": "クアンティコ海兵隊基地",
+      "name": "Quantico Station",
       "name_default": "Quantico Station",
       "native": "Quantico Station",
       "type": "locality",
@@ -5959,7 +5959,7 @@
     },
     {
       "id": 125518,
-      "name": "田舎の隠れ家",
+      "name": "Rural Retreat",
       "name_default": "Rural Retreat",
       "native": "Rural Retreat",
       "type": "town",
@@ -6787,7 +6787,7 @@
     },
     {
       "id": 128026,
-      "name": "大学センター",
+      "name": "University Center",
       "name_default": "University Center",
       "native": "University Center",
       "type": "locality",
@@ -7020,24 +7020,6 @@
       "country_id": 233
     },
     {
-      "id": 128728,
-      "name": "ウェーバーシティ",
-      "name_default": "Weber City",
-      "native": "Weber City",
-      "type": "locality",
-      "level": "3",
-      "parent_id": null,
-      "population": 1250,
-      "latitude": "37.75514000",
-      "longitude": "-78.28389000",
-      "timezone": "America/New_York",
-      "wikiDataId": "Q7978744",
-      "country_code": "US",
-      "state_code": "VA",
-      "state_id": 1427,
-      "country_id": 233
-    },
-    {
       "id": 204277,
       "name": "Weber City",
       "name_default": "Weber City",
@@ -7050,6 +7032,24 @@
       "longitude": "-82.56335100",
       "timezone": "America/New_York",
       "wikiDataId": "Q1376608",
+      "country_code": "US",
+      "state_code": "VA",
+      "state_id": 1427,
+      "country_id": 233
+    },
+    {
+      "id": 128728,
+      "name": "ウェーバーシティ",
+      "name_default": "Weber City",
+      "native": "Weber City",
+      "type": "locality",
+      "level": "3",
+      "parent_id": null,
+      "population": 1250,
+      "latitude": "37.75514000",
+      "longitude": "-78.28389000",
+      "timezone": "America/New_York",
+      "wikiDataId": "Q7978744",
       "country_code": "US",
       "state_code": "VA",
       "state_id": 1427,

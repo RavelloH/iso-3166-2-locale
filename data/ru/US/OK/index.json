@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -239,7 +239,7 @@
     "fips_code": "40",
     "name": "Оклахома",
     "name_default": "Oklahoma",
-    "native": "Oklahola",
+    "native": "Oklahoma",
     "type": "state",
     "level": "1",
     "parent_id": null,
@@ -721,7 +721,7 @@
     },
     {
       "id": 112842,
-      "name": "Сломанный лук",
+      "name": "Broken Bow",
       "name_default": "Broken Bow",
       "native": "Broken Bow",
       "type": "city",
@@ -775,7 +775,7 @@
     },
     {
       "id": 113104,
-      "name": "Кустоголовый",
+      "name": "Bushyhead",
       "name_default": "Bushyhead",
       "native": "Bushyhead",
       "type": "locality",
@@ -1657,7 +1657,7 @@
     },
     {
       "id": 116665,
-      "name": "Лесной парк",
+      "name": "Forest Park",
       "name_default": "Forest Park",
       "native": "Forest Park",
       "type": "town",
@@ -1819,7 +1819,7 @@
     },
     {
       "id": 117754,
-      "name": "Роща",
+      "name": "Grove",
       "name_default": "Grove",
       "native": "Grove",
       "type": "city",
@@ -1963,7 +1963,7 @@
     },
     {
       "id": 118226,
-      "name": "Небесный",
+      "name": "Heavener",
       "name_default": "Heavener",
       "native": "Heavener",
       "type": "city",
@@ -2107,7 +2107,7 @@
     },
     {
       "id": 118609,
-      "name": "Мамалыга",
+      "name": "Hominy",
       "name_default": "Hominy",
       "native": "Hominy",
       "type": "city",
@@ -2251,7 +2251,7 @@
     },
     {
       "id": 119344,
-      "name": "Справедливость",
+      "name": "Justice",
       "name_default": "Justice",
       "native": "Justice",
       "type": "locality",
@@ -2503,7 +2503,7 @@
     },
     {
       "id": 120726,
-      "name": "Одинокая роща",
+      "name": "Lone Grove",
       "name_default": "Lone Grove",
       "native": "Lone Grove",
       "type": "city",
@@ -2899,7 +2899,7 @@
     },
     {
       "id": 122325,
-      "name": "Курганы",
+      "name": "Mounds",
       "name_default": "Mounds",
       "native": "Mounds",
       "type": "town",
@@ -3025,7 +3025,7 @@
     },
     {
       "id": 122897,
-      "name": "Парк Никома",
+      "name": "Nicoma Park",
       "name_default": "Nicoma Park",
       "native": "Nicoma Park",
       "type": "city",
@@ -3061,7 +3061,7 @@
     },
     {
       "id": 122916,
-      "name": "Благородный",
+      "name": "Noble",
       "name_default": "Noble",
       "native": "Noble",
       "type": "city",
@@ -3261,7 +3261,7 @@
       "id": 123492,
       "name": "Оологах",
       "name_default": "Oologah",
-      "native": "OOLOGAH",
+      "native": "Oologah",
       "type": "town",
       "level": "3",
       "parent_id": null,
@@ -3439,7 +3439,7 @@
     },
     {
       "id": 124270,
-      "name": "Розовый",
+      "name": "Pink",
       "name_default": "Pink",
       "native": "Pink",
       "type": "town",
@@ -4231,7 +4231,7 @@
     },
     {
       "id": 128181,
-      "name": "Ярь-медянка",
+      "name": "Verdigris",
       "name_default": "Verdigris",
       "native": "Verdigris",
       "type": "town",
@@ -4573,7 +4573,7 @@
     },
     {
       "id": 129654,
-      "name": "Йельский университет",
+      "name": "Yale",
       "name_default": "Yale",
       "native": "Yale",
       "type": "city",

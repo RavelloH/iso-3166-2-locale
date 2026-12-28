@@ -54,5 +54,24 @@
     "wikiDataId": "Q661376",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9166,
+      "name": "بوسی",
+      "name_default": "Boussé",
+      "native": "Boussé",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 25022,
+      "latitude": "12.66121000",
+      "longitude": "-1.89515000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q895281",
+      "country_code": "BF",
+      "state_code": "KOW",
+      "state_id": 3147,
+      "country_id": 35
+    }
+  ]
 }

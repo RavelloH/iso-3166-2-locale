@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -222,7 +222,7 @@
     "type": "administrative region",
     "level": "1",
     "parent_id": null,
-    "population": 508887,
+    "population": 1157865,
     "latitude": "52.69351780",
     "longitude": "39.11226640",
     "timezone": "Europe/Moscow",
@@ -539,7 +539,7 @@
     {
       "id": 99553,
       "name": "Lebedyanskiy Rayon",
-      "name_default": "Lebedyanskiy Rayon",
+      "name_default": "Lebedyansky District",
       "native": "Лебедянский район",
       "type": "city",
       "level": null,
@@ -575,7 +575,7 @@
     {
       "id": 99610,
       "name": "Lev-Tolstovskiy Rayon",
-      "name_default": "Lev-Tolstovskiy Rayon",
+      "name_default": "Lev-Tolstovsky District",
       "native": "Лев-Толстовский район",
       "type": "area",
       "level": null,
@@ -611,7 +611,7 @@
     {
       "id": 99633,
       "name": "Lipetskiy Rayonu",
-      "name_default": "Lipetskiy Rayon",
+      "name_default": "Lipetsky District",
       "native": "Липецкий район",
       "type": "city",
       "level": null,
@@ -791,7 +791,7 @@
     {
       "id": 102539,
       "name": "Yeletskiy Rayonu",
-      "name_default": "Yeletskiy Rayon",
+      "name_default": "Yeletsky District",
       "native": "Елецкий район",
       "type": "adm2",
       "level": null,

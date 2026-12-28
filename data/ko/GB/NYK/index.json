@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 48390,
-      "name": "바블리 위드 오스갓비",
+      "name": "Barlby",
       "name_default": "Barlby",
       "native": "Barlby",
       "type": "village",
@@ -86,6 +86,24 @@
       "longitude": "-1.59181000",
       "timezone": "Europe/London",
       "wikiDataId": "Q813810",
+      "country_code": "GB",
+      "state_code": "NYK",
+      "state_id": 2522,
+      "country_id": 232
+    },
+    {
+      "id": 48510,
+      "name": "빌스데일",
+      "name_default": "Bilsdale",
+      "native": "Bilsdale",
+      "type": "locality",
+      "level": null,
+      "parent_id": null,
+      "population": 1841,
+      "latitude": "54.37356000",
+      "longitude": "-1.11923000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
       "country_code": "GB",
       "state_code": "NYK",
       "state_id": 2522,
@@ -345,7 +363,7 @@
     },
     {
       "id": 49470,
-      "name": "대사관",
+      "name": "Embsay",
       "name_default": "Embsay",
       "native": "Embsay",
       "type": "village",
@@ -668,6 +686,24 @@
       "country_id": 232
     },
     {
+      "id": 50314,
+      "name": "린튼 어폰 우즈",
+      "name_default": "Linton upon Ouse",
+      "native": "Linton upon Ouse",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 1008,
+      "latitude": "54.04639000",
+      "longitude": "-1.24920000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q2953094",
+      "country_code": "GB",
+      "state_code": "NYK",
+      "state_id": 2522,
+      "country_id": 232
+    },
+    {
       "id": 50421,
       "name": "로우 브래들리",
       "name_default": "Low Bradley",
@@ -975,7 +1011,7 @@
     },
     {
       "id": 51238,
-      "name": "해결하다",
+      "name": "Settle",
       "name_default": "Settle",
       "native": "Settle",
       "type": "town",
@@ -1011,7 +1047,7 @@
     },
     {
       "id": 51270,
-      "name": "허튼 보안관",
+      "name": "Sheriff Hutton",
       "name_default": "Sheriff Hutton",
       "native": "Sheriff Hutton",
       "type": "village",
@@ -1101,7 +1137,7 @@
     },
     {
       "id": 51408,
-      "name": "얼룩",
+      "name": "Stainburn",
       "name_default": "Stainburn",
       "native": "Stainburn",
       "type": "village",

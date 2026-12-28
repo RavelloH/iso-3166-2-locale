@@ -54,42 +54,5 @@
     "wikiDataId": "Q188659",
     "country_code": "LT"
   },
-  "cities": [
-    {
-      "id": 66582,
-      "name": "Anykščiai",
-      "name_default": "Anykščiai",
-      "native": "Anyksciai",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 8638,
-      "latitude": "55.52557000",
-      "longitude": "25.10264000",
-      "timezone": "Europe/Vilnius",
-      "wikiDataId": "Q27485494",
-      "country_code": "LT",
-      "state_code": "UT",
-      "state_id": 1621,
-      "country_id": 126
-    },
-    {
-      "id": 66604,
-      "name": "Ignalina",
-      "name_default": "Ignalina",
-      "native": "Ignalina",
-      "type": "adm2",
-      "level": null,
-      "parent_id": null,
-      "population": 4998,
-      "latitude": "55.35000000",
-      "longitude": "26.16667000",
-      "timezone": "Europe/Vilnius",
-      "wikiDataId": null,
-      "country_code": "LT",
-      "state_code": "UT",
-      "state_id": 1621,
-      "country_id": 126
-    }
-  ]
+  "cities": []
 }

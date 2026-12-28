@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -286,7 +286,7 @@
     },
     {
       "id": 97649,
-      "name": "उदासीनता",
+      "name": "अपातिटी",
       "name_default": "Apatity",
       "native": "Апатиты",
       "type": "city",
@@ -341,7 +341,7 @@
     {
       "id": 98838,
       "name": "Kandalakshskiy rayon",
-      "name_default": "Kandalakshskiy rayon",
+      "name_default": "Kandalakshsky District",
       "native": "Кандалакшский район",
       "type": "city",
       "level": null,
@@ -646,7 +646,7 @@
     },
     {
       "id": 101002,
-      "name": "मरमंस्क",
+      "name": "Roslyakovo",
       "name_default": "Roslyakovo",
       "native": "Росляково",
       "type": "city",
@@ -664,7 +664,7 @@
     },
     {
       "id": 101069,
-      "name": "स्मोलेंस्क",
+      "name": "Safonovo",
       "name_default": "Safonovo",
       "native": "Сафоново",
       "type": "town",
@@ -736,7 +736,7 @@
     },
     {
       "id": 101424,
-      "name": "Snezhnogorsk में",
+      "name": "Snezhnogorsk",
       "name_default": "Snezhnogorsk",
       "native": "Снежногорск",
       "type": "city",

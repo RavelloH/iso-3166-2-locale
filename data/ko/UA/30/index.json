@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,7 +57,7 @@
     "population": null,
     "latitude": "50.45010000",
     "longitude": "30.52340000",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q1899",
     "country_code": "UA"
   },
@@ -96,8 +82,8 @@
     },
     {
       "id": 109541,
-      "name": "데스냐스키 레이온",
-      "name_default": "Desnyans’kyy Rayon",
+      "name": "데스냐스키구",
+      "name_default": "Desnianskyi District",
       "native": "Деснянський район",
       "type": "section",
       "level": null,
@@ -115,7 +101,7 @@
     {
       "id": 109550,
       "name": "드니프로 라이온",
-      "name_default": "Dnipro Raion",
+      "name_default": "Dniprovskyi District",
       "native": "Дніпровський район",
       "type": "district",
       "level": null,
@@ -186,8 +172,8 @@
     },
     {
       "id": 110286,
-      "name": "포딜스키 레이온",
-      "name_default": "Podil’s’kyy Rayon",
+      "name": "포딜스키구",
+      "name_default": "Podilskyi District",
       "native": "Подільський район",
       "type": "historical",
       "level": null,
@@ -204,8 +190,8 @@
     },
     {
       "id": 110442,
-      "name": "셰브첸키브스키 레이온",
-      "name_default": "Shevchenkivs’kyy Rayon",
+      "name": "셰브첸키브스키구",
+      "name_default": "Shevchenkivskyi District",
       "native": "Шевченківський район",
       "type": "city",
       "level": null,
@@ -222,8 +208,8 @@
     },
     {
       "id": 110507,
-      "name": "솔로미안카 레이온",
-      "name_default": "Solomianka Rayon",
+      "name": "솔로미안카구",
+      "name_default": "Solomianskyi District",
       "native": "Солом'янський район",
       "type": "city",
       "level": null,
@@ -240,8 +226,8 @@
     },
     {
       "id": 110580,
-      "name": "스비아토신스키 레이온",
-      "name_default": "Svyatoshyns’kyy Rayon",
+      "name": "스비아토신스키구",
+      "name_default": "Sviatoshynskyi District",
       "native": "Святошинський район",
       "type": "city",
       "level": null,

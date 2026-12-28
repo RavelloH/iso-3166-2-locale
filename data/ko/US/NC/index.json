@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -361,7 +361,7 @@
     },
     {
       "id": 111384,
-      "name": "꼭대기",
+      "name": "Apex",
       "name_default": "Apex",
       "native": "Apex",
       "type": "town",
@@ -1279,7 +1279,7 @@
     },
     {
       "id": 113174,
-      "name": "호리병박",
+      "name": "Calabash",
       "name_default": "Calabash",
       "native": "Calabash",
       "type": "town",
@@ -2827,7 +2827,7 @@
     },
     {
       "id": 117092,
-      "name": "곡창",
+      "name": "Garner",
       "name_default": "Garner",
       "native": "Garner",
       "type": "town",
@@ -3025,7 +3025,7 @@
     },
     {
       "id": 117500,
-      "name": "화강암 채석장",
+      "name": "Granite Quarry",
       "name_default": "Granite Quarry",
       "native": "Granite Quarry",
       "type": "town",
@@ -3043,7 +3043,7 @@
     },
     {
       "id": 117603,
-      "name": "녹색 레벨",
+      "name": "Green Level",
       "name_default": "Green Level",
       "native": "Green Level",
       "type": "town",
@@ -3151,7 +3151,7 @@
     },
     {
       "id": 117907,
-      "name": "작은 촌락",
+      "name": "Hamlet",
       "name_default": "Hamlet",
       "native": "Hamlet",
       "type": "city",
@@ -3341,7 +3341,7 @@
       "latitude": "36.32959000",
       "longitude": "-78.39916000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q13218986",
+      "wikiDataId": "Q12891494",
       "country_code": "US",
       "state_code": "NC",
       "state_id": 1447,
@@ -3529,7 +3529,7 @@
     },
     {
       "id": 118672,
-      "name": "말발굽",
+      "name": "Horse Shoe",
       "name_default": "Horse Shoe",
       "native": "Horse Shoe",
       "type": "locality",
@@ -3817,7 +3817,7 @@
     },
     {
       "id": 119576,
-      "name": "왕",
+      "name": "King",
       "name_default": "King",
       "native": "King",
       "type": "city",
@@ -4249,7 +4249,7 @@
     },
     {
       "id": 120684,
-      "name": "메뚜기",
+      "name": "Locust",
       "name_default": "Locust",
       "native": "Locust",
       "type": "city",
@@ -4277,7 +4277,7 @@
       "latitude": "33.91045000",
       "longitude": "-78.11777000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6672259",
       "country_code": "US",
       "state_code": "NC",
       "state_id": 1447,
@@ -4429,7 +4429,7 @@
     },
     {
       "id": 121049,
-      "name": "소녀",
+      "name": "Maiden",
       "name_default": "Maiden",
       "native": "Maiden",
       "type": "town",
@@ -4717,7 +4717,7 @@
     },
     {
       "id": 121797,
-      "name": "중부 방언",
+      "name": "Midland",
       "name_default": "Midland",
       "native": "Midland",
       "type": "town",
@@ -5095,7 +5095,7 @@
     },
     {
       "id": 122454,
-      "name": "짙은 적자색",
+      "name": "Mulberry",
       "name_default": "Mulberry",
       "native": "Mulberry",
       "type": "locality",
@@ -5241,7 +5241,7 @@
       "id": 122647,
       "name": "뉴스 포레스트",
       "name_default": "Neuse Forest",
-      "native": "NEUSE FOREST",
+      "native": "Neuse Forest",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -5563,7 +5563,7 @@
     },
     {
       "id": 124236,
-      "name": "소나무 레벨",
+      "name": "Pine Level",
       "name_default": "Pine Level",
       "native": "Pine Level",
       "type": "town",
@@ -5617,7 +5617,7 @@
     },
     {
       "id": 124258,
-      "name": "소나무 꼭대기",
+      "name": "Pinetops",
       "name_default": "Pinetops",
       "native": "Pinetops",
       "type": "town",
@@ -5689,7 +5689,7 @@
     },
     {
       "id": 124316,
-      "name": "평범한 전망",
+      "name": "Plain View",
       "name_default": "Plain View",
       "native": "Plain View",
       "type": "locality",
@@ -5815,7 +5815,7 @@
     },
     {
       "id": 124746,
-      "name": "호박 센터",
+      "name": "Pumpkin Center",
       "name_default": "Pumpkin Center",
       "native": "Pumpkin Center",
       "type": "locality",
@@ -5923,7 +5923,7 @@
     },
     {
       "id": 124955,
-      "name": "붉은 참나무",
+      "name": "Red Oak",
       "name_default": "Red Oak",
       "native": "Red Oak",
       "type": "town",
@@ -6121,7 +6121,7 @@
     },
     {
       "id": 125298,
-      "name": "바위고기",
+      "name": "Rockfish",
       "name_default": "Rockfish",
       "native": "Rockfish",
       "type": "locality",
@@ -6319,7 +6319,7 @@
     },
     {
       "id": 125516,
-      "name": "농촌 회관",
+      "name": "Rural Hall",
       "name_default": "Rural Hall",
       "native": "Rural Hall",
       "type": "town",
@@ -6481,7 +6481,7 @@
     },
     {
       "id": 125981,
-      "name": "제재소",
+      "name": "Sawmills",
       "name_default": "Sawmills",
       "native": "Sawmills",
       "type": "town",
@@ -6553,7 +6553,7 @@
     },
     {
       "id": 126070,
-      "name": "해풍",
+      "name": "Sea Breeze",
       "name_default": "Sea Breeze",
       "native": "Sea Breeze",
       "type": "locality",
@@ -6859,7 +6859,7 @@
     },
     {
       "id": 126768,
-      "name": "남부 소나무",
+      "name": "Southern Pines",
       "name_default": "Southern Pines",
       "native": "Southern Pines",
       "type": "town",
@@ -6985,7 +6985,7 @@
     },
     {
       "id": 126863,
-      "name": "봄의 희망",
+      "name": "Spring Hope",
       "name_default": "Spring Hope",
       "native": "Spring Hope",
       "type": "town",
@@ -7021,7 +7021,7 @@
     },
     {
       "id": 126919,
-      "name": "가문비나무 소나무",
+      "name": "Spruce Pine",
       "name_default": "Spruce Pine",
       "native": "Spruce Pine",
       "type": "town",
@@ -7435,7 +7435,7 @@
     },
     {
       "id": 127690,
-      "name": "담배빌",
+      "name": "Tobaccoville",
       "name_default": "Tobaccoville",
       "native": "Tobaccoville",
       "type": "village",
@@ -7489,7 +7489,7 @@
     },
     {
       "id": 127826,
-      "name": "삼위 일체",
+      "name": "Trinity",
       "name_default": "Trinity",
       "native": "Trinity",
       "type": "city",
@@ -7579,7 +7579,7 @@
     },
     {
       "id": 127948,
-      "name": "초심자",
+      "name": "Tyro",
       "name_default": "Tyro",
       "native": "Tyro",
       "type": "locality",
@@ -8101,7 +8101,7 @@
     },
     {
       "id": 129124,
-      "name": "속삭이는 소나무",
+      "name": "Whispering Pines",
       "name_default": "Whispering Pines",
       "native": "Whispering Pines",
       "type": "village",

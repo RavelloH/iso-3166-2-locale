@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -250,7 +250,7 @@
     },
     {
       "id": 97558,
-      "name": "येकातेरिनबर्ग",
+      "name": "अलापायेवस्क",
       "name_default": "Alapayevsk",
       "native": "Алапаевск",
       "type": "city",
@@ -268,7 +268,7 @@
     },
     {
       "id": 97652,
-      "name": "येकातेरिनबर्ग",
+      "name": "Aramil",
       "name_default": "Aramil",
       "native": "Арамиль",
       "type": "city",
@@ -286,7 +286,7 @@
     },
     {
       "id": 97687,
-      "name": "Artemovskiy",
+      "name": "आर्तियोमोव्स्की",
       "name_default": "Artëmovskiy",
       "native": "Артёмовский",
       "type": "city",
@@ -448,7 +448,7 @@
     },
     {
       "id": 97870,
-      "name": "येकातेरिनबर्ग",
+      "name": "Beloyarskiy",
       "name_default": "Beloyarskiy",
       "native": "Белоярский",
       "type": "town",
@@ -466,7 +466,7 @@
     },
     {
       "id": 97901,
-      "name": "येकातेरिनबर्ग",
+      "name": "बेरेज़ोव्स्की",
       "name_default": "Beryozovsky",
       "native": "Березовский",
       "type": "city",
@@ -628,7 +628,7 @@
     },
     {
       "id": 98258,
-      "name": "येकातेरिनबर्ग",
+      "name": "Degtyarsk",
       "name_default": "Degtyarsk",
       "native": "Дегтярск",
       "type": "city",
@@ -772,7 +772,7 @@
     },
     {
       "id": 98701,
-      "name": "मै टिक गया'",
+      "name": "Iset’",
       "name_default": "Iset’",
       "native": "Исеть",
       "type": "village",
@@ -844,7 +844,7 @@
     },
     {
       "id": 98766,
-      "name": "येकातेरिनबर्ग",
+      "name": "Kachkanar",
       "name_default": "Kachkanar",
       "native": "Качканар",
       "type": "city",
@@ -898,7 +898,7 @@
     },
     {
       "id": 98830,
-      "name": "येकातेरिनबर्ग",
+      "name": "Kamyshlov",
       "name_default": "Kamyshlov",
       "native": "Камышлов",
       "type": "city",
@@ -916,7 +916,7 @@
     },
     {
       "id": 98883,
-      "name": "येकातेरिनबर्ग",
+      "name": "Karpinsk",
       "name_default": "Karpinsk",
       "native": "Карпинск",
       "type": "city",
@@ -970,7 +970,7 @@
     },
     {
       "id": 99061,
-      "name": "येकातेरिनबर्ग",
+      "name": "Kirovgrad",
       "name_default": "Kirovgrad",
       "native": "Кировград",
       "type": "city",
@@ -1042,7 +1042,7 @@
     },
     {
       "id": 99338,
-      "name": "येकातेरिनबर्ग",
+      "name": "Krasnoufimsk",
       "name_default": "Krasnoufimsk",
       "native": "Красноуфимск",
       "type": "city",
@@ -1078,7 +1078,7 @@
     },
     {
       "id": 99488,
-      "name": "येकातेरिनबर्ग",
+      "name": "Kushva",
       "name_default": "Kushva",
       "native": "Кушва",
       "type": "city",
@@ -1114,7 +1114,7 @@
     },
     {
       "id": 99596,
-      "name": "येकातेरिनबर्ग",
+      "name": "Lesnoy",
       "name_default": "Lesnoy",
       "native": "Лесной",
       "type": "village",
@@ -1124,7 +1124,7 @@
       "latitude": "57.61980000",
       "longitude": "63.07840000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q35715826",
+      "wikiDataId": "Q15267902",
       "country_code": "RU",
       "state_code": "SVE",
       "state_id": 1894,
@@ -1222,7 +1222,7 @@
     },
     {
       "id": 99807,
-      "name": "येकातेरिनबर्ग",
+      "name": "Martyush",
       "name_default": "Martyush",
       "native": "Мартюш",
       "type": "town",
@@ -1240,7 +1240,7 @@
     },
     {
       "id": 99900,
-      "name": "स्टावरोपोल",
+      "name": "Mikhaylovsk",
       "name_default": "Mikhaylovsk",
       "native": "Михайловск",
       "type": "city",
@@ -1528,7 +1528,7 @@
     },
     {
       "id": 100510,
-      "name": "किए जाने वाले OU",
+      "name": "Ous",
       "name_default": "Ous",
       "native": "Оус",
       "type": "village",
@@ -1618,7 +1618,7 @@
     },
     {
       "id": 100755,
-      "name": "येकातेरिनबर्ग",
+      "name": "Polevskoy",
       "name_default": "Polevskoy",
       "native": "Полевской",
       "type": "city",
@@ -1672,7 +1672,7 @@
     },
     {
       "id": 100959,
-      "name": "येकातेरिनबर्ग",
+      "name": "Reftinskiy",
       "name_default": "Reftinskiy",
       "native": "Рефтинский",
       "type": "town",
@@ -1708,7 +1708,7 @@
     },
     {
       "id": 100971,
-      "name": "येकातेरिनबर्ग",
+      "name": "Rezh",
       "name_default": "Rezh",
       "native": "Реж",
       "type": "city",
@@ -1726,7 +1726,7 @@
     },
     {
       "id": 101024,
-      "name": "Rudnichnyy में",
+      "name": "Rudnichnyy",
       "name_default": "Rudnichnyy",
       "native": "Рудничный",
       "type": "village",
@@ -1978,7 +1978,7 @@
     },
     {
       "id": 101545,
-      "name": "येकातेरिनबर्ग",
+      "name": "Sredneuralsk",
       "name_default": "Sredneuralsk",
       "native": "Среднеуральск",
       "type": "city",
@@ -2070,7 +2070,7 @@
       "id": 101726,
       "name": "सिल्वा",
       "name_default": "Sylva",
-      "native": "Сильва",
+      "native": "Сылва",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -2104,8 +2104,8 @@
     },
     {
       "id": 101732,
-      "name": "सिसेर्ट्स्की रेयन",
-      "name_default": "Sysertskiy Rayon",
+      "name": "सिसेर्ट्स्की जिला",
+      "name_default": "Sysertsky District",
       "native": "Сысертский район",
       "type": "city",
       "level": null,
@@ -2124,7 +2124,7 @@
       "id": 101738,
       "name": "टैबोरी",
       "name_default": "Tabory",
-      "native": "Табори",
+      "native": "Таборы",
       "type": "adm2",
       "level": null,
       "parent_id": null,
@@ -2140,7 +2140,7 @@
     },
     {
       "id": 101752,
-      "name": "येकातेरिनबर्ग",
+      "name": "Talitsa",
       "name_default": "Talitsa",
       "native": "Талица",
       "type": "city",
@@ -2158,7 +2158,7 @@
     },
     {
       "id": 101799,
-      "name": "येकातेरिनबर्ग",
+      "name": "Tavda",
       "name_default": "Tavda",
       "native": "Тавда",
       "type": "city",
@@ -2230,7 +2230,7 @@
     },
     {
       "id": 101962,
-      "name": "येकातेरिनबर्ग",
+      "name": "Tugulym",
       "name_default": "Tugulym",
       "native": "Тугулым",
       "type": "town",
@@ -2248,7 +2248,7 @@
     },
     {
       "id": 101976,
-      "name": "येकातेरिनबर्ग",
+      "name": "Turinsk",
       "name_default": "Turinsk",
       "native": "Туринск",
       "type": "city",
@@ -2726,7 +2726,7 @@
       "latitude": "57.56130000",
       "longitude": "62.75681000",
       "timezone": "Asia/Yekaterinburg",
-      "wikiDataId": "Q15277116",
+      "wikiDataId": "Q12214268",
       "country_code": "RU",
       "state_code": "SVE",
       "state_id": 1894,

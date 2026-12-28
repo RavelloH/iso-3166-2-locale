@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "372",
-    "population": 56381,
+    "population": 426958,
     "latitude": "0.72219110",
     "longitude": "33.50169350",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1229869",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110898,
+      "name": "ایگانگا",
+      "name_default": "Iganga",
+      "native": "Iganga",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 65500,
+      "latitude": "0.60917000",
+      "longitude": "33.46861000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q1657091",
+      "country_code": "UG",
+      "state_code": "203",
+      "state_id": 340,
+      "country_id": 229
+    }
+  ]
 }

@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 107170,
-      "name": "Арабський",
+      "name": "Araban",
       "name_default": "Araban",
       "native": "Araban",
       "type": "city",

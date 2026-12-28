@@ -54,5 +54,24 @@
     "wikiDataId": "Q2183668",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110938,
+      "name": "मोयो",
+      "name_default": "Moyo",
+      "native": "Moyo",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 18800,
+      "latitude": "3.66088000",
+      "longitude": "31.72474000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q992016",
+      "country_code": "UG",
+      "state_code": "309",
+      "state_id": 363,
+      "country_id": 229
+    }
+  ]
 }

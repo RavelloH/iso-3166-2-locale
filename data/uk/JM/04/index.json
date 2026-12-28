@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -75,7 +75,7 @@
     },
     {
       "id": 62330,
-      "name": "Бангорський хребет",
+      "name": "Bangor Ridge",
       "name_default": "Bangor Ridge",
       "native": "Bangor Ridge",
       "type": "locality",
@@ -189,7 +189,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2757,
+      "population": null,
       "latitude": "18.14641000",
       "longitude": "-76.65726000",
       "timezone": "America/Jamaica",
@@ -219,7 +219,7 @@
     },
     {
       "id": 62427,
-      "name": "Замковий комфорт",
+      "name": "Castle Comfort",
       "name_default": "Castle Comfort",
       "native": "Castle Comfort",
       "type": "locality",
@@ -273,7 +273,7 @@
     },
     {
       "id": 62458,
-      "name": "Котедж Клаверті",
+      "name": "Claverty Cottage",
       "name_default": "Claverty Cottage",
       "native": "Claverty Cottage",
       "type": "locality",
@@ -291,7 +291,7 @@
     },
     {
       "id": 62468,
-      "name": "Замок комфорту",
+      "name": "Comfort Castle",
       "name_default": "Comfort Castle",
       "native": "Comfort Castle",
       "type": "locality",
@@ -363,7 +363,7 @@
     },
     {
       "id": 62552,
-      "name": "Стипендія",
+      "name": "Fellowship",
       "name_default": "Fellowship",
       "native": "Fellowship",
       "type": "locality",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62726,
-      "name": "Довга дорога",
+      "name": "Long Road",
       "name_default": "Long Road",
       "native": "Long Road",
       "type": "locality",
@@ -543,7 +543,7 @@
     },
     {
       "id": 62829,
-      "name": "Нетакий",
+      "name": "Nonsuch",
       "name_default": "Nonsuch",
       "native": "Nonsuch",
       "type": "locality",
@@ -615,7 +615,7 @@
     },
     {
       "id": 62904,
-      "name": "Перспектива",
+      "name": "Prospect",
       "name_default": "Prospect",
       "native": "Prospect",
       "type": "locality",
@@ -669,7 +669,7 @@
     },
     {
       "id": 62990,
-      "name": "Замок Ширлі",
+      "name": "Shirley Castle",
       "name_default": "Shirley Castle",
       "native": "Shirley Castle",
       "type": "locality",
@@ -777,7 +777,7 @@
     },
     {
       "id": 63060,
-      "name": "Спокій",
+      "name": "Tranquility",
       "name_default": "Tranquility",
       "native": "Tranquility",
       "type": "locality",
@@ -813,7 +813,7 @@
     },
     {
       "id": 63114,
-      "name": "Віндзорський замок",
+      "name": "Windsor Castle",
       "name_default": "Windsor Castle",
       "native": "Windsor Castle",
       "type": "locality",

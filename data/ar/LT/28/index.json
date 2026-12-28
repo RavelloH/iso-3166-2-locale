@@ -54,5 +54,24 @@
     "wikiDataId": "Q9305847",
     "country_code": "LT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 66645,
+      "name": "نيدا",
+      "name_default": "Nida",
+      "native": "Nida",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 3530,
+      "latitude": "55.30860000",
+      "longitude": "20.99651000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": "Q1004306",
+      "country_code": "LT",
+      "state_code": "28",
+      "state_id": 1563,
+      "country_id": 126
+    }
+  ]
 }

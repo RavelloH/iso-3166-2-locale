@@ -92,6 +92,24 @@
       "country_id": 56
     },
     {
+      "id": 21920,
+      "name": "Municipio de La Palma",
+      "name_default": "La Palma",
+      "native": "Municipio de La Palma",
+      "type": "municipality",
+      "level": "2",
+      "parent_id": null,
+      "population": null,
+      "latitude": "22.75000000",
+      "longitude": "-83.55000000",
+      "timezone": "America/Havana",
+      "wikiDataId": "Q2234325",
+      "country_code": "CU",
+      "state_code": "01",
+      "state_id": 277,
+      "country_id": 56
+    },
+    {
       "id": 21887,
       "name": "Los Palacios",
       "name_default": "Los Palacios",
@@ -200,24 +218,6 @@
       "country_id": 56
     },
     {
-      "id": 21920,
-      "name": "Municipio de La Palma",
-      "name_default": "Municipio de La Palma",
-      "native": "Municipio de La Palma",
-      "type": "municipality",
-      "level": "2",
-      "parent_id": null,
-      "population": null,
-      "latitude": "22.75000000",
-      "longitude": "-83.55000000",
-      "timezone": "America/Havana",
-      "wikiDataId": "Q2234325",
-      "country_code": "CU",
-      "state_code": "01",
-      "state_id": 277,
-      "country_id": 56
-    },
-    {
       "id": 21921,
       "name": "Municipio de Los Palacios",
       "name_default": "Municipio de Los Palacios",
@@ -301,7 +301,7 @@
       "latitude": "22.64667000",
       "longitude": "-83.36972000",
       "timezone": "America/Havana",
-      "wikiDataId": "Q23789756",
+      "wikiDataId": "Q12896677",
       "country_code": "CU",
       "state_code": "01",
       "state_id": 277,

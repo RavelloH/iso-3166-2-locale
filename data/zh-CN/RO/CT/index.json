@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 89872,
-      "name": "8月23日",
+      "name": "23 August",
       "name_default": "23 August",
       "native": "23 august",
       "type": "village",
@@ -855,7 +855,7 @@
       "type": "municipality",
       "level": "2",
       "parent_id": null,
-      "population": 766,
+      "population": null,
       "latitude": "44.10747000",
       "longitude": "28.51226000",
       "timezone": "Europe/Bucharest",
@@ -885,7 +885,7 @@
     },
     {
       "id": 93783,
-      "name": "喝醉了",
+      "name": "Cuza Vodă",
       "name_default": "Cuza Vodă",
       "native": "Cuza Vodă",
       "type": "village",
@@ -1137,7 +1137,7 @@
     },
     {
       "id": 94248,
-      "name": "家",
+      "name": "Făclia",
       "name_default": "Făclia",
       "native": "Făclia",
       "type": "village",
@@ -1389,7 +1389,7 @@
     },
     {
       "id": 94664,
-      "name": "独立日",
+      "name": "Independența",
       "name_default": "Independența",
       "native": "Independența",
       "type": "village",
@@ -1911,7 +1911,7 @@
     },
     {
       "id": 95324,
-      "name": "黑人",
+      "name": "Negru Vodă",
       "name_default": "Negru Vodă",
       "native": "Negru Vodă",
       "type": "locality",
@@ -2407,7 +2407,7 @@
       "latitude": "44.48866000",
       "longitude": "28.66382000",
       "timezone": "Europe/Bucharest",
-      "wikiDataId": "Q12725193",
+      "wikiDataId": "Q10812185",
       "country_code": "RO",
       "state_code": "CT",
       "state_id": 4737,
@@ -2901,7 +2901,7 @@
     },
     {
       "id": 96769,
-      "name": "特拉扬价值",
+      "name": "Valu lui Traian",
       "name_default": "Valu lui Traian",
       "native": "Valu lui Traian",
       "type": "village",

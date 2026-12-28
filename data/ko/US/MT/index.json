@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -415,7 +415,7 @@
     },
     {
       "id": 112601,
-      "name": "둥근 돌",
+      "name": "Boulder",
       "name_default": "Boulder",
       "native": "Boulder",
       "type": "city",
@@ -515,7 +515,7 @@
       "latitude": "45.90194000",
       "longitude": "-112.65708000",
       "timezone": "America/Denver",
-      "wikiDataId": "Q2613601",
+      "wikiDataId": "Q49347613",
       "country_code": "US",
       "state_code": "MT",
       "state_id": 1446,
@@ -577,7 +577,7 @@
     },
     {
       "id": 114028,
-      "name": "원",
+      "name": "Circle",
       "name_default": "Circle",
       "native": "Circle",
       "type": "town",
@@ -919,7 +919,7 @@
     },
     {
       "id": 116790,
-      "name": "네거리",
+      "name": "Four Corners",
       "name_default": "Four Corners",
       "native": "Four Corners",
       "type": "locality",
@@ -1243,7 +1243,7 @@
     },
     {
       "id": 120033,
-      "name": "호숫가",
+      "name": "Lakeside",
       "name_default": "Lakeside",
       "native": "Lakeside",
       "type": "locality",
@@ -1261,7 +1261,7 @@
     },
     {
       "id": 120070,
-      "name": "절름발이 사슴",
+      "name": "Lame Deer",
       "name_default": "Lame Deer",
       "native": "Lame Deer",
       "type": "locality",
@@ -1585,7 +1585,7 @@
     },
     {
       "id": 124326,
-      "name": "평원",
+      "name": "Plains",
       "name_default": "Plains",
       "native": "Plains",
       "type": "town",
@@ -1873,7 +1873,7 @@
     },
     {
       "id": 127282,
-      "name": "우수한",
+      "name": "Superior",
       "name_default": "Superior",
       "native": "Superior",
       "type": "town",
@@ -1891,7 +1891,7 @@
     },
     {
       "id": 127531,
-      "name": "테리 직물",
+      "name": "Terry",
       "name_default": "Terry",
       "native": "Terry",
       "type": "town",
@@ -1927,7 +1927,7 @@
     },
     {
       "id": 127611,
-      "name": "세 개의 포크",
+      "name": "Three Forks",
       "name_default": "Three Forks",
       "native": "Three Forks",
       "type": "city",
@@ -2071,7 +2071,7 @@
     },
     {
       "id": 129172,
-      "name": "관청",
+      "name": "Whitehall",
       "name_default": "Whitehall",
       "native": "Whitehall",
       "type": "town",

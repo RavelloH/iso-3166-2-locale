@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 48312,
-      "name": "Auchinleck",
+      "name": "ऑचिनलेक",
       "name_default": "Auchinleck",
       "native": "Auchinleck",
       "type": "town",
@@ -75,7 +75,7 @@
     },
     {
       "id": 48462,
-      "name": "लंदन",
+      "name": "बेल्सबैंक",
       "name_default": "Bellsbank",
       "native": "Bellsbank",
       "type": "city",
@@ -85,7 +85,7 @@
       "latitude": "55.31310000",
       "longitude": "-4.39869000",
       "timezone": "Europe/London",
-      "wikiDataId": null,
+      "wikiDataId": "Q1012319",
       "country_code": "GB",
       "state_code": "EAY",
       "state_id": 2374,
@@ -219,7 +219,7 @@
     },
     {
       "id": 49358,
-      "name": "DUNLOP",
+      "name": "डनलप",
       "name_default": "Dunlop",
       "native": "Dunlop",
       "type": "village",
@@ -273,7 +273,7 @@
     },
     {
       "id": 50150,
-      "name": "Kilmarnock",
+      "name": "किल्मार्नॉक",
       "name_default": "Kilmarnock",
       "native": "Kilmarnock",
       "type": "town",

@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -291,7 +291,7 @@
     },
     {
       "id": 107422,
-      "name": "इस्तांबुल",
+      "name": "ब्युकचेकमेजे",
       "name_default": "Büyükçekmece",
       "native": "Büyükçekmece",
       "type": "adm2",
@@ -363,7 +363,7 @@
     },
     {
       "id": 107605,
-      "name": "इस्तांबुल में",
+      "name": "एसेनयुर्त",
       "name_default": "Esenyurt",
       "native": "Esenyurt",
       "type": "city",
@@ -460,8 +460,8 @@
       "level": null,
       "parent_id": null,
       "population": 15655924,
-      "latitude": "41.00537020",
-      "longitude": "28.68251620",
+      "latitude": "41.01000000",
+      "longitude": "28.96027778",
       "timezone": "Europe/Istanbul",
       "wikiDataId": "Q406",
       "country_code": "TR",
@@ -471,13 +471,13 @@
     },
     {
       "id": 107863,
-      "name": "Kadıköy",
+      "name": "कादिकोय",
       "name_default": "Kadıköy",
       "native": "Kadıköy",
       "type": "adm2",
       "level": null,
       "parent_id": null,
-      "population": 2741,
+      "population": null,
       "latitude": "40.97882000",
       "longitude": "29.08268000",
       "timezone": "Europe/Istanbul",
@@ -651,7 +651,7 @@
     },
     {
       "id": 108963,
-      "name": "Sisli",
+      "name": "शिशली",
       "name_default": "Şişli",
       "native": "Şişli",
       "type": "municipality",

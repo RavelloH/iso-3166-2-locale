@@ -41,7 +41,7 @@
     "iso2": "52",
     "iso3166_2": "CZ-52",
     "fips_code": "82",
-    "name": "Královéhradecký kraj",
+    "name": "Região de Hradec Králové",
     "name_default": "Královéhradecký kraj",
     "native": "Královéhradecký kraj",
     "type": "region",
@@ -54,24 +54,5 @@
     "wikiDataId": "Q193295",
     "country_code": "CZ"
   },
-  "cities": [
-    {
-      "id": 22983,
-      "name": "Provodov-Šonov",
-      "name_default": "Provodov-Šonov",
-      "native": "Provodov -Šonov",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 1225,
-      "latitude": "50.38711000",
-      "longitude": "16.10797000",
-      "timezone": "Europe/Prague",
-      "wikiDataId": null,
-      "country_code": "CZ",
-      "state_code": "52",
-      "state_id": 4614,
-      "country_id": 58
-    }
-  ]
+  "cities": []
 }

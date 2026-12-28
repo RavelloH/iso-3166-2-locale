@@ -435,7 +435,7 @@
     },
     {
       "id": 49135,
-      "name": "سهل البقر",
+      "name": "Cowplain",
       "name_default": "Cowplain",
       "native": "Cowplain",
       "type": "village",
@@ -615,7 +615,7 @@
     },
     {
       "id": 49569,
-      "name": "أسطول",
+      "name": "Fleet",
       "name_default": "Fleet",
       "native": "Fleet",
       "type": "town",
@@ -651,7 +651,7 @@
     },
     {
       "id": 49598,
-      "name": "أربع علامات",
+      "name": "Four Marks",
       "name_default": "Four Marks",
       "native": "Four Marks",
       "type": "village",
@@ -777,7 +777,7 @@
     },
     {
       "id": 49885,
-      "name": "نهاية التحوط",
+      "name": "Hedge End",
       "name_default": "Hedge End",
       "native": "Hedge End",
       "type": "town",
@@ -849,7 +849,7 @@
     },
     {
       "id": 50168,
-      "name": "الملوك الجديرون",
+      "name": "Kings Worthy",
       "name_default": "Kings Worthy",
       "native": "Kings Worthy",
       "type": "village",
@@ -1119,7 +1119,7 @@
     },
     {
       "id": 50801,
-      "name": "القاعدة القديمة",
+      "name": "Old Basing",
       "name_default": "Old Basing",
       "native": "Old Basing",
       "type": "village",
@@ -1226,6 +1226,24 @@
       "country_id": 232
     },
     {
+      "id": 51355,
+      "name": "South Hayling",
+      "name_default": "South Hayling",
+      "native": "South Hayling",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 15305,
+      "latitude": "50.78773000",
+      "longitude": "-0.97697000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "HAM",
+      "state_id": 2435,
+      "country_id": 232
+    },
+    {
       "id": 51530,
       "name": "سوانمور",
       "name_default": "Swanmore",
@@ -1245,7 +1263,7 @@
     },
     {
       "id": 51535,
-      "name": "تمايل",
+      "name": "Sway",
       "name_default": "Sway",
       "native": "Sway",
       "type": "village",
@@ -1346,6 +1364,24 @@
       "longitude": "-1.33282000",
       "timezone": "Europe/London",
       "wikiDataId": "Q2528648",
+      "country_code": "GB",
+      "state_code": "HAM",
+      "state_id": 2435,
+      "country_id": 232
+    },
+    {
+      "id": 51834,
+      "name": "ويست ويلو",
+      "name_default": "West Wellow",
+      "native": "West Wellow",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 2929,
+      "latitude": "50.97273000",
+      "longitude": "-1.58293000",
+      "timezone": "Europe/London",
+      "wikiDataId": "Q24636697",
       "country_code": "GB",
       "state_code": "HAM",
       "state_id": 2435,

@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 48378,
-      "name": "红白吕登沙伊德",
+      "name": "Banwell",
       "name_default": "Banwell",
       "native": "Banwell",
       "type": "village",
@@ -104,24 +104,6 @@
       "longitude": "-2.94750000",
       "timezone": "Europe/London",
       "wikiDataId": "Q2458518",
-      "country_code": "GB",
-      "state_code": "NSM",
-      "state_id": 2430,
-      "country_id": 232
-    },
-    {
-      "id": 48650,
-      "name": "布拉德利·克罗斯",
-      "name_default": "Bradley Cross",
-      "native": "Bradley Cross",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": null,
-      "latitude": "51.27488000",
-      "longitude": "-2.76256000",
-      "timezone": "Europe/London",
-      "wikiDataId": null,
       "country_code": "GB",
       "state_code": "NSM",
       "state_id": 2430,
@@ -273,7 +255,7 @@
     },
     {
       "id": 50382,
-      "name": "锁定",
+      "name": "Locking",
       "name_default": "Locking",
       "native": "Locking",
       "type": "village",

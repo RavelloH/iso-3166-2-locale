@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "332",
-    "population": 49593,
+    "population": 221962,
     "latitude": "1.93372580",
     "longitude": "32.50180280",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1229750",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110876,
+      "name": "آپاک",
+      "name_default": "Apac",
+      "native": "Apac",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 67700,
+      "latitude": "1.97556000",
+      "longitude": "32.53861000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q2041227",
+      "country_code": "UG",
+      "state_code": "302",
+      "state_id": 328,
+      "country_id": 229
+    }
+  ]
 }

@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "396",
-    "population": 30000,
+    "population": 439175,
     "latitude": "0.98601820",
     "longitude": "32.85357550",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1207391",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110911,
+      "name": "Каюнга",
+      "name_default": "Kayunga",
+      "native": "Kayunga",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 30000,
+      "latitude": "0.70250000",
+      "longitude": "32.88861000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q995221",
+      "country_code": "UG",
+      "state_code": "112",
+      "state_id": 368,
+      "country_id": 229
+    }
+  ]
 }

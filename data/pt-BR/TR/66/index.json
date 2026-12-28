@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -283,7 +283,7 @@
       "latitude": "39.21142000",
       "longitude": "35.00036000",
       "timezone": "Europe/Istanbul",
-      "wikiDataId": "Q1004561",
+      "wikiDataId": null,
       "country_code": "TR",
       "state_code": "66",
       "state_id": 2188,

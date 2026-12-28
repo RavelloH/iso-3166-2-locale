@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -415,7 +415,7 @@
     },
     {
       "id": 111407,
-      "name": "아라비아 사람",
+      "name": "Arab",
       "name_default": "Arab",
       "native": "Arab",
       "type": "city",
@@ -649,7 +649,7 @@
     },
     {
       "id": 112252,
-      "name": "말린 씨앗",
+      "name": "Berry",
       "name_default": "Berry",
       "native": "Berry",
       "type": "town",
@@ -1351,7 +1351,7 @@
     },
     {
       "id": 114337,
-      "name": "석탄 적재",
+      "name": "Coaling",
       "name_default": "Coaling",
       "native": "Coaling",
       "type": "city",
@@ -1703,7 +1703,7 @@
       "latitude": "33.74021000",
       "longitude": "-86.64938000",
       "timezone": "America/Chicago",
-      "wikiDataId": "Q31568662",
+      "wikiDataId": "Q20587720",
       "country_code": "US",
       "state_code": "AL",
       "state_id": 1456,
@@ -2359,7 +2359,7 @@
     },
     {
       "id": 117377,
-      "name": "좋은 희망",
+      "name": "Good Hope",
       "name_default": "Good Hope",
       "native": "Good Hope",
       "type": "city",
@@ -2701,7 +2701,7 @@
     },
     {
       "id": 118110,
-      "name": "수확하다",
+      "name": "Harvest",
       "name_default": "Harvest",
       "native": "Harvest",
       "type": "locality",
@@ -2773,7 +2773,7 @@
     },
     {
       "id": 118216,
-      "name": "곶",
+      "name": "Headland",
       "name_default": "Headland",
       "native": "Headland",
       "type": "city",
@@ -2881,7 +2881,7 @@
     },
     {
       "id": 118574,
-      "name": "잡목 숲",
+      "name": "Holt",
       "name_default": "Holt",
       "native": "Holt",
       "type": "locality",
@@ -2963,7 +2963,7 @@
       "latitude": "34.20092830",
       "longitude": "-86.29692480",
       "timezone": "America/Chicago",
-      "wikiDataId": null,
+      "wikiDataId": "Q5906766",
       "country_code": "US",
       "state_code": "AL",
       "state_id": 1456,
@@ -3313,7 +3313,7 @@
     },
     {
       "id": 120404,
-      "name": "평원",
+      "name": "Level Plains",
       "name_default": "Level Plains",
       "native": "Level Plains",
       "type": "town",
@@ -3387,7 +3387,7 @@
       "id": 120595,
       "name": "립스콤",
       "name_default": "Lipscomb",
-      "native": "LIPSCOMB",
+      "native": "Lipscomb",
       "type": "city",
       "level": "3",
       "parent_id": null,
@@ -3673,7 +3673,7 @@
     },
     {
       "id": 121963,
-      "name": "미성년자",
+      "name": "Minor",
       "name_default": "Minor",
       "native": "Minor",
       "type": "locality",
@@ -4303,7 +4303,7 @@
     },
     {
       "id": 124235,
-      "name": "소나무 레벨",
+      "name": "Pine Level",
       "name_default": "Pine Level",
       "native": "Pine Level",
       "type": "town",
@@ -4555,7 +4555,7 @@
     },
     {
       "id": 125201,
-      "name": "강변",
+      "name": "Riverside",
       "name_default": "Riverside",
       "native": "Riverside",
       "type": "city",
@@ -5329,7 +5329,7 @@
     },
     {
       "id": 127825,
-      "name": "삼위 일체",
+      "name": "Trinity",
       "name_default": "Trinity",
       "native": "Trinity",
       "type": "city",
@@ -5617,7 +5617,7 @@
     },
     {
       "id": 128513,
-      "name": "전사",
+      "name": "Warrior",
       "name_default": "Warrior",
       "native": "Warrior",
       "type": "city",
@@ -5635,7 +5635,7 @@
     },
     {
       "id": 128721,
-      "name": "직공",
+      "name": "Weaver",
       "name_default": "Weaver",
       "native": "Weaver",
       "type": "city",

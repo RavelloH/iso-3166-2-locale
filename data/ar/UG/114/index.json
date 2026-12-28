@@ -47,12 +47,31 @@
     "type": "district",
     "level": "1",
     "parent_id": "396",
-    "population": 16300,
+    "population": 133017,
     "latitude": "-0.25959830",
     "longitude": "31.18363760",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1375878",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110928,
+      "name": "ليانتوندي",
+      "name_default": "Lyantonde",
+      "native": "Lyantonde",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 16300,
+      "latitude": "-0.40306000",
+      "longitude": "31.15722000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "114",
+      "state_id": 376,
+      "country_id": 229
+    }
+  ]
 }

@@ -43,11 +43,11 @@
     "fips_code": "08",
     "name": "كارونجا",
     "name_default": "Karonga",
-    "native": "Accessories",
+    "native": "Karonga",
     "type": "district",
     "level": "1",
     "parent_id": "3105",
-    "population": 61609,
+    "population": null,
     "latitude": "-10.08474690",
     "longitude": "33.86619180",
     "timezone": "Africa/Blantyre",
@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 67959,
-      "name": "ريف كارونجا",
+      "name": "Karonga",
       "name_default": "Karonga",
       "native": "Karonga",
       "type": "adm2",

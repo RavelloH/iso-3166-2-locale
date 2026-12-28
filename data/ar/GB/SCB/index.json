@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 48220,
+      "name": "آلانتون",
+      "name_default": "Allanton",
+      "native": "Allanton",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "55.78333000",
+      "longitude": "-2.21667000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "SCB",
+      "state_id": 2346,
+      "country_id": 232
+    },
+    {
       "id": 48977,
       "name": "تشيرنسايد",
       "name_default": "Chirnside",
@@ -129,7 +147,7 @@
     },
     {
       "id": 49510,
-      "name": "فم العين",
+      "name": "Eyemouth",
       "name_default": "Eyemouth",
       "native": "Eyemouth",
       "type": "town",

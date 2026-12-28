@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,7 +57,7 @@
     "population": 1021713,
     "latitude": "49.64092890",
     "longitude": "25.49427240",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q173407",
     "country_code": "UA"
   },
@@ -125,6 +111,24 @@
       "longitude": "26.04347000",
       "timezone": "Europe/Kyiv",
       "wikiDataId": "Q148923",
+      "country_code": "UA",
+      "state_code": "61",
+      "state_id": 4674,
+      "country_id": 230
+    },
+    {
+      "id": 109433,
+      "name": "Борщівський район",
+      "name_default": "Borshchiv Raion",
+      "native": "Борщівський район",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "48.75000000",
+      "longitude": "26.00000000",
+      "timezone": "Europe/Kyiv",
+      "wikiDataId": "Q591767",
       "country_code": "UA",
       "state_code": "61",
       "state_id": 4674,

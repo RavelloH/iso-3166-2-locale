@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -461,7 +461,7 @@
       "latitude": "39.34857000",
       "longitude": "-76.68324000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q4792243",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -479,7 +479,7 @@
       "latitude": "39.30177400",
       "longitude": "-76.54940910",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q4793596",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -1081,7 +1081,7 @@
     },
     {
       "id": 113105,
-      "name": "М'ясницька гора",
+      "name": "Butcher's Hill",
       "name_default": "Butcher's Hill",
       "native": "Butcher's Hill",
       "type": "section",
@@ -1091,7 +1091,7 @@
       "latitude": "39.28955000",
       "longitude": "-76.58830000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q5002463",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -1469,7 +1469,7 @@
       "latitude": "39.36399530",
       "longitude": "-76.68913780",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q5094038",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -1555,7 +1555,7 @@
       "type": "section",
       "level": null,
       "parent_id": null,
-      "population": 5497,
+      "population": null,
       "latitude": "39.29720160",
       "longitude": "-76.61504790",
       "timezone": "America/New_York",
@@ -2441,7 +2441,7 @@
       "latitude": "39.28260720",
       "longitude": "-76.59329950",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q764664",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3071,7 +3071,7 @@
       "latitude": "39.33482900",
       "longitude": "-76.61802340",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q5615899",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3395,7 +3395,7 @@
       "latitude": "39.35816230",
       "longitude": "-76.62441290",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q5889472",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3485,7 +3485,7 @@
       "latitude": "38.62095000",
       "longitude": "-76.61607000",
       "timezone": "America/New_York",
-      "wikiDataId": "Q754761",
+      "wikiDataId": "Q49354228",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3593,7 +3593,7 @@
       "latitude": "39.28288000",
       "longitude": "-76.68608000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6074885",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -3863,7 +3863,7 @@
       "latitude": "39.25816260",
       "longitude": "-76.65080160",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6478748",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -4033,7 +4033,7 @@
     },
     {
       "id": 120345,
-      "name": "Світ дозвілля",
+      "name": "Ліжер-Ворлд",
       "name_default": "Leisure World",
       "native": "Leisure World",
       "type": "locality",
@@ -4547,7 +4547,7 @@
       "latitude": "39.26455130",
       "longitude": "-76.66080210",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q6913495",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -4741,7 +4741,7 @@
       "type": "section",
       "level": "4",
       "parent_id": "112046",
-      "population": 33925,
+      "population": null,
       "latitude": "39.53983000",
       "longitude": "-76.35496000",
       "timezone": "America/New_York",
@@ -5383,7 +5383,7 @@
     },
     {
       "id": 124785,
-      "name": "Королева Анна",
+      "name": "Квін-Анн",
       "name_default": "Queen Anne",
       "native": "Queen Anne",
       "type": "locality",
@@ -5779,7 +5779,7 @@
     },
     {
       "id": 125971,
-      "name": "Дикун",
+      "name": "Саведж",
       "name_default": "Savage",
       "native": "Savage",
       "type": "locality",
@@ -6037,7 +6037,7 @@
       "type": "section",
       "level": "4",
       "parent_id": "112046",
-      "population": 48828,
+      "population": null,
       "latitude": "39.53316000",
       "longitude": "-76.33746000",
       "timezone": "America/New_York",
@@ -6473,7 +6473,7 @@
       "latitude": "39.30899560",
       "longitude": "-76.67135870",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q7961310",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,
@@ -6545,7 +6545,7 @@
       "latitude": "39.34649590",
       "longitude": "-76.56274360",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q7966687",
       "country_code": "US",
       "state_code": "MD",
       "state_id": 1401,

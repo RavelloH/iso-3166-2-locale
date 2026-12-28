@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -147,7 +147,7 @@
     },
     {
       "id": 62388,
-      "name": "أعمال الصدر",
+      "name": "Breastworks",
       "name_default": "Breastworks",
       "native": "Breastworks",
       "type": "locality",
@@ -189,7 +189,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2757,
+      "population": null,
       "latitude": "18.14641000",
       "longitude": "-76.65726000",
       "timezone": "America/Jamaica",
@@ -201,7 +201,7 @@
     },
     {
       "id": 62423,
-      "name": "شلال",
+      "name": "Cascade",
       "name_default": "Cascade",
       "native": "Cascade",
       "type": "locality",
@@ -219,7 +219,7 @@
     },
     {
       "id": 62427,
-      "name": "قلعة الراحة",
+      "name": "Castle Comfort",
       "name_default": "Castle Comfort",
       "native": "Castle Comfort",
       "type": "locality",
@@ -291,7 +291,7 @@
     },
     {
       "id": 62468,
-      "name": "قلعة الراحة",
+      "name": "Comfort Castle",
       "name_default": "Comfort Castle",
       "native": "Comfort Castle",
       "type": "locality",
@@ -309,7 +309,7 @@
     },
     {
       "id": 62518,
-      "name": "تجار الستائر",
+      "name": "Drapers",
       "name_default": "Drapers",
       "native": "Drapers",
       "type": "locality",
@@ -363,7 +363,7 @@
     },
     {
       "id": 62552,
-      "name": "زمالة",
+      "name": "Fellowship",
       "name_default": "Fellowship",
       "native": "Fellowship",
       "type": "locality",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62726,
-      "name": "طريق طويل",
+      "name": "Long Road",
       "name_default": "Long Road",
       "native": "Long Road",
       "type": "locality",
@@ -543,7 +543,7 @@
     },
     {
       "id": 62829,
-      "name": "لا نظير له",
+      "name": "Nonsuch",
       "name_default": "Nonsuch",
       "native": "Nonsuch",
       "type": "locality",
@@ -615,7 +615,7 @@
     },
     {
       "id": 62904,
-      "name": "احتمال",
+      "name": "Prospect",
       "name_default": "Prospect",
       "native": "Prospect",
       "type": "locality",
@@ -633,7 +633,7 @@
     },
     {
       "id": 62943,
-      "name": "قاعة روك",
+      "name": "Rock Hall",
       "name_default": "Rock Hall",
       "native": "Rock Hall",
       "type": "locality",
@@ -669,7 +669,7 @@
     },
     {
       "id": 62990,
-      "name": "قلعة شيرلي",
+      "name": "Shirley Castle",
       "name_default": "Shirley Castle",
       "native": "Shirley Castle",
       "type": "locality",
@@ -777,7 +777,7 @@
     },
     {
       "id": 63060,
-      "name": "هدوء",
+      "name": "Tranquility",
       "name_default": "Tranquility",
       "native": "Tranquility",
       "type": "locality",
@@ -813,7 +813,7 @@
     },
     {
       "id": 63114,
-      "name": "قلعة وندسور",
+      "name": "Windsor Castle",
       "name_default": "Windsor Castle",
       "native": "Windsor Castle",
       "type": "locality",

@@ -26,8 +26,8 @@
         "zoneName": "Europe/Istanbul",
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
+        "abbreviation": "TRT",
+        "tzName": "Turkey Time"
       }
     ],
     "latitude": "39.00000000",
@@ -129,7 +129,7 @@
     },
     {
       "id": 108795,
-      "name": "रेती",
+      "name": "चाय",
       "name_default": "Çay",
       "native": "Çay",
       "type": "municipality",
@@ -147,7 +147,7 @@
     },
     {
       "id": 108841,
-      "name": "Çobanlar",
+      "name": "चोबानलार",
       "name_default": "Çobanlar",
       "native": "Çobanlar",
       "type": "adm2",

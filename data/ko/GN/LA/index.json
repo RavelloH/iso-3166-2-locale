@@ -54,5 +54,24 @@
     "wikiDataId": "Q1781303",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52347,
+      "name": "라베",
+      "name_default": "Labé",
+      "native": "Labé",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 107695,
+      "latitude": "11.31823000",
+      "longitude": "-12.28332000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q1020384",
+      "country_code": "GN",
+      "state_code": "LA",
+      "state_id": 2680,
+      "country_id": 92
+    }
+  ]
 }

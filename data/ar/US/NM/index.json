@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -739,7 +739,7 @@
     },
     {
       "id": 114010,
-      "name": "صخرة الكنيسة",
+      "name": "Church Rock",
       "name_default": "Church Rock",
       "native": "Church Rock",
       "type": "locality",
@@ -955,7 +955,7 @@
     },
     {
       "id": 115918,
-      "name": "بعثة إل سيرو",
+      "name": "El Cerro Mission",
       "name_default": "El Cerro Mission",
       "native": "El Cerro Mission",
       "type": "locality",
@@ -1027,7 +1027,7 @@
     },
     {
       "id": 115961,
-      "name": "جبل الفيل",
+      "name": "إلفانت بوت",
       "name_default": "Elephant Butte",
       "native": "Elephant Butte",
       "type": "city",
@@ -1045,7 +1045,7 @@
     },
     {
       "id": 116117,
-      "name": "التلال المسحورة",
+      "name": "Enchanted Hills",
       "name_default": "Enchanted Hills",
       "native": "Enchanted Hills",
       "type": "city",
@@ -1351,7 +1351,7 @@
     },
     {
       "id": 119419,
-      "name": "مزرعة كيلر",
+      "name": "Keeler Farm",
       "name_default": "Keeler Farm",
       "native": "Keeler Farm",
       "type": "locality",
@@ -1819,7 +1819,7 @@
     },
     {
       "id": 122123,
-      "name": "منتزه مونتيري",
+      "name": "Monterey Park",
       "name_default": "Monterey Park",
       "native": "Monterey Park",
       "type": "locality",
@@ -2053,7 +2053,7 @@
     },
     {
       "id": 124471,
-      "name": "صنوبر بونديروسا",
+      "name": "Ponderosa Pine",
       "name_default": "Ponderosa Pine",
       "native": "Ponderosa Pine",
       "type": "locality",
@@ -2253,7 +2253,7 @@
       "id": 125505,
       "name": "رويدوسو داونز",
       "name_default": "Ruidoso Downs",
-      "native": "RUIDOSO DOWNS",
+      "native": "Ruidoso Downs",
       "type": "city",
       "level": "3",
       "parent_id": null,
@@ -2845,7 +2845,7 @@
     },
     {
       "id": 128604,
-      "name": "تدفق المياه",
+      "name": "Waterflow",
       "name_default": "Waterflow",
       "native": "Waterflow",
       "type": "locality",

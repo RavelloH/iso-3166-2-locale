@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -865,7 +865,7 @@
     },
     {
       "id": 115311,
-      "name": "दायां",
+      "name": "Dexter",
       "name_default": "Dexter",
       "native": "Dexter",
       "type": "town",
@@ -1045,7 +1045,7 @@
     },
     {
       "id": 116117,
-      "name": "मंत्रमुग्ध पहाड़ियाँ",
+      "name": "Enchanted Hills",
       "name_default": "Enchanted Hills",
       "native": "Enchanted Hills",
       "type": "city",
@@ -1189,7 +1189,7 @@
     },
     {
       "id": 117527,
-      "name": "अनुदान",
+      "name": "Grants",
       "name_default": "Grants",
       "native": "Grants",
       "type": "city",
@@ -1675,7 +1675,7 @@
     },
     {
       "id": 120828,
-      "name": "प्यारा",
+      "name": "Loving",
       "name_default": "Loving",
       "native": "Loving",
       "type": "village",
@@ -2161,7 +2161,7 @@
     },
     {
       "id": 125035,
-      "name": "संरक्षित",
+      "name": "Reserve",
       "name_default": "Reserve",
       "native": "Reserve",
       "type": "village",
@@ -2253,7 +2253,7 @@
       "id": 125505,
       "name": "रुइदोसो डाउन्स",
       "name_default": "Ruidoso Downs",
-      "native": "RUIDOSO DOWNS",
+      "native": "Ruidoso Downs",
       "type": "city",
       "level": "3",
       "parent_id": null,
@@ -2683,7 +2683,7 @@
     },
     {
       "id": 127712,
-      "name": "मेरे लिए",
+      "name": "Tome",
       "name_default": "Tome",
       "native": "Tome",
       "type": "locality",
@@ -2701,7 +2701,7 @@
     },
     {
       "id": 127861,
-      "name": "सत्य या परिणाम",
+      "name": "Truth or Consequences",
       "name_default": "Truth or Consequences",
       "native": "Truth or Consequences",
       "type": "city",

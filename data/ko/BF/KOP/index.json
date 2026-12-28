@@ -54,5 +54,24 @@
     "wikiDataId": "Q934923",
     "country_code": "BF"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 9195,
+      "name": "우아르가예",
+      "name_default": "Ouargaye",
+      "native": "Ouargaye",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 13431,
+      "latitude": "11.50202000",
+      "longitude": "0.05886000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q1570493",
+      "country_code": "BF",
+      "state_code": "KOP",
+      "state_id": 3133,
+      "country_id": 35
+    }
+  ]
 }

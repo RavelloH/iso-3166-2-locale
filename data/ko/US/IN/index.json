@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -1981,7 +1981,7 @@
     },
     {
       "id": 112785,
-      "name": "밝은",
+      "name": "Bright",
       "name_default": "Bright",
       "native": "Bright",
       "type": "locality",
@@ -3457,7 +3457,7 @@
     },
     {
       "id": 113903,
-      "name": "침대 겸용 소파",
+      "name": "Chesterfield",
       "name_default": "Chesterfield",
       "native": "Chesterfield",
       "type": "town",
@@ -4483,7 +4483,7 @@
     },
     {
       "id": 114579,
-      "name": "반대",
+      "name": "Converse",
       "name_default": "Converse",
       "native": "Converse",
       "type": "town",
@@ -4681,7 +4681,7 @@
     },
     {
       "id": 114902,
-      "name": "비둘기",
+      "name": "Culver",
       "name_default": "Culver",
       "native": "Culver",
       "type": "town",
@@ -4735,7 +4735,7 @@
     },
     {
       "id": 114979,
-      "name": "골짜기",
+      "name": "Dale",
       "name_default": "Dale",
       "native": "Dale",
       "type": "town",
@@ -5563,7 +5563,7 @@
     },
     {
       "id": 116135,
-      "name": "영어",
+      "name": "English",
       "name_default": "English",
       "native": "English",
       "type": "town",
@@ -5771,7 +5771,7 @@
       "latitude": "39.82861000",
       "longitude": "-86.38224000",
       "timezone": "America/Indiana/Indianapolis",
-      "wikiDataId": null,
+      "wikiDataId": "Q33435799",
       "country_code": "US",
       "state_code": "IN",
       "state_id": 1440,
@@ -5941,7 +5941,7 @@
     },
     {
       "id": 116425,
-      "name": "농토",
+      "name": "Farmland",
       "name_default": "Farmland",
       "native": "Farmland",
       "type": "town",
@@ -6715,7 +6715,7 @@
     },
     {
       "id": 117021,
-      "name": "방연광",
+      "name": "Galena",
       "name_default": "Galena",
       "native": "Galena",
       "type": "locality",
@@ -7093,7 +7093,7 @@
     },
     {
       "id": 117488,
-      "name": "농군",
+      "name": "Granger",
       "name_default": "Granger",
       "native": "Granger",
       "type": "locality",
@@ -8875,7 +8875,7 @@
     },
     {
       "id": 118396,
-      "name": "고지",
+      "name": "Highland",
       "name_default": "Highland",
       "native": "Highland",
       "type": "town",
@@ -9055,7 +9055,7 @@
     },
     {
       "id": 118643,
-      "name": "희망",
+      "name": "Hope",
       "name_default": "Hope",
       "native": "Hope",
       "type": "town",
@@ -10261,7 +10261,7 @@
     },
     {
       "id": 119141,
-      "name": "벽옥",
+      "name": "Jasper",
       "name_default": "Jasper",
       "native": "Jasper",
       "type": "city",
@@ -11737,7 +11737,7 @@
     },
     {
       "id": 120133,
-      "name": "접은 옷깃",
+      "name": "Lapel",
       "name_default": "Lapel",
       "native": "Lapel",
       "type": "town",
@@ -14419,7 +14419,7 @@
     },
     {
       "id": 122260,
-      "name": "모로코 가죽",
+      "name": "Morocco",
       "name_default": "Morocco",
       "native": "Morocco",
       "type": "town",
@@ -14491,7 +14491,7 @@
     },
     {
       "id": 122455,
-      "name": "짙은 적자색",
+      "name": "Mulberry",
       "name_default": "Mulberry",
       "native": "Mulberry",
       "type": "town",
@@ -15589,7 +15589,7 @@
     },
     {
       "id": 123491,
-      "name": "어란석",
+      "name": "Oolitic",
       "name_default": "Oolitic",
       "native": "Oolitic",
       "type": "town",
@@ -17155,7 +17155,7 @@
     },
     {
       "id": 124543,
-      "name": "운반",
+      "name": "Portage",
       "name_default": "Portage",
       "native": "Portage",
       "type": "city",
@@ -17227,7 +17227,7 @@
     },
     {
       "id": 124551,
-      "name": "문지기",
+      "name": "Porter",
       "name_default": "Porter",
       "native": "Porter",
       "type": "town",
@@ -18181,7 +18181,7 @@
     },
     {
       "id": 125169,
-      "name": "떠오르는 태양",
+      "name": "Rising Sun",
       "name_default": "Rising Sun",
       "native": "Rising Sun",
       "type": "city",
@@ -21916,7 +21916,7 @@
       "population": 16378,
       "latitude": "38.67727000",
       "longitude": "-87.52863000",
-      "timezone": "America/Chicago",
+      "timezone": "America/Indiana/Vincennes",
       "wikiDataId": "Q585857",
       "country_code": "US",
       "state_code": "IN",
@@ -22321,7 +22321,7 @@
     },
     {
       "id": 128477,
-      "name": "남자 이름",
+      "name": "Warren",
       "name_default": "Warren",
       "native": "Warren",
       "type": "town",
@@ -23959,7 +23959,7 @@
     },
     {
       "id": 129196,
-      "name": "호분",
+      "name": "Whiting",
       "name_default": "Whiting",
       "native": "Whiting",
       "type": "city",

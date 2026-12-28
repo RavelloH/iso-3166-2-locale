@@ -8,7 +8,7 @@
     "name": "Meksika",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -170,7 +170,7 @@
     },
     {
       "id": 76403,
-      "name": "Álvaro Obregón 2da. Bölüm (El Lechugal)",
+      "name": "Álvaro Obregón 2da. Sección (El Lechugal)",
       "name_default": "Álvaro Obregón 2da. Sección (El Lechugal)",
       "native": "Álvaro Obregón 2da. Sección (El Lechugal)",
       "type": "locality",
@@ -368,7 +368,7 @@
     },
     {
       "id": 68344,
-      "name": "Arena 6ta. Bölüm (La Bolsa)",
+      "name": "Arena 6ta. Sección (La Bolsa)",
       "name_default": "Arena 6ta. Sección (La Bolsa)",
       "native": "Arena 6ta. Sección (La Bolsa)",
       "type": "locality",
@@ -638,7 +638,7 @@
     },
     {
       "id": 68618,
-      "name": "Blasillo 1ra. Bölüm (Nicolás Bravo)",
+      "name": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "name_default": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "native": "Blasillo 1ra. Sección (Nicolás Bravo)",
       "type": "locality",
@@ -818,7 +818,7 @@
     },
     {
       "id": 68802,
-      "name": "Caobanal 1ra. Bölüm (Mezcalapa)",
+      "name": "Caobanal 1ra. Sección (Mezcalapa)",
       "name_default": "Caobanal 1ra. Sección (Mezcalapa)",
       "native": "Caobanal 1ra. Sección (Mezcalapa)",
       "type": "locality",
@@ -854,7 +854,7 @@
     },
     {
       "id": 68806,
-      "name": "Kaptan Felipe Castellanos Díaz (San Pedro)",
+      "name": "Capitán Felipe Castellanos Díaz (San Pedro)",
       "name_default": "Capitán Felipe Castellanos Díaz (San Pedro)",
       "native": "Capitán Felipe Castellanos Díaz (San Pedro)",
       "type": "locality",
@@ -908,7 +908,7 @@
     },
     {
       "id": 68889,
-      "name": "Ceiba 1ra. Bölüm (Jahuactal)",
+      "name": "Ceiba 1ra. Sección (Jahuactal)",
       "name_default": "Ceiba 1ra. Sección (Jahuactal)",
       "native": "Ceiba 1ra. Sección (Jahuactal)",
       "type": "locality",
@@ -1436,7 +1436,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 12,
+      "population": null,
       "latitude": "18.31413000",
       "longitude": "-93.28499000",
       "timezone": "America/Mexico_City",
@@ -1494,7 +1494,7 @@
       "latitude": "17.74058000",
       "longitude": "-91.76635000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q10758396",
+      "wikiDataId": "Q6330764",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -1520,7 +1520,7 @@
     },
     {
       "id": 70302,
-      "name": "Encrucijada 3ra. Bölüm (Las Calzadas)",
+      "name": "Encrucijada 3ra. Sección (Las Calzadas)",
       "name_default": "Encrucijada 3ra. Sección (Las Calzadas)",
       "native": "Encrucijada 3ra. Sección (Las Calzadas)",
       "type": "locality",
@@ -1790,7 +1790,7 @@
     },
     {
       "id": 70649,
-      "name": "Habanero 1ra. Bölüm (Venustiano Carranza)",
+      "name": "Habanero 1ra. Sección (Venustiano Carranza)",
       "name_default": "Habanero 1ra. Sección (Venustiano Carranza)",
       "native": "Habanero 1ra. Sección (Venustiano Carranza)",
       "type": "locality",
@@ -1862,7 +1862,7 @@
     },
     {
       "id": 70736,
-      "name": "Huapacal 2da. Bölüm (Punta Brava)",
+      "name": "Huapacal 2da. Sección (Punta Brava)",
       "name_default": "Huapacal 2da. Sección (Punta Brava)",
       "native": "Huapacal 2da. Sección (Punta Brava)",
       "type": "locality",
@@ -1908,7 +1908,7 @@
       "latitude": "17.83366000",
       "longitude": "-93.38926000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20146492",
+      "wikiDataId": "Q1962816",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -2098,7 +2098,7 @@
       "id": 70994,
       "name": "Jalupa",
       "name_default": "Jalupa",
-      "native": "Pie",
+      "native": "Jalupa",
       "type": "locality",
       "level": "3",
       "parent_id": "70977",
@@ -2160,7 +2160,7 @@
       "latitude": "18.08984000",
       "longitude": "-92.13807000",
       "timezone": "America/Mexico_City",
-      "wikiDataId": "Q20149648",
+      "wikiDataId": "Q2669544",
       "country_code": "MX",
       "state_code": "TAB",
       "state_id": 3454,
@@ -2312,7 +2312,7 @@
     },
     {
       "id": 71388,
-      "name": "La Manga 2da. Bölüm (El Jobal)",
+      "name": "La Manga 2da. Sección (El Jobal)",
       "name_default": "La Manga 2da. Sección (El Jobal)",
       "native": "La Manga 2da. Sección (El Jobal)",
       "type": "locality",
@@ -2708,7 +2708,7 @@
     },
     {
       "id": 72060,
-      "name": "Mecoacán 2da. Bölüm (San Lorenzo)",
+      "name": "Mecoacán 2da. Sección (San Lorenzo)",
       "name_default": "Mecoacán 2da. Sección (San Lorenzo)",
       "native": "Mecoacán 2da. Sección (San Lorenzo)",
       "type": "locality",
@@ -2780,7 +2780,7 @@
     },
     {
       "id": 72133,
-      "name": "Miguel Hidalgo 2da. Bölüm B (La Natividad)",
+      "name": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "name_default": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "native": "Miguel Hidalgo 2da. Sección B (La Natividad)",
       "type": "locality",
@@ -2978,7 +2978,7 @@
     },
     {
       "id": 72326,
-      "name": "Nicolás Bravo 5ta. Bölüm (Punta Brava)",
+      "name": "Nicolás Bravo 5ta. Sección (Punta Brava)",
       "name_default": "Nicolás Bravo 5ta. Sección (Punta Brava)",
       "native": "Nicolás Bravo 5ta. Sección (Punta Brava)",
       "type": "locality",
@@ -2996,7 +2996,7 @@
     },
     {
       "id": 72356,
-      "name": "Norte 1ra. Bölüm (San Julián)",
+      "name": "Norte 1ra. Sección (San Julián)",
       "name_default": "Norte 1ra. Sección (San Julián)",
       "native": "Norte 1ra. Sección (San Julián)",
       "type": "locality",
@@ -3050,7 +3050,7 @@
     },
     {
       "id": 72443,
-      "name": "Batı (San Francisco)",
+      "name": "Occidente (San Francisco)",
       "name_default": "Occidente (San Francisco)",
       "native": "Occidente (San Francisco)",
       "type": "locality",
@@ -3140,7 +3140,7 @@
     },
     {
       "id": 72522,
-      "name": "Oriente 1ra. Bölüm (Santo Domingo)",
+      "name": "Oriente 1ra. Sección (Santo Domingo)",
       "name_default": "Oriente 1ra. Sección (Santo Domingo)",
       "native": "Oriente 1ra. Sección (Santo Domingo)",
       "type": "locality",
@@ -3158,7 +3158,7 @@
     },
     {
       "id": 72523,
-      "name": "Oriente 2da. Bölüm (Palma Huaca)",
+      "name": "Oriente 2da. Sección (Palma Huaca)",
       "name_default": "Oriente 2da. Sección (Palma Huaca)",
       "native": "Oriente 2da. Sección (Palma Huaca)",
       "type": "locality",
@@ -3176,7 +3176,7 @@
     },
     {
       "id": 72524,
-      "name": "Oriente 2da. Bölüm (San Cayetano)",
+      "name": "Oriente 2da. Sección (San Cayetano)",
       "name_default": "Oriente 2da. Sección (San Cayetano)",
       "native": "Oriente 2da. Sección (San Cayetano)",
       "type": "locality",
@@ -3194,7 +3194,7 @@
     },
     {
       "id": 72525,
-      "name": "Oriente 6ta. Bölüm (Los Mulatos)",
+      "name": "Oriente 6ta. Sección (Los Mulatos)",
       "name_default": "Oriente 6ta. Sección (Los Mulatos)",
       "native": "Oriente 6ta. Sección (Los Mulatos)",
       "type": "locality",
@@ -3301,24 +3301,6 @@
       "country_id": 142
     },
     {
-      "id": 72642,
-      "name": "Paraiso",
-      "name_default": "Paraiso",
-      "native": "Paraíso",
-      "type": "locality",
-      "level": "3",
-      "parent_id": "170136",
-      "population": 25555,
-      "latitude": "18.40116000",
-      "longitude": "-93.21406000",
-      "timezone": "America/Mexico_City",
-      "wikiDataId": "Q2072540",
-      "country_code": "MX",
-      "state_code": "TAB",
-      "state_id": 3454,
-      "country_id": 142
-    },
-    {
       "id": 170136,
       "name": "Paraíso",
       "name_default": "Paraíso",
@@ -3337,10 +3319,28 @@
       "country_id": 142
     },
     {
+      "id": 72642,
+      "name": "Paraiso",
+      "name_default": "Paraiso",
+      "native": "Paraíso",
+      "type": "locality",
+      "level": "3",
+      "parent_id": "170136",
+      "population": 25555,
+      "latitude": "18.40116000",
+      "longitude": "-93.21406000",
+      "timezone": "America/Mexico_City",
+      "wikiDataId": "Q2072540",
+      "country_code": "MX",
+      "state_code": "TAB",
+      "state_id": 3454,
+      "country_id": 142
+    },
+    {
       "id": 72656,
       "name": "Parilla",
       "name_default": "Parilla",
-      "native": "En la pareja",
+      "native": "Parilla",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -3374,7 +3374,7 @@
     },
     {
       "id": 72694,
-      "name": "Paso de la Mina 2da. Bölüm (Bariyer)",
+      "name": "Paso de la Mina 2da. Sección (Barrial)",
       "name_default": "Paso de la Mina 2da. Sección (Barrial)",
       "native": "Paso de la Mina 2da. Sección (Barrial)",
       "type": "locality",
@@ -3428,7 +3428,7 @@
     },
     {
       "id": 72719,
-      "name": "Pechucalco 2da. Bölüm (Las Cruces)",
+      "name": "Pechucalco 2da. Sección (Las Cruces)",
       "name_default": "Pechucalco 2da. Sección (Las Cruces)",
       "native": "Pechucalco 2da. Sección (Las Cruces)",
       "type": "locality",
@@ -3446,7 +3446,7 @@
     },
     {
       "id": 72726,
-      "name": "Pejelagartero 1ra. Bölüm (Plataforma)",
+      "name": "Pejelagartero 1ra. Sección (Plataforma)",
       "name_default": "Pejelagartero 1ra. Sección (Plataforma)",
       "native": "Pejelagartero 1ra. Sección (Plataforma)",
       "type": "locality",
@@ -3518,7 +3518,7 @@
     },
     {
       "id": 72822,
-      "name": "Poblado C-21 Lisansı Benito Juárez García",
+      "name": "Poblado C-21 Licenciado Benito Juárez García",
       "name_default": "Poblado C-21 Licenciado Benito Juárez García",
       "native": "Poblado C-21 Licenciado Benito Juárez García",
       "type": "locality",
@@ -3752,7 +3752,7 @@
     },
     {
       "id": 73183,
-      "name": "Rio Seco 2da. Bölüm (Santiaguito)",
+      "name": "Río Seco 2da. Sección (Santiaguito)",
       "name_default": "Río Seco 2da. Sección (Santiaguito)",
       "native": "Río Seco 2da. Sección (Santiaguito)",
       "type": "locality",
@@ -3878,7 +3878,7 @@
     },
     {
       "id": 74864,
-      "name": "Santana 2da. Bölüm B (La Palma)",
+      "name": "Santana 2da. Sección B (La Palma)",
       "name_default": "Santana 2da. Sección B (La Palma)",
       "native": "Santana 2da. Sección B (La Palma)",
       "type": "locality",
@@ -3896,7 +3896,7 @@
     },
     {
       "id": 75041,
-      "name": "Sargento López 2da. Bölüm (El Chuzo)",
+      "name": "Sargento López 2da. Sección (El Chuzo)",
       "name_default": "Sargento López 2da. Sección (El Chuzo)",
       "native": "Sargento López 2da. Sección (El Chuzo)",
       "type": "locality",
@@ -4202,7 +4202,7 @@
     },
     {
       "id": 75460,
-      "name": "Tekila 1ra. Bölüm (La Aurora)",
+      "name": "Tequila 1ra. Sección (La Aurora)",
       "name_default": "Tequila 1ra. Sección (La Aurora)",
       "native": "Tequila 1ra. Sección (La Aurora)",
       "type": "locality",

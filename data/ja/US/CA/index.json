@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -255,7 +255,7 @@
       "id": 110992,
       "name": "アカラネスリッジ",
       "name_default": "Acalanes Ridge",
-      "native": "ACALANES RIDGE",
+      "native": "Acalanes Ridge",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -1171,7 +1171,7 @@
     },
     {
       "id": 111644,
-      "name": "8月",
+      "name": "August",
       "name_default": "August",
       "native": "August",
       "type": "locality",
@@ -1361,7 +1361,7 @@
       "latitude": "34.86971000",
       "longitude": "-117.05615000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q49345465",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -2899,7 +2899,7 @@
     },
     {
       "id": 113335,
-      "name": "カリフォルニア州Canoga Park",
+      "name": "Canoga Park",
       "name_default": "Canoga Park",
       "native": "Canoga Park",
       "type": "section",
@@ -2971,7 +2971,7 @@
     },
     {
       "id": 113420,
-      "name": "カーメル渓谷",
+      "name": "Carmel Valley Village",
       "name_default": "Carmel Valley Village",
       "native": "Carmel Valley Village",
       "type": "locality",
@@ -3565,7 +3565,7 @@
     },
     {
       "id": 114034,
-      "name": "柑橘類",
+      "name": "Citrus",
       "name_default": "Citrus",
       "native": "Citrus",
       "type": "locality",
@@ -3817,7 +3817,7 @@
     },
     {
       "id": 114340,
-      "name": "粗金",
+      "name": "Coarsegold",
       "name_default": "Coarsegold",
       "native": "Coarsegold",
       "type": "locality",
@@ -5797,7 +5797,7 @@
     },
     {
       "id": 116110,
-      "name": "帝国",
+      "name": "Empire",
       "name_default": "Empire",
       "native": "Empire",
       "type": "locality",
@@ -6535,7 +6535,7 @@
     },
     {
       "id": 116903,
-      "name": "自由",
+      "name": "Freedom",
       "name_default": "Freedom",
       "native": "Freedom",
       "type": "locality",
@@ -7741,7 +7741,7 @@
     },
     {
       "id": 118586,
-      "name": "家庭菜園",
+      "name": "Home Garden",
       "name_default": "Home Garden",
       "native": "Home Garden",
       "type": "locality",
@@ -7759,7 +7759,7 @@
     },
     {
       "id": 118587,
-      "name": "家庭菜園",
+      "name": "Home Gardens",
       "name_default": "Home Gardens",
       "native": "Home Gardens",
       "type": "locality",
@@ -7777,7 +7777,7 @@
     },
     {
       "id": 118590,
-      "name": "祖国",
+      "name": "Homeland",
       "name_default": "Homeland",
       "native": "Homeland",
       "type": "locality",
@@ -9289,7 +9289,7 @@
     },
     {
       "id": 120147,
-      "name": "ラークフィールド-Wikiup",
+      "name": "Larkfield-Wikiup",
       "name_default": "Larkfield-Wikiup",
       "native": "Larkfield-Wikiup",
       "type": "locality",
@@ -11683,7 +11683,7 @@
     },
     {
       "id": 122506,
-      "name": "サンバーナーディーノ",
+      "name": "Muscoy",
       "name_default": "Muscoy",
       "native": "Muscoy",
       "type": "locality",
@@ -12053,7 +12053,7 @@
       "latitude": "34.23639000",
       "longitude": "-118.48472000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7055628",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -12549,7 +12549,7 @@
       "id": 123530,
       "name": "オレンジベール",
       "name_default": "Orangevale",
-      "native": "OrangeVale",
+      "native": "Orangevale",
       "type": "locality",
       "level": "3",
       "parent_id": null,
@@ -13249,7 +13249,7 @@
     },
     {
       "id": 124222,
-      "name": "松原",
+      "name": "Pine Grove",
       "name_default": "Pine Grove",
       "native": "Pine Grove",
       "type": "locality",
@@ -14005,7 +14005,7 @@
     },
     {
       "id": 124858,
-      "name": "ランチョ・テハマ保護区",
+      "name": "Rancho Tehama Reserve",
       "name_default": "Rancho Tehama Reserve",
       "native": "Rancho Tehama Reserve",
       "type": "locality",
@@ -14383,7 +14383,7 @@
     },
     {
       "id": 125190,
-      "name": "河岸",
+      "name": "Riverbank",
       "name_default": "Riverbank",
       "native": "Riverbank",
       "type": "city",
@@ -15985,7 +15985,7 @@
     },
     {
       "id": 126176,
-      "name": "七つの木",
+      "name": "Seven Trees",
       "name_default": "Seven Trees",
       "native": "Seven Trees",
       "type": "section",
@@ -16031,7 +16031,7 @@
       "latitude": "34.26195000",
       "longitude": "-118.35175000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7460524",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16229,7 +16229,7 @@
       "latitude": "34.08668000",
       "longitude": "-118.27023000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q1143552",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16463,7 +16463,7 @@
       "latitude": "32.89991000",
       "longitude": "-117.19451000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7563690",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -16867,7 +16867,7 @@
     },
     {
       "id": 127133,
-      "name": "いちご",
+      "name": "Strawberry",
       "name_default": "Strawberry",
       "native": "Strawberry",
       "type": "locality",
@@ -16975,7 +16975,7 @@
     },
     {
       "id": 127253,
-      "name": "タジャンガ",
+      "name": "Sunland",
       "name_default": "Sunland",
       "native": "Sunland",
       "type": "section",
@@ -18271,7 +18271,7 @@
     },
     {
       "id": 128273,
-      "name": "ブドウ園",
+      "name": "Vineyard",
       "name_default": "Vineyard",
       "native": "Vineyard",
       "type": "locality",
@@ -18317,7 +18317,7 @@
       "latitude": "37.71715000",
       "longitude": "-122.40433000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q7936299",
       "country_code": "US",
       "state_code": "CA",
       "state_id": 1416,
@@ -18523,7 +18523,7 @@
     },
     {
       "id": 128752,
-      "name": "雑草畑",
+      "name": "Weedpatch",
       "name_default": "Weedpatch",
       "native": "Weedpatch",
       "type": "locality",

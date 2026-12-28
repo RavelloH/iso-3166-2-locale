@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -147,7 +147,7 @@
     },
     {
       "id": 62388,
-      "name": "胸壁",
+      "name": "Breastworks",
       "name_default": "Breastworks",
       "native": "Breastworks",
       "type": "locality",
@@ -189,7 +189,7 @@
       "type": "locality",
       "level": "2",
       "parent_id": null,
-      "population": 2757,
+      "population": null,
       "latitude": "18.14641000",
       "longitude": "-76.65726000",
       "timezone": "America/Jamaica",
@@ -471,7 +471,7 @@
     },
     {
       "id": 62726,
-      "name": "長い道のり",
+      "name": "Long Road",
       "name_default": "Long Road",
       "native": "Long Road",
       "type": "locality",
@@ -543,7 +543,7 @@
     },
     {
       "id": 62829,
-      "name": "稀少",
+      "name": "Nonsuch",
       "name_default": "Nonsuch",
       "native": "Nonsuch",
       "type": "locality",
@@ -615,7 +615,7 @@
     },
     {
       "id": 62904,
-      "name": "見通し",
+      "name": "Prospect",
       "name_default": "Prospect",
       "native": "Prospect",
       "type": "locality",
@@ -633,7 +633,7 @@
     },
     {
       "id": 62943,
-      "name": "ロックの殿堂",
+      "name": "Rock Hall",
       "name_default": "Rock Hall",
       "native": "Rock Hall",
       "type": "locality",
@@ -669,7 +669,7 @@
     },
     {
       "id": 62990,
-      "name": "シャーリー城",
+      "name": "シャーリーキャッスル",
       "name_default": "Shirley Castle",
       "native": "Shirley Castle",
       "type": "locality",
@@ -777,7 +777,7 @@
     },
     {
       "id": 63060,
-      "name": "静けさ",
+      "name": "Tranquility",
       "name_default": "Tranquility",
       "native": "Tranquility",
       "type": "locality",
@@ -813,7 +813,7 @@
     },
     {
       "id": 63114,
-      "name": "ウィンザー城",
+      "name": "ウィンザーキャッスル",
       "name_default": "Windsor Castle",
       "native": "Windsor Castle",
       "type": "locality",

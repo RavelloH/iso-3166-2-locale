@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -325,7 +325,7 @@
     },
     {
       "id": 111781,
-      "name": "Балтийский",
+      "name": "Baltic",
       "name_default": "Baltic",
       "native": "Baltic",
       "type": "locality",
@@ -443,7 +443,7 @@
       "latitude": "41.64010000",
       "longitude": "-73.20308000",
       "timezone": "America/New_York",
-      "wikiDataId": null,
+      "wikiDataId": "Q31814822",
       "country_code": "US",
       "state_code": "CT",
       "state_id": 1435,
@@ -955,7 +955,7 @@
     },
     {
       "id": 114566,
-      "name": "Боевые башни-парк «Наутилус»",
+      "name": "Conning Towers-Nautilus Park",
       "name_default": "Conning Towers-Nautilus Park",
       "native": "Conning Towers-Nautilus Park",
       "type": "locality",
@@ -3151,7 +3151,7 @@
     },
     {
       "id": 124488,
-      "name": "Мост Покуонок",
+      "name": "Poquonock Bridge",
       "name_default": "Poquonock Bridge",
       "native": "Poquonock Bridge",
       "type": "locality",
@@ -3421,7 +3421,7 @@
     },
     {
       "id": 125986,
-      "name": "Поместье Сэйбрук",
+      "name": "Saybrook Manor",
       "name_default": "Saybrook Manor",
       "native": "Saybrook Manor",
       "type": "locality",

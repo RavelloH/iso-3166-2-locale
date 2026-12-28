@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -222,7 +222,7 @@
     "type": "administrative region",
     "level": "1",
     "parent_id": null,
-    "population": 324698,
+    "population": 1010486,
     "latitude": "54.43827730",
     "longitude": "35.52728540",
     "timezone": "Europe/Moscow",
@@ -448,8 +448,8 @@
     },
     {
       "id": 98756,
-      "name": "イズノスコフスキー・レーヨン",
-      "name_default": "Iznoskovskiy rayon",
+      "name": "イズノスコフスキー地区",
+      "name_default": "Iznoskovsky District",
       "native": "Износковский район",
       "type": "area",
       "level": null,
@@ -584,7 +584,7 @@
       "latitude": "54.99939000",
       "longitude": "36.25331000",
       "timezone": "Europe/Moscow",
-      "wikiDataId": "Q35704892",
+      "wikiDataId": "Q27572670",
       "country_code": "RU",
       "state_code": "KLU",
       "state_id": 1844,
@@ -611,7 +611,7 @@
     {
       "id": 99495,
       "name": "クイビシェフスキー・ラヨン",
-      "name_default": "Kuybyshevskiy Rayon",
+      "name_default": "Kuybyshevsky District",
       "native": "Куйбышевский район",
       "type": "city",
       "level": null,

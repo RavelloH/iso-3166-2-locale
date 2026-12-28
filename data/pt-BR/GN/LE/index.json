@@ -54,5 +54,24 @@
     "wikiDataId": "Q253661",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52350,
+      "name": "Lélouma",
+      "name_default": "Lélouma",
+      "native": "Lélouma",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 5337,
+      "latitude": "11.42383000",
+      "longitude": "-12.68183000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q3270350",
+      "country_code": "GN",
+      "state_code": "LE",
+      "state_id": 2690,
+      "country_id": 92
+    }
+  ]
 }

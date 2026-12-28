@@ -35,20 +35,6 @@
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
         "tzName": "Moscow Time"
-      },
-      {
-        "zoneName": "Europe/Uzhgorod",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
-      },
-      {
-        "zoneName": "Europe/Zaporozhye",
-        "gmtOffset": 7200,
-        "gmtOffsetName": "UTC+02:00",
-        "abbreviation": "EET",
-        "tzName": "Eastern European Time"
       }
     ],
     "latitude": "49.00000000",
@@ -71,7 +57,7 @@
     "population": null,
     "latitude": "49.53000000",
     "longitude": "26.87000000",
-    "timezone": "Europe/Kiev",
+    "timezone": "Europe/Kyiv",
     "wikiDataId": "Q171331",
     "country_code": "UA"
   },
@@ -113,6 +99,24 @@
       "country_id": 230
     },
     {
+      "id": 109538,
+      "name": "Rejon Derazhnyans’kyj",
+      "name_default": "Derazhnia Raion",
+      "native": "Деражнянський район",
+      "type": "section",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "49.22676000",
+      "longitude": "27.46603000",
+      "timezone": "Europe/Kyiv",
+      "wikiDataId": "Q2651213",
+      "country_code": "UA",
+      "state_code": "68",
+      "state_id": 4681,
+      "country_id": 230
+    },
+    {
       "id": 109537,
       "name": "Derazhnya",
       "name_default": "Derazhnya",
@@ -125,24 +129,6 @@
       "longitude": "27.43382000",
       "timezone": "Europe/Kyiv",
       "wikiDataId": "Q219775",
-      "country_code": "UA",
-      "state_code": "68",
-      "state_id": 4681,
-      "country_id": 230
-    },
-    {
-      "id": 109538,
-      "name": "Rejon Derazhnyans’kyj",
-      "name_default": "Derazhnyans’kyy Rayon",
-      "native": "Деражнянський район",
-      "type": "section",
-      "level": null,
-      "parent_id": null,
-      "population": null,
-      "latitude": "49.22676000",
-      "longitude": "27.46603000",
-      "timezone": "Europe/Kyiv",
-      "wikiDataId": "Q2651213",
       "country_code": "UA",
       "state_code": "68",
       "state_id": 4681,
@@ -484,7 +470,7 @@
       "latitude": "48.66149000",
       "longitude": "26.56031000",
       "timezone": "Europe/Kyiv",
-      "wikiDataId": null,
+      "wikiDataId": "Q4425271",
       "country_code": "UA",
       "state_code": "68",
       "state_id": 4681,

@@ -117,8 +117,8 @@
         "zoneName": "Asia/Tomsk",
         "gmtOffset": 25200,
         "gmtOffsetName": "UTC+07:00",
-        "abbreviation": "MSD+3",
-        "tzName": "Moscow Daylight Time+3"
+        "abbreviation": "KRAT",
+        "tzName": "Krasnoyarsk Time"
       },
       {
         "zoneName": "Asia/Ust-Nera",
@@ -187,8 +187,8 @@
         "zoneName": "Europe/Saratov",
         "gmtOffset": 14400,
         "gmtOffsetName": "UTC+04:00",
-        "abbreviation": "MSD",
-        "tzName": "Moscow Daylight Time+4"
+        "abbreviation": "SAMT",
+        "tzName": "Samara Time"
       },
       {
         "zoneName": "Europe/Ulyanovsk",
@@ -202,7 +202,7 @@
         "gmtOffset": 10800,
         "gmtOffsetName": "UTC+03:00",
         "abbreviation": "MSK",
-        "tzName": "Moscow Standard Time"
+        "tzName": "Moscow Time"
       }
     ],
     "latitude": "60.00000000",
@@ -222,7 +222,7 @@
     "type": "administrative region",
     "level": "1",
     "parent_id": null,
-    "population": 524669,
+    "population": 1074453,
     "latitude": "58.61242790",
     "longitude": "82.04753150",
     "timezone": "Asia/Tomsk",
@@ -232,7 +232,7 @@
   "cities": [
     {
       "id": 97575,
-      "name": "स्टावरोपोल",
+      "name": "Aleksandrovskoye",
       "name_default": "Aleksandrovskoye",
       "native": "Александровское",
       "type": "village",
@@ -250,7 +250,7 @@
     },
     {
       "id": 97701,
-      "name": "टॉम्स्क",
+      "name": "Asino",
       "name_default": "Asino",
       "native": "Асино",
       "type": "city",
@@ -332,7 +332,7 @@
       "latitude": "56.27917000",
       "longitude": "84.87861000",
       "timezone": "Asia/Tomsk",
-      "wikiDataId": "Q37818080",
+      "wikiDataId": "Q4210332",
       "country_code": "RU",
       "state_code": "TOM",
       "state_id": 1872,
@@ -340,7 +340,7 @@
     },
     {
       "id": 98877,
-      "name": "Kargasok में",
+      "name": "Kargasok",
       "name_default": "Kargasok",
       "native": "Каргасок",
       "type": "village",
@@ -376,7 +376,7 @@
     },
     {
       "id": 99146,
-      "name": "टॉम्स्क",
+      "name": "Kolpashevo",
       "name_default": "Kolpashevo",
       "native": "Колпашево",
       "type": "city",
@@ -394,7 +394,7 @@
     },
     {
       "id": 99263,
-      "name": "टॉम्स्क",
+      "name": "Kozhevnikovo",
       "name_default": "Kozhevnikovo",
       "native": "Кожевниково",
       "type": "village",
@@ -466,7 +466,7 @@
     },
     {
       "id": 99947,
-      "name": "टॉम्स्क",
+      "name": "Molchanovo",
       "name_default": "Molchanovo",
       "native": "Молчаново",
       "type": "village",
@@ -484,8 +484,8 @@
     },
     {
       "id": 99948,
-      "name": "मोल्चानोव्स्की रेयन",
-      "name_default": "Molchanovskiy Rayon",
+      "name": "मोल्चानोव्स्की जिला",
+      "name_default": "Molchanovsky District",
       "native": "Молчановский район",
       "type": "city",
       "level": null,
@@ -512,7 +512,7 @@
       "latitude": "56.69448000",
       "longitude": "84.65145000",
       "timezone": "Asia/Tomsk",
-      "wikiDataId": "Q35734081",
+      "wikiDataId": "Q4303535",
       "country_code": "RU",
       "state_code": "TOM",
       "state_id": 1872,
@@ -538,7 +538,7 @@
     },
     {
       "id": 100627,
-      "name": "सेंट पीटर्सबर्ग में",
+      "name": "Pervomayskoye",
       "name_default": "Pervomayskoye",
       "native": "Первомайское",
       "type": "village",
@@ -556,7 +556,7 @@
     },
     {
       "id": 100717,
-      "name": "टॉम्स्क",
+      "name": "Podgornoye",
       "name_default": "Podgornoye",
       "native": "Подгорное",
       "type": "village",
@@ -576,7 +576,7 @@
       "id": 101094,
       "name": "सैमस’",
       "name_default": "Samus’",
-      "native": "Самус",
+      "native": "Самусь",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -610,7 +610,7 @@
     },
     {
       "id": 101628,
-      "name": "टॉम्स्क",
+      "name": "Strezhevoy",
       "name_default": "Strezhevoy",
       "native": "Стрежевой",
       "type": "city",
@@ -628,7 +628,7 @@
     },
     {
       "id": 101707,
-      "name": "टॉम्स्क",
+      "name": "Svetlyy",
       "name_default": "Svetlyy",
       "native": "Светлый",
       "type": "city",
@@ -638,7 +638,7 @@
       "latitude": "56.91667000",
       "longitude": "85.96667000",
       "timezone": "Asia/Tomsk",
-      "wikiDataId": "Q37961061",
+      "wikiDataId": "Q19961638",
       "country_code": "RU",
       "state_code": "TOM",
       "state_id": 1872,
@@ -665,8 +665,8 @@
     {
       "id": 101811,
       "name": "तेगुल’देत्स्की रेयोन",
-      "name_default": "Tegul’detskiy Rayon",
-      "native": "Тегульдецкий район",
+      "name_default": "Teguldetsky District",
+      "native": "Тегульдетский район",
       "type": "city",
       "level": null,
       "parent_id": null,
@@ -710,7 +710,7 @@
       "latitude": "58.36310000",
       "longitude": "82.82650000",
       "timezone": "Asia/Tomsk",
-      "wikiDataId": "Q37960880",
+      "wikiDataId": "Q4459314",
       "country_code": "RU",
       "state_code": "TOM",
       "state_id": 1872,
@@ -736,8 +736,8 @@
     },
     {
       "id": 101888,
-      "name": "टॉम्स्की रेयान",
-      "name_default": "Tomskiy Rayon",
+      "name": "टॉम्स्की जिला",
+      "name_default": "Tomsky District",
       "native": "Томский район",
       "type": "city",
       "level": null,

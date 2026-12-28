@@ -62,14 +62,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Indianapolis",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Knox",
@@ -83,14 +83,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Petersburg",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Tell_City",
@@ -104,21 +104,21 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Vincennes",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Indiana/Winamac",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Juneau",
@@ -132,14 +132,14 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Kentucky/Monticello",
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Los_Angeles",
@@ -167,7 +167,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Nome",
@@ -775,7 +775,7 @@
     },
     {
       "id": 113586,
-      "name": "Пещера Джанкшен",
+      "name": "Cave Junction",
       "name_default": "Cave Junction",
       "native": "Cave Junction",
       "type": "city",
@@ -811,7 +811,7 @@
     },
     {
       "id": 113618,
-      "name": "Кедровая мельница",
+      "name": "Cedar Mill",
       "name_default": "Cedar Mill",
       "native": "Cedar Mill",
       "type": "locality",
@@ -1207,7 +1207,7 @@
     },
     {
       "id": 115467,
-      "name": "Осушать",
+      "name": "Drain",
       "name_default": "Drain",
       "native": "Drain",
       "type": "city",
@@ -1441,7 +1441,7 @@
     },
     {
       "id": 116789,
-      "name": "Четыре угла",
+      "name": "Four Corners",
       "name_default": "Four Corners",
       "native": "Four Corners",
       "type": "locality",
@@ -1477,7 +1477,7 @@
     },
     {
       "id": 117066,
-      "name": "Садовый дом-Уитфорд",
+      "name": "Garden Home-Whitford",
       "name_default": "Garden Home-Whitford",
       "native": "Garden Home-Whitford",
       "type": "locality",
@@ -1549,7 +1549,7 @@
     },
     {
       "id": 117320,
-      "name": "Скольжение",
+      "name": "Glide",
       "name_default": "Glide",
       "native": "Glide",
       "type": "locality",
@@ -1693,7 +1693,7 @@
     },
     {
       "id": 117987,
-      "name": "Гавань",
+      "name": "Harbor",
       "name_default": "Harbor",
       "native": "Harbor",
       "type": "locality",
@@ -2225,7 +2225,7 @@
       "latitude": "45.47984000",
       "longitude": "-122.56731000",
       "timezone": "America/Los_Angeles",
-      "wikiDataId": null,
+      "wikiDataId": "Q6523399",
       "country_code": "US",
       "state_code": "OR",
       "state_id": 1415,
@@ -2467,7 +2467,7 @@
     },
     {
       "id": 121981,
-      "name": "Миссия",
+      "name": "Mission",
       "name_default": "Mission",
       "native": "Mission",
       "type": "locality",
@@ -2755,7 +2755,7 @@
     },
     {
       "id": 123240,
-      "name": "Дубовая роща",
+      "name": "Oak Grove",
       "name_default": "Oak Grove",
       "native": "Oak Grove",
       "type": "locality",
@@ -3529,7 +3529,7 @@
     },
     {
       "id": 127159,
-      "name": "Возвышенность",
+      "name": "Sublimity",
       "name_default": "Sublimity",
       "native": "Sublimity",
       "type": "city",
@@ -3583,7 +3583,7 @@
     },
     {
       "id": 127337,
-      "name": "Милый дом",
+      "name": "Sweet Home",
       "name_default": "Sweet Home",
       "native": "Sweet Home",
       "type": "city",

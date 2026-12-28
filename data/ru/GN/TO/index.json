@@ -54,5 +54,24 @@
     "wikiDataId": "Q1432094",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52371,
+      "name": "Туге",
+      "name_default": "Tougué",
+      "native": "Tougué",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 25531,
+      "latitude": "11.44503000",
+      "longitude": "-11.66422000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q7828837",
+      "country_code": "GN",
+      "state_code": "TO",
+      "state_id": 2696,
+      "country_id": 92
+    }
+  ]
 }

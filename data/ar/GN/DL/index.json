@@ -43,7 +43,7 @@
     "fips_code": "06",
     "name": "دالابا",
     "name_default": "Dalaba",
-    "native": "Délinquant",
+    "native": "Dalaba",
     "type": "prefecture",
     "level": "2",
     "parent_id": "2698",
@@ -54,5 +54,24 @@
     "wikiDataId": "Q623302",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 52329,
+      "name": "دالابا",
+      "name_default": "Dalaba",
+      "native": "Dalaba",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 9925,
+      "latitude": "10.69249000",
+      "longitude": "-12.24967000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q623302",
+      "country_code": "GN",
+      "state_code": "DL",
+      "state_id": 2706,
+      "country_id": 92
+    }
+  ]
 }

@@ -47,7 +47,7 @@
     "type": "district municipality",
     "level": "2",
     "parent_id": "1556",
-    "population": 8334,
+    "population": 28074,
     "latitude": "54.86023370",
     "longitude": "24.45447850",
     "timezone": "Europe/Vilnius",
@@ -55,6 +55,24 @@
     "country_code": "LT"
   },
   "cities": [
+    {
+      "id": 66611,
+      "name": "Кайшядорис",
+      "name_default": "Kaišiadorys",
+      "native": "Kaišiadorys",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 8590,
+      "latitude": "54.86667000",
+      "longitude": "24.45000000",
+      "timezone": "Europe/Vilnius",
+      "wikiDataId": "Q614855",
+      "country_code": "LT",
+      "state_code": "13",
+      "state_id": 1583,
+      "country_id": 126
+    },
     {
       "id": 66723,
       "name": "Жежмаряй",

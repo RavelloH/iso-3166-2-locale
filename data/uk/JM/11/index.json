@@ -27,7 +27,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       }
     ],
     "latitude": "18.25000000",
@@ -75,7 +75,7 @@
     },
     {
       "id": 62293,
-      "name": "Супровід",
+      "name": "Accompong",
       "name_default": "Accompong",
       "native": "Accompong",
       "type": "locality",
@@ -85,7 +85,7 @@
       "latitude": "18.22985000",
       "longitude": "-77.74816000",
       "timezone": "America/Jamaica",
-      "wikiDataId": null,
+      "wikiDataId": "Q4672706",
       "country_code": "JM",
       "state_code": "11",
       "state_id": 3743,
@@ -255,7 +255,7 @@
     },
     {
       "id": 62401,
-      "name": "Бичача савана",
+      "name": "Bull Savanna",
       "name_default": "Bull Savanna",
       "native": "Bull Savanna",
       "type": "town",
@@ -365,7 +365,7 @@
       "id": 62534,
       "name": "Елдерслі",
       "name_default": "Elderslie",
-      "native": "EldersLie",
+      "native": "Elderslie",
       "type": "locality",
       "level": "2",
       "parent_id": null,
@@ -489,7 +489,7 @@
     },
     {
       "id": 62682,
-      "name": "З'єднання",
+      "name": "Junction",
       "name_default": "Junction",
       "native": "Junction",
       "type": "town",
@@ -561,7 +561,7 @@
     },
     {
       "id": 62739,
-      "name": "Червистий",
+      "name": "Maggotty",
       "name_default": "Maggotty",
       "native": "Maggotty",
       "type": "locality",
@@ -615,7 +615,7 @@
     },
     {
       "id": 62771,
-      "name": "Середні квартали",
+      "name": "Middle Quarters",
       "name_default": "Middle Quarters",
       "native": "Middle Quarters",
       "type": "locality",
@@ -633,7 +633,7 @@
     },
     {
       "id": 62805,
-      "name": "Гірський схил",
+      "name": "Mountainside",
       "name_default": "Mountainside",
       "native": "Mountainside",
       "type": "locality",
@@ -795,7 +795,7 @@
     },
     {
       "id": 62877,
-      "name": "Перець",
+      "name": "Pepper",
       "name_default": "Pepper",
       "native": "Pepper",
       "type": "city",
@@ -867,7 +867,7 @@
     },
     {
       "id": 62909,
-      "name": "Швидкий крок",
+      "name": "Quick Step",
       "name_default": "Quick Step",
       "native": "Quick Step",
       "type": "locality",
@@ -903,7 +903,7 @@
     },
     {
       "id": 62923,
-      "name": "Вихід на пенсію",
+      "name": "Retirement",
       "name_default": "Retirement",
       "native": "Retirement",
       "type": "locality",

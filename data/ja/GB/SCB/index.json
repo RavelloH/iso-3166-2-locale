@@ -41,7 +41,7 @@
     "iso2": "SCB",
     "iso3166_2": "GB-SCB",
     "fips_code": "T9",
-    "name": "スコットランド国境",
+    "name": "スコティッシュ・ボーダーズ",
     "name_default": "Scottish Borders",
     "native": "Scottish Borders",
     "type": "council area",
@@ -55,6 +55,24 @@
     "country_code": "GB"
   },
   "cities": [
+    {
+      "id": 48220,
+      "name": "アラントン",
+      "name_default": "Allanton",
+      "native": "Allanton",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "55.78333000",
+      "longitude": "-2.21667000",
+      "timezone": "Europe/London",
+      "wikiDataId": null,
+      "country_code": "GB",
+      "state_code": "SCB",
+      "state_id": 2346,
+      "country_id": 232
+    },
     {
       "id": 48977,
       "name": "チャーンサイド",

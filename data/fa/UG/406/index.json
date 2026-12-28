@@ -47,12 +47,49 @@
     "type": "district",
     "level": "1",
     "parent_id": "370",
-    "population": 101057,
+    "population": 853831,
     "latitude": "0.13104120",
     "longitude": "30.00479680",
     "timezone": "Africa/Kampala",
     "wikiDataId": "Q1229919",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 110910,
+      "name": "کاسسه",
+      "name_default": "Kasese",
+      "native": "Kasese",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 115400,
+      "latitude": "0.18333000",
+      "longitude": "30.08333000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q1232016",
+      "country_code": "UG",
+      "state_code": "406",
+      "state_id": 440,
+      "country_id": 229
+    },
+    {
+      "id": 110916,
+      "name": "کیلمبه",
+      "name_default": "Kilembe",
+      "native": "Kilembe",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 7914,
+      "latitude": "0.19835000",
+      "longitude": "30.01302000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q24054205",
+      "country_code": "UG",
+      "state_code": "406",
+      "state_id": 440,
+      "country_id": 229
+    }
+  ]
 }

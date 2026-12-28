@@ -8,7 +8,7 @@
     "name": "Meksyk",
     "name_default": "Mexico",
     "native": "México",
-    "capital": "Ciudad de México",
+    "capital": "Mexico City",
     "phonecode": "52",
     "currency": "MXN",
     "currency_name": "Mexican peso",
@@ -34,7 +34,7 @@
         "gmtOffset": -18000,
         "gmtOffsetName": "UTC-05:00",
         "abbreviation": "EST",
-        "tzName": "Eastern Standard Time (North America"
+        "tzName": "Eastern Standard Time (North America)"
       },
       {
         "zoneName": "America/Chihuahua",
@@ -728,7 +728,7 @@
     },
     {
       "id": 70324,
-      "name": "Szkatułka",
+      "name": "Escárcega",
       "name_default": "Escárcega",
       "native": "Escárcega",
       "type": "municipality",
@@ -1144,7 +1144,7 @@
       "id": 72830,
       "name": "Pocboc",
       "name_default": "Pocboc",
-      "native": "POCBOC",
+      "native": "Pocboc",
       "type": "locality",
       "level": "3",
       "parent_id": "70664",
@@ -1612,7 +1612,7 @@
       "id": 76358,
       "name": "Zoh-Laguna",
       "name_default": "Zoh-Laguna",
-      "native": "Laguna",
+      "native": "Zoh-Laguna",
       "type": "locality",
       "level": "3",
       "parent_id": "68726",
