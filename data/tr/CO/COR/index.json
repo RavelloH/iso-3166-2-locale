@@ -81,7 +81,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 5889,
+      "population": null,
       "latitude": "9.04963000",
       "longitude": "-76.00280000",
       "timezone": "America/Bogota",
@@ -309,7 +309,7 @@
     },
     {
       "id": 21102,
-      "name": "Guayaquil",
+      "name": "Montería",
       "name_default": "Montería",
       "native": "Montería",
       "type": "municipality",

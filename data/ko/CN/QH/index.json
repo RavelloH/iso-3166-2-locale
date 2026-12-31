@@ -64,8 +64,8 @@
   "cities": [
     {
       "id": 158743,
-      "name": "바이마",
-      "name_default": "Baima",
+      "name": "반마",
+      "name_default": "Banma",
       "native": "班玛",
       "type": "county",
       "level": "3",
@@ -502,7 +502,7 @@
       "type": "prefecture",
       "level": "2",
       "parent_id": null,
-      "population": 32411,
+      "population": null,
       "latitude": "36.30989780",
       "longitude": "102.35645400",
       "timezone": "Asia/Shanghai",

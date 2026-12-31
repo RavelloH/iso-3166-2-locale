@@ -57,7 +57,7 @@
   "cities": [
     {
       "id": 304,
-      "name": "アラブキル語",
+      "name": "アラブキル",
       "name_default": "Arabkir",
       "native": "Արաբկիր",
       "type": "section",
@@ -81,7 +81,7 @@
       "type": "city",
       "level": "1",
       "parent_id": null,
-      "population": 132800,
+      "population": null,
       "latitude": "40.18111000",
       "longitude": "44.51361000",
       "timezone": "Asia/Yerevan",

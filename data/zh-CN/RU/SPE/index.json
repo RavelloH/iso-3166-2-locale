@@ -832,7 +832,7 @@
       "type": "city",
       "level": null,
       "parent_id": null,
-      "population": 13850,
+      "population": null,
       "latitude": "59.68333000",
       "longitude": "30.43472000",
       "timezone": "Europe/Moscow",
@@ -952,7 +952,7 @@
     },
     {
       "id": 100833,
-      "name": "Primorsky District",
+      "name": "普里莫尔西基区",
       "name_default": "Primorsky District",
       "native": "Приморский район",
       "type": "section",
