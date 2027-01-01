@@ -54,5 +54,24 @@
     "wikiDataId": "Q7056734",
     "country_code": "AI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230106,
+      "name": "North Side",
+      "name_default": "North Side",
+      "native": "North Side",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "18.22919000",
+      "longitude": "-63.04401000",
+      "timezone": "America/Anguilla",
+      "wikiDataId": null,
+      "country_code": "AI",
+      "state_code": "06",
+      "state_id": 5278,
+      "country_id": 8
+    }
+  ]
 }

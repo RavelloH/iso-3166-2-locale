@@ -54,5 +54,24 @@
     "wikiDataId": "Q595669",
     "country_code": "GG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230203,
+      "name": "St Martin",
+      "name_default": "St Martin",
+      "native": "St Martin",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "49.43713000",
+      "longitude": "-2.55479000",
+      "timezone": "Europe/Guernsey",
+      "wikiDataId": null,
+      "country_code": "GG",
+      "state_code": "05",
+      "state_id": 5390,
+      "country_id": 91
+    }
+  ]
 }

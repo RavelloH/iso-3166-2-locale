@@ -54,5 +54,24 @@
     "wikiDataId": "Q1741960",
     "country_code": "GN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230209,
+      "name": "Kolenté",
+      "name_default": "Kolenté",
+      "native": "Kolenté",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "10.28578000",
+      "longitude": "-12.43699000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": null,
+      "country_code": "GN",
+      "state_code": "KD",
+      "state_id": 2693,
+      "country_id": 92
+    }
+  ]
 }

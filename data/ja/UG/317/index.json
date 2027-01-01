@@ -54,5 +54,24 @@
     "wikiDataId": "Q1318872",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230338,
+      "name": "ドコロ",
+      "name_default": "Dokolo",
+      "native": "Dokolo",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "1.89833000",
+      "longitude": "33.17750000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q5288769",
+      "country_code": "UG",
+      "state_code": "317",
+      "state_id": 341,
+      "country_id": 229
+    }
+  ]
 }

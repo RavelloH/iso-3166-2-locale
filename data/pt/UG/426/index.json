@@ -54,5 +54,24 @@
     "wikiDataId": "Q3539711",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230347,
+      "name": "Kibingo",
+      "name_default": "Kibingo",
+      "native": "Kibingo",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-0.62602000",
+      "longitude": "30.43594000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q6404024",
+      "country_code": "UG",
+      "state_code": "426",
+      "state_id": 407,
+      "country_id": 229
+    }
+  ]
 }

@@ -54,7 +54,7 @@
     "type": "prefecture",
     "level": "2",
     "parent_id": "3303",
-    "population": null,
+    "population": 514057,
     "latitude": "33.69583830",
     "longitude": "-7.38932920",
     "timezone": "Africa/Casablanca",
@@ -62,6 +62,24 @@
     "country_code": "MA"
   },
   "cities": [
+    {
+      "id": 230908,
+      "name": "Aïn Harrouda",
+      "name_default": "Aïn Harrouda",
+      "native": "عين حرودة",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "33.63737000",
+      "longitude": "-7.44971000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": "Q1169351",
+      "country_code": "MA",
+      "state_code": "MOH",
+      "state_id": 4939,
+      "country_id": 149
+    },
     {
       "id": 67170,
       "name": "मोहम्मदिया",

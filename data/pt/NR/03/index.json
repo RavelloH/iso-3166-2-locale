@@ -54,5 +54,24 @@
     "wikiDataId": "Q378813",
     "country_code": "NR"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230287,
+      "name": "Ronave",
+      "name_default": "Ronave",
+      "native": "Ronave",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-0.50352000",
+      "longitude": "166.94330000",
+      "timezone": "Pacific/Nauru",
+      "wikiDataId": "Q135900368",
+      "country_code": "NR",
+      "state_code": "03",
+      "state_id": 4667,
+      "country_id": 153
+    }
+  ]
 }

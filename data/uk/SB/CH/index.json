@@ -54,5 +54,24 @@
     "wikiDataId": "Q399063",
     "country_code": "SB"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230298,
+      "name": "Taro",
+      "name_default": "Taro",
+      "native": "Taro",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-6.71111000",
+      "longitude": "156.39722000",
+      "timezone": "Pacific/Guadalcanal",
+      "wikiDataId": null,
+      "country_code": "SB",
+      "state_code": "CH",
+      "state_id": 4781,
+      "country_id": 202
+    }
+  ]
 }

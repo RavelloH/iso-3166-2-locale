@@ -54,5 +54,24 @@
     "wikiDataId": "Q1375812",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230334,
+      "name": "Bukedea",
+      "name_default": "Bukedea",
+      "native": "Bukedea",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "1.31694000",
+      "longitude": "34.05056000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q4986830",
+      "country_code": "UG",
+      "state_code": "219",
+      "state_id": 343,
+      "country_id": 229
+    }
+  ]
 }

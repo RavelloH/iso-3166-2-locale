@@ -54,5 +54,24 @@
     "wikiDataId": "Q1375780",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230328,
+      "name": "Abim",
+      "name_default": "Abim",
+      "native": "Abim",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "2.70167000",
+      "longitude": "33.67611000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "314",
+      "state_id": 329,
+      "country_id": 229
+    }
+  ]
 }

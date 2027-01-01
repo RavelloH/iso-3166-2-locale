@@ -54,5 +54,24 @@
     "wikiDataId": "Q3539547",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230358,
+      "name": "ントロコ",
+      "name_default": "Ntoroko",
+      "native": "Ntoroko",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "1.04111000",
+      "longitude": "30.48111000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q16896010",
+      "country_code": "UG",
+      "state_code": "424",
+      "state_id": 422,
+      "country_id": 229
+    }
+  ]
 }

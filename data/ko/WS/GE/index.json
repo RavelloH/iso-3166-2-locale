@@ -54,5 +54,24 @@
     "wikiDataId": "Q1193143",
     "country_code": "WS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230375,
+      "name": "Samalaeulu",
+      "name_default": "Samalaeulu",
+      "native": "Samalaeulu",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-13.50098000",
+      "longitude": "-172.30015000",
+      "timezone": "Pacific/Apia",
+      "wikiDataId": "Q49366810",
+      "country_code": "WS",
+      "state_code": "GE",
+      "state_id": 4769,
+      "country_id": 191
+    }
+  ]
 }

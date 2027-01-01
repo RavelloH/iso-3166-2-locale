@@ -54,7 +54,7 @@
     "type": "province",
     "level": "2",
     "parent_id": "3324",
-    "population": null,
+    "population": 611928,
     "latitude": "35.57017500",
     "longitude": "-5.37427760",
     "timezone": "Africa/Casablanca",
@@ -62,6 +62,24 @@
     "country_code": "MA"
   },
   "cities": [
+    {
+      "id": 230905,
+      "name": "Azla",
+      "name_default": "Azla",
+      "native": "ازلا",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "35.55303000",
+      "longitude": "-5.24472000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": null,
+      "country_code": "MA",
+      "state_code": "TET",
+      "state_id": 3318,
+      "country_id": 149
+    },
     {
       "id": 67180,
       "name": "واد لو",

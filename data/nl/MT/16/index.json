@@ -54,5 +54,24 @@
     "wikiDataId": "Q1017339",
     "country_code": "MT"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230263,
+      "name": "Għasri",
+      "name_default": "Għasri",
+      "native": "Għasri",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "36.05778000",
+      "longitude": "14.22639000",
+      "timezone": "Europe/Malta",
+      "wikiDataId": "Q20925978",
+      "country_code": "MT",
+      "state_code": "16",
+      "state_id": 106,
+      "country_id": 135
+    }
+  ]
 }

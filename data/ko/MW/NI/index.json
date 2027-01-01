@@ -47,12 +47,49 @@
     "type": "district",
     "level": "1",
     "parent_id": "3092",
-    "population": 9357,
+    "population": null,
     "latitude": "-13.27698800",
     "longitude": "33.85462720",
     "timezone": "Africa/Blantyre",
     "wikiDataId": "Q798235",
     "country_code": "MW"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230267,
+      "name": "Chipeni",
+      "name_default": "Chipeni",
+      "native": "Chipeni",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-13.40237000",
+      "longitude": "33.90928000",
+      "timezone": "Africa/Blantyre",
+      "wikiDataId": null,
+      "country_code": "MW",
+      "state_code": "NI",
+      "state_id": 3111,
+      "country_id": 131
+    },
+    {
+      "id": 67993,
+      "name": "은치시",
+      "name_default": "Ntchisi",
+      "native": "Ntchisi",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 7918,
+      "latitude": "-13.35416667",
+      "longitude": "33.92083333",
+      "timezone": "Africa/Blantyre",
+      "wikiDataId": "Q912391",
+      "country_code": "MW",
+      "state_code": "NI",
+      "state_id": 3111,
+      "country_id": 131
+    }
+  ]
 }

@@ -54,5 +54,24 @@
     "wikiDataId": "Q30970",
     "country_code": "SH"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230454,
+      "name": "جيمس تاون",
+      "name_default": "Jamestown",
+      "native": "Jamestown",
+      "type": "capital",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-15.92488000",
+      "longitude": "-5.71816000",
+      "timezone": "Atlantic/St_Helena",
+      "wikiDataId": null,
+      "country_code": "SH",
+      "state_code": "04",
+      "state_id": 5443,
+      "country_id": 184
+    }
+  ]
 }

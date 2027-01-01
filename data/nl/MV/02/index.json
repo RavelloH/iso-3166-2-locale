@@ -54,5 +54,24 @@
     "wikiDataId": "Q775323",
     "country_code": "MV"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230266,
+      "name": "Rasdhoo",
+      "name_default": "Rasdhoo",
+      "native": null,
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "4.26249000",
+      "longitude": "72.99209000",
+      "timezone": "Indian/Maldives",
+      "wikiDataId": null,
+      "country_code": "MV",
+      "state_code": "02",
+      "state_id": 2587,
+      "country_id": 133
+    }
+  ]
 }

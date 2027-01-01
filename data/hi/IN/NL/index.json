@@ -43,7 +43,7 @@
     "fips_code": "20",
     "name": "नगालैंड",
     "name_default": "Nagaland",
-    "native": "नागालैंड",
+    "native": "Nagaland",
     "type": "state",
     "level": "1",
     "parent_id": null,
@@ -55,6 +55,24 @@
     "country_code": "IN"
   },
   "cities": [
+    {
+      "id": 230789,
+      "name": "चुमुकेदिमा",
+      "name_default": "Chümoukedima",
+      "native": "Chümoukedima",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "25.82483000",
+      "longitude": "93.77592000",
+      "timezone": "Asia/Kolkata",
+      "wikiDataId": "Q1193830",
+      "country_code": "IN",
+      "state_code": "NL",
+      "state_id": 4018,
+      "country_id": 101
+    },
     {
       "id": 131771,
       "name": "दीमापुर",

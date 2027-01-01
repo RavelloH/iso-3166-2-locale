@@ -54,5 +54,24 @@
     "wikiDataId": "Q1137545",
     "country_code": "DO"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230186,
+      "name": "Comendador",
+      "name_default": "Comendador",
+      "native": "Comendador",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "18.87755000",
+      "longitude": "-71.70321000",
+      "timezone": "America/Santo_Domingo",
+      "wikiDataId": "Q23776728",
+      "country_code": "DO",
+      "state_code": "07",
+      "state_id": 5539,
+      "country_id": 62
+    }
+  ]
 }

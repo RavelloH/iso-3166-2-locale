@@ -54,5 +54,24 @@
     "wikiDataId": "Q430385",
     "country_code": "PW"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230292,
+      "name": "Ngereklmadel",
+      "name_default": "Ngereklmadel",
+      "native": "Ngereklmadel",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "7.48826000",
+      "longitude": "134.48562000",
+      "timezone": "Pacific/Palau",
+      "wikiDataId": "Q38249257",
+      "country_code": "PW",
+      "state_code": "224",
+      "state_id": 4531,
+      "country_id": 168
+    }
+  ]
 }

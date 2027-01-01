@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230497,
+      "name": "Badarganj",
+      "name_default": "Badarganj",
+      "native": "বদরগঞ্জ",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "25.67419000",
+      "longitude": "89.05377000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q21746013",
+      "country_code": "BD",
+      "state_code": "55",
+      "state_id": 5528,
+      "country_id": 19
+    },
+    {
       "id": 153904,
       "name": "Рангпур",
       "name_default": "Rangpur",

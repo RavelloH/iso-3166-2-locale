@@ -47,12 +47,31 @@
     "type": "municipality",
     "level": "1",
     "parent_id": null,
-    "population": 103,
+    "population": 101,
     "latitude": "60.13079770",
     "longitude": "20.64598210",
     "timezone": "Europe/Mariehamn",
     "wikiDataId": "Q179739",
     "country_code": "AX"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230125,
+      "name": "Sottunga",
+      "name_default": "Sottunga",
+      "native": "Sottunga",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "60.13023000",
+      "longitude": "20.66683000",
+      "timezone": "Europe/Mariehamn",
+      "wikiDataId": "Q61388189",
+      "country_code": "AX",
+      "state_code": "16",
+      "state_id": 5302,
+      "country_id": 2
+    }
+  ]
 }

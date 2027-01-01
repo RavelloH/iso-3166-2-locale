@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230517,
+      "name": "Pirganj",
+      "name_default": "Pirganj",
+      "native": "পীরগঞ্জ",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "25.85587000",
+      "longitude": "88.35943000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q4363295",
+      "country_code": "BD",
+      "state_code": "64",
+      "state_id": 5536,
+      "country_id": 19
+    },
+    {
       "id": 153905,
       "name": "Такургаон",
       "name_default": "Thakurgaon",

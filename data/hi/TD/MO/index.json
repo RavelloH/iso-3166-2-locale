@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231130,
+      "name": "लेरे",
+      "name_default": "Léré",
+      "native": "Léré",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "9.64470000",
+      "longitude": "14.21510000",
+      "timezone": "Africa/Ndjamena",
+      "wikiDataId": "Q679586",
+      "country_code": "TD",
+      "state_code": "MO",
+      "state_id": 3571,
+      "country_id": 43
+    },
+    {
       "id": 105148,
       "name": "म्बोर्सौ लेरे",
       "name_default": "Mboursou Léré",

@@ -54,5 +54,24 @@
     "wikiDataId": "Q531529",
     "country_code": "GU"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230217,
+      "name": "Umatac",
+      "name_default": "Umatac",
+      "native": "Humåtak",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "13.29843000",
+      "longitude": "144.66314000",
+      "timezone": "Pacific/Guam",
+      "wikiDataId": null,
+      "country_code": "GU",
+      "state_code": "07",
+      "state_id": 5260,
+      "country_id": 89
+    }
+  ]
 }

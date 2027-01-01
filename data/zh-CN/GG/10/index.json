@@ -54,5 +54,24 @@
     "wikiDataId": "Q2106447",
     "country_code": "GG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230201,
+      "name": "Saint Saviour",
+      "name_default": "Saint Saviour",
+      "native": "Saint Saviour",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "49.45694000",
+      "longitude": "-2.63583000",
+      "timezone": "Europe/Guernsey",
+      "wikiDataId": null,
+      "country_code": "GG",
+      "state_code": "10",
+      "state_id": 5395,
+      "country_id": 91
+    }
+  ]
 }

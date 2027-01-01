@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230770,
+      "name": "Donghol-Sigon",
+      "name_default": "Donghol-Sigon",
+      "native": "Donghol-Sigon",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "11.80000000",
+      "longitude": "-12.21670000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": "Q5295920",
+      "country_code": "GN",
+      "state_code": "ML",
+      "state_id": 2700,
+      "country_id": 92
+    },
+    {
       "id": 52352,
       "name": "马里",
       "name_default": "Mali",

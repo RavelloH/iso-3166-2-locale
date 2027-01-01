@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231122,
+      "name": "بربرة",
+      "name_default": "Berbera",
+      "native": "Berbera",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "10.43959000",
+      "longitude": "45.01432000",
+      "timezone": "Africa/Mogadishu",
+      "wikiDataId": "Q191718",
+      "country_code": "SO",
+      "state_code": "WO",
+      "state_id": 5700,
+      "country_id": 203
+    },
+    {
       "id": 160116,
       "name": "جابيلي",
       "name_default": "Gabiley",

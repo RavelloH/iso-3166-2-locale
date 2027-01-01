@@ -54,5 +54,24 @@
     "wikiDataId": "Q141310",
     "country_code": "BW"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230149,
+      "name": "Сова",
+      "name_default": "Sowa",
+      "native": "Sowa",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-20.56400000",
+      "longitude": "26.22400000",
+      "timezone": "Africa/Gaborone",
+      "wikiDataId": "Q141310",
+      "country_code": "BW",
+      "state_code": "ST",
+      "state_id": 5716,
+      "country_id": 29
+    }
+  ]
 }

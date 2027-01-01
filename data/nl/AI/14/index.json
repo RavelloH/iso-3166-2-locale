@@ -54,5 +54,24 @@
     "wikiDataId": "Q7985024",
     "country_code": "AI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230114,
+      "name": "West End",
+      "name_default": "West End",
+      "native": "West End",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "18.17191000",
+      "longitude": "-63.14941000",
+      "timezone": "America/Anguilla",
+      "wikiDataId": null,
+      "country_code": "AI",
+      "state_code": "14",
+      "state_id": 5286,
+      "country_id": 8
+    }
+  ]
 }

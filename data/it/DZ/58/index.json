@@ -54,5 +54,24 @@
     "wikiDataId": "Q76520264",
     "country_code": "DZ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230190,
+      "name": "Al-Mani'a",
+      "name_default": "El Menia",
+      "native": "المنيعة",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "30.57556000",
+      "longitude": "2.88417000",
+      "timezone": "Africa/Algiers",
+      "wikiDataId": "Q1324185",
+      "country_code": "DZ",
+      "state_code": "58",
+      "state_id": 4906,
+      "country_id": 4
+    }
+  ]
 }

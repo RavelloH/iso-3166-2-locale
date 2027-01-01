@@ -54,5 +54,24 @@
     "wikiDataId": "Q328733",
     "country_code": "NR"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230282,
+      "name": "Anibare",
+      "name_default": "Anibare",
+      "native": "Anibare",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-0.52792000",
+      "longitude": "166.95249000",
+      "timezone": "Pacific/Nauru",
+      "wikiDataId": null,
+      "country_code": "NR",
+      "state_code": "04",
+      "state_id": 4663,
+      "country_id": 153
+    }
+  ]
 }

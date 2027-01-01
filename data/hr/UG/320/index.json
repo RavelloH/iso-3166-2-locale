@@ -54,5 +54,24 @@
     "wikiDataId": "Q588927",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230353,
+      "name": "Maracha",
+      "name_default": "Maracha",
+      "native": "Maracha",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "3.27042000",
+      "longitude": "30.95532000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "320",
+      "state_id": 421,
+      "country_id": 229
+    }
+  ]
 }

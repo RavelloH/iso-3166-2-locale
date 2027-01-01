@@ -54,5 +54,24 @@
     "wikiDataId": "Q7567466",
     "country_code": "AI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230109,
+      "name": "South Hill",
+      "name_default": "South Hill",
+      "native": "South Hill",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "18.19201000",
+      "longitude": "-63.08779000",
+      "timezone": "America/Anguilla",
+      "wikiDataId": null,
+      "country_code": "AI",
+      "state_code": "09",
+      "state_id": 5281,
+      "country_id": 8
+    }
+  ]
 }

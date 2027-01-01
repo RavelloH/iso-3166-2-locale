@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230897,
+      "name": "Bin Jawad",
+      "name_default": "Bin Jawad",
+      "native": "بن جواد",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "30.80418000",
+      "longitude": "18.07720000",
+      "timezone": "Africa/Tripoli",
+      "wikiDataId": "Q117564",
+      "country_code": "LY",
+      "state_code": "SR",
+      "state_id": 2977,
+      "country_id": 124
+    },
+    {
       "id": 67027,
       "name": "قصر ابو هادی",
       "name_default": "Qasr Abu Hadi",

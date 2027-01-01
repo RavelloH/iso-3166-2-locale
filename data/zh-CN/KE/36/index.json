@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230856,
+      "name": "卡拉蒂纳",
+      "name_default": "Karatina",
+      "native": "Karatina",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-0.48410000",
+      "longitude": "37.12662000",
+      "timezone": "Africa/Nairobi",
+      "wikiDataId": "Q6368789",
+      "country_code": "KE",
+      "state_code": "36",
+      "state_id": 180,
+      "country_id": 113
+    },
+    {
       "id": 64851,
       "name": "纳罗莫鲁",
       "name_default": "Naro Moru",

@@ -54,5 +54,24 @@
     "wikiDataId": "Q2305655",
     "country_code": "IS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230234,
+      "name": "帕特雷克斯菲厄泽",
+      "name_default": "Patreksfjörður",
+      "native": "Patreksfjörður",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "65.59783000",
+      "longitude": "-23.99596000",
+      "timezone": "Atlantic/Reykjavik",
+      "wikiDataId": "Q2297162",
+      "country_code": "IS",
+      "state_code": "VER",
+      "state_id": 5616,
+      "country_id": 100
+    }
+  ]
 }

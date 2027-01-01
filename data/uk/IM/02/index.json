@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230416,
+      "name": "Лаксі",
+      "name_default": "Laxey",
+      "native": "Laxey",
+      "type": "village",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "54.23017000",
+      "longitude": "-4.39985000",
+      "timezone": "Europe/Isle_of_Man",
+      "wikiDataId": "Q1026205",
+      "country_code": "IM",
+      "state_code": "02",
+      "state_id": 5304,
+      "country_id": 136
+    },
+    {
       "id": 154085,
       "name": "Лонан",
       "name_default": "Lonan",

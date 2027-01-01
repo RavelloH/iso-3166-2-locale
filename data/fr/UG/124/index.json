@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231176,
+      "name": "Kyazanga",
+      "name_default": "Kyazanga",
+      "native": "Kyazanga",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-0.38333000",
+      "longitude": "31.35000000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q6450860",
+      "country_code": "UG",
+      "state_code": "124",
+      "state_id": 417,
+      "country_id": 229
+    },
+    {
       "id": 165662,
       "name": "Lwengo",
       "name_default": "Lwengo",

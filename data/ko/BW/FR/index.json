@@ -54,5 +54,24 @@
     "wikiDataId": "Q165422",
     "country_code": "BW"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230145,
+      "name": "프랜시스타운",
+      "name_default": "Francistown",
+      "native": "Francistown",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-21.17000000",
+      "longitude": "27.50778000",
+      "timezone": "Africa/Gaborone",
+      "wikiDataId": "Q165422",
+      "country_code": "BW",
+      "state_code": "FR",
+      "state_id": 5711,
+      "country_id": 29
+    }
+  ]
 }

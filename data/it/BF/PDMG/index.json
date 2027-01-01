@@ -1,0 +1,77 @@
+{
+  "locale": "it",
+  "country": {
+    "id": 35,
+    "code": "BF",
+    "iso3": "BFA",
+    "numeric_code": "854",
+    "name": "Burkina Faso",
+    "name_default": "Burkina Faso",
+    "native": "Burkina Faso",
+    "capital": "Ouagadougou",
+    "phonecode": "226",
+    "currency": "XOF",
+    "currency_name": "West African CFA franc",
+    "currency_symbol": "CFA",
+    "tld": ".bf",
+    "population": 24070553,
+    "gdp": 27056,
+    "region": "Africa",
+    "region_id": 1,
+    "subregion": "Western Africa",
+    "subregion_id": 3,
+    "nationality": "Burkinabe",
+    "timezones": [
+      {
+        "zoneName": "Africa/Ouagadougou",
+        "gmtOffset": 0,
+        "gmtOffsetName": "UTC±00",
+        "abbreviation": "GMT",
+        "tzName": "Greenwich Mean Time"
+      }
+    ],
+    "latitude": "13.00000000",
+    "longitude": "-2.00000000",
+    "emoji": "🇧🇫",
+    "emojiU": "U+1F1E7 U+1F1EB"
+  },
+  "state": {
+    "id": 5867,
+    "code": "PDMG",
+    "iso2": "PDMG",
+    "iso3166_2": null,
+    "fips_code": null,
+    "name": "Dyamongou",
+    "name_default": "Dyamongou",
+    "native": "Dyamongou",
+    "type": "province",
+    "level": "2",
+    "parent_id": "5866",
+    "population": null,
+    "latitude": "12.47558000",
+    "longitude": "1.51162000",
+    "timezone": "Africa/Ouagadougou",
+    "wikiDataId": "Q135588024",
+    "country_code": "BF"
+  },
+  "cities": [
+    {
+      "id": 231249,
+      "name": "Kantchari",
+      "name_default": "Kantchari",
+      "native": "Kantchari",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "12.47558000",
+      "longitude": "1.51162000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": "Q6365356",
+      "country_code": "BF",
+      "state_code": "PDMG",
+      "state_id": 5867,
+      "country_id": 35
+    }
+  ]
+}

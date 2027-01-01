@@ -54,5 +54,24 @@
     "wikiDataId": "Q21713445",
     "country_code": "BS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230141,
+      "name": "Hard Bargain",
+      "name_default": "Hard Bargain",
+      "native": "Hard Bargain",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "26.31667000",
+      "longitude": "-77.56667000",
+      "timezone": "America/Nassau",
+      "wikiDataId": null,
+      "country_code": "BS",
+      "state_code": "MI",
+      "state_id": 5717,
+      "country_id": 17
+    }
+  ]
 }

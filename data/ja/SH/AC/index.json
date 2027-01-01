@@ -54,5 +54,24 @@
     "wikiDataId": "Q31890709",
     "country_code": "SH"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230309,
+      "name": "ジョージタウン",
+      "name_default": "Georgetown",
+      "native": "Georgetown",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-7.92861000",
+      "longitude": "-14.41194000",
+      "timezone": "Atlantic/St_Helena",
+      "wikiDataId": "Q695774",
+      "country_code": "SH",
+      "state_code": "AC",
+      "state_id": 5837,
+      "country_id": 184
+    }
+  ]
 }

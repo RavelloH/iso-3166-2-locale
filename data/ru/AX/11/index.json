@@ -47,12 +47,31 @@
     "type": "municipality",
     "level": "1",
     "parent_id": null,
-    "population": 471,
+    "population": 465,
     "latitude": "60.24216920",
     "longitude": "20.37442610",
     "timezone": "Europe/Mariehamn",
     "wikiDataId": "Q179749",
     "country_code": "AX"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230127,
+      "name": "Vårdö",
+      "name_default": "Vårdö",
+      "native": "Vårdö",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "60.25000000",
+      "longitude": "20.38333000",
+      "timezone": "Europe/Mariehamn",
+      "wikiDataId": "Q2249722",
+      "country_code": "AX",
+      "state_code": "11",
+      "state_id": 5297,
+      "country_id": 2
+    }
+  ]
 }

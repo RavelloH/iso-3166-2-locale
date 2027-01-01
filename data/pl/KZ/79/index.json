@@ -89,12 +89,31 @@
     "type": "city",
     "level": "1",
     "parent_id": null,
-    "population": 1274296,
+    "population": 1310681,
     "latitude": "42.34191770",
     "longitude": "69.50723510",
     "timezone": "Asia/Almaty",
     "wikiDataId": "Q485496",
     "country_code": "KZ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230244,
+      "name": "Szymkent",
+      "name_default": "Shymkent",
+      "native": "Шымкент",
+      "type": "city",
+      "level": "1",
+      "parent_id": null,
+      "population": 1310681,
+      "latitude": "42.30988000",
+      "longitude": "69.60042000",
+      "timezone": "Asia/Almaty",
+      "wikiDataId": "Q485496",
+      "country_code": "KZ",
+      "state_code": "79",
+      "state_id": 5454,
+      "country_id": 112
+    }
+  ]
 }

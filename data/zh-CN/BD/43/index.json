@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230507,
+      "name": "Kalia",
+      "name_default": "Kalia",
+      "native": "কালিয়া",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "23.04300000",
+      "longitude": "89.63094000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q4210036",
+      "country_code": "BD",
+      "state_code": "43",
+      "state_id": 5514,
+      "country_id": 19
+    },
+    {
       "id": 153884,
       "name": "纳拉伊尔",
       "name_default": "Narail",

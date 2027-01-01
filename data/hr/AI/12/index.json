@@ -54,5 +54,24 @@
     "wikiDataId": "Q7758898",
     "country_code": "AI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230112,
+      "name": "The Quarter",
+      "name_default": "The Quarter",
+      "native": "The Quarter",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "18.20799000",
+      "longitude": "-63.04178000",
+      "timezone": "America/Anguilla",
+      "wikiDataId": null,
+      "country_code": "AI",
+      "state_code": "12",
+      "state_id": 5284,
+      "country_id": 8
+    }
+  ]
 }

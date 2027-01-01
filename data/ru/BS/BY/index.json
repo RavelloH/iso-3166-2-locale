@@ -54,5 +54,24 @@
     "wikiDataId": "Q827173",
     "country_code": "BS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230138,
+      "name": "Bullock's Harbour",
+      "name_default": "Bullock's Harbour",
+      "native": "Bullock's Harbour",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "25.75205000",
+      "longitude": "-77.86895000",
+      "timezone": "America/Nassau",
+      "wikiDataId": null,
+      "country_code": "BS",
+      "state_code": "BY",
+      "state_id": 3593,
+      "country_id": 17
+    }
+  ]
 }

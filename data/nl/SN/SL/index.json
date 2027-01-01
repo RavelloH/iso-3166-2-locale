@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231117,
+      "name": "Dagana",
+      "name_default": "Dagana",
+      "native": "Dagana",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "16.47667000",
+      "longitude": "-15.60000000",
+      "timezone": "Africa/Dakar",
+      "wikiDataId": "Q608073",
+      "country_code": "SN",
+      "state_code": "SL",
+      "state_id": 477,
+      "country_id": 195
+    },
+    {
       "id": 104713,
       "name": "Goléré",
       "name_default": "Goléré",

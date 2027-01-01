@@ -54,5 +54,24 @@
     "wikiDataId": "Q1094917",
     "country_code": "SC"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230304,
+      "name": "La Passe",
+      "name_default": "La Passe",
+      "native": "La Passe",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-4.34808000",
+      "longitude": "55.83269000",
+      "timezone": "Indian/Mahe",
+      "wikiDataId": "Q100256401",
+      "country_code": "SC",
+      "state_code": "15",
+      "state_id": 495,
+      "country_id": 197
+    }
+  ]
 }

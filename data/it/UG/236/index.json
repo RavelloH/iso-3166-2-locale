@@ -54,5 +54,24 @@
     "wikiDataId": "Q60769698",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230343,
+      "name": "Kapelebyong",
+      "name_default": "Kapelebyong",
+      "native": "Kapelebyong",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "2.29333000",
+      "longitude": "33.83083000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "236",
+      "state_id": 5351,
+      "country_id": 229
+    }
+  ]
 }

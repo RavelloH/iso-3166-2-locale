@@ -54,5 +54,24 @@
     "wikiDataId": "Q77101547",
     "country_code": "DZ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230189,
+      "name": "Dżanat",
+      "name_default": "Djanet",
+      "native": "جانت",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "24.55528000",
+      "longitude": "9.48500000",
+      "timezone": "Africa/Algiers",
+      "wikiDataId": "Q1014380",
+      "country_code": "DZ",
+      "state_code": "56",
+      "state_id": 4912,
+      "country_id": 4
+    }
+  ]
 }

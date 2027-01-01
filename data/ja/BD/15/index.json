@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230501,
+      "name": "Bhanga",
+      "name_default": "Bhanga",
+      "native": "ভাঙ্গা",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "23.39194000",
+      "longitude": "89.98389000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q4100794",
+      "country_code": "BD",
+      "state_code": "15",
+      "state_id": 5488,
+      "country_id": 19
+    },
+    {
       "id": 153871,
       "name": "ファリドプル",
       "name_default": "Faridpur",

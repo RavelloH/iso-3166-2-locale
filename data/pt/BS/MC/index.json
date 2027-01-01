@@ -54,5 +54,24 @@
     "wikiDataId": "Q2702334",
     "country_code": "BS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230142,
+      "name": "Mangrove Cay",
+      "name_default": "Mangrove Cay",
+      "native": "Mangrove Cay",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "24.26035000",
+      "longitude": "-77.66287000",
+      "timezone": "America/Nassau",
+      "wikiDataId": null,
+      "country_code": "BS",
+      "state_code": "MC",
+      "state_id": 3625,
+      "country_id": 17
+    }
+  ]
 }

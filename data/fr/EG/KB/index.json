@@ -110,6 +110,24 @@
       "country_id": 65
     },
     {
+      "id": 230193,
+      "name": "Khusus",
+      "name_default": "El Khusus",
+      "native": "الخصوص",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "30.15293000",
+      "longitude": "31.31501000",
+      "timezone": "Africa/Cairo",
+      "wikiDataId": "Q5351485",
+      "country_code": "EG",
+      "state_code": "KB",
+      "state_id": 3232,
+      "country_id": 65
+    },
+    {
       "id": 149590,
       "name": "Musturud",
       "name_default": "Musturud",

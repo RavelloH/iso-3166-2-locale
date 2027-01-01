@@ -54,5 +54,24 @@
     "wikiDataId": "Q1231388",
     "country_code": "SC"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230303,
+      "name": "Grand'Anse",
+      "name_default": "Grand'Anse",
+      "native": "Grand'Anse",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-4.33109000",
+      "longitude": "55.72206000",
+      "timezone": "Indian/Mahe",
+      "wikiDataId": null,
+      "country_code": "SC",
+      "state_code": "14",
+      "state_id": 504,
+      "country_id": 197
+    }
+  ]
 }

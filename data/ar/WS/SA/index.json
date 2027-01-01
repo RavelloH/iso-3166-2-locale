@@ -54,5 +54,24 @@
     "wikiDataId": "Q651573",
     "country_code": "WS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230376,
+      "name": "Satupa‘itea",
+      "name_default": "Satupa‘itea",
+      "native": "Satupa‘itea",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-13.76593000",
+      "longitude": "-172.32686000",
+      "timezone": "Pacific/Apia",
+      "wikiDataId": null,
+      "country_code": "WS",
+      "state_code": "SA",
+      "state_id": 4762,
+      "country_id": 191
+    }
+  ]
 }

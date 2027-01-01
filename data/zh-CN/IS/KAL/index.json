@@ -54,5 +54,24 @@
     "wikiDataId": "Q1722126",
     "country_code": "IS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230231,
+      "name": "德朗斯内斯",
+      "name_default": "Drangsnes",
+      "native": "Drangsnes",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "65.68918000",
+      "longitude": "-21.44353000",
+      "timezone": "Atlantic/Reykjavik",
+      "wikiDataId": "Q2458886",
+      "country_code": "IS",
+      "state_code": "KAL",
+      "state_id": 5582,
+      "country_id": 100
+    }
+  ]
 }

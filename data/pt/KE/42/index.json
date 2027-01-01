@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230859,
+      "name": "Kiminini",
+      "name_default": "Kiminini",
+      "native": "Kiminini",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "0.89284000",
+      "longitude": "34.92468000",
+      "timezone": "Africa/Nairobi",
+      "wikiDataId": "Q10881277",
+      "country_code": "KE",
+      "state_code": "42",
+      "state_id": 183,
+      "country_id": 113
+    },
+    {
       "id": 64812,
       "name": "Kitale",
       "name_default": "Kitale",

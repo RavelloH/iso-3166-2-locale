@@ -54,5 +54,24 @@
     "wikiDataId": "Q3536082",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230330,
+      "name": "アレブトング",
+      "name_default": "Alebtong",
+      "native": "Alebtong",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "2.24472000",
+      "longitude": "33.25472000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q4714068",
+      "country_code": "UG",
+      "state_code": "323",
+      "state_id": 344,
+      "country_id": 229
+    }
+  ]
 }

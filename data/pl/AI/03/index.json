@@ -54,5 +54,24 @@
     "wikiDataId": "Q5540604",
     "country_code": "AI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230103,
+      "name": "George Hill",
+      "name_default": "George Hill",
+      "native": "George Hill",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "18.19939000",
+      "longitude": "-63.06650000",
+      "timezone": "America/Anguilla",
+      "wikiDataId": null,
+      "country_code": "AI",
+      "state_code": "03",
+      "state_id": 5275,
+      "country_id": 8
+    }
+  ]
 }

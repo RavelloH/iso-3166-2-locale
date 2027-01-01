@@ -47,12 +47,31 @@
     "type": "municipality",
     "level": "1",
     "parent_id": null,
-    "population": 502,
+    "population": 512,
     "latitude": "60.01073250",
     "longitude": "20.42469970",
     "timezone": "Europe/Mariehamn",
     "wikiDataId": "Q179722",
     "country_code": "AX"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230120,
+      "name": "Degerby",
+      "name_default": "Degerby",
+      "native": "Degerby",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "60.03050000",
+      "longitude": "20.38876000",
+      "timezone": "Europe/Mariehamn",
+      "wikiDataId": "Q167263",
+      "country_code": "AX",
+      "state_code": "09",
+      "state_id": 5295,
+      "country_id": 2
+    }
+  ]
 }

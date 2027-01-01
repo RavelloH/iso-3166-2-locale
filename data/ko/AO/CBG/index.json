@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230473,
+      "name": "Cuchi",
+      "name_default": "Cuchi",
+      "native": "Cuchi",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-14.64978000",
+      "longitude": "16.89929000",
+      "timezone": "Africa/Luanda",
+      "wikiDataId": "Q2944829",
+      "country_code": "AO",
+      "state_code": "CBG",
+      "state_id": 5856,
+      "country_id": 7
+    },
+    {
       "id": 625,
       "name": "메농그",
       "name_default": "Menongue",

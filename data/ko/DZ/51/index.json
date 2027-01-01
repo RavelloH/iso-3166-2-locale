@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230385,
+      "name": "Ouled Djellal",
+      "name_default": "Ouled Djellal",
+      "native": "أولاد جلال",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "34.43000000",
+      "longitude": "5.06139000",
+      "timezone": "Africa/Algiers",
+      "wikiDataId": "Q4118338",
+      "country_code": "DZ",
+      "state_code": "51",
+      "state_id": 4907,
+      "country_id": 4
+    },
+    {
       "id": 31427,
       "name": "시디 칼레드",
       "name_default": "Sidi Khaled",

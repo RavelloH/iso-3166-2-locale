@@ -162,6 +162,42 @@
       "state_code": "SW",
       "state_id": 5466,
       "country_id": 70
+    },
+    {
+      "id": 230760,
+      "name": "Wacha",
+      "name_default": "Wacha",
+      "native": null,
+      "type": "town",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "7.15109000",
+      "longitude": "35.81703000",
+      "timezone": "Africa/Addis_Ababa",
+      "wikiDataId": "Q127429313",
+      "country_code": "ET",
+      "state_code": "SW",
+      "state_id": 5466,
+      "country_id": 70
+    },
+    {
+      "id": 230761,
+      "name": "Wacca",
+      "name_default": "Waka",
+      "native": null,
+      "type": "town",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "7.06667000",
+      "longitude": "37.16667000",
+      "timezone": "Africa/Addis_Ababa",
+      "wikiDataId": "Q7958728",
+      "country_code": "ET",
+      "state_code": "SW",
+      "state_id": 5466,
+      "country_id": 70
     }
   ]
 }

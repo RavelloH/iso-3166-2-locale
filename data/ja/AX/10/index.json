@@ -47,12 +47,31 @@
     "type": "municipality",
     "level": "1",
     "parent_id": null,
-    "population": null,
+    "population": 512,
     "latitude": "60.37401570",
     "longitude": "19.84981280",
     "timezone": "Europe/Mariehamn",
     "wikiDataId": "Q134675",
     "country_code": "AX"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230121,
+      "name": "Geta",
+      "name_default": "Geta",
+      "native": "Geta",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "60.37453000",
+      "longitude": "19.84455000",
+      "timezone": "Europe/Mariehamn",
+      "wikiDataId": null,
+      "country_code": "AX",
+      "state_code": "10",
+      "state_id": 5296,
+      "country_id": 2
+    }
+  ]
 }

@@ -54,5 +54,24 @@
     "wikiDataId": "Q1114927",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230362,
+      "name": "Serere",
+      "name_default": "Serere",
+      "native": "Serere",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "1.49417000",
+      "longitude": "33.45528000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "232",
+      "state_id": 333,
+      "country_id": 229
+    }
+  ]
 }

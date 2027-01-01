@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230894,
+      "name": "Al Ghurayfah",
+      "name_default": "Al Ghurayfah",
+      "native": "الغريفة",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "26.52161000",
+      "longitude": "13.01072000",
+      "timezone": "Africa/Tripoli",
+      "wikiDataId": "Q28747858",
+      "country_code": "LY",
+      "state_code": "WD",
+      "state_id": 2973,
+      "country_id": 124
+    },
+    {
       "id": 67034,
       "name": "Аубарі",
       "name_default": "Ubari",

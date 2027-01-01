@@ -54,5 +54,24 @@
     "wikiDataId": "Q165768",
     "country_code": "BW"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230147,
+      "name": "لوباتس",
+      "name_default": "Lobatse",
+      "native": "Lobatse",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-25.22435000",
+      "longitude": "25.67728000",
+      "timezone": "Africa/Gaborone",
+      "wikiDataId": "Q165768",
+      "country_code": "BW",
+      "state_code": "LO",
+      "state_id": 5714,
+      "country_id": 29
+    }
+  ]
 }

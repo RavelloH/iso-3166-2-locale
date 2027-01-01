@@ -54,5 +54,24 @@
     "wikiDataId": "Q97160187",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230359,
+      "name": "Obongi",
+      "name_default": "Obongi",
+      "native": "Obongi",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "3.24182000",
+      "longitude": "31.55193000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "337",
+      "state_id": 5357,
+      "country_id": 229
+    }
+  ]
 }

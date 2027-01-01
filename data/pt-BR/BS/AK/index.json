@@ -54,5 +54,24 @@
     "wikiDataId": "Q122687952",
     "country_code": "BS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230143,
+      "name": "Mason's Bay",
+      "name_default": "Mason's Bay",
+      "native": "Mason's Bay",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "22.54352000",
+      "longitude": "-73.87780000",
+      "timezone": "America/Nassau",
+      "wikiDataId": null,
+      "country_code": "BS",
+      "state_code": "AK",
+      "state_id": 3601,
+      "country_id": 17
+    }
+  ]
 }

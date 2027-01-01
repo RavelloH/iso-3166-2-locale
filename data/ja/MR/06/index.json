@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231025,
+      "name": "ブチリミト",
+      "name_default": "Boutilimit",
+      "native": "بوتلميت",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "17.54584000",
+      "longitude": "-14.69777000",
+      "timezone": "Africa/Nouakchott",
+      "wikiDataId": "Q895292",
+      "country_code": "MR",
+      "state_code": "06",
+      "state_id": 3348,
+      "country_id": 139
+    },
+    {
       "id": 150073,
       "name": "レガット",
       "name_default": "Legat",

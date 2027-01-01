@@ -61,5 +61,42 @@
     "wikiDataId": "Q213272",
     "country_code": "MN"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230259,
+      "name": "Сайншанд",
+      "name_default": "Sainshand",
+      "native": "Сайншанд",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "44.88239000",
+      "longitude": "110.11631000",
+      "timezone": "Asia/Ulaanbaatar",
+      "wikiDataId": "Q943290",
+      "country_code": "MN",
+      "state_code": "063",
+      "state_id": 1981,
+      "country_id": 146
+    },
+    {
+      "id": 230260,
+      "name": "Замын-Уудэ",
+      "name_default": "Zamyn-Üüd",
+      "native": "Замын-Үүд",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "43.71930000",
+      "longitude": "111.90777000",
+      "timezone": "Asia/Ulaanbaatar",
+      "wikiDataId": "Q2084833",
+      "country_code": "MN",
+      "state_code": "063",
+      "state_id": 1981,
+      "country_id": 146
+    }
+  ]
 }

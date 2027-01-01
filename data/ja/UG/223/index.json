@@ -54,5 +54,24 @@
     "wikiDataId": "Q1375789",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230352,
+      "name": "マナフワ",
+      "name_default": "Manafwa",
+      "native": "Manafwa",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "0.95200000",
+      "longitude": "34.27000000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q6272973",
+      "country_code": "UG",
+      "state_code": "223",
+      "state_id": 438,
+      "country_id": 229
+    }
+  ]
 }

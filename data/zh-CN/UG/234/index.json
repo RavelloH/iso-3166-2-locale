@@ -54,5 +54,24 @@
     "wikiDataId": "Q44380663",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230336,
+      "name": "Bupoto",
+      "name_default": "Bupoto",
+      "native": "Bupoto",
+      "type": "adm4",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "0.90611000",
+      "longitude": "34.35778000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "234",
+      "state_id": 400,
+      "country_id": 229
+    }
+  ]
 }

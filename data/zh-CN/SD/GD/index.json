@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231111,
+      "name": "Al Faw",
+      "name_default": "Al Faw",
+      "native": null,
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "14.10776000",
+      "longitude": "34.09197000",
+      "timezone": "Africa/Khartoum",
+      "wikiDataId": null,
+      "country_code": "SD",
+      "state_code": "GD",
+      "state_id": 886,
+      "country_id": 209
+    },
+    {
       "id": 102931,
       "name": "诶哈瓦台",
       "name_default": "Al Ḩawātah",

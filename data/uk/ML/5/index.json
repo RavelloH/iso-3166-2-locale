@@ -56,24 +56,6 @@
   },
   "cities": [
     {
-      "id": 67589,
-      "name": "Бандіагара",
-      "name_default": "Bandiagara",
-      "native": "Bandiagara",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 25564,
-      "latitude": "14.35005000",
-      "longitude": "-3.61038000",
-      "timezone": "Africa/Bamako",
-      "wikiDataId": "Q538753",
-      "country_code": "ML",
-      "state_code": "5",
-      "state_id": 5880,
-      "country_id": 134
-    },
-    {
       "id": 67598,
       "name": "Дженне",
       "name_default": "Djenné",
@@ -92,24 +74,6 @@
       "country_id": 134
     },
     {
-      "id": 67599,
-      "name": "Дуенца",
-      "name_default": "Douentza",
-      "native": "Douentza",
-      "type": "adm2",
-      "level": null,
-      "parent_id": null,
-      "population": 37002,
-      "latitude": "15.00155000",
-      "longitude": "-2.94978000",
-      "timezone": "Africa/Bamako",
-      "wikiDataId": "Q2358526",
-      "country_code": "ML",
-      "state_code": "5",
-      "state_id": 5879,
-      "country_id": 134
-    },
-    {
       "id": 67600,
       "name": "Серкл Дуенца",
       "name_default": "Douentza Cercle",
@@ -125,24 +89,6 @@
       "country_code": "ML",
       "state_code": "5",
       "state_id": 255,
-      "country_id": 134
-    },
-    {
-      "id": 165194,
-      "name": "Koro",
-      "name_default": "Koro",
-      "native": null,
-      "type": "adm2",
-      "level": null,
-      "parent_id": null,
-      "population": 24694,
-      "latitude": "14.06400000",
-      "longitude": "-3.07539000",
-      "timezone": "Africa/Bamako",
-      "wikiDataId": "Q2629026",
-      "country_code": "ML",
-      "state_code": "5",
-      "state_id": 5880,
       "country_id": 134
     },
     {

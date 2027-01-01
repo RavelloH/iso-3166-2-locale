@@ -54,5 +54,42 @@
     "wikiDataId": "Q1229793",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230335,
+      "name": "Buliisa",
+      "name_default": "Buliisa",
+      "native": "Buliisa",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "2.11781000",
+      "longitude": "31.41163000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "416",
+      "state_id": 389,
+      "country_id": 229
+    },
+    {
+      "id": 230363,
+      "name": "Wanseko",
+      "name_default": "Wanseko",
+      "native": "Wanseko",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "2.17753000",
+      "longitude": "31.38210000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q20746341",
+      "country_code": "UG",
+      "state_code": "416",
+      "state_id": 389,
+      "country_id": 229
+    }
+  ]
 }

@@ -47,12 +47,31 @@
     "type": "municipality",
     "level": "1",
     "parent_id": null,
-    "population": null,
+    "population": 271,
     "latitude": "60.25876930",
     "longitude": "20.77822920",
     "timezone": "Europe/Mariehamn",
     "wikiDataId": "Q179726",
     "country_code": "AX"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230124,
+      "name": "Kumlinge",
+      "name_default": "Kumlinge",
+      "native": "Kumlinge",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "60.26013000",
+      "longitude": "20.77892000",
+      "timezone": "Europe/Mariehamn",
+      "wikiDataId": "Q65656656",
+      "country_code": "AX",
+      "state_code": "14",
+      "state_id": 5300,
+      "country_id": 2
+    }
+  ]
 }

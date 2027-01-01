@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230843,
+      "name": "Arita",
+      "name_default": "Arita",
+      "native": "有田町",
+      "type": "town",
+      "level": "2",
+      "parent_id": null,
+      "population": null,
+      "latitude": "33.18333000",
+      "longitude": "129.90000000",
+      "timezone": "Asia/Tokyo",
+      "wikiDataId": null,
+      "country_code": "JP",
+      "state_code": "41",
+      "state_id": 863,
+      "country_id": 109
+    },
+    {
       "id": 222646,
       "name": "Bojo",
       "name_default": "Bojo",

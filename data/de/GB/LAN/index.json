@@ -47,7 +47,7 @@
     "type": "two-tier county",
     "level": "2",
     "parent_id": "2336",
-    "population": null,
+    "population": 1308567,
     "latitude": "53.86117120",
     "longitude": "-2.56509450",
     "timezone": "Europe/London",
@@ -107,24 +107,6 @@
       "country_code": "GB",
       "state_code": "LAN",
       "state_id": 2495,
-      "country_id": 232
-    },
-    {
-      "id": 48282,
-      "name": "Arnside",
-      "name_default": "Arnside",
-      "native": "Arnside",
-      "type": "village",
-      "level": null,
-      "parent_id": null,
-      "population": 2230,
-      "latitude": "54.20179000",
-      "longitude": "-2.83374000",
-      "timezone": "Europe/London",
-      "wikiDataId": "Q697494",
-      "country_code": "GB",
-      "state_code": "LAN",
-      "state_id": 5862,
       "country_id": 232
     },
     {
@@ -920,24 +902,6 @@
       "country_id": 232
     },
     {
-      "id": 50198,
-      "name": "Kirkby Lonsdale",
-      "name_default": "Kirkby Lonsdale",
-      "native": "Kirkby Lonsdale",
-      "type": "town",
-      "level": null,
-      "parent_id": null,
-      "population": 1965,
-      "latitude": "54.20259000",
-      "longitude": "-2.59827000",
-      "timezone": "Europe/London",
-      "wikiDataId": "Q1573543",
-      "country_code": "GB",
-      "state_code": "LAN",
-      "state_id": 5862,
-      "country_id": 232
-    },
-    {
       "id": 50205,
       "name": "Kirkham",
       "name_default": "Kirkham",
@@ -1043,24 +1007,6 @@
       "country_code": "GB",
       "state_code": "LAN",
       "state_id": 2495,
-      "country_id": 232
-    },
-    {
-      "id": 50592,
-      "name": "Milnthorpe",
-      "name_default": "Milnthorpe",
-      "native": "Milnthorpe",
-      "type": "town",
-      "level": null,
-      "parent_id": null,
-      "population": 1875,
-      "latitude": "54.22785000",
-      "longitude": "-2.76939000",
-      "timezone": "Europe/London",
-      "wikiDataId": "Q2570316",
-      "country_code": "GB",
-      "state_code": "LAN",
-      "state_id": 5862,
       "country_id": 232
     },
     {

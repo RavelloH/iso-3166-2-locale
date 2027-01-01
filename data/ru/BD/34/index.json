@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230503,
+      "name": "Гаффаргаон",
+      "name_default": "Gafargaon",
+      "native": "গফরগাঁও",
+      "type": "municipality",
+      "level": "4",
+      "parent_id": null,
+      "population": null,
+      "latitude": "24.43200000",
+      "longitude": "90.55850000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q21746031",
+      "country_code": "BD",
+      "state_code": "34",
+      "state_id": 5512,
+      "country_id": 19
+    },
+    {
       "id": 164491,
       "name": "Muktāgācha",
       "name_default": "Muktāgācha",

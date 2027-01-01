@@ -54,5 +54,24 @@
     "wikiDataId": "Q569458",
     "country_code": "SC"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230300,
+      "name": "Anse aux Pins",
+      "name_default": "Anse aux Pins",
+      "native": "Anse aux Pins",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-4.68600000",
+      "longitude": "55.52200000",
+      "timezone": "Indian/Mahe",
+      "wikiDataId": null,
+      "country_code": "SC",
+      "state_code": "01",
+      "state_id": 506,
+      "country_id": 197
+    }
+  ]
 }

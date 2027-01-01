@@ -54,5 +54,24 @@
     "wikiDataId": "Q938518",
     "country_code": "BS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230139,
+      "name": "Governor’s Harbour",
+      "name_default": "Governor’s Harbour",
+      "native": "Governor’s Harbour",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "25.16667000",
+      "longitude": "-76.23333000",
+      "timezone": "America/Nassau",
+      "wikiDataId": null,
+      "country_code": "BS",
+      "state_code": "CE",
+      "state_id": 3596,
+      "country_id": 17
+    }
+  ]
 }

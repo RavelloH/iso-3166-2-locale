@@ -54,5 +54,24 @@
     "wikiDataId": "Q97487775",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230345,
+      "name": "Kazo",
+      "name_default": "Kazo",
+      "native": "Kazo",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-0.07444000",
+      "longitude": "30.78528000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q22082380",
+      "country_code": "UG",
+      "state_code": "433",
+      "state_id": 5360,
+      "country_id": 229
+    }
+  ]
 }

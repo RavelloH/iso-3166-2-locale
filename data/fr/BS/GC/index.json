@@ -54,5 +54,24 @@
     "wikiDataId": "Q2524373",
     "country_code": "BS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230140,
+      "name": "Grand Cay",
+      "name_default": "Grand Cay",
+      "native": "Grand Cay",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "27.21983000",
+      "longitude": "-78.32771000",
+      "timezone": "America/Nassau",
+      "wikiDataId": null,
+      "country_code": "BS",
+      "state_code": "GC",
+      "state_id": 3632,
+      "country_id": 17
+    }
+  ]
 }

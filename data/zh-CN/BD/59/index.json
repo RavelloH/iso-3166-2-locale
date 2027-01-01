@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230133,
+      "name": "Shahzadpur",
+      "name_default": "Shahzadpur",
+      "native": "শাহজাদপুর",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "24.17687000",
+      "longitude": "89.59880000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q4521178",
+      "country_code": "BD",
+      "state_code": "59",
+      "state_id": 5532,
+      "country_id": 19
+    },
+    {
       "id": 153892,
       "name": "西拉杰甘杰",
       "name_default": "Sirajganj",

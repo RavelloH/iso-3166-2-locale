@@ -54,5 +54,24 @@
     "wikiDataId": "Q1229881",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230339,
+      "name": "カボング",
+      "name_default": "Kaabong",
+      "native": "Kaabong",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "3.48361000",
+      "longitude": "34.14917000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q6272909",
+      "country_code": "UG",
+      "state_code": "318",
+      "state_id": 434,
+      "country_id": 229
+    }
+  ]
 }

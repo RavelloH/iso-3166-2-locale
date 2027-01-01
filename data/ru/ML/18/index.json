@@ -1,0 +1,77 @@
+{
+  "locale": "ru",
+  "country": {
+    "id": 134,
+    "code": "ML",
+    "iso3": "MLI",
+    "numeric_code": "466",
+    "name": "Мали",
+    "name_default": "Mali",
+    "native": "Mali",
+    "capital": "Bamako",
+    "phonecode": "223",
+    "currency": "XOF",
+    "currency_name": "West African CFA franc",
+    "currency_symbol": "CFA",
+    "tld": ".ml",
+    "population": 22395489,
+    "gdp": 23208,
+    "region": "Africa",
+    "region_id": 1,
+    "subregion": "Western Africa",
+    "subregion_id": 3,
+    "nationality": "Malian, Malinese",
+    "timezones": [
+      {
+        "zoneName": "Africa/Bamako",
+        "gmtOffset": 0,
+        "gmtOffsetName": "UTC±00",
+        "abbreviation": "GMT",
+        "tzName": "Greenwich Mean Time"
+      }
+    ],
+    "latitude": "17.00000000",
+    "longitude": "-4.00000000",
+    "emoji": "🇲🇱",
+    "emojiU": "U+1F1F2 U+1F1F1"
+  },
+  "state": {
+    "id": 5879,
+    "code": "18",
+    "iso2": "18",
+    "iso3166_2": null,
+    "fips_code": null,
+    "name": "Douentza",
+    "name_default": "Douentza",
+    "native": "Douentza",
+    "type": "region",
+    "level": "1",
+    "parent_id": null,
+    "population": null,
+    "latitude": "15.00000000",
+    "longitude": "-2.95000000",
+    "timezone": "Africa/Bamako",
+    "wikiDataId": "Q130755512",
+    "country_code": "ML"
+  },
+  "cities": [
+    {
+      "id": 67599,
+      "name": "Дуентца",
+      "name_default": "Douentza",
+      "native": "Douentza",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": 37002,
+      "latitude": "15.00155000",
+      "longitude": "-2.94978000",
+      "timezone": "Africa/Bamako",
+      "wikiDataId": "Q2358526",
+      "country_code": "ML",
+      "state_code": "18",
+      "state_id": 5879,
+      "country_id": 134
+    }
+  ]
+}

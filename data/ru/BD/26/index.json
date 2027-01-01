@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230498,
+      "name": "Баджитпур",
+      "name_default": "Bajitpur",
+      "native": "বাজিতপুর",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "24.21623000",
+      "longitude": "90.95002000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q4074953",
+      "country_code": "BD",
+      "state_code": "26",
+      "state_id": 5501,
+      "country_id": 19
+    },
+    {
       "id": 218700,
       "name": "Bhairab",
       "name_default": "Bhairab",

@@ -63,6 +63,24 @@
   },
   "cities": [
     {
+      "id": 230558,
+      "name": "ديمبا",
+      "name_default": "Demba",
+      "native": "Demba",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-5.49573000",
+      "longitude": "22.26962000",
+      "timezone": "Africa/Lubumbashi",
+      "wikiDataId": "Q3022059",
+      "country_code": "CD",
+      "state_code": "KC",
+      "state_id": 2742,
+      "country_id": 51
+    },
+    {
       "id": 164529,
       "name": "Kananga",
       "name_default": "Kananga",

@@ -54,5 +54,24 @@
     "wikiDataId": "Q85798241",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230348,
+      "name": "Kinoni",
+      "name_default": "Kinoni",
+      "native": "Kinoni",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-0.70111000",
+      "longitude": "30.49389000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "435",
+      "state_id": 5362,
+      "country_id": 229
+    }
+  ]
 }

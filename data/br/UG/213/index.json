@@ -54,5 +54,24 @@
     "wikiDataId": "Q1229906",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230340,
+      "name": "Kaberamaido",
+      "name_default": "Kaberamaido",
+      "native": "Kaberamaido",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "1.73889000",
+      "longitude": "33.15944000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "213",
+      "state_id": 336,
+      "country_id": 229
+    }
+  ]
 }

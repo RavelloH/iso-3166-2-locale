@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230533,
+      "name": "Avrankou",
+      "name_default": "Avrankou",
+      "native": "Avrankou",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "6.55591000",
+      "longitude": "2.65123000",
+      "timezone": "Africa/Porto-Novo",
+      "wikiDataId": "Q2375902",
+      "country_code": "BJ",
+      "state_code": "OU",
+      "state_id": 3080,
+      "country_id": 24
+    },
+    {
       "id": 9809,
       "name": "Porto Novo",
       "name_default": "Porto-Novo",

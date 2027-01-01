@@ -54,5 +54,42 @@
     "wikiDataId": "Q38249629",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230346,
+      "name": "किबिइतो",
+      "name_default": "Kibiito",
+      "native": "Kibiito",
+      "type": "adm4",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "0.47722000",
+      "longitude": "30.19250000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q38249631",
+      "country_code": "UG",
+      "state_code": "430",
+      "state_id": 381,
+      "country_id": 229
+    },
+    {
+      "id": 231180,
+      "name": "Rwimi",
+      "name_default": "Rwimi",
+      "native": "Rwimi",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "0.37957000",
+      "longitude": "30.23039000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q7383765",
+      "country_code": "UG",
+      "state_code": "430",
+      "state_id": 381,
+      "country_id": 229
+    }
+  ]
 }

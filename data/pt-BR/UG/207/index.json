@@ -54,5 +54,24 @@
     "wikiDataId": "Q1229930",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230344,
+      "name": "Katakwi",
+      "name_default": "Katakwi",
+      "native": "Katakwi",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "1.89111000",
+      "longitude": "33.96611000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q2544864",
+      "country_code": "UG",
+      "state_code": "207",
+      "state_id": 420,
+      "country_id": 229
+    }
+  ]
 }

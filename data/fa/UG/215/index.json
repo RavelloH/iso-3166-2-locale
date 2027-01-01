@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231167,
+      "name": "Budadiri",
+      "name_default": "Budadiri",
+      "native": "Budadiri",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "1.14806000",
+      "longitude": "34.32611000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q4984009",
+      "country_code": "UG",
+      "state_code": "215",
+      "state_id": 429,
+      "country_id": 229
+    },
+    {
       "id": 110958,
       "name": "سیرونکو",
       "name_default": "Sironko",

@@ -54,5 +54,24 @@
     "wikiDataId": "Q2391916",
     "country_code": "GG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230200,
+      "name": "Saint Andrew",
+      "name_default": "Saint Andrew",
+      "native": "Saint Andrew",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "49.44389000",
+      "longitude": "-2.58018000",
+      "timezone": "Europe/Guernsey",
+      "wikiDataId": null,
+      "country_code": "GG",
+      "state_code": "03",
+      "state_id": 5388,
+      "country_id": 91
+    }
+  ]
 }

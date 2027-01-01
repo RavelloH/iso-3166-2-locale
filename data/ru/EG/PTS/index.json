@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231263,
+      "name": "Порт-Фуад",
+      "name_default": "Port Fuad",
+      "native": "بورفؤاد",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "31.24408000",
+      "longitude": "32.31955000",
+      "timezone": "Africa/Cairo",
+      "wikiDataId": "Q1991268",
+      "country_code": "EG",
+      "state_code": "PTS",
+      "state_id": 3229,
+      "country_id": 65
+    },
+    {
       "id": 31850,
       "name": "Порт-Саид",
       "name_default": "Port Said",

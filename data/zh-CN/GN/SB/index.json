@@ -1,0 +1,77 @@
+{
+  "locale": "zh-CN",
+  "country": {
+    "id": 92,
+    "code": "GN",
+    "iso3": "GIN",
+    "numeric_code": "324",
+    "name": "几内亚",
+    "name_default": "Guinea",
+    "native": "Guinée",
+    "capital": "Conakry",
+    "phonecode": "224",
+    "currency": "GNF",
+    "currency_name": "Guinean franc",
+    "currency_symbol": "FG",
+    "tld": ".gn",
+    "population": 14363931,
+    "gdp": 30094,
+    "region": "Africa",
+    "region_id": 1,
+    "subregion": "Western Africa",
+    "subregion_id": 3,
+    "nationality": "Guinean",
+    "timezones": [
+      {
+        "zoneName": "Africa/Conakry",
+        "gmtOffset": 0,
+        "gmtOffsetName": "UTC±00",
+        "abbreviation": "GMT",
+        "tzName": "Greenwich Mean Time"
+      }
+    ],
+    "latitude": "11.00000000",
+    "longitude": "-10.00000000",
+    "emoji": "🇬🇳",
+    "emojiU": "U+1F1EC U+1F1F3"
+  },
+  "state": {
+    "id": 5887,
+    "code": "SB",
+    "iso2": "SB",
+    "iso3166_2": null,
+    "fips_code": null,
+    "name": "Sabadou-Baranama",
+    "name_default": "Sabadou-Baranama",
+    "native": "Sabadou-Baranama",
+    "type": "prefecture",
+    "level": "2",
+    "parent_id": "2697",
+    "population": null,
+    "latitude": "10.13333000",
+    "longitude": "-8.76667000",
+    "timezone": "Africa/Conakry",
+    "wikiDataId": "Q141137572",
+    "country_code": "GN"
+  },
+  "cities": [
+    {
+      "id": 231266,
+      "name": "Sabadou-Baranama",
+      "name_default": "Sabadou-Baranama",
+      "native": "Sabadou-Baranama",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "10.13333000",
+      "longitude": "-8.76667000",
+      "timezone": "Africa/Conakry",
+      "wikiDataId": null,
+      "country_code": "GN",
+      "state_code": "SB",
+      "state_id": 5887,
+      "country_id": 92
+    }
+  ]
+}

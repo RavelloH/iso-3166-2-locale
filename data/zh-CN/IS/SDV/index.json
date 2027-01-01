@@ -54,5 +54,24 @@
     "wikiDataId": "Q60860400",
     "country_code": "IS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230236,
+      "name": "苏扎维克",
+      "name_default": "Súðavík",
+      "native": "Súðavík",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "66.03829000",
+      "longitude": "-22.98593000",
+      "timezone": "Atlantic/Reykjavik",
+      "wikiDataId": "Q944111",
+      "country_code": "IS",
+      "state_code": "SDV",
+      "state_id": 5597,
+      "country_id": 100
+    }
+  ]
 }

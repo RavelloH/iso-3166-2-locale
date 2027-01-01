@@ -54,5 +54,24 @@
     "wikiDataId": "Q16632169",
     "country_code": "TD"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230318,
+      "name": "अम जरस",
+      "name_default": "Amdjarass",
+      "native": "Amdjarass",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "16.06666000",
+      "longitude": "22.83536000",
+      "timezone": "Africa/Ndjamena",
+      "wikiDataId": "Q2842496",
+      "country_code": "TD",
+      "state_code": "EE",
+      "state_id": 3575,
+      "country_id": 43
+    }
+  ]
 }

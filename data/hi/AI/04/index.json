@@ -54,5 +54,24 @@
     "wikiDataId": "Q6083167",
     "country_code": "AI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230104,
+      "name": "आइलैंड हार्बर",
+      "name_default": "Island Harbour",
+      "native": "Island Harbour",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "18.25601000",
+      "longitude": "-63.01020000",
+      "timezone": "America/Anguilla",
+      "wikiDataId": "Q6083157",
+      "country_code": "AI",
+      "state_code": "04",
+      "state_id": 5276,
+      "country_id": 8
+    }
+  ]
 }

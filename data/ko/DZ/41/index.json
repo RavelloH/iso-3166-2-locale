@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230706,
+      "name": "M’daourouch",
+      "name_default": "M’daourouch",
+      "native": null,
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "36.07821000",
+      "longitude": "7.81960000",
+      "timezone": "Africa/Algiers",
+      "wikiDataId": null,
+      "country_code": "DZ",
+      "state_code": "41",
+      "state_id": 1143,
+      "country_id": 4
+    },
+    {
       "id": 31422,
       "name": "세드라타",
       "name_default": "Sedrata",

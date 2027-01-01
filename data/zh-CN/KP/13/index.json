@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230424,
+      "name": "Rajin",
+      "name_default": "Rajin",
+      "native": "라진",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "42.25559000",
+      "longitude": "130.28308000",
+      "timezone": "Asia/Pyongyang",
+      "wikiDataId": null,
+      "country_code": "KP",
+      "state_code": "13",
+      "state_id": 4001,
+      "country_id": 115
+    },
+    {
       "id": 65246,
       "name": "孙峰",
       "name_default": "Sŏnbong",

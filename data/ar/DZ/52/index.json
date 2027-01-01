@@ -54,5 +54,24 @@
     "wikiDataId": "Q21606902",
     "country_code": "DZ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230188,
+      "name": "بني عباس",
+      "name_default": "Béni Abbès",
+      "native": "بني عباس",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "30.13306000",
+      "longitude": "-2.16611000",
+      "timezone": "Africa/Algiers",
+      "wikiDataId": "Q130246",
+      "country_code": "DZ",
+      "state_code": "52",
+      "state_id": 4909,
+      "country_id": 4
+    }
+  ]
 }

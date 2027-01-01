@@ -54,5 +54,24 @@
     "wikiDataId": "Q1154134",
     "country_code": "WS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230374,
+      "name": "Safotulafai",
+      "name_default": "Safotulafai",
+      "native": "Safotulafai",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-13.67147000",
+      "longitude": "-172.17768000",
+      "timezone": "Pacific/Apia",
+      "wikiDataId": "Q3566629",
+      "country_code": "WS",
+      "state_code": "FA",
+      "state_id": 4764,
+      "country_id": 191
+    }
+  ]
 }

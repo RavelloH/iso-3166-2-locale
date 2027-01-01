@@ -54,12 +54,31 @@
     "type": "province",
     "level": "2",
     "parent_id": "3288",
-    "population": null,
+    "population": 246148,
     "latitude": "32.24580100",
     "longitude": "-8.53243900",
     "timezone": "Africa/Casablanca",
     "wikiDataId": "Q3408420",
     "country_code": "MA"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230248,
+      "name": "Sidi Ahmed",
+      "name_default": "Sidi Ahmed",
+      "native": null,
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "32.20807000",
+      "longitude": "-8.49141000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": null,
+      "country_code": "MA",
+      "state_code": "YUS",
+      "state_id": 4951,
+      "country_id": 149
+    }
+  ]
 }

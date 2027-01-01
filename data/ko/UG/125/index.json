@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231173,
+      "name": "Kalisizo",
+      "name_default": "Kalisizo",
+      "native": "Kalisizo",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-0.53639000",
+      "longitude": "31.62139000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q6353141",
+      "country_code": "UG",
+      "state_code": "125",
+      "state_id": 448,
+      "country_id": 229
+    },
+    {
       "id": 110924,
       "name": "교테라",
       "name_default": "Kyotera",

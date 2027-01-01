@@ -54,5 +54,24 @@
     "wikiDataId": "Q949513",
     "country_code": "MV"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230264,
+      "name": "عیدهافوشی",
+      "name_default": "Eydhafushi",
+      "native": "އޭދަފުށި",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "5.10327000",
+      "longitude": "73.07078000",
+      "timezone": "Indian/Maldives",
+      "wikiDataId": "Q2461849",
+      "country_code": "MV",
+      "state_code": "20",
+      "state_id": 5727,
+      "country_id": 133
+    }
+  ]
 }

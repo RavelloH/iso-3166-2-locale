@@ -54,5 +54,24 @@
     "wikiDataId": "Q7055619",
     "country_code": "AI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230105,
+      "name": "North Hill",
+      "name_default": "North Hill",
+      "native": "North Hill",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "18.20542000",
+      "longitude": "-63.07847000",
+      "timezone": "America/Anguilla",
+      "wikiDataId": null,
+      "country_code": "AI",
+      "state_code": "05",
+      "state_id": 5277,
+      "country_id": 8
+    }
+  ]
 }

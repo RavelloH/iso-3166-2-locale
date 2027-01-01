@@ -342,6 +342,42 @@
       "state_code": "L",
       "state_id": 2053,
       "country_id": 239
+    },
+    {
+      "id": 231210,
+      "name": "토바르",
+      "name_default": "Tovar",
+      "native": "Tovar",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "8.33015000",
+      "longitude": "-71.75277000",
+      "timezone": "America/Caracas",
+      "wikiDataId": "Q2882735",
+      "country_code": "VE",
+      "state_code": "L",
+      "state_id": 2053,
+      "country_id": 239
+    },
+    {
+      "id": 231211,
+      "name": "Tucaní",
+      "name_default": "Tucaní",
+      "native": "Tucaní",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "8.97003000",
+      "longitude": "-71.27277000",
+      "timezone": "America/Caracas",
+      "wikiDataId": null,
+      "country_code": "VE",
+      "state_code": "L",
+      "state_id": 2053,
+      "country_id": 239
     }
   ]
 }

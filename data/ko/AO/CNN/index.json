@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230466,
+      "name": "Cahama",
+      "name_default": "Cahama",
+      "native": "Cahama",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-16.28556000",
+      "longitude": "14.30962000",
+      "timezone": "Africa/Luanda",
+      "wikiDataId": "Q2350857",
+      "country_code": "AO",
+      "state_code": "CNN",
+      "state_id": 215,
+      "country_id": 7
+    },
+    {
       "id": 628,
       "name": "온지바",
       "name_default": "Ondjiva",

@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230427,
+      "name": "アーダジ",
+      "name_default": "Ādaži",
+      "native": "Ādaži",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "57.07080000",
+      "longitude": "24.33678000",
+      "timezone": "Europe/Riga",
+      "wikiDataId": "Q336006",
+      "country_code": "LV",
+      "state_code": "011",
+      "state_id": 4454,
+      "country_id": 120
+    },
+    {
       "id": 66885,
       "name": "ツァルニカヴァ",
       "name_default": "Carnikava",

@@ -54,5 +54,24 @@
     "wikiDataId": "Q1362085",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230333,
+      "name": "Budaka",
+      "name_default": "Budaka",
+      "native": "Budaka",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "1.00389000",
+      "longitude": "33.92556000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "217",
+      "state_id": 441,
+      "country_id": 229
+    }
+  ]
 }

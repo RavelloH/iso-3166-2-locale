@@ -54,5 +54,24 @@
     "wikiDataId": "Q2070272",
     "country_code": "GG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230199,
+      "name": "Castel",
+      "name_default": "Castel",
+      "native": "Castel",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "49.46757000",
+      "longitude": "-2.60015000",
+      "timezone": "Europe/Guernsey",
+      "wikiDataId": null,
+      "country_code": "GG",
+      "state_code": "01",
+      "state_id": 5386,
+      "country_id": 91
+    }
+  ]
 }

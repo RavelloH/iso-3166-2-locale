@@ -54,5 +54,24 @@
     "wikiDataId": "Q676046",
     "country_code": "FJ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230198,
+      "name": "शाव्वूशाव्वू",
+      "name_default": "Savusavu",
+      "native": "Savusavu",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-16.77942000",
+      "longitude": "179.33564000",
+      "timezone": "Pacific/Fiji",
+      "wikiDataId": "Q619440",
+      "country_code": "FJ",
+      "state_code": "03",
+      "state_id": 1924,
+      "country_id": 73
+    }
+  ]
 }

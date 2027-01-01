@@ -63,6 +63,24 @@
   },
   "cities": [
     {
+      "id": 230910,
+      "name": "Bejaâd",
+      "name_default": "Bejaâd",
+      "native": "أبي الجعد",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "32.77133000",
+      "longitude": "-6.39231000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": "Q895029",
+      "country_code": "MA",
+      "state_code": "KHO",
+      "state_id": 3326,
+      "country_id": 149
+    },
+    {
       "id": 67090,
       "name": "Бужніба",
       "name_default": "Boujniba",

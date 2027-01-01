@@ -54,5 +54,24 @@
     "wikiDataId": "Q44377523",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230337,
+      "name": "Butebo",
+      "name_default": "Butebo",
+      "native": "Butebo",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "1.19417000",
+      "longitude": "33.92222000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "233",
+      "state_id": 388,
+      "country_id": 229
+    }
+  ]
 }

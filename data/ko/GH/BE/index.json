@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230768,
+      "name": "Atebubu",
+      "name_default": "Atebubu",
+      "native": "Atebubu",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "7.75537000",
+      "longitude": "-0.98085000",
+      "timezone": "Africa/Accra",
+      "wikiDataId": "Q4812980",
+      "country_code": "GH",
+      "state_code": "BE",
+      "state_id": 4958,
+      "country_id": 83
+    },
+    {
       "id": 149076,
       "name": "아테부부-아만틴",
       "name_default": "Atebubu-Amantin",

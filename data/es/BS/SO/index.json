@@ -54,5 +54,24 @@
     "wikiDataId": "Q2703192",
     "country_code": "BS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230144,
+      "name": "Sandy Point",
+      "name_default": "Sandy Point",
+      "native": "Sandy Point",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "26.02052000",
+      "longitude": "-77.39000000",
+      "timezone": "America/Nassau",
+      "wikiDataId": "Q7417405",
+      "country_code": "BS",
+      "state_code": "SO",
+      "state_id": 3608,
+      "country_id": 17
+    }
+  ]
 }

@@ -44,7 +44,7 @@
     "name": "Asunción",
     "name_default": "Asunción",
     "native": "Asunción",
-    "type": "department",
+    "type": "capital",
     "level": "1",
     "parent_id": null,
     "population": null,
@@ -54,5 +54,24 @@
     "wikiDataId": "Q2933",
     "country_code": "PY"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230293,
+      "name": "Asunción",
+      "name_default": "Asunción",
+      "native": "Asunción",
+      "type": "capital",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-25.28646000",
+      "longitude": "-57.64700000",
+      "timezone": "America/Asuncion",
+      "wikiDataId": "Q2933",
+      "country_code": "PY",
+      "state_code": "ASU",
+      "state_id": 5221,
+      "country_id": 172
+    }
+  ]
 }

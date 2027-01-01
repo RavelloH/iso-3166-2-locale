@@ -54,5 +54,24 @@
     "wikiDataId": "Q3539648",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230361,
+      "name": "ルビリジ",
+      "name_default": "Rubirizi",
+      "native": "Rubirizi",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-0.29889000",
+      "longitude": "30.13361000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q6700100",
+      "country_code": "UG",
+      "state_code": "425",
+      "state_id": 442,
+      "country_id": 229
+    }
+  ]
 }

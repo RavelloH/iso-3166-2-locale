@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230502,
+      "name": "Bheramara",
+      "name_default": "Bheramara",
+      "native": "ভেড়ামারা",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "24.02452000",
+      "longitude": "88.99234000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q4100809",
+      "country_code": "BD",
+      "state_code": "30",
+      "state_id": 5503,
+      "country_id": 19
+    },
+    {
       "id": 153881,
       "name": "クシュティア",
       "name_default": "Kushtia",

@@ -54,5 +54,24 @@
     "wikiDataId": "Q1051475",
     "country_code": "SB"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230299,
+      "name": "ティゴア",
+      "name_default": "Tigoa",
+      "native": "Tigoa",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-11.55210000",
+      "longitude": "160.06514000",
+      "timezone": "Pacific/Guadalcanal",
+      "wikiDataId": "Q987011",
+      "country_code": "SB",
+      "state_code": "RB",
+      "state_id": 4787,
+      "country_id": 202
+    }
+  ]
 }

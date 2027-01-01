@@ -54,5 +54,24 @@
     "wikiDataId": "Q30994",
     "country_code": "AI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230113,
+      "name": "ذا فالي",
+      "name_default": "The Valley",
+      "native": "The Valley",
+      "type": "capital",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "18.21704000",
+      "longitude": "-63.05783000",
+      "timezone": "America/Anguilla",
+      "wikiDataId": "Q30994",
+      "country_code": "AI",
+      "state_code": "13",
+      "state_id": 5285,
+      "country_id": 8
+    }
+  ]
 }

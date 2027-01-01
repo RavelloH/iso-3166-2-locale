@@ -54,5 +54,24 @@
     "wikiDataId": "Q992983",
     "country_code": "EE"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230192,
+      "name": "コーセー",
+      "name_default": "Kose",
+      "native": "Kose",
+      "type": "town",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "59.17889000",
+      "longitude": "25.17306000",
+      "timezone": "Europe/Tallinn",
+      "wikiDataId": "Q650338",
+      "country_code": "EE",
+      "state_code": "338",
+      "state_id": 5756,
+      "country_id": 69
+    }
+  ]
 }

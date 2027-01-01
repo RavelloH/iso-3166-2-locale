@@ -72,6 +72,42 @@
       "state_code": "31",
       "state_id": 5504,
       "country_id": 19
+    },
+    {
+      "id": 230518,
+      "name": "Райпур",
+      "name_default": "Raipur",
+      "native": "রায়পুর",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "23.03910000",
+      "longitude": "90.76808000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q4389164",
+      "country_code": "BD",
+      "state_code": "31",
+      "state_id": 5504,
+      "country_id": 19
+    },
+    {
+      "id": 230519,
+      "name": "Рамгандж",
+      "name_default": "Ramganj",
+      "native": "রামগঞ্জ",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "23.10060000",
+      "longitude": "90.84989000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q4389649",
+      "country_code": "BD",
+      "state_code": "31",
+      "state_id": 5504,
+      "country_id": 19
     }
   ]
 }

@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230238,
+      "name": "ساينت هيلير",
+      "name_default": "St Helier",
+      "native": "St Helier",
+      "type": "capital",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "49.18804000",
+      "longitude": "-2.10491000",
+      "timezone": "Europe/Jersey",
+      "wikiDataId": "Q147738",
+      "country_code": "JE",
+      "state_code": "04",
+      "state_id": 5312,
+      "country_id": 110
+    },
+    {
       "id": 154111,
       "name": "فينجتين دي باس دو مونت أو بريتر",
       "name_default": "Vingtaine de Bas du Mont au Prêtre",

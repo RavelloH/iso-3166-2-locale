@@ -54,5 +54,24 @@
     "wikiDataId": "Q1019459",
     "country_code": "IS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230232,
+      "name": "クルンタルフィヨルズル",
+      "name_default": "Grundarfjörður",
+      "native": "Grundarfjörður",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "64.92427000",
+      "longitude": "-23.26313000",
+      "timezone": "Atlantic/Reykjavik",
+      "wikiDataId": "Q27014314",
+      "country_code": "IS",
+      "state_code": "GRU",
+      "state_id": 5572,
+      "country_id": 100
+    }
+  ]
 }

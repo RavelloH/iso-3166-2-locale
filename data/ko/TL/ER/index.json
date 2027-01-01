@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231137,
+      "name": "Atsabe",
+      "name_default": "Atsabe",
+      "native": "Atsabe",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-8.92500000",
+      "longitude": "125.39806000",
+      "timezone": "Asia/Dili",
+      "wikiDataId": "Q757768",
+      "country_code": "TL",
+      "state_code": "ER",
+      "state_id": 4516,
+      "country_id": 63
+    },
+    {
       "id": 106841,
       "name": "에르메라 빌라",
       "name_default": "Ermera Villa",

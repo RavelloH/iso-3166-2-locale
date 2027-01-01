@@ -54,5 +54,24 @@
     "wikiDataId": "Q5328283",
     "country_code": "AI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230102,
+      "name": "East End",
+      "name_default": "East End",
+      "native": "East End",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "18.23333000",
+      "longitude": "-63.00000000",
+      "timezone": "America/Anguilla",
+      "wikiDataId": null,
+      "country_code": "AI",
+      "state_code": "02",
+      "state_id": 5274,
+      "country_id": 8
+    }
+  ]
 }

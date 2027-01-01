@@ -54,5 +54,24 @@
     "wikiDataId": "Q7733473",
     "country_code": "AI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230111,
+      "name": "The Farrington",
+      "name_default": "The Farrington",
+      "native": "The Farrington",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "18.21500000",
+      "longitude": "-63.02238000",
+      "timezone": "America/Anguilla",
+      "wikiDataId": null,
+      "country_code": "AI",
+      "state_code": "11",
+      "state_id": 5283,
+      "country_id": 8
+    }
+  ]
 }

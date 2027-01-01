@@ -54,5 +54,24 @@
     "wikiDataId": "Q1796734",
     "country_code": "IS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230235,
+      "name": "Скагастрёнд",
+      "name_default": "Skagaströnd",
+      "native": "Skagaströnd",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "65.82319000",
+      "longitude": "-20.30248000",
+      "timezone": "Atlantic/Reykjavik",
+      "wikiDataId": "Q1240428",
+      "country_code": "IS",
+      "state_code": "SSS",
+      "state_id": 5608,
+      "country_id": 100
+    }
+  ]
 }

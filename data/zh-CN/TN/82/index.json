@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231138,
+      "name": "Ajim",
+      "name_default": "Ajim",
+      "native": "أجيم",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "33.72638000",
+      "longitude": "10.75664000",
+      "timezone": "Africa/Tunis",
+      "wikiDataId": "Q979167",
+      "country_code": "TN",
+      "state_code": "82",
+      "state_id": 2560,
+      "country_id": 224
+    },
+    {
       "id": 106921,
       "name": "本加尔丹",
       "name_default": "Ben Gardane",

@@ -54,7 +54,7 @@
     "type": "county",
     "level": "1",
     "parent_id": null,
-    "population": 308843,
+    "population": 323930,
     "latitude": "58.71944230",
     "longitude": "8.03496350",
     "timezone": "Europe/Oslo",
@@ -62,6 +62,24 @@
     "country_code": "NO"
   },
   "cities": [
+    {
+      "id": 230449,
+      "name": "अरेंडाल",
+      "name_default": "Arendal",
+      "native": "Arendal",
+      "type": "town",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "58.46151000",
+      "longitude": "8.77253000",
+      "timezone": "Europe/Oslo",
+      "wikiDataId": "Q2699921",
+      "country_code": "NO",
+      "state_code": "42",
+      "state_id": 1014,
+      "country_id": 165
+    },
     {
       "id": 79688,
       "name": "आसरल",

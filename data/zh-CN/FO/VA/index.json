@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230405,
+      "name": "Miðvágur",
+      "name_default": "Miðvágur",
+      "native": "Miðvágur",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "62.05111000",
+      "longitude": "-7.19389000",
+      "timezone": "Atlantic/Faroe",
+      "wikiDataId": "Q855785",
+      "country_code": "FO",
+      "state_code": "VA",
+      "state_id": 5234,
+      "country_id": 72
+    },
+    {
       "id": 153756,
       "name": "瑟沃格",
       "name_default": "Sørvágur",

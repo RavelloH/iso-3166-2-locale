@@ -54,5 +54,24 @@
     "wikiDataId": "Q669991",
     "country_code": "IS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230233,
+      "name": "크볼스뵈들뤼르",
+      "name_default": "Hvolsvöllur",
+      "native": "Hvolsvöllur",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "63.75069000",
+      "longitude": "-20.22454000",
+      "timezone": "Atlantic/Reykjavik",
+      "wikiDataId": "Q938046",
+      "country_code": "IS",
+      "state_code": "RGE",
+      "state_id": 5590,
+      "country_id": 100
+    }
+  ]
 }

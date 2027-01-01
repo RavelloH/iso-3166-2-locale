@@ -54,5 +54,24 @@
     "wikiDataId": "Q34625512",
     "country_code": "SH"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230308,
+      "name": "七海爱丁堡",
+      "name_default": "Edinburgh of the Seven Seas",
+      "native": "Edinburgh of the Seven Seas",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-37.06757000",
+      "longitude": "-12.31155000",
+      "timezone": "Atlantic/St_Helena",
+      "wikiDataId": "Q498153",
+      "country_code": "SH",
+      "state_code": "TA",
+      "state_id": 5839,
+      "country_id": 184
+    }
+  ]
 }

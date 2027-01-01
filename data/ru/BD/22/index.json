@@ -72,6 +72,42 @@
       "state_code": "22",
       "state_id": 5495,
       "country_id": 19
+    },
+    {
+      "id": 230506,
+      "name": "Джхикаргачха",
+      "name_default": "Jhikargachha",
+      "native": "ঝিকরগাছা",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "23.11134000",
+      "longitude": "89.09061000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": "Q4160678",
+      "country_code": "BD",
+      "state_code": "22",
+      "state_id": 5495,
+      "country_id": 19
+    },
+    {
+      "id": 230509,
+      "name": "Keshabpur",
+      "name_default": "Keshabpur",
+      "native": "কেশবপুর",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "22.90725000",
+      "longitude": "89.21954000",
+      "timezone": "Asia/Dhaka",
+      "wikiDataId": null,
+      "country_code": "BD",
+      "state_code": "22",
+      "state_id": 5495,
+      "country_id": 19
     }
   ]
 }

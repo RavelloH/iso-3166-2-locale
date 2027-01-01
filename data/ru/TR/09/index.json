@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230455,
+      "name": "Айдын",
+      "name_default": "Aydın",
+      "native": "Aydın",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "37.84501000",
+      "longitude": "27.83963000",
+      "timezone": "Europe/Istanbul",
+      "wikiDataId": "Q170457",
+      "country_code": "TR",
+      "state_code": "09",
+      "state_id": 2187,
+      "country_id": 225
+    },
+    {
       "id": 107381,
       "name": "Боздоган",
       "name_default": "Bozdoğan",

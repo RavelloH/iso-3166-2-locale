@@ -54,5 +54,24 @@
     "wikiDataId": "Q1647447",
     "country_code": "BB"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230128,
+      "name": "彻克霍尔",
+      "name_default": "Checker Hall",
+      "native": "Checker Hall",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "13.28445000",
+      "longitude": "-59.64223000",
+      "timezone": "America/Barbados",
+      "wikiDataId": "Q25068537",
+      "country_code": "BB",
+      "state_code": "07",
+      "state_id": 1221,
+      "country_id": 20
+    }
+  ]
 }

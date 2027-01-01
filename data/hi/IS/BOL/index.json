@@ -54,5 +54,24 @@
     "wikiDataId": "Q1798343",
     "country_code": "IS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230230,
+      "name": "बोलुंगार्विक",
+      "name_default": "Bolungarvík",
+      "native": "Bolungarvík",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "66.15917000",
+      "longitude": "-23.24941000",
+      "timezone": "Atlantic/Reykjavik",
+      "wikiDataId": "Q891664",
+      "country_code": "IS",
+      "state_code": "BOL",
+      "state_id": 5560,
+      "country_id": 100
+    }
+  ]
 }

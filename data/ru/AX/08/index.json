@@ -47,12 +47,31 @@
     "type": "municipality",
     "level": "1",
     "parent_id": null,
-    "population": 959,
+    "population": 961,
     "latitude": "60.22318140",
     "longitude": "19.53893790",
     "timezone": "Europe/Mariehamn",
     "wikiDataId": "Q51909",
     "country_code": "AX"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230126,
+      "name": "Стурбю",
+      "name_default": "Storby",
+      "native": "Storby",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "60.22317000",
+      "longitude": "19.55948000",
+      "timezone": "Europe/Mariehamn",
+      "wikiDataId": "Q915523",
+      "country_code": "AX",
+      "state_code": "08",
+      "state_id": 5294,
+      "country_id": 2
+    }
+  ]
 }

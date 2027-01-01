@@ -54,5 +54,24 @@
     "wikiDataId": "Q1365322",
     "country_code": "FJ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230195,
+      "name": "Korovou",
+      "name_default": "Korovou",
+      "native": "Korovou",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-17.80461000",
+      "longitude": "178.53691000",
+      "timezone": "Pacific/Fiji",
+      "wikiDataId": null,
+      "country_code": "FJ",
+      "state_code": "14",
+      "state_id": 1918,
+      "country_id": 73
+    }
+  ]
 }

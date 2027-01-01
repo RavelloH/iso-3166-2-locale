@@ -54,5 +54,24 @@
     "wikiDataId": "Q77102475",
     "country_code": "DZ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230191,
+      "name": "因盖扎姆",
+      "name_default": "In Guezzam",
+      "native": "إن قزام",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "19.57361000",
+      "longitude": "5.76806000",
+      "timezone": "Africa/Algiers",
+      "wikiDataId": "Q1655182",
+      "country_code": "DZ",
+      "state_code": "54",
+      "state_id": 4914,
+      "country_id": 4
+    }
+  ]
 }

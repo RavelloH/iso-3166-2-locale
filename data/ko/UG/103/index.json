@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231168,
+      "name": "Bukomero",
+      "name_default": "Bukomero",
+      "native": "Bukomero",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "0.69750000",
+      "longitude": "32.02861000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q18163367",
+      "country_code": "UG",
+      "state_code": "103",
+      "state_id": 347,
+      "country_id": 229
+    },
+    {
       "id": 110913,
       "name": "키보가",
       "name_default": "Kiboga",

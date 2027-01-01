@@ -47,7 +47,7 @@
     "type": "unitary authority",
     "level": "2",
     "parent_id": "2336",
-    "population": null,
+    "population": 131912,
     "latitude": "53.36180000",
     "longitude": "-2.73406000",
     "timezone": "Europe/London",
@@ -55,24 +55,6 @@
     "country_code": "GB"
   },
   "cities": [
-    {
-      "id": 48230,
-      "name": "ألستون",
-      "name_default": "Alston",
-      "native": "Alston",
-      "type": "town",
-      "level": null,
-      "parent_id": null,
-      "population": 1075,
-      "latitude": "54.80900000",
-      "longitude": "-2.43931000",
-      "timezone": "Europe/London",
-      "wikiDataId": "Q2560190",
-      "country_code": "GB",
-      "state_code": "HAL",
-      "state_id": 5862,
-      "country_id": 232
-    },
     {
       "id": 49233,
       "name": "درسبوري",

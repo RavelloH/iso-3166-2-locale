@@ -47,12 +47,31 @@
     "type": "municipality",
     "level": "1",
     "parent_id": null,
-    "population": 427,
+    "population": 430,
     "latitude": "60.41358730",
     "longitude": "21.04404980",
     "timezone": "Europe/Mariehamn",
     "wikiDataId": "Q179706",
     "country_code": "AX"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230119,
+      "name": "Brändö",
+      "name_default": "Brändö",
+      "native": "Brändö",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "60.41165000",
+      "longitude": "21.04534000",
+      "timezone": "Europe/Mariehamn",
+      "wikiDataId": "Q21975876",
+      "country_code": "AX",
+      "state_code": "12",
+      "state_id": 5298,
+      "country_id": 2
+    }
+  ]
 }

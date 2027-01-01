@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230703,
+      "name": "Kaïs",
+      "name_default": "Kaïs",
+      "native": "قايس",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "35.49474000",
+      "longitude": "6.92492000",
+      "timezone": "Africa/Algiers",
+      "wikiDataId": "Q3191996",
+      "country_code": "DZ",
+      "state_code": "40",
+      "state_id": 1126,
+      "country_id": 4
+    },
+    {
       "id": 31363,
       "name": "Хеншела",
       "name_default": "Khenchela",

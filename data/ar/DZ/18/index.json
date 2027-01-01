@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230699,
+      "name": "الميلية",
+      "name_default": "El Milia",
+      "native": "الميلية",
+      "type": "municipality",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "36.75472000",
+      "longitude": "6.27250000",
+      "timezone": "Africa/Algiers",
+      "wikiDataId": "Q2215434",
+      "country_code": "DZ",
+      "state_code": "18",
+      "state_id": 1113,
+      "country_id": 4
+    },
+    {
       "id": 31359,
       "name": "جيجل",
       "name_default": "Jijel",

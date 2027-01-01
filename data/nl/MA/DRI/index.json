@@ -63,6 +63,24 @@
   },
   "cities": [
     {
+      "id": 230912,
+      "name": "Ben Tayeb",
+      "name_default": "Ben Taieb",
+      "native": "ابن الطيب",
+      "type": "municipality",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "35.04427000",
+      "longitude": "-3.45418000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": "Q2801411",
+      "country_code": "MA",
+      "state_code": "DRI",
+      "state_id": 4931,
+      "country_id": 149
+    },
+    {
       "id": 67166,
       "name": "Midar",
       "name_default": "Midar",

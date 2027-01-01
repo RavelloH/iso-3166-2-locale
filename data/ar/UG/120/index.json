@@ -54,5 +54,24 @@
     "wikiDataId": "Q3321608",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230349,
+      "name": "Kitamilo",
+      "name_default": "Kitamilo",
+      "native": "Kitamilo",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "0.22215000",
+      "longitude": "33.20608000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q6417816",
+      "country_code": "UG",
+      "state_code": "120",
+      "state_id": 414,
+      "country_id": 229
+    }
+  ]
 }

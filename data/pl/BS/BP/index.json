@@ -54,5 +54,24 @@
     "wikiDataId": "Q2525298",
     "country_code": "BS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230137,
+      "name": "Black Point",
+      "name_default": "Black Point",
+      "native": "Black Point",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "24.10000000",
+      "longitude": "-76.38333000",
+      "timezone": "America/Nassau",
+      "wikiDataId": null,
+      "country_code": "BS",
+      "state_code": "BP",
+      "state_id": 3605,
+      "country_id": 17
+    }
+  ]
 }

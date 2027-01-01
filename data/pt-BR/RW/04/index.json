@@ -126,6 +126,42 @@
       "state_code": "04",
       "state_id": 260,
       "country_id": 183
+    },
+    {
+      "id": 231094,
+      "name": "Mukamira",
+      "name_default": "Mukamira",
+      "native": "Mukamira",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-1.61112000",
+      "longitude": "29.49687000",
+      "timezone": "Africa/Kigali",
+      "wikiDataId": "Q95081695",
+      "country_code": "RW",
+      "state_code": "04",
+      "state_id": 260,
+      "country_id": 183
+    },
+    {
+      "id": 231095,
+      "name": "Ngororero",
+      "name_default": "Ngororero",
+      "native": "Ngororero",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-1.86280000",
+      "longitude": "29.62541000",
+      "timezone": "Africa/Kigali",
+      "wikiDataId": "Q7022579",
+      "country_code": "RW",
+      "state_code": "04",
+      "state_id": 260,
+      "country_id": 183
     }
   ]
 }

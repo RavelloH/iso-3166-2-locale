@@ -241,6 +241,24 @@
       "country_id": 11
     },
     {
+      "id": 230117,
+      "name": "부에노스아이레스",
+      "name_default": "Buenos Aires",
+      "native": "Buenos Aires",
+      "type": "capital",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-34.61315000",
+      "longitude": "-58.37723000",
+      "timezone": "America/Argentina/Buenos_Aires",
+      "wikiDataId": "Q1486",
+      "country_code": "AR",
+      "state_code": "C",
+      "state_id": 4880,
+      "country_id": 11
+    },
+    {
       "id": 154269,
       "name": "카발리토",
       "name_default": "Caballito",

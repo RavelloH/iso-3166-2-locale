@@ -54,5 +54,24 @@
     "wikiDataId": "Q2989314",
     "country_code": "AI"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230107,
+      "name": "Sandy Ground",
+      "name_default": "Sandy Ground",
+      "native": "Sandy Ground",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "18.20118000",
+      "longitude": "-63.08998000",
+      "timezone": "America/Anguilla",
+      "wikiDataId": null,
+      "country_code": "AI",
+      "state_code": "07",
+      "state_id": 5279,
+      "country_id": 8
+    }
+  ]
 }

@@ -126,6 +126,42 @@
       "state_code": "ZO",
       "state_id": 3073,
       "country_id": 24
+    },
+    {
+      "id": 230536,
+      "name": "Djidja",
+      "name_default": "Djidja",
+      "native": "Djidja",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "7.34436000",
+      "longitude": "1.93447000",
+      "timezone": "Africa/Porto-Novo",
+      "wikiDataId": null,
+      "country_code": "BJ",
+      "state_code": "ZO",
+      "state_id": 3073,
+      "country_id": 24
+    },
+    {
+      "id": 230543,
+      "name": "Ouinhi",
+      "name_default": "Ouinhi",
+      "native": "Ouinhi",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "7.08411000",
+      "longitude": "2.48343000",
+      "timezone": "Africa/Porto-Novo",
+      "wikiDataId": null,
+      "country_code": "BJ",
+      "state_code": "ZO",
+      "state_id": 3073,
+      "country_id": 24
     }
   ]
 }

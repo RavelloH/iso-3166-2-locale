@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231227,
+      "name": "Chilanga",
+      "name_default": "Chilanga",
+      "native": "Chilanga",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-15.57079000",
+      "longitude": "28.27010000",
+      "timezone": "Africa/Lusaka",
+      "wikiDataId": "Q5097602",
+      "country_code": "ZM",
+      "state_code": "09",
+      "state_id": 1988,
+      "country_id": 246
+    },
+    {
       "id": 131340,
       "name": "Чонгве",
       "name_default": "Chongwe",

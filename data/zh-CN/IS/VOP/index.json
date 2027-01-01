@@ -54,5 +54,24 @@
     "wikiDataId": "Q3182530",
     "country_code": "IS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230237,
+      "name": "沃普纳菲厄泽",
+      "name_default": "Vopnafjörður",
+      "native": "Vopnafjörður",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "65.75658000",
+      "longitude": "-14.82777000",
+      "timezone": "Atlantic/Reykjavik",
+      "wikiDataId": "Q925686",
+      "country_code": "IS",
+      "state_code": "VOP",
+      "state_id": 5617,
+      "country_id": 100
+    }
+  ]
 }

@@ -54,5 +54,24 @@
     "wikiDataId": "Q3537661",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230357,
+      "name": "Nsiika",
+      "name_default": "Nsiika",
+      "native": "Nsiika",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-0.35800000",
+      "longitude": "30.43136000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "420",
+      "state_id": 391,
+      "country_id": 229
+    }
+  ]
 }

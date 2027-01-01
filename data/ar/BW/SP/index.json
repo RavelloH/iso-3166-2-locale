@@ -54,5 +54,24 @@
     "wikiDataId": "Q141263",
     "country_code": "BW"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230148,
+      "name": "سيليبي-فيكوي",
+      "name_default": "Selebi-Phikwe",
+      "native": "Selebi-Phikwe",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-21.97895000",
+      "longitude": "27.84296000",
+      "timezone": "Africa/Gaborone",
+      "wikiDataId": "Q141263",
+      "country_code": "BW",
+      "state_code": "SP",
+      "state_id": 5715,
+      "country_id": 29
+    }
+  ]
 }

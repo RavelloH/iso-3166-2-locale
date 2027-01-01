@@ -54,5 +54,24 @@
     "wikiDataId": "Q128654",
     "country_code": "TV"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230324,
+      "name": "Pepesala",
+      "name_default": "Pepesala",
+      "native": "Pepesala",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-9.37322000",
+      "longitude": "179.80917000",
+      "timezone": "Pacific/Funafuti",
+      "wikiDataId": "Q49360385",
+      "country_code": "TV",
+      "state_code": "NKL",
+      "state_id": 3953,
+      "country_id": 228
+    }
+  ]
 }

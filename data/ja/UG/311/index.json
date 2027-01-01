@@ -54,5 +54,24 @@
     "wikiDataId": "Q1375853",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230354,
+      "name": "ナカピリピリ",
+      "name_default": "Nakapiripirit",
+      "native": "Nakapiripirit",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "1.84630000",
+      "longitude": "34.71988000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q2658047",
+      "country_code": "UG",
+      "state_code": "311",
+      "state_id": 393,
+      "country_id": 229
+    }
+  ]
 }

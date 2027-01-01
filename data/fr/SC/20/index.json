@@ -54,5 +54,24 @@
     "wikiDataId": "Q2877260",
     "country_code": "SC"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230306,
+      "name": "Pointe La Rue",
+      "name_default": "Pointe La Rue",
+      "native": "Pointe La Rue",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-4.67323000",
+      "longitude": "55.51310000",
+      "timezone": "Indian/Mahe",
+      "wikiDataId": null,
+      "country_code": "SC",
+      "state_code": "20",
+      "state_id": 510,
+      "country_id": 197
+    }
+  ]
 }

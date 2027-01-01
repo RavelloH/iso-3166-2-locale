@@ -54,5 +54,24 @@
     "wikiDataId": "Q378780",
     "country_code": "NR"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230286,
+      "name": "Nibok",
+      "name_default": "Nibok",
+      "native": "Nibok",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-0.51757000",
+      "longitude": "166.92056000",
+      "timezone": "Pacific/Nauru",
+      "wikiDataId": null,
+      "country_code": "NR",
+      "state_code": "12",
+      "state_id": 4659,
+      "country_id": 153
+    }
+  ]
 }

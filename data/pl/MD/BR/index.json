@@ -54,5 +54,24 @@
     "wikiDataId": "Q753795",
     "country_code": "MD"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230249,
+      "name": "Bryczany",
+      "name_default": "Briceni",
+      "native": "Briceni",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "48.36302000",
+      "longitude": "27.07847000",
+      "timezone": "Europe/Chisinau",
+      "wikiDataId": "Q2019727",
+      "country_code": "MD",
+      "state_code": "BR",
+      "state_id": 4375,
+      "country_id": 144
+    }
+  ]
 }

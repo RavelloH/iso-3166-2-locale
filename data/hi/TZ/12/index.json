@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231156,
+      "name": "किलवा मासोको",
+      "name_default": "Kilwa Masoko",
+      "native": "Kilwa Masoko",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-8.92510000",
+      "longitude": "39.51310000",
+      "timezone": "Africa/Dar_es_Salaam",
+      "wikiDataId": "Q1021534",
+      "country_code": "TZ",
+      "state_code": "12",
+      "state_id": 1483,
+      "country_id": 218
+    },
+    {
       "id": 109142,
       "name": "लिंडी",
       "name_default": "Lindi",

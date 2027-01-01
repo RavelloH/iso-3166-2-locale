@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230842,
+      "name": "Anamizu",
+      "name_default": "Anamizu",
+      "native": "穴水町",
+      "type": "town",
+      "level": "2",
+      "parent_id": null,
+      "population": null,
+      "latitude": "37.23333000",
+      "longitude": "136.90000000",
+      "timezone": "Asia/Tokyo",
+      "wikiDataId": "Q1349353",
+      "country_code": "JP",
+      "state_code": "17",
+      "state_id": 830,
+      "country_id": 109
+    },
+    {
       "id": 63420,
       "name": "हकूई",
       "name_default": "Hakui",

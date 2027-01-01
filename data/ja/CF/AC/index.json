@@ -56,24 +56,6 @@
   },
   "cities": [
     {
-      "id": 17300,
-      "name": "バタンガフォ",
-      "name_default": "Batangafo",
-      "native": "Batangafo",
-      "type": "adm1",
-      "level": null,
-      "parent_id": null,
-      "population": 24119,
-      "latitude": "7.30082000",
-      "longitude": "18.28330000",
-      "timezone": "Africa/Bangui",
-      "wikiDataId": "Q2626276",
-      "country_code": "CF",
-      "state_code": "AC",
-      "state_id": 5883,
-      "country_id": 42
-    },
-    {
       "id": 17309,
       "name": "ボサンゴア",
       "name_default": "Bossangoa",
@@ -89,42 +71,6 @@
       "country_code": "CF",
       "state_code": "AC",
       "state_id": 1254,
-      "country_id": 42
-    },
-    {
-      "id": 17311,
-      "name": "ブーカ",
-      "name_default": "Bouca",
-      "native": "Bouca",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 19320,
-      "latitude": "6.50734000",
-      "longitude": "18.27670000",
-      "timezone": "Africa/Bangui",
-      "wikiDataId": "Q2428295",
-      "country_code": "CF",
-      "state_code": "AC",
-      "state_id": 5883,
-      "country_id": 42
-    },
-    {
-      "id": 17320,
-      "name": "カボ",
-      "name_default": "Kabo",
-      "native": "Kabo",
-      "type": "city",
-      "level": null,
-      "parent_id": null,
-      "population": 16279,
-      "latitude": "7.69937000",
-      "longitude": "18.62903000",
-      "timezone": "Africa/Bangui",
-      "wikiDataId": "Q2428075",
-      "country_code": "CF",
-      "state_code": "AC",
-      "state_id": 5883,
       "country_id": 42
     }
   ]

@@ -54,5 +54,24 @@
     "wikiDataId": "Q2718315",
     "country_code": "SC"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230307,
+      "name": "Roche Caïman",
+      "name_default": "Roche Caïman",
+      "native": "Roche Caïman",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-4.64010000",
+      "longitude": "55.46879000",
+      "timezone": "Indian/Mahe",
+      "wikiDataId": null,
+      "country_code": "SC",
+      "state_code": "25",
+      "state_id": 501,
+      "country_id": 197
+    }
+  ]
 }

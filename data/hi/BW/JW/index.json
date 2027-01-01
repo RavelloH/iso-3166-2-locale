@@ -54,5 +54,24 @@
     "wikiDataId": "Q165954",
     "country_code": "BW"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230146,
+      "name": "ज्वानेंग",
+      "name_default": "Jwaneng",
+      "native": "Jwaneng",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-24.60167000",
+      "longitude": "24.72806000",
+      "timezone": "Africa/Gaborone",
+      "wikiDataId": "Q165954",
+      "country_code": "BW",
+      "state_code": "JW",
+      "state_id": 5713,
+      "country_id": 29
+    }
+  ]
 }

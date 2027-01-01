@@ -54,5 +54,24 @@
     "wikiDataId": "Q2671049",
     "country_code": "GG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230204,
+      "name": "Torteval",
+      "name_default": "Torteval",
+      "native": "Torteval",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "49.43333000",
+      "longitude": "-2.65000000",
+      "timezone": "Europe/Guernsey",
+      "wikiDataId": null,
+      "country_code": "GG",
+      "state_code": "11",
+      "state_id": 5396,
+      "country_id": 91
+    }
+  ]
 }

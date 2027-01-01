@@ -54,5 +54,24 @@
     "wikiDataId": "Q2494551",
     "country_code": "SC"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230301,
+      "name": "Baie Lazare",
+      "name_default": "Baie Lazare",
+      "native": "Baie Lazare",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-4.74971000",
+      "longitude": "55.47540000",
+      "timezone": "Indian/Mahe",
+      "wikiDataId": null,
+      "country_code": "SC",
+      "state_code": "06",
+      "state_id": 497,
+      "country_id": 197
+    }
+  ]
 }

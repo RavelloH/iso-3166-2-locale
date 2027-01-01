@@ -77,6 +77,24 @@
   },
   "cities": [
     {
+      "id": 230779,
+      "name": "达鲁巴",
+      "name_default": "Daruba",
+      "native": "Daruba",
+      "type": "town",
+      "level": "3",
+      "parent_id": null,
+      "population": null,
+      "latitude": "2.05049000",
+      "longitude": "128.29398000",
+      "timezone": "Asia/Jayapura",
+      "wikiDataId": "Q12480949",
+      "country_code": "ID",
+      "state_code": "MU",
+      "state_id": 1801,
+      "country_id": 102
+    },
+    {
       "id": 166685,
       "name": "Jailolo",
       "name_default": "Jailolo",

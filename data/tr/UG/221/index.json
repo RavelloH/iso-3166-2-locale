@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231169,
+      "name": "Busolwe",
+      "name_default": "Busolwe",
+      "native": "Busolwe",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "0.85007000",
+      "longitude": "33.92624000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q5002008",
+      "country_code": "UG",
+      "state_code": "221",
+      "state_id": 365,
+      "country_id": 229
+    },
+    {
       "id": 165654,
       "name": "Butaleja",
       "name_default": "Butaleja",

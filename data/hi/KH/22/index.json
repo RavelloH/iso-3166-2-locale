@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230870,
+      "name": "Anlong Veng",
+      "name_default": "Anlong Veng",
+      "native": "អន្លង់វែង",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "14.23223000",
+      "longitude": "104.08107000",
+      "timezone": "Asia/Phnom_Penh",
+      "wikiDataId": null,
+      "country_code": "KH",
+      "state_code": "22",
+      "state_id": 3987,
+      "country_id": 37
+    },
+    {
       "id": 64976,
       "name": "सम्राँग",
       "name_default": "Samraong",

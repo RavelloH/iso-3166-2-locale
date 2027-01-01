@@ -54,5 +54,60 @@
     "wikiDataId": "Q4501876",
     "country_code": "OM"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230288,
+      "name": "अल-क़ाबिल",
+      "name_default": "Al Qabil",
+      "native": "القابل",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "22.57100000",
+      "longitude": "58.69472000",
+      "timezone": "Asia/Muscat",
+      "wikiDataId": "Q6418020",
+      "country_code": "OM",
+      "state_code": "SS",
+      "state_id": 3053,
+      "country_id": 166
+    },
+    {
+      "id": 230289,
+      "name": "Bidiyah",
+      "name_default": "Bidiyah",
+      "native": null,
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "22.45000000",
+      "longitude": "58.80000000",
+      "timezone": "Asia/Muscat",
+      "wikiDataId": "Q49345150",
+      "country_code": "OM",
+      "state_code": "SS",
+      "state_id": 3053,
+      "country_id": 166
+    },
+    {
+      "id": 230290,
+      "name": "Ibra",
+      "name_default": "Ibra",
+      "native": "إبراء",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "22.69057000",
+      "longitude": "58.53337000",
+      "timezone": "Asia/Muscat",
+      "wikiDataId": null,
+      "country_code": "OM",
+      "state_code": "SS",
+      "state_id": 3053,
+      "country_id": 166
+    }
+  ]
 }

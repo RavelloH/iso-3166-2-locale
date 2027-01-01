@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230892,
+      "name": "امبالانتوتا",
+      "name_default": "Ambalantota",
+      "native": "අම්බලන්තොට",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "6.11960000",
+      "longitude": "81.02140000",
+      "timezone": "Asia/Colombo",
+      "wikiDataId": "Q4740974",
+      "country_code": "LK",
+      "state_code": "33",
+      "state_id": 2791,
+      "country_id": 208
+    },
+    {
       "id": 165174,
       "name": "Beliatta",
       "name_default": "Beliatta",

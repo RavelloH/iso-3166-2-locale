@@ -54,5 +54,24 @@
     "wikiDataId": "Q1365265",
     "country_code": "FJ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230196,
+      "name": "Nabouwalu",
+      "name_default": "Nabouwalu",
+      "native": "Nabouwalu",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-16.99745000",
+      "longitude": "178.69078000",
+      "timezone": "Pacific/Fiji",
+      "wikiDataId": null,
+      "country_code": "FJ",
+      "state_code": "02",
+      "state_id": 1930,
+      "country_id": 73
+    }
+  ]
 }

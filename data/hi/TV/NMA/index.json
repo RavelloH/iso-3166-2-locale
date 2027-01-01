@@ -54,5 +54,24 @@
     "wikiDataId": "Q174618",
     "country_code": "TV"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230323,
+      "name": "Lolua",
+      "name_default": "Lolua",
+      "native": "Lolua",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-5.67398000",
+      "longitude": "176.11515000",
+      "timezone": "Pacific/Funafuti",
+      "wikiDataId": "Q13077263",
+      "country_code": "TV",
+      "state_code": "NMA",
+      "state_id": 3949,
+      "country_id": 228
+    }
+  ]
 }

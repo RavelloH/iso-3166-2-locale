@@ -54,5 +54,24 @@
     "wikiDataId": "Q803716",
     "country_code": "SC"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230302,
+      "name": "Baie Sainte Anne",
+      "name_default": "Baie Sainte Anne",
+      "native": "Baie Sainte Anne",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-4.31997000",
+      "longitude": "55.75338000",
+      "timezone": "Indian/Mahe",
+      "wikiDataId": null,
+      "country_code": "SC",
+      "state_code": "07",
+      "state_id": 514,
+      "country_id": 197
+    }
+  ]
 }

@@ -54,5 +54,42 @@
     "wikiDataId": "Q38249480",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230341,
+      "name": "カクミロ",
+      "name_default": "Kakumiro",
+      "native": "Kakumiro",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "0.78056000",
+      "longitude": "31.32361000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q38249479",
+      "country_code": "UG",
+      "state_code": "428",
+      "state_id": 399,
+      "country_id": 229
+    },
+    {
+      "id": 230351,
+      "name": "Lwakyomba",
+      "name_default": "Lwakyomba",
+      "native": "Lwakyomba",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "1.11667000",
+      "longitude": "31.40000000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "428",
+      "state_id": 399,
+      "country_id": 229
+    }
+  ]
 }

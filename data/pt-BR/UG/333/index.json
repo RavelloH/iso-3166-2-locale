@@ -54,5 +54,24 @@
     "wikiDataId": "Q60769699",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230329,
+      "name": "Aduku",
+      "name_default": "Aduku",
+      "native": "Aduku",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "1.99510000",
+      "longitude": "32.71828000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q4685863",
+      "country_code": "UG",
+      "state_code": "333",
+      "state_id": 5353,
+      "country_id": 229
+    }
+  ]
 }

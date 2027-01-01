@@ -54,5 +54,24 @@
     "wikiDataId": "Q2667004",
     "country_code": "SC"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230305,
+      "name": "Pointe Au Sel",
+      "name_default": "Pointe Au Sel",
+      "native": "Pointe Au Sel",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-4.72834000",
+      "longitude": "55.52416000",
+      "timezone": "Indian/Mahe",
+      "wikiDataId": null,
+      "country_code": "SC",
+      "state_code": "04",
+      "state_id": 508,
+      "country_id": 197
+    }
+  ]
 }

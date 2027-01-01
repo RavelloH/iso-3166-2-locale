@@ -54,5 +54,24 @@
     "wikiDataId": "Q378829",
     "country_code": "NR"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230285,
+      "name": "Boe",
+      "name_default": "Boe",
+      "native": "Boe",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-0.54098000",
+      "longitude": "166.91305000",
+      "timezone": "Pacific/Nauru",
+      "wikiDataId": null,
+      "country_code": "NR",
+      "state_code": "06",
+      "state_id": 4665,
+      "country_id": 153
+    }
+  ]
 }

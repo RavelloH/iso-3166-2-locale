@@ -54,5 +54,24 @@
     "wikiDataId": "Q1647432",
     "country_code": "BB"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230130,
+      "name": "Welchman Hall",
+      "name_default": "Welchman Hall",
+      "native": "Welchman Hall",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "13.18676000",
+      "longitude": "-59.57663000",
+      "timezone": "America/Barbados",
+      "wikiDataId": null,
+      "country_code": "BB",
+      "state_code": "11",
+      "state_id": 1225,
+      "country_id": 20
+    }
+  ]
 }

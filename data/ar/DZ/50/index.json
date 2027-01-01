@@ -54,5 +54,24 @@
     "wikiDataId": "Q76592938",
     "country_code": "DZ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230187,
+      "name": "برج باجي مختار",
+      "name_default": "Bordj Badji Mokhtar",
+      "native": "برج باجي مختار",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "21.32920000",
+      "longitude": "0.94791000",
+      "timezone": "Africa/Algiers",
+      "wikiDataId": "Q131674985",
+      "country_code": "DZ",
+      "state_code": "50",
+      "state_id": 4908,
+      "country_id": 4
+    }
+  ]
 }

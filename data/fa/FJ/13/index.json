@@ -54,5 +54,24 @@
     "wikiDataId": "Q1208362",
     "country_code": "FJ"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230197,
+      "name": "ناووآ",
+      "name_default": "Navua",
+      "native": "Navua",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-18.22271000",
+      "longitude": "178.17002000",
+      "timezone": "Pacific/Fiji",
+      "wikiDataId": "Q2999039",
+      "country_code": "FJ",
+      "state_code": "13",
+      "state_id": 1925,
+      "country_id": 73
+    }
+  ]
 }

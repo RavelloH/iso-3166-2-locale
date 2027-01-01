@@ -54,5 +54,24 @@
     "wikiDataId": "Q112288159",
     "country_code": "IS"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230229,
+      "name": "ब्लोनडुओस",
+      "name_default": "Blönduós",
+      "native": "Blönduós",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "65.65932000",
+      "longitude": "-20.28083000",
+      "timezone": "Atlantic/Reykjavik",
+      "wikiDataId": "Q887147",
+      "country_code": "IS",
+      "state_code": "HUG",
+      "state_id": 5577,
+      "country_id": 100
+    }
+  ]
 }

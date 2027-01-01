@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230529,
+      "name": "Béguédo",
+      "name_default": "Béguédo",
+      "native": "Béguédo",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "11.78083000",
+      "longitude": "-0.73389000",
+      "timezone": "Africa/Ouagadougou",
+      "wikiDataId": null,
+      "country_code": "BF",
+      "state_code": "BLG",
+      "state_id": 3131,
+      "country_id": 35
+    },
+    {
       "id": 164496,
       "name": "Bittou",
       "name_default": "Bittou",

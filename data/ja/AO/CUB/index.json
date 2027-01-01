@@ -54,5 +54,24 @@
     "wikiDataId": "Q131753762",
     "country_code": "AO"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230116,
+      "name": "Mavinga",
+      "name_default": "Mavinga",
+      "native": "Mavinga",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "-15.79347000",
+      "longitude": "20.36374000",
+      "timezone": "Africa/Luanda",
+      "wikiDataId": "Q15252191",
+      "country_code": "AO",
+      "state_code": "CUB",
+      "state_id": 5857,
+      "country_id": 7
+    }
+  ]
 }

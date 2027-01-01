@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230409,
+      "name": "Форт-Веллінгтон",
+      "name_default": "Fort Wellington",
+      "native": "Fort Wellington",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "6.39185000",
+      "longitude": "-57.59628000",
+      "timezone": "America/Guyana",
+      "wikiDataId": "Q2332581",
+      "country_code": "GY",
+      "state_code": "MA",
+      "state_id": 2762,
+      "country_id": 94
+    },
+    {
       "id": 53828,
       "name": "Село Махаіконі",
       "name_default": "Mahaicony Village",

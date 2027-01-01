@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 230893,
+      "name": "Al Asabi'a",
+      "name_default": "Al Asabi'a",
+      "native": "الأصابعة",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "32.03333000",
+      "longitude": "12.86667000",
+      "timezone": "Africa/Tripoli",
+      "wikiDataId": "Q104658979",
+      "country_code": "LY",
+      "state_code": "JG",
+      "state_id": 2974,
+      "country_id": 124
+    },
+    {
       "id": 67014,
       "name": "Гар'ян",
       "name_default": "Gharyan",

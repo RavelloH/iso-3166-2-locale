@@ -216,6 +216,42 @@
       "state_code": "VB",
       "state_id": 2637,
       "country_id": 54
+    },
+    {
+      "id": 230605,
+      "name": "Tafiré",
+      "name_default": "Tafiré",
+      "native": "Tafiré",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "9.06883000",
+      "longitude": "-5.16404000",
+      "timezone": "Africa/Abidjan",
+      "wikiDataId": "Q920720",
+      "country_code": "CI",
+      "state_code": "VB",
+      "state_id": 2637,
+      "country_id": 54
+    },
+    {
+      "id": 230607,
+      "name": "Tortiya",
+      "name_default": "Tortiya",
+      "native": "Tortiya",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "8.76821000",
+      "longitude": "-5.68650000",
+      "timezone": "Africa/Abidjan",
+      "wikiDataId": "Q3532530",
+      "country_code": "CI",
+      "state_code": "VB",
+      "state_id": 2637,
+      "country_id": 54
     }
   ]
 }

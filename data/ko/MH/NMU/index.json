@@ -63,6 +63,24 @@
   },
   "cities": [
     {
+      "id": 230444,
+      "name": "Loen",
+      "name_default": "Loen",
+      "native": null,
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "7.76007000",
+      "longitude": "168.23072000",
+      "timezone": "Pacific/Majuro",
+      "wikiDataId": null,
+      "country_code": "MH",
+      "state_code": "NMU",
+      "state_id": 5661,
+      "country_id": 137
+    },
+    {
       "id": 160088,
       "name": "나무 환초",
       "name_default": "Namu",

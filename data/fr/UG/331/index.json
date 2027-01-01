@@ -54,5 +54,24 @@
     "wikiDataId": "Q38249597",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230360,
+      "name": "Opit",
+      "name_default": "Opit",
+      "native": "Opit",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "2.61112000",
+      "longitude": "32.47559000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "331",
+      "state_id": 374,
+      "country_id": 229
+    }
+  ]
 }

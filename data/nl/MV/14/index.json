@@ -54,5 +54,24 @@
     "wikiDataId": "Q2469227",
     "country_code": "MV"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230265,
+      "name": "Nilandhoo",
+      "name_default": "Nilandhoo",
+      "native": "ނިލަންދޫ",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "3.05667000",
+      "longitude": "72.89000000",
+      "timezone": "Indian/Maldives",
+      "wikiDataId": "Q2096454",
+      "country_code": "MV",
+      "state_code": "14",
+      "state_id": 2599,
+      "country_id": 133
+    }
+  ]
 }

@@ -54,5 +54,42 @@
     "wikiDataId": "Q310786",
     "country_code": "QA"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230294,
+      "name": "الضعاین",
+      "name_default": "Al Daayen",
+      "native": "الضعاين",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "25.57744000",
+      "longitude": "51.48306000",
+      "timezone": "Asia/Qatar",
+      "wikiDataId": "Q22948363",
+      "country_code": "QA",
+      "state_code": "ZA",
+      "state_id": 3182,
+      "country_id": 179
+    },
+    {
+      "id": 230295,
+      "name": "لوسیل",
+      "name_default": "Lusail",
+      "native": "لوسيل",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "25.41750000",
+      "longitude": "51.50750000",
+      "timezone": "Asia/Qatar",
+      "wikiDataId": "Q935886",
+      "country_code": "QA",
+      "state_code": "ZA",
+      "state_id": 3182,
+      "country_id": 179
+    }
+  ]
 }

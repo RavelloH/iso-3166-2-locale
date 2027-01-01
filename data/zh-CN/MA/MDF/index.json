@@ -54,7 +54,7 @@
     "type": "prefecture",
     "level": "2",
     "parent_id": "3324",
-    "population": null,
+    "population": 254064,
     "latitude": "35.76148060",
     "longitude": "-5.39941600",
     "timezone": "Africa/Casablanca",
@@ -62,6 +62,24 @@
     "country_code": "MA"
   },
   "cities": [
+    {
+      "id": 67097,
+      "name": "内格罗角二号",
+      "name_default": "Cap Negro II",
+      "native": "كاب نيغرو الثاني",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": 10000,
+      "latitude": "35.65970000",
+      "longitude": "-5.28525000",
+      "timezone": "Africa/Casablanca",
+      "wikiDataId": null,
+      "country_code": "MA",
+      "state_code": "MDF",
+      "state_id": 4936,
+      "country_id": 149
+    },
     {
       "id": 67120,
       "name": "弗尼德克",

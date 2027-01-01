@@ -56,6 +56,24 @@
   },
   "cities": [
     {
+      "id": 231177,
+      "name": "マラバ",
+      "name_default": "Malaba",
+      "native": "Malaba",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "0.64444000",
+      "longitude": "34.26056000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q15045852",
+      "country_code": "UG",
+      "state_code": "212",
+      "state_id": 359,
+      "country_id": 229
+    },
+    {
       "id": 110960,
       "name": "トロロ",
       "name_default": "Tororo",

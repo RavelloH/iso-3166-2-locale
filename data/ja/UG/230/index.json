@@ -54,5 +54,42 @@
     "wikiDataId": "Q1114915",
     "country_code": "UG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230355,
+      "name": "Namavundu",
+      "name_default": "Namavundu",
+      "native": "Namavundu",
+      "type": "city",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "0.36402000",
+      "longitude": "33.81759000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": null,
+      "country_code": "UG",
+      "state_code": "230",
+      "state_id": 351,
+      "country_id": 229
+    },
+    {
+      "id": 230356,
+      "name": "ナマインゴ",
+      "name_default": "Namayingo",
+      "native": "Namayingo",
+      "type": "adm2",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "0.34273000",
+      "longitude": "33.87595000",
+      "timezone": "Africa/Kampala",
+      "wikiDataId": "Q16895660",
+      "country_code": "UG",
+      "state_code": "230",
+      "state_id": 351,
+      "country_id": 229
+    }
+  ]
 }

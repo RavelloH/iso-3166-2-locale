@@ -54,5 +54,24 @@
     "wikiDataId": "Q1626540",
     "country_code": "BB"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230129,
+      "name": "Four Cross Roads",
+      "name_default": "Four Cross Roads",
+      "native": "Four Cross Roads",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "13.17018000",
+      "longitude": "-59.52186000",
+      "timezone": "America/Barbados",
+      "wikiDataId": null,
+      "country_code": "BB",
+      "state_code": "05",
+      "state_id": 1227,
+      "country_id": 20
+    }
+  ]
 }

@@ -44,7 +44,7 @@
     "name": "Alderney",
     "name_default": "Alderney",
     "native": "Alderney",
-    "type": "parish",
+    "type": "island jurisdiction",
     "level": null,
     "parent_id": null,
     "population": null,
@@ -54,5 +54,24 @@
     "wikiDataId": "Q24695673",
     "country_code": "GG"
   },
-  "cities": []
+  "cities": [
+    {
+      "id": 230202,
+      "name": "St Anne",
+      "name_default": "St Anne",
+      "native": "St Anne",
+      "type": "adm1",
+      "level": null,
+      "parent_id": null,
+      "population": null,
+      "latitude": "49.71549000",
+      "longitude": "-2.20757000",
+      "timezone": "Europe/Guernsey",
+      "wikiDataId": "Q993064",
+      "country_code": "GG",
+      "state_code": "04",
+      "state_id": 5389,
+      "country_id": 91
+    }
+  ]
 }
